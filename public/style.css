@@ -328,3 +328,34 @@ body{min-height:100svh}
   .el .sym{font-size:clamp(.72rem,2.2vw,1.05rem);line-height:1.1}
   .el .mass,.el .tile-value{font-size:.58rem;line-height:1}
 }
+
+
+/* Centered top dock and focused search prompt */
+.controlbar{position:relative;top:auto;left:auto;transform:none;width:max-content;max-width:calc(100vw - 24px);margin:12px auto 8px;padding:7px 9px;display:flex;justify-content:center;align-items:center;gap:12px;border:1px solid rgba(255,255,255,.13);border-radius:16px;background:rgba(13,14,18,.72);backdrop-filter:blur(18px);box-shadow:0 10px 36px #0007}
+.search-trigger{width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:rgba(255,255,255,.055);color:#e7ebf3;font-size:25px;line-height:1;transform:rotate(-12deg);transition:background .2s,border-color .2s}
+.search-trigger:hover{background:rgba(255,255,255,.12);border-color:#ffffff45}
+#mode-select{min-width:190px;max-width:220px}
+.anomaly-filters{position:relative;z-index:4;width:max-content;max-width:calc(100vw - 24px);margin:0 auto 7px;display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;padding:5px 8px;border:1px solid #ffffff10;border-radius:13px;background:rgba(10,11,15,.66);backdrop-filter:blur(14px)}
+.anomaly-filters .filter-label{padding:0 5px;color:#8f98a7;font:9px 'DM Mono',monospace;white-space:nowrap;letter-spacing:.04em}
+.anomaly-filters button{padding:7px 9px;border:1px solid #ffffff12;border-radius:9px;background:#ffffff06;color:#aeb5c2;font-size:9px;font-weight:750;white-space:nowrap;transition:background .18s,border-color .18s,color .18s}
+.anomaly-filters button:hover{background:#ffffff10;color:#fff}
+.anomaly-filters button.active{color:#fff;border-color:var(--filter-color,#8b93a0);background:color-mix(in srgb,var(--filter-color,#8b93a0) 16%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--filter-color,#8b93a0) 18%,transparent)}
+.anomaly-filters button[data-filter="aufbau"]{--filter-color:#FF3B5C}
+.anomaly-filters button[data-filter="ionization"]{--filter-color:#FF9100}
+.anomaly-filters button[data-filter="electron"]{--filter-color:#FFD600}
+.anomaly-filters button[data-filter="radius"]{--filter-color:#00A8FF}
+.anomaly-filters button[data-filter="inert"]{--filter-color:#FF00AA}
+.search-overlay{position:fixed;z-index:20;inset:0;display:grid;place-items:start center;padding:clamp(75px,17vh,150px) 16px 20px;background:rgba(0,0,0,.42);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.search-prompt{width:min(570px,100%);padding:17px;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:rgba(13,14,18,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 24px 90px #000b}
+.search-prompt>label{display:block;margin:0 0 10px 3px;color:#8f98a7;font:9px 'DM Mono',monospace;letter-spacing:.13em}
+.search-field{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #ffffff1d;border-radius:12px;background:#08090dd9;color:#dce3ee}
+.search-field>span{font-size:22px;color:#9aa4b5}
+.search-field input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--text);font-size:14px}
+.search-field input::placeholder{color:#707887}
+.search-field kbd{padding:4px 6px;border:1px solid #ffffff20;border-radius:5px;color:#8992a0;font:9px 'DM Mono',monospace}
+.search-prompt p{margin:10px 3px 0;color:#727b8a;font-size:10px}
+.workspace{padding-top:8px}
+.legend{top:88px;gap:11px;padding:5px 9px;font-size:8px;opacity:.82}
+@media(max-width:1000px){.controlbar{position:relative;top:auto;left:auto;transform:none;flex-wrap:nowrap;width:max-content;margin:10px auto 7px}.controlbar nav{order:initial;flex-basis:auto}.workspace{padding-top:8px}.anomaly-filters{margin-bottom:7px}}
+@media(max-width:760px){.controlbar{gap:7px;max-width:calc(100vw - 16px);flex-wrap:wrap}.controlbar #mode-select{order:2;flex:1 1 100%;max-width:none}.anomaly-filters{width:calc(100% - 16px);max-width:none}.anomaly-filters .filter-label{flex-basis:100%;text-align:center}.anomaly-filters button{flex:1 1 auto}.workspace{padding-top:8px}.legend{top:130px;max-width:calc(100vw - 16px);overflow:auto}}
+@media(max-width:650px){.controlbar{position:relative;top:auto;left:auto;transform:none;margin:8px auto;width:max-content}.workspace{padding-top:8px}.legend{top:145px}}
