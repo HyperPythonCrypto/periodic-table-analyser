@@ -225,3 +225,106 @@ body{min-height:100svh}
  .category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
  .category-pill{font-size:clamp(5px,1.1vw,7px);padding:2px 1px}
 }
+
+
+/* Layout corrections: central bridge, preview hierarchy and tile typography */
+.table .element-preview{
+  grid-column:3 / 7;
+  grid-row:1 / 4;
+  display:grid;
+  grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+  grid-template-rows:auto minmax(0,1fr) auto;
+  align-content:stretch;
+  align-items:stretch;
+  gap:clamp(5px,.55vw,9px);
+  width:auto;
+  max-width:100%;
+  max-height:100%;
+  min-height:0;
+  overflow:hidden;
+}
+.table .preview-top{grid-column:1 / -1;grid-row:1;align-self:center}
+.table .preview-main{
+  grid-column:1;grid-row:2 / 4;
+  min-width:0;min-height:0;
+  display:flex;flex-direction:column;align-items:flex-start;
+  justify-content:center;gap:clamp(5px,.7vh,10px);
+  overflow:hidden;
+}
+.table .preview-symbol{font-size:clamp(2rem,3vw,2.6rem);line-height:1}
+.table .preview-identity{gap:5px;max-width:100%}
+.table .preview-identity b{font-size:clamp(.82rem,1vw,1rem)}
+.table .preview-identity span{font-size:.78rem;line-height:1.35}
+.table .preview-config{grid-column:2;grid-row:2;align-self:stretch;overflow:hidden}
+.table .preview-shells{grid-column:2;grid-row:3;align-self:stretch;overflow:hidden}
+.table .preview-config label,.table .preview-shells label{font-size:.78rem;line-height:1.2}
+.table .preview-config code,.table .preview-shells b{font-size:.78rem;line-height:1.35}
+.table .preview-badge{grid-column:1 / -1;grid-row:4;justify-self:start;font-size:.78rem}
+.table .series-matrix{
+  grid-column:7 / 13;
+  grid-row:1 / 4;
+  max-height:100%;
+  overflow:hidden;
+}
+.table .category-pill{font-size:clamp(.78rem,.82vw,.85rem);line-height:1.2;padding:clamp(5px,.55vw,9px) 6px}
+
+/* Three distinct, non-overlapping lines in every element tile */
+.el{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items:center;
+  gap:0;
+  padding:4px 4px;
+}
+.el .num{
+  position:static;
+  align-self:flex-start;
+  flex:none;
+  font-size:.72rem;
+  line-height:1;
+  font-weight:700;
+}
+.el .sym{
+  position:static;
+  flex:none;
+  align-self:center;
+  font-size:1.2rem;
+  font-weight:700;
+  line-height:1.1;
+}
+.el .mass,.el .tile-value{
+  position:static;
+  align-self:center;
+  flex:none;
+  max-width:100%;
+  font-size:.7rem;
+  line-height:1;
+}
+.el .flag{top:4px;right:5px;width:5px;height:5px}
+
+@media(max-width:1120px){
+  .table .element-preview{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:4px}
+  .table .preview-config label,.table .preview-shells label,
+  .table .preview-config code,.table .preview-shells b{font-size:.68rem}
+  .table .category-pill{font-size:.72rem}
+}
+@media(max-width:760px){
+  .table .element-preview{grid-column:3 / 7;grid-row:1 / 4;padding:3px;gap:2px}
+  .table .preview-top{font-size:5px}
+  .table .preview-main{grid-column:1;grid-row:2 / 4;gap:3px}
+  .table .preview-symbol{font-size:1rem}
+  .table .preview-identity b{font-size:6px}
+  .table .preview-identity span{font-size:5px}
+  .table .preview-config{grid-column:2;grid-row:2}
+  .table .preview-shells{grid-column:2;grid-row:3}
+  .table .preview-config label,.table .preview-shells label{font-size:4px}
+  .table .preview-config code,.table .preview-shells b{font-size:5px}
+  .table .preview-badge{font-size:4px;padding:2px}
+  .table .series-matrix{grid-column:7 / 13;grid-row:1 / 4}
+  .table .category-pill{font-size:clamp(5px,1.1vw,7px);padding:2px 1px}
+  .el{padding:3px 2px}
+  .el .num{font-size:.62rem;line-height:1}
+  .el .sym{font-size:clamp(.72rem,2.2vw,1.05rem);line-height:1.1}
+  .el .mass,.el .tile-value{font-size:.58rem;line-height:1}
+}
