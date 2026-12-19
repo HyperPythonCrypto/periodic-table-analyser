@@ -1,46 +1,46 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#050507"><meta name="description" content="An interactive 118-element periodic table, configuration analyser and JEE chemistry reference.">
-<title>Periodic Table Exception Analyser</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050507"><meta name="description" content="Interactive full-screen periodic table, electron configuration exception analyser and JEE chemistry reference.">
+<title>Periodic Table Analyser</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 </head>
 <body>
-<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
-<header class="controlbar" aria-label="Primary controls">
- <button id="search-toggle" class="search-trigger" type="button" aria-label="Search elements" aria-haspopup="dialog" aria-controls="search-overlay">⌕</button>
- <button id="compare-toggle" class="compare-trigger" aria-pressed="false">⇄ Compare</button>
- <button id="trends-toggle" class="trend-trigger" aria-label="Open periodic trends">↗ Trends</button>
- <select id="mode-select" aria-label="Property heatmap">
+<header class="dock" aria-label="Periodic table controls">
+ <button id="search-open" class="dock-search" title="Search elements (/)">🔍</button>
+ <button id="compare-open" class="dock-button compare">⇄ Compare</button>
+ <button id="trends-open" class="dock-button trends">↗ Trends</button>
+ <select id="property-mode" aria-label="Property heatmap">
   <option value="exceptions">Exceptions &amp; Blocks</option><option value="electronegativity">Electronegativity</option><option value="ionization">1st Ionization Enthalpy</option><option value="radius">Atomic Radius</option><option value="temperature">State at Temperature</option>
  </select>
+ <label id="temperature-wrap" class="temperature-wrap hidden"><span id="temperature-label">298 K</span><input id="temperature" type="range" min="0" max="6000" value="298" step="1" aria-label="Temperature"></label>
 </header>
 <section id="search-overlay" class="search-overlay hidden" role="dialog" aria-modal="true" aria-label="Search elements">
- <div class="search-prompt"><label for="search">FIND AN ELEMENT</label><div class="search-field"><span aria-hidden="true">⌕</span><input id="search" autocomplete="off" placeholder="Element name, symbol or atomic number" aria-label="Search elements"><kbd>ESC</kbd></div><p>Type to highlight matching elements in the periodic table.</p></div>
+ <div class="search-card"><label for="element-search">SEARCH THE PERIODIC TABLE</label><div class="search-line"><span>⌕</span><input id="element-search" placeholder="Name, symbol or atomic number…" autocomplete="off"><kbd>ESC</kbd></div><p>Matches are highlighted live. Press Enter to open the first match.</p></div>
 </section>
-<nav id="filters" class="anomaly-filters" aria-label="Highlight anomalies">
- <span class="filter-label">Highlight Anomalies:</span>
- <button data-filter="all" class="active" title="Show all elements">All Elements</button>
- <button data-filter="aufbau" title="Elements violating standard (n+l) electron filling, e.g., Cr, Cu, Pd, La, Pt">Aufbau Config Exceptions</button>
- <button data-filter="ionization" title="Unexpected jumps/drops in 1st Ionization Enthalpy, e.g., Be > B, N > O, Tl > In">Ionization Anomalies</button>
- <button data-filter="electron" title="Unexpected Electron Gain Enthalpy order, e.g., Cl > F, S > O">Electron Affinity Anomalies</button>
- <button data-filter="radius" title="d-block &amp; Lanthanide contraction anomalies, e.g., Ga &lt; Al, Zr ≈ Hf">Radius &amp; Contraction</button>
- <button data-filter="inert" title="Heavy p-block elements favoring lower oxidation states, e.g., Tl⁺, Pb²⁺, Bi³⁺">Inert Pair Effect</button>
-</nav>
-<div id="temperature-control" class="temperature-control hidden"><label for="temperature">TEMPERATURE <output id="temperature-value">298 K · 25 °C</output></label><input id="temperature" type="range" min="0" max="6000" step="1" value="298"><div class="temp-scale"><span>0 K</span><span>6000 K</span></div></div>
-<div id="legend" class="legend"><span><i class="dot s"></i>s-block</span><span><i class="dot p"></i>p-block</span><span><i class="dot d"></i>d-block</span><span><i class="dot f"></i>f-block</span><span><i class="dot exception"></i>configuration anomaly</span></div>
-<main class="workspace">
- <section class="table-stage" aria-label="Interactive periodic table with live element preview and category matrix">
-  <div id="table" class="table"></div>
-  <div class="series-wrap"><div id="lanth" class="series"></div><div id="act" class="series"></div></div>
-  <aside id="inspector" class="inspector" aria-live="polite"><div class="inspector-empty">SELECT AN ELEMENT</div></aside>
+<main id="periodic-grid" class="periodic-grid" aria-label="Periodic table">
+ <section class="dashboard">
+  <article class="dash-card preview-card"><div class="card-heading">ELEMENT PREVIEW <span id="preview-z">Z = 1</span></div><div id="preview-content" class="preview-content"></div></article>
+  <article class="dash-card series-card"><div class="card-heading">CHEMICAL SERIES</div><div id="series-matrix" class="series-matrix"></div></article>
+  <article class="dash-card filters-card"><div class="card-heading">ANOMALY FILTERS</div><div id="filters" class="filter-stack">
+   <button data-filter="all" class="active">All Elements</button>
+   <button data-filter="aufbau" title="Elements violating standard (n+l) electron filling, e.g., Cr, Cu, Pd, La, Pt">Aufbau Config Exceptions</button>
+   <button data-filter="ionization" title="Unexpected jumps or drops in first ionization enthalpy, e.g., Be > B, N > O">Ionization Anomalies</button>
+   <button data-filter="electron" title="Unexpected electron-gain enthalpy order, e.g., Cl > F, S > O">Electron Affinity Anomalies</button>
+   <button data-filter="radius" title="d-block and lanthanide-contraction anomalies, e.g., Ga < Al, Zr ≈ Hf">Radius &amp; Contraction</button>
+   <button data-filter="inert" title="Heavy p-block elements favouring lower oxidation states, e.g., Tl⁺, Pb²⁺, Bi³⁺">Inert Pair Effect</button>
+  </div></article>
  </section>
+ <div id="elements" class="elements"></div>
+ <div id="lanthanides" class="f-series"></div>
+ <div id="actinides" class="f-series"></div>
+ <div id="block-legend" class="block-legend"><span><i class="s"></i>s-block</span><span><i class="p"></i>p-block</span><span><i class="d"></i>d-block</span><span><i class="f"></i>f-block</span></div>
 </main>
-<section id="compare-panel" class="compare-panel hidden" aria-live="polite"></section>
-<div id="modal" class="modal hidden"><div class="modalbox"><div class="modal-head"><span>PERIODIC TRENDS · JEE / NCERT</span><button id="close" aria-label="Close trends">×</button></div><nav id="trendfilters"></nav><div id="trendcards"></div></div></div>
+<aside id="inspector" class="inspector" aria-label="Element inspector"></aside>
+<section id="compare-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Compare elements"><div class="modal-card compare-card"><header class="modal-header"><h2>Compare Elements</h2><button data-close="compare-modal" class="close-button">×</button></header><p class="modal-hint" id="compare-hint">Select two elements from the periodic table.</p><div id="compare-content"></div><button id="compare-reset" class="secondary-button">Choose another pair</button></div></section>
+<section id="trends-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Periodic trends"><div class="modal-card trends-card"><header class="modal-header"><h2>Periodic Trends · JEE / NCERT</h2><button data-close="trends-modal" class="close-button">×</button></header><nav id="trend-filters" class="trend-filters"></nav><div id="trend-content" class="trend-content"></div></div></section>
 <script type="module" src="/app.js"></script>
 </body></html>
