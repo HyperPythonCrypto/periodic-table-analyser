@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "title": "Periodic Trend Anomalies",
-    "scope": "Qualitative, exam-oriented anomalies",
-    "note": "Periodic trends are generalisations; values depend on measurement convention and chemical environment."
+    "title": "Periodic Trends — JEE Advanced & NCERT",
+    "scope": "Definitions, causes, standard orders, exceptions and exam traps",
+    "note": "Electron-gain enthalpy is negative for exothermic addition; electron affinity is often quoted as the positive energy released. Radius orders depend on the radius convention. Unknown superheavy-element measurements remain null."
   },
   "categories": [
     {
       "id": "atomic-ionic-radius",
       "title": "Atomic & Ionic Radius",
       "accent": "blue",
+      "definition": "Atomic radius is an operational measure of atomic size, not a sharp physical boundary. Covalent, metallic, empirical and van der Waals radii use different definitions; ionic radius additionally depends on charge and coordination number.",
       "anomalies": [
         {
-          "title": "Across-period radius decrease",
-          "scope": "period-wise",
+          "title": "Across-period contraction",
           "elements": [
             "Li",
             "Be",
@@ -22,63 +22,60 @@
             "O",
             "F"
           ],
-          "explanation": "Atomic radius generally decreases across a period as effective nuclear charge increases while added electrons enter the same principal shell.",
-          "exam_trap": "Do not mix covalent, metallic and van der Waals radius definitions."
+          "order": "Li > Be > B > C > N > O > F (typical covalent radii)",
+          "explanation": "Across a period, nuclear charge increases while added electrons enter the same principal shell. Shielding does not fully cancel the added proton, so effective nuclear charge (Zeff = Z − σ) rises and pulls the valence cloud inward.",
+          "exam_trap": "Do not compare noble-gas van der Waals radii with neighbouring covalent radii as though the definitions were identical."
         },
         {
-          "title": "Noble-gas radius discontinuity",
-          "scope": "period-wise",
+          "title": "Down-group expansion",
           "elements": [
-            "Ne",
-            "Ar",
-            "Kr",
-            "Xe"
-          ],
-          "explanation": "Noble-gas radii are often van der Waals radii, unlike commonly quoted covalent radii for neighbouring elements.",
-          "exam_trap": "An apparent jump can arise because the radius definition changes."
-        },
-        {
-          "title": "Cations are smaller",
-          "scope": "ionic",
-          "elements": [
+            "Li",
             "Na",
-            "Mg",
-            "Al"
+            "K",
+            "Rb",
+            "Cs"
           ],
-          "explanation": "Cations are generally smaller than parent atoms because electron removal reduces repulsion and may remove an outer shell.",
-          "exam_trap": "Isoelectronic radii decrease as nuclear charge increases: O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺."
+          "order": "Li < Na < K < Rb < Cs",
+          "explanation": "Each step down a group introduces a new principal shell. Greater distance and inner-shell shielding usually outweigh the increase in nuclear charge, so atomic radius increases.",
+          "exam_trap": "Specify whether a question asks atomic, covalent, metallic or ionic radius."
         },
         {
-          "title": "Anions are larger",
-          "scope": "ionic",
+          "title": "Group 13 radius irregularity",
           "elements": [
-            "N",
-            "O",
-            "F"
+            "B",
+            "Al",
+            "Ga",
+            "In",
+            "Tl"
           ],
-          "explanation": "Anions are generally larger than parent atoms because added electrons increase valence-shell repulsion.",
-          "exam_trap": "Compare isoelectronic species carefully."
+          "order": "B < Al ≲ Ga < In ≈ Tl (convention dependent)",
+          "explanation": "Poor shielding by intervening d and f electrons modifies the smooth down-group increase. Ga is not universally smaller than Al: common empirical/covalent data place it slightly larger or nearly equal; 5d contraction also limits the In-to-Tl increase.",
+          "exam_trap": "The strict order B < Ga < Al < In < Tl is not universal; state the radius convention and use consistent data."
         },
         {
-          "title": "Lanthanide contraction",
-          "scope": "group-wise",
+          "title": "Isoelectronic ionic series",
           "elements": [
-            "La",
-            "Lu",
-            "Hf"
+            "O²⁻",
+            "F⁻",
+            "Na⁺",
+            "Mg²⁺",
+            "Al³⁺"
           ],
-          "explanation": "Poor 4f shielding increases effective nuclear attraction across the lanthanides, gradually decreasing size.",
-          "exam_trap": "Zr and Hf have very similar radii due to lanthanide contraction."
+          "order": "O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺",
+          "explanation": "These ions are isoelectronic, each containing ten electrons. As nuclear charge increases across the series, the same electron cloud is attracted more strongly and the radius decreases.",
+          "exam_trap": "In an isoelectronic series, the species with the greatest nuclear charge is the smallest."
         },
         {
-          "title": "Actinide contraction",
-          "scope": "group-wise",
+          "title": "Zr–Hf and Nb–Ta similarity",
           "elements": [
-            "Ac",
-            "Lr"
+            "Zr",
+            "Hf",
+            "Nb",
+            "Ta"
           ],
-          "explanation": "Poor shielding by 5f electrons contributes to progressive actinide size contraction.",
-          "exam_trap": "Actinide contraction is less regular because 5f, 6d and 7s energies are close."
+          "order": "Zr ≈ Hf; Nb ≈ Ta",
+          "explanation": "The 4f electrons shield poorly across the lanthanoids, increasing effective nuclear charge and contracting the 5d atoms. This lanthanide contraction makes Hf unexpectedly close in size to Zr and Ta close to Nb.",
+          "exam_trap": "This is a key consequence of lanthanide contraction, not identical period placement."
         }
       ]
     },
@@ -86,51 +83,87 @@
       "id": "ionization-enthalpy",
       "title": "Ionization Enthalpy",
       "accent": "orange",
+      "definition": "First ionisation enthalpy is the enthalpy required to remove an electron from one mole of isolated gaseous ground-state atoms: X(g) → X⁺(g) + e⁻. It is positive because electron removal is endothermic.",
       "anomalies": [
         {
+          "title": "Period 2 order and the two dips",
+          "elements": [
+            "Li",
+            "B",
+            "Be",
+            "C",
+            "O",
+            "N",
+            "F",
+            "Ne"
+          ],
+          "order": "IE₁: Li < B < Be < C < O < N < F < Ne",
+          "explanation": "IE₁ generally rises across a period as Zeff increases. Be (2s²) exceeds B (2s²2p¹) because a 2p electron is higher in energy and less penetrating; N (2p³) exceeds O (2p⁴) because O contains a paired p electron with additional repulsion.",
+          "exam_trap": "The analogous Period 3 reversals are Mg > Al and P > S."
+        },
+        {
           "title": "Be > B and Mg > Al",
-          "scope": "period-wise",
           "elements": [
             "Be",
             "B",
             "Mg",
             "Al"
           ],
-          "explanation": "The first p electron in B or Al is easier to remove than an s electron from the preceding filled ns² subshell.",
-          "exam_trap": "The left-to-right increase has local group-13 dips."
+          "order": "Be > B; Mg > Al",
+          "explanation": "Be and Mg have filled ns² subshells. The next element's np¹ electron is less penetrating, more shielded and higher in energy than an ns electron, so it is easier to remove despite the increased nuclear charge.",
+          "exam_trap": "Explain both subshell energy and penetration; do not invoke 'filled stability' alone."
         },
         {
           "title": "N > O and P > S",
-          "scope": "period-wise",
           "elements": [
             "N",
             "O",
             "P",
             "S"
           ],
-          "explanation": "N and P have stable half-filled p³ arrangements. O and S contain a paired p electron whose repulsion makes removal easier.",
-          "exam_trap": "Half-filled stability explains a local reversal, not an absolute rule."
+          "order": "N > O; P > S",
+          "explanation": "N and P have half-filled np³ subshells with one electron in each p orbital. O and S have np⁴ and one paired orbital; repulsion within that pair makes removal easier, while exchange stabilisation contributes to the half-filled arrangement.",
+          "exam_trap": "Half-filled stability is a useful comparison, not a universal rule that overrides all orbital-energy effects."
         },
         {
-          "title": "Zn > Ga",
-          "scope": "period-wise",
+          "title": "Zn > Ga; Cd > In; Hg > Tl",
           "elements": [
             "Zn",
-            "Ga"
+            "Ga",
+            "Cd",
+            "In",
+            "Hg",
+            "Tl"
           ],
-          "explanation": "The first electron removed from Ga is a higher-energy 4p electron; Zn loses a 4s electron.",
-          "exam_trap": "Subshell identity and shielding create local irregularities."
+          "order": "Zn > Ga; Cd > In; Hg > Tl",
+          "explanation": "Group 12 atoms have (n−1)d¹⁰ns² configurations; the next group-13 atom loses a higher-energy np¹ electron. The p electron is less penetrating than ns, causing a local IE₁ drop at Ga, In and Tl.",
+          "exam_trap": "This is a subshell-specific discontinuity, not a blanket rule for every adjacent d/p pair."
         },
         {
-          "title": "Large successive-ionisation jump",
-          "scope": "successive",
+          "title": "Group 13 IE₁: corrected order",
           "elements": [
-            "Na",
-            "Mg",
-            "Al"
+            "B",
+            "Al",
+            "Ga",
+            "In",
+            "Tl"
           ],
-          "explanation": "A large jump follows removal of all valence electrons because the next electron belongs to a stable inner shell.",
-          "exam_trap": "The jump identifies the valence-electron count."
+          "order": "B > Tl > Ga ≈ Al > In (representative values)",
+          "explanation": "IE₁ falls sharply from B to Al. Ga is close to Al because 3d electrons shield poorly; Tl rises relative to In due to d/f contraction and relativistic stabilisation of the 6s/6p region. Approximate values in kJ mol⁻¹: B 801, Al 578, Ga 579, In 558, Tl 589.",
+          "exam_trap": "The suggested Tl > In > Al > Ga > B order is wrong: boron has the largest IE₁ in Group 13."
+        },
+        {
+          "title": "Group 14 IE₁ irregularity",
+          "elements": [
+            "C",
+            "Si",
+            "Ge",
+            "Pb",
+            "Sn"
+          ],
+          "order": "C > Si > Ge > Pb > Sn",
+          "explanation": "The general down-group decrease reflects larger size and shielding. Poor d/f shielding and relativistic stabilisation of the 6s² pair make Pb's IE₁ slightly greater than Sn's, reversing the simple monotonic expectation.",
+          "exam_trap": "The Pb/Sn reversal is small; do not infer all heavy-element orders from radius alone."
         }
       ]
     },
@@ -138,41 +171,56 @@
       "id": "electron-gain-enthalpy",
       "title": "Electron Gain Enthalpy",
       "accent": "yellow",
+      "definition": "Electron-gain enthalpy is the enthalpy change for adding an electron to an isolated gaseous atom: X(g) + e⁻ → X⁻(g). A more negative ΔegH means more exothermic electron addition; electron affinity is often reported as positive energy released.",
       "anomalies": [
         {
           "title": "Cl more negative than F",
-          "scope": "group-wise",
           "elements": [
+            "Cl",
             "F",
-            "Cl"
+            "Br",
+            "I"
           ],
-          "explanation": "The compact 2p shell of F has stronger repulsion for the incoming electron than the larger 3p shell of Cl.",
-          "exam_trap": "Chlorine, not fluorine, has the more negative electron-gain enthalpy."
+          "order": "More negative ΔegH: Cl > F > Br > I",
+          "explanation": "Fluorine's compact 2p shell has high electron density, so the incoming electron experiences strong repulsion. Chlorine's larger 3p shell accommodates it with less repulsion, making chlorine's electron-gain enthalpy more negative.",
+          "exam_trap": "F is the most electronegative element, but Cl has the more negative electron-gain enthalpy."
         },
         {
           "title": "S more negative than O",
-          "scope": "group-wise",
           "elements": [
-            "O",
-            "S"
+            "S",
+            "O"
           ],
-          "explanation": "The compact 2p shell of O produces stronger repulsion for an added electron than S's 3p shell.",
-          "exam_trap": "The same size/repulsion explanation applies to O versus S."
+          "order": "More negative ΔegH: S > O",
+          "explanation": "Oxygen's compact 2p orbitals repel an incoming electron more strongly than sulfur's larger 3p orbitals. Consequently electron addition to S is more exothermic.",
+          "exam_trap": "The smallest atom need not have the most negative electron-gain enthalpy."
         },
         {
-          "title": "Be, Mg and N",
-          "scope": "period-wise",
+          "title": "Group 16 electron-gain sequence",
+          "elements": [
+            "S",
+            "Se",
+            "Te",
+            "Po",
+            "O"
+          ],
+          "order": "S > Se > Te > Po > O (more negative ΔegH)",
+          "explanation": "O is anomalous because its compact 2p subshell strongly repels the incoming electron. S therefore has the most negative value; below S, increasing size and shielding generally make the process progressively less exothermic. Heavy-element data are less certain.",
+          "exam_trap": "The complete textbook order includes sulfur: S > Se > Te > Po > O."
+        },
+        {
+          "title": "Be, Mg and N resist addition",
           "elements": [
             "Be",
             "Mg",
             "N"
           ],
-          "explanation": "Be and Mg have filled ns² subshells; N has half-filled np³. Electron addition disrupts these arrangements.",
-          "exam_trap": "Distinguish electron-gain enthalpy sign from electron-affinity wording."
+          "order": "ns² and np³ configurations resist electron addition",
+          "explanation": "Be and Mg have filled ns² subshells, so the added electron must enter a higher-energy p subshell. N has half-filled np³; addition forces pairing and disturbs this arrangement, making electron addition less favourable.",
+          "exam_trap": "A positive ΔegH means energy is absorbed; do not mix this with the positive electron-affinity convention."
         },
         {
-          "title": "Noble gases",
-          "scope": "group-wise",
+          "title": "Noble-gas electron addition",
           "elements": [
             "He",
             "Ne",
@@ -180,8 +228,9 @@
             "Kr",
             "Xe"
           ],
-          "explanation": "An incoming electron must enter a higher principal shell in a closed-shell atom, making addition unfavourable.",
-          "exam_trap": "Positive electron-gain enthalpy means energy is absorbed under ΔegH convention."
+          "order": "Closed-shell electron addition is generally endothermic",
+          "explanation": "An extra electron in a noble gas must enter a new, higher principal shell beyond the closed valence shell. This is generally energetically unfavourable in the gas phase.",
+          "exam_trap": "A blank noble-gas value is not zero."
         }
       ]
     },
@@ -189,42 +238,55 @@
       "id": "electronegativity",
       "title": "Electronegativity",
       "accent": "yellow",
+      "definition": "Electronegativity is the relative tendency of an atom in a molecule to attract the shared electron pair. It is dimensionless and scale-dependent (for example, Pauling); it is not an isolated-atom enthalpy.",
       "anomalies": [
         {
           "title": "Fluorine is highest",
-          "scope": "group-wise",
           "elements": [
             "F",
             "Cl",
             "Br",
             "I"
           ],
-          "explanation": "Fluorine has the highest Pauling electronegativity due to its small size and strong attraction for shared electrons.",
-          "exam_trap": "Electronegativity is a relative bond property, not an isolated-atom energy."
+          "order": "F > Cl > Br > I",
+          "explanation": "Across a period, increasing effective nuclear charge and decreasing size strengthen attraction for bonding electrons. Down a group, added shells and shielding weaken that attraction; fluorine is the highest on the Pauling scale.",
+          "exam_trap": "Do not confuse electronegativity with electron-gain enthalpy: Cl beats F for the latter."
+        },
+        {
+          "title": "Electronegativity vs electron affinity",
+          "elements": [
+            "F",
+            "Cl",
+            "O",
+            "S"
+          ],
+          "order": "Bonded atom property ≠ isolated gaseous atom energy",
+          "explanation": "Electronegativity concerns shared electrons in a chemical bond. Electron-gain enthalpy concerns an isolated gaseous atom accepting an electron, while ionisation enthalpy concerns removing one. Different definitions mean their trends need not match.",
+          "exam_trap": "A question about attraction for a bonding pair asks electronegativity."
         },
         {
           "title": "Noble-gas caveat",
-          "scope": "group-wise",
           "elements": [
             "Ne",
             "Ar",
             "Kr",
             "Xe"
           ],
-          "explanation": "Values are often omitted or scale-dependent because noble gases rarely form ordinary covalent bonds.",
-          "exam_trap": "Do not assign universal values to every noble gas."
+          "order": "Pauling values are commonly omitted or scale-dependent",
+          "explanation": "The Pauling scale is based on bond energies. Noble gases form relatively few ordinary covalent bonds, so classroom tables often omit their values; selected compounds and alternative scales can support assigned values.",
+          "exam_trap": "A blank noble-gas electronegativity is not zero."
         },
         {
-          "title": "Environment dependence",
-          "scope": "chemical-environment",
+          "title": "Chemical environment",
           "elements": [
-            "Fe",
-            "Cu",
-            "Cl",
-            "O"
+            "C",
+            "N",
+            "O",
+            "Cl"
           ],
-          "explanation": "Bonding partner and chemical environment affect effective attraction for shared electrons.",
-          "exam_trap": "Do not confuse electronegativity with electron-gain or ionization enthalpy."
+          "order": "Electronegativity is an effective bonding concept",
+          "explanation": "Hybridisation, oxidation state and bonding partners can alter effective attraction for shared electrons. Pauling values are useful comparative constants, but advanced treatments may use environment-dependent values.",
+          "exam_trap": "Do not use electronegativity as a direct substitute for an isolated-atom ionisation energy."
         }
       ]
     },
@@ -232,10 +294,10 @@
       "id": "oxidation-states",
       "title": "Oxidation States",
       "accent": "green",
+      "definition": "Oxidation state is a formal electron-bookkeeping charge assigned by allocating bonding electrons to the more electronegative atom. It need not equal the real partial charge in a covalent molecule.",
       "anomalies": [
         {
           "title": "Variable transition-metal states",
-          "scope": "group-wise",
           "elements": [
             "Ti",
             "V",
@@ -245,30 +307,43 @@
             "Co",
             "Ni"
           ],
-          "explanation": "The ns and (n−1)d orbitals are close in energy, allowing different numbers of electrons to participate in bonding.",
-          "exam_trap": "Higher states are often stabilised by electronegative ligands such as O and F."
+          "order": "ns and (n−1)d electrons can both participate",
+          "explanation": "The ns and (n−1)d levels are close in energy, so different numbers of valence electrons can participate in bonding. Strongly electronegative ligands such as O and F often stabilise higher oxidation states.",
+          "exam_trap": "The maximum oxidation state is not necessarily the most stable state in aqueous solution."
         },
         {
-          "title": "Early transition-metal maxima",
-          "scope": "group-wise",
+          "title": "High states in early d-block",
           "elements": [
             "V",
             "Cr",
             "Mn"
           ],
-          "explanation": "Early transition metals can access oxidation states approaching their group number; ligand and compound determine stability.",
-          "exam_trap": "Maximum possible is not necessarily the most stable state."
+          "order": "High oxidation states can approach the group number",
+          "explanation": "Early transition metals have several valence electrons available and can form high states, especially in oxides and fluorides. Actual stability depends on metal–ligand bond strength, lattice/solvation energies and redox conditions.",
+          "exam_trap": "Maximum possible oxidation state is not the same as the most common oxidation state."
         },
         {
-          "title": "Heavier p-block lower states",
-          "scope": "group-wise",
+          "title": "Ce⁴⁺, Eu²⁺ and Yb²⁺",
           "elements": [
-            "Tl",
-            "Pb",
-            "Bi"
+            "Ce",
+            "Eu",
+            "Yb"
           ],
-          "explanation": "The inert pair effect makes ns² less available for bonding down groups 13–15.",
-          "exam_trap": "Tl(I), Pb(II) and Bi(III) are common examples, not absolute limits."
+          "order": "Ce⁴⁺: 4f⁰; Eu²⁺: 4f⁷; Yb²⁺: 4f¹⁴",
+          "explanation": "Most lanthanoids favour +3. Ce⁴⁺ reaches empty 4f⁰, Eu²⁺ has half-filled 4f⁷, and Yb²⁺ has filled 4f¹⁴. These electronic arrangements help stabilise unusual oxidation states, alongside lattice and solvation effects.",
+          "exam_trap": "The f⁰/f⁷/f¹⁴ argument helps explain stability but does not make every compound equally stable."
+        },
+        {
+          "title": "Actinide oxidation-state range",
+          "elements": [
+            "Th",
+            "U",
+            "Np",
+            "Pu"
+          ],
+          "order": "Early actinides show more variable oxidation states than lanthanoids",
+          "explanation": "The 5f, 6d and 7s levels are close in energy, and 5f orbitals can participate in bonding more than 4f orbitals generally do. Across the series, increasing nuclear attraction contracts 5f orbitals and reduces their participation.",
+          "exam_trap": "Do not transfer the mostly +3 lanthanoid pattern directly to actinides."
         }
       ]
     },
@@ -276,10 +351,10 @@
       "id": "inert-pair-effect",
       "title": "Inert Pair Effect",
       "accent": "magenta",
+      "definition": "The inert pair effect is the tendency of the outermost ns² pair in heavier p-block atoms to remain non-bonding or less available for bonding. It generally becomes stronger down Groups 13–16 and favours oxidation states two units below the group valence state.",
       "anomalies": [
         {
-          "title": "Group 13: Tl(I)",
-          "scope": "group-wise",
+          "title": "Tl(I) vs Tl(III)",
           "elements": [
             "B",
             "Al",
@@ -287,12 +362,12 @@
             "In",
             "Tl"
           ],
-          "explanation": "The ns² pair becomes less available for bonding down the group; Tl(I) is more stable than Tl(III) in many compounds.",
-          "exam_trap": "Tl(III) exists but is comparatively oxidising and less stable."
+          "order": "Tl⁺ is more stable than Tl³⁺ in many compounds",
+          "explanation": "The 6s² pair in Tl is relatively stabilised and less available for bonding. Tl(I) requires participation mainly of the 6p electron, whereas Tl(III) also involves the 6s pair and is more oxidising. Poor d/f shielding and relativistic 6s stabilisation contribute.",
+          "exam_trap": "Tl(III) exists; Tl(I) is comparatively more stable, not the only possible state."
         },
         {
-          "title": "Group 14: Pb(II)",
-          "scope": "group-wise",
+          "title": "Pb(II) vs Pb(IV)",
           "elements": [
             "C",
             "Si",
@@ -300,12 +375,12 @@
             "Sn",
             "Pb"
           ],
-          "explanation": "The inert pair effect favours Pb(II) over Pb(IV) in many contexts; Pb(IV) compounds can be oxidising agents.",
-          "exam_trap": "Sn(II) and Sn(IV) are both important."
+          "order": "Pb²⁺ is generally more stable than Pb⁴⁺",
+          "explanation": "The 6s² pair in lead is less available for bonding, favouring +2. Pb(IV) compounds such as PbO₂ are known but can act as oxidising agents because reduction to the more stable Pb(II) state is favourable.",
+          "exam_trap": "Do not claim Pb(IV) is absent; Sn(II) and Sn(IV) are both important too."
         },
         {
-          "title": "Group 15: Bi(III)",
-          "scope": "group-wise",
+          "title": "Bi(III) vs Bi(V)",
           "elements": [
             "N",
             "P",
@@ -313,8 +388,20 @@
             "Sb",
             "Bi"
           ],
-          "explanation": "Bi(III) is generally more stable than Bi(V), consistent with increasing reluctance of ns² participation.",
-          "exam_trap": "It is a bonding/energetic trend, not literal immobility of two electrons."
+          "order": "Bi(III) is favoured over Bi(V) in many compounds",
+          "explanation": "Bismuth's 6s² pair is relatively reluctant to participate in bonding, so +3 is generally more stable than +5. Poor shielding by d/f electrons and relativistic effects contribute to the increasing inert-pair character down the group.",
+          "exam_trap": "The inert pair is less available, not literally immobile."
+        },
+        {
+          "title": "Relativistic 6s² stabilisation",
+          "elements": [
+            "Tl",
+            "Pb",
+            "Bi"
+          ],
+          "order": "Heavier p-block elements increasingly favour lower oxidation states",
+          "explanation": "In heavy atoms, relativistic effects contract and stabilise penetrating s orbitals. The 6s² pair is consequently lower in energy and less available for bonding; poor d/f shielding also increases effective nuclear attraction. Both effects contribute to the inert pair effect.",
+          "exam_trap": "Relativistic effects are one contributor, not the sole cause."
         }
       ]
     },
@@ -322,40 +409,63 @@
       "id": "contraction",
       "title": "Lanthanide & Actinide Contraction",
       "accent": "blue",
+      "definition": "Lanthanide contraction is the gradual decrease in atomic/ionic radii from La to Lu as nuclear charge rises and 4f electrons shield poorly. Actinide contraction is the analogous decrease across Ac–Lr, involving imperfect 5f shielding and stronger relativistic/electronic complexity.",
       "anomalies": [
         {
           "title": "Poor 4f shielding",
-          "scope": "lanthanide-series",
           "elements": [
             "La",
             "Ce",
             "Gd",
             "Lu"
           ],
-          "explanation": "Across lanthanides, increasing nuclear charge and imperfect 4f shielding pull the electron cloud inward.",
-          "exam_trap": "Contraction affects size, basicity and separation chemistry."
+          "order": "La³⁺ > Ce³⁺ > … > Lu³⁺ (generally)",
+          "explanation": "Each step adds a proton and an electron to 4f. Since 4f electrons shield inefficiently, effective nuclear charge on the outer cloud rises and the ions contract. This affects basicity, complex formation, separation chemistry and 5d-element sizes.",
+          "exam_trap": "Compare the same oxidation state and coordination number."
         },
         {
           "title": "Zr and Hf similarity",
-          "scope": "group-wise",
           "elements": [
             "Zr",
             "Hf"
           ],
-          "explanation": "Lanthanide contraction offsets the expected size increase from Zr to Hf, making their radii and chemistry unusually similar.",
+          "order": "Zr ≈ Hf",
+          "explanation": "The lanthanoid contraction offsets much of the normal size increase from period 5 to period 6. Hf is therefore close in radius to Zr and shows very similar chemistry, making separation difficult.",
           "exam_trap": "A classic application of lanthanide contraction."
         },
         {
-          "title": "5f shielding",
-          "scope": "actinide-series",
+          "title": "Nb and Ta similarity",
+          "elements": [
+            "Nb",
+            "Ta"
+          ],
+          "order": "Nb ≈ Ta",
+          "explanation": "Ta follows the lanthanoids, and contraction reduces its expected 5d size. Nb and Ta consequently have similar radii and chemistry.",
+          "exam_trap": "The similarity is mainly a size/contraction effect, not identical electron configurations."
+        },
+        {
+          "title": "Actinide contraction and 5f shielding",
           "elements": [
             "Ac",
             "Th",
             "U",
             "Lr"
           ],
-          "explanation": "Poor 5f shielding contributes to actinide contraction, with irregularity from close 5f, 6d and 7s energies.",
-          "exam_trap": "Actinide oxidation states are more variable than lanthanide oxidation states."
+          "order": "Generally decreasing radii with irregularities",
+          "explanation": "Increasing nuclear charge is incompletely screened by 5f electrons, contracting the electron cloud. Close 5f, 6d and 7s energies and stronger relativistic effects make actinide configurations and oxidation states less regular than those of lanthanoids.",
+          "exam_trap": "Do not assume a perfectly smooth radius trend for every oxidation state."
+        },
+        {
+          "title": "Consequences for basicity and separation",
+          "elements": [
+            "La",
+            "Lu",
+            "Hf",
+            "Zr"
+          ],
+          "order": "Ln(OH)₃ basicity generally decreases La → Lu",
+          "explanation": "As Ln³⁺ radius decreases, charge density and polarising power increase, so lanthanoid hydroxides become less basic across the series. Contraction also makes many 4d/5d congeners similar and complicates lanthanoid separation.",
+          "exam_trap": "Keep oxidation state and formula consistent when comparing basicity."
         }
       ]
     }
