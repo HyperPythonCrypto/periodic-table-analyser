@@ -11,17 +11,26 @@
 </head>
 <body>
 <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
-<header class="controlbar">
- <div class="search-wrap"><span class="search-icon">⌕</span><input id="search" autocomplete="off" placeholder="Find element · name / symbol / number" aria-label="Search elements"></div>
- <select id="mode-select" aria-label="Table display mode">
-  <option value="exceptions">Exceptions &amp; Blocks</option><option value="electronegativity">Electronegativity</option><option value="ionization">1st Ionization Enthalpy</option><option value="radius">Atomic Radius</option><option value="temperature">State at Temperature</option>
- </select>
- <nav id="filters" aria-label="Element filters">
-  <button data-filter="all" class="active">All</button><button data-filter="aufbau">Exceptions</button><button data-filter="ionization">Ionization</button><button data-filter="electron">Electron gain</button><button data-filter="radius">Radii</button><button data-filter="inert">Inert pair</button>
- </nav>
+<header class="controlbar" aria-label="Primary controls">
+ <button id="search-toggle" class="search-trigger" type="button" aria-label="Search elements" aria-haspopup="dialog" aria-controls="search-overlay">⌕</button>
  <button id="compare-toggle" class="compare-trigger" aria-pressed="false">⇄ Compare</button>
  <button id="trends-toggle" class="trend-trigger" aria-label="Open periodic trends">↗ Trends</button>
+ <select id="mode-select" aria-label="Property heatmap">
+  <option value="exceptions">Exceptions &amp; Blocks</option><option value="electronegativity">Electronegativity</option><option value="ionization">1st Ionization Enthalpy</option><option value="radius">Atomic Radius</option><option value="temperature">State at Temperature</option>
+ </select>
 </header>
+<section id="search-overlay" class="search-overlay hidden" role="dialog" aria-modal="true" aria-label="Search elements">
+ <div class="search-prompt"><label for="search">FIND AN ELEMENT</label><div class="search-field"><span aria-hidden="true">⌕</span><input id="search" autocomplete="off" placeholder="Element name, symbol or atomic number" aria-label="Search elements"><kbd>ESC</kbd></div><p>Type to highlight matching elements in the periodic table.</p></div>
+</section>
+<nav id="filters" class="anomaly-filters" aria-label="Highlight anomalies">
+ <span class="filter-label">Highlight Anomalies:</span>
+ <button data-filter="all" class="active" title="Show all elements">All Elements</button>
+ <button data-filter="aufbau" title="Elements violating standard (n+l) electron filling, e.g., Cr, Cu, Pd, La, Pt">Aufbau Config Exceptions</button>
+ <button data-filter="ionization" title="Unexpected jumps/drops in 1st Ionization Enthalpy, e.g., Be > B, N > O, Tl > In">Ionization Anomalies</button>
+ <button data-filter="electron" title="Unexpected Electron Gain Enthalpy order, e.g., Cl > F, S > O">Electron Affinity Anomalies</button>
+ <button data-filter="radius" title="d-block &amp; Lanthanide contraction anomalies, e.g., Ga &lt; Al, Zr ≈ Hf">Radius &amp; Contraction</button>
+ <button data-filter="inert" title="Heavy p-block elements favoring lower oxidation states, e.g., Tl⁺, Pb²⁺, Bi³⁺">Inert Pair Effect</button>
+</nav>
 <div id="temperature-control" class="temperature-control hidden"><label for="temperature">TEMPERATURE <output id="temperature-value">298 K · 25 °C</output></label><input id="temperature" type="range" min="0" max="6000" step="1" value="298"><div class="temp-scale"><span>0 K</span><span>6000 K</span></div></div>
 <div id="legend" class="legend"><span><i class="dot s"></i>s-block</span><span><i class="dot p"></i>p-block</span><span><i class="dot d"></i>d-block</span><span><i class="dot f"></i>f-block</span><span><i class="dot exception"></i>configuration anomaly</span></div>
 <main class="workspace">
