@@ -164,3 +164,13 @@ body{min-height:100svh}
 .quick-readout{min-height:18px;padding:3px;font-size:6px}
 .inspector .configs{grid-template-columns:1fr 1fr}
 }
+
+/* Dock only when selected; preserve full table width in idle state. */
+.table-stage{grid-template-columns:minmax(0,1fr)}
+.table-stage:has(.inspector.open){grid-template-columns:minmax(0,1fr) 420px}
+.standard-badge{border-color:#00e67677;color:#00e676;background:#00e67610}
+.ground-state{margin:20px 0 12px;padding:13px;border:1px solid #00e67655;border-radius:13px;background:#00e6760b}
+.ground-state label{display:block;margin-bottom:8px;color:#00e676;font:700 .78rem 'DM Mono',monospace}
+.ground-state code{font:12px 'DM Mono',monospace;overflow-wrap:anywhere;color:#f0fff6}
+@media(max-width:1120px){.table-stage{grid-template-columns:minmax(0,1fr)}.table-stage:has(.inspector.open){grid-template-columns:minmax(0,1fr) minmax(310px,38vw)}}
+@media(max-width:760px){.table-stage,.table-stage:has(.inspector.open){grid-template-columns:minmax(0,1fr)}}
