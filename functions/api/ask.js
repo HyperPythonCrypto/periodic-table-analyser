@@ -22,7 +22,7 @@ export async function onRequestPost({request,env}){
  const geminiKey=(env.GEMINI_API_KEY||"").trim();
  const providers=[];
  if(groqKey)providers.push({url:GROQ,key:groqKey,model:"qwen/qwen3-32b",name:"Groq"});
- if(geminiKey)providers.push({url:GEMINI,key:geminiKey,model:"gemini-2.5-flash",name:"Gemini"});
+ if(geminiKey)providers.push({url:GEMINI,key:geminiKey,model:"gemini-3.5-flash-lite",name:"Gemini"});
  if(!providers.length)return json({error:"Add GROQ_API_KEY or GEMINI_API_KEY in Cloudflare Pages secrets."},503);
  let lastFailure=null;
  for(const p of providers){try{
