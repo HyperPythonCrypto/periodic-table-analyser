@@ -18,17 +18,25 @@ export async function onRequestPost({request,env}){
   if(Array.isArray(chatHistory))chatHistory.slice(-8).forEach(m=>{if(["user","assistant"].includes(m.role)&&typeof m.content==="string")messages.push({role:m.role,content:m.content.slice(0,3000)})});
   messages.push({role:"user",content:userDoubt});
  }
+ const groqKey=(env.GROQ_API_KEY||"").trim();
+ const geminiKey=(env.GEMINI_API_KEY||"").trim();
  const providers=[];
- if(env.GROQ_API_KEY)providers.push({url:GROQ,key:env.GROQ_API_KEY,model:"qwen/qwen3-32b",name:"Groq"});
- if(env.GEMINI_API_KEY)providers.push({url:GEMINI,key:env.GEMINI_API_KEY,model:"gemini-2.5-flash",name:"Gemini"});
+ if(groqKey)providers.push({url:GROQ,key:groqKey,model:"qwen/qwen3-32b",name:"Groq"});
+ if(geminiKey)providers.push({url:GEMINI,key:geminiKey,model:"gemini-2.5-flash",name:"Gemini"});
  if(!providers.length)return json({error:"Add GROQ_API_KEY or GEMINI_API_KEY in Cloudflare Pages secrets."},503);
- let error="Providers unavailable.";
+ let lastFailure=null;
  for(const p of providers){try{
   const response=await fetch(p.url,{method:"POST",headers:{authorization:"Bearer "+p.key,"content-type":"application/json"},body:JSON.stringify({model:p.model,messages,temperature:.2,max_tokens:1600})});
-  if(!response.ok){error=p.name+" HTTP "+response.status;continue}
+  if(!response.ok){
+   const raw=await response.text();
+   let detail=raw;
+   try{const parsed=JSON.parse(raw);detail=parsed.error?.message||parsed.message||raw}catch{}
+   lastFailure={status:response.status,error:"Provider error: "+p.name+" HTTP "+response.status+": "+String(detail).slice(0,1200)};
+   continue;
+  }
   const data=await response.json(),answer=data.choices?.[0]?.message?.content;
   if(answer)return json({answer:answer.trim(),provider:p.name});
-  error=p.name+" returned no answer.";
- }catch{error=p.name+" request failed."}}
- return json({error},502);
+  lastFailure={status:502,error:"Provider error: "+p.name+" returned no answer."};
+ }catch(err){lastFailure={status:502,error:"Provider error: "+p.name+" request failed: "+String(err?.message||err)};}}
+ return json(lastFailure||{status:502,error:"Provider error: No provider completed the request."},lastFailure?.status||502);
 }
