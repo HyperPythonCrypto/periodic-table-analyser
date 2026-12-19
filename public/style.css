@@ -156,8 +156,7 @@ body{min-height:100svh}
 .inspector{position:relative;display:none;width:100%;max-height:none;min-height:0;transform:none;border-radius:16px}
 .inspector.open{display:block}
 .el .name{font-size:clamp(5px,.68rem,9px);letter-spacing:-.04em}
-.el .num{font-size:.65rem}.el .sym{font-size:clamp(10px,3vw,16px)}
-.el .mass,.el .tile-value{font-size:clamp(5px,.62rem,8px)}
+.el .num{font-size:.75rem}.el .sym{font-size:clamp(10px,3vw,16px)}
 .series-matrix{gap:3px;padding:3px;border-radius:6px}
 .series-matrix-title{font-size:6px}.series-matrix-title small{display:none}
 .category-grid{gap:2px}.category-pill{padding:3px 1px;font-size:clamp(5px,1.25vw,8px);border-radius:4px}
