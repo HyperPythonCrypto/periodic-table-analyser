@@ -148,7 +148,7 @@
             "In",
             "Tl"
           ],
-          "order": "B > Tl > Ga ≈ Al > In (representative values)",
+          "order": "B > Tl > Ga > Al > In (representative gas-phase IE₁ values)",
           "explanation": "IE₁ falls sharply from B to Al. Ga is close to Al because 3d electrons shield poorly; Tl rises relative to In due to d/f contraction and relativistic stabilisation of the 6s/6p region. Approximate values in kJ mol⁻¹: B 801, Al 578, Ga 579, In 558, Tl 589.",
           "exam_trap": "The suggested Tl > In > Al > Ga > B order is wrong: boron has the largest IE₁ in Group 13."
         },
