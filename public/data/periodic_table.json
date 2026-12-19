@@ -21,14 +21,11 @@
     "group": 18,
     "period": 1,
     "block": "s",
-    "expected_electronic_configuration": "[He]",
+    "expected_electronic_configuration": "1s2",
     "actual_electronic_configuration": "1s2",
-    "has_aufbau_exception": true,
-    "exception_types": [
-      "Aufbau deviation",
-      "ground-state configuration"
-    ],
-    "summary_note": "Observed ground-state occupancy differs from the simple Madelung filling prediction."
+    "has_aufbau_exception": false,
+    "exception_types": [],
+    "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
   },
   {
     "atomic_number": 3,
@@ -136,14 +133,11 @@
     "group": 18,
     "period": 2,
     "block": "p",
-    "expected_electronic_configuration": "[Ne]",
+    "expected_electronic_configuration": "[He] 2s2 2p6",
     "actual_electronic_configuration": "[He] 2s2 2p6",
-    "has_aufbau_exception": true,
-    "exception_types": [
-      "Aufbau deviation",
-      "ground-state configuration"
-    ],
-    "summary_note": "Observed ground-state occupancy differs from the simple Madelung filling prediction."
+    "has_aufbau_exception": false,
+    "exception_types": [],
+    "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
   },
   {
     "atomic_number": 11,
@@ -251,14 +245,11 @@
     "group": 18,
     "period": 3,
     "block": "p",
-    "expected_electronic_configuration": "[Ar]",
+    "expected_electronic_configuration": "[Ne] 3s2 3p6",
     "actual_electronic_configuration": "[Ne] 3s2 3p6",
-    "has_aufbau_exception": true,
-    "exception_types": [
-      "Aufbau deviation",
-      "ground-state configuration"
-    ],
-    "summary_note": "Observed ground-state occupancy differs from the simple Madelung filling prediction."
+    "has_aufbau_exception": false,
+    "exception_types": [],
+    "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
   },
   {
     "atomic_number": 19,
@@ -512,14 +503,11 @@
     "group": 18,
     "period": 4,
     "block": "p",
-    "expected_electronic_configuration": "[Kr]",
+    "expected_electronic_configuration": "[Ar] 4s2 3d10 4p6",
     "actual_electronic_configuration": "[Ar] 3d10 4s2 4p6",
-    "has_aufbau_exception": true,
-    "exception_types": [
-      "Aufbau deviation",
-      "ground-state configuration"
-    ],
-    "summary_note": "Observed ground-state occupancy differs from the simple Madelung filling prediction."
+    "has_aufbau_exception": false,
+    "exception_types": [],
+    "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
   },
   {
     "atomic_number": 37,
@@ -785,14 +773,11 @@
     "group": 18,
     "period": 5,
     "block": "p",
-    "expected_electronic_configuration": "[Xe]",
+    "expected_electronic_configuration": "[Kr] 5s2 4d10 5p6",
     "actual_electronic_configuration": "[Kr] 4d10 5s2 5p6",
-    "has_aufbau_exception": true,
-    "exception_types": [
-      "Aufbau deviation",
-      "ground-state configuration"
-    ],
-    "summary_note": "Observed ground-state occupancy differs from the simple Madelung filling prediction."
+    "has_aufbau_exception": false,
+    "exception_types": [],
+    "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
   },
   {
     "atomic_number": 55,
@@ -1251,14 +1236,11 @@
     "group": 18,
     "period": 6,
     "block": "p",
-    "expected_electronic_configuration": "[Rn]",
+    "expected_electronic_configuration": "[Xe] 6s2 4f14 5d10 6p6",
     "actual_electronic_configuration": "[Xe] 4f14 5d10 6s2 6p6",
-    "has_aufbau_exception": true,
-    "exception_types": [
-      "Aufbau deviation",
-      "ground-state configuration"
-    ],
-    "summary_note": "Observed ground-state occupancy differs from the simple Madelung filling prediction."
+    "has_aufbau_exception": false,
+    "exception_types": [],
+    "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
   },
   {
     "atomic_number": 87,
@@ -1517,7 +1499,7 @@
       "Aufbau deviation",
       "ground-state configuration"
     ],
-    "summary_note": "The accepted ground-state configuration includes 7p¹; older tables may differ."
+    "summary_note": "The accepted ground-state configuration includes 7p¹; older references may differ."
   },
   {
     "atomic_number": 104,
@@ -1542,7 +1524,7 @@
     "period": 7,
     "block": "d",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d3",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d3 7s2",
+    "actual_electronic_configuration": "[Rn] 5f14 6d3 7s2",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
@@ -1556,7 +1538,7 @@
     "period": 7,
     "block": "d",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d4",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d4 7s2",
+    "actual_electronic_configuration": "[Rn] 5f14 6d4 7s2",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
@@ -1570,7 +1552,7 @@
     "period": 7,
     "block": "d",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d5",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d5 7s2",
+    "actual_electronic_configuration": "[Rn] 5f14 6d5 7s2",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
@@ -1584,7 +1566,7 @@
     "period": 7,
     "block": "d",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d6",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d6 7s2",
+    "actual_electronic_configuration": "[Rn] 5f14 6d6 7s2",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
@@ -1598,7 +1580,7 @@
     "period": 7,
     "block": "d",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d7",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d7 7s2",
+    "actual_electronic_configuration": "[Rn] 5f14 6d7 7s2",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
@@ -1612,13 +1594,10 @@
     "period": 7,
     "block": "d",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d8",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d9 7s1",
-    "has_aufbau_exception": true,
-    "exception_types": [
-      "Aufbau deviation",
-      "ground-state configuration"
-    ],
-    "summary_note": "Observed ground-state occupancy differs from the simple Madelung filling prediction."
+    "actual_electronic_configuration": "[Rn] 5f14 6d9 7s1",
+    "has_aufbau_exception": false,
+    "exception_types": [],
+    "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
   },
   {
     "atomic_number": 111,
@@ -1629,13 +1608,10 @@
     "period": 7,
     "block": "d",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d9",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d10 7s1",
-    "has_aufbau_exception": true,
-    "exception_types": [
-      "Aufbau deviation",
-      "ground-state configuration"
-    ],
-    "summary_note": "Observed ground-state occupancy differs from the simple Madelung filling prediction."
+    "actual_electronic_configuration": "[Rn] 5f14 6d10 7s1",
+    "has_aufbau_exception": false,
+    "exception_types": [],
+    "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
   },
   {
     "atomic_number": 112,
@@ -1646,7 +1622,7 @@
     "period": 7,
     "block": "d",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d10",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d10 7s2",
+    "actual_electronic_configuration": "[Rn] 5f14 6d10 7s2",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
@@ -1660,7 +1636,7 @@
     "period": 7,
     "block": "p",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d10 7p1",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d10 7s2 7p1",
+    "actual_electronic_configuration": "[Rn] 5f14 6d10 7s2 7p1",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
@@ -1674,7 +1650,7 @@
     "period": 7,
     "block": "p",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d10 7p2",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d10 7s2 7p2",
+    "actual_electronic_configuration": "[Rn] 5f14 6d10 7s2 7p2",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
@@ -1688,7 +1664,7 @@
     "period": 7,
     "block": "p",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d10 7p3",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d10 7s2 7p3",
+    "actual_electronic_configuration": "[Rn] 5f14 6d10 7s2 7p3",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
@@ -1702,7 +1678,7 @@
     "period": 7,
     "block": "p",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d10 7p4",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d10 7s2 7p4",
+    "actual_electronic_configuration": "[Rn] 5f14 6d10 7s2 7p4",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
@@ -1716,7 +1692,7 @@
     "period": 7,
     "block": "p",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d10 7p5",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d10 7s2 7p5",
+    "actual_electronic_configuration": "[Rn] 5f14 6d10 7s2 7p5",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
@@ -1730,26 +1706,9 @@
     "period": 7,
     "block": "p",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d10 7p6",
-    "actual_electronic_configuration": "*[Rn] 5f14 6d10 7s2 7p6",
+    "actual_electronic_configuration": "[Rn] 5f14 6d10 7s2 7p6",
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "Ground-state configuration follows the usual Aufbau filling sequence."
-  },
-  {
-    "atomic_number": 119,
-    "symbol": "Uue",
-    "name": "Ununennium",
-    "atomic_mass": 315,
-    "group": 1,
-    "period": 8,
-    "block": "s",
-    "expected_electronic_configuration": "[Rn] 7s2 5f14 6d10 7p6",
-    "actual_electronic_configuration": "*[Uuo] 8s1",
-    "has_aufbau_exception": true,
-    "exception_types": [
-      "Aufbau deviation",
-      "ground-state configuration"
-    ],
-    "summary_note": "Observed ground-state occupancy differs from the simple Madelung filling prediction."
   }
 ]
