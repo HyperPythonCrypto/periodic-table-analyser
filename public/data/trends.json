@@ -1,0 +1,363 @@
+{
+  "metadata": {
+    "title": "Periodic Trend Anomalies",
+    "scope": "Qualitative, exam-oriented anomalies",
+    "note": "Periodic trends are generalisations; values depend on measurement convention and chemical environment."
+  },
+  "categories": [
+    {
+      "id": "atomic-ionic-radius",
+      "title": "Atomic & Ionic Radius",
+      "accent": "blue",
+      "anomalies": [
+        {
+          "title": "Across-period radius decrease",
+          "scope": "period-wise",
+          "elements": [
+            "Li",
+            "Be",
+            "B",
+            "C",
+            "N",
+            "O",
+            "F"
+          ],
+          "explanation": "Atomic radius generally decreases across a period as effective nuclear charge increases while added electrons enter the same principal shell.",
+          "exam_trap": "Do not mix covalent, metallic and van der Waals radius definitions."
+        },
+        {
+          "title": "Noble-gas radius discontinuity",
+          "scope": "period-wise",
+          "elements": [
+            "Ne",
+            "Ar",
+            "Kr",
+            "Xe"
+          ],
+          "explanation": "Noble-gas radii are often van der Waals radii, unlike commonly quoted covalent radii for neighbouring elements.",
+          "exam_trap": "An apparent jump can arise because the radius definition changes."
+        },
+        {
+          "title": "Cations are smaller",
+          "scope": "ionic",
+          "elements": [
+            "Na",
+            "Mg",
+            "Al"
+          ],
+          "explanation": "Cations are generally smaller than parent atoms because electron removal reduces repulsion and may remove an outer shell.",
+          "exam_trap": "Isoelectronic radii decrease as nuclear charge increases: O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺."
+        },
+        {
+          "title": "Anions are larger",
+          "scope": "ionic",
+          "elements": [
+            "N",
+            "O",
+            "F"
+          ],
+          "explanation": "Anions are generally larger than parent atoms because added electrons increase valence-shell repulsion.",
+          "exam_trap": "Compare isoelectronic species carefully."
+        },
+        {
+          "title": "Lanthanide contraction",
+          "scope": "group-wise",
+          "elements": [
+            "La",
+            "Lu",
+            "Hf"
+          ],
+          "explanation": "Poor 4f shielding increases effective nuclear attraction across the lanthanides, gradually decreasing size.",
+          "exam_trap": "Zr and Hf have very similar radii due to lanthanide contraction."
+        },
+        {
+          "title": "Actinide contraction",
+          "scope": "group-wise",
+          "elements": [
+            "Ac",
+            "Lr"
+          ],
+          "explanation": "Poor shielding by 5f electrons contributes to progressive actinide size contraction.",
+          "exam_trap": "Actinide contraction is less regular because 5f, 6d and 7s energies are close."
+        }
+      ]
+    },
+    {
+      "id": "ionization-enthalpy",
+      "title": "Ionization Enthalpy",
+      "accent": "orange",
+      "anomalies": [
+        {
+          "title": "Be > B and Mg > Al",
+          "scope": "period-wise",
+          "elements": [
+            "Be",
+            "B",
+            "Mg",
+            "Al"
+          ],
+          "explanation": "The first p electron in B or Al is easier to remove than an s electron from the preceding filled ns² subshell.",
+          "exam_trap": "The left-to-right increase has local group-13 dips."
+        },
+        {
+          "title": "N > O and P > S",
+          "scope": "period-wise",
+          "elements": [
+            "N",
+            "O",
+            "P",
+            "S"
+          ],
+          "explanation": "N and P have stable half-filled p³ arrangements. O and S contain a paired p electron whose repulsion makes removal easier.",
+          "exam_trap": "Half-filled stability explains a local reversal, not an absolute rule."
+        },
+        {
+          "title": "Zn > Ga",
+          "scope": "period-wise",
+          "elements": [
+            "Zn",
+            "Ga"
+          ],
+          "explanation": "The first electron removed from Ga is a higher-energy 4p electron; Zn loses a 4s electron.",
+          "exam_trap": "Subshell identity and shielding create local irregularities."
+        },
+        {
+          "title": "Large successive-ionisation jump",
+          "scope": "successive",
+          "elements": [
+            "Na",
+            "Mg",
+            "Al"
+          ],
+          "explanation": "A large jump follows removal of all valence electrons because the next electron belongs to a stable inner shell.",
+          "exam_trap": "The jump identifies the valence-electron count."
+        }
+      ]
+    },
+    {
+      "id": "electron-gain-enthalpy",
+      "title": "Electron Gain Enthalpy",
+      "accent": "yellow",
+      "anomalies": [
+        {
+          "title": "Cl more negative than F",
+          "scope": "group-wise",
+          "elements": [
+            "F",
+            "Cl"
+          ],
+          "explanation": "The compact 2p shell of F has stronger repulsion for the incoming electron than the larger 3p shell of Cl.",
+          "exam_trap": "Chlorine, not fluorine, has the more negative electron-gain enthalpy."
+        },
+        {
+          "title": "S more negative than O",
+          "scope": "group-wise",
+          "elements": [
+            "O",
+            "S"
+          ],
+          "explanation": "The compact 2p shell of O produces stronger repulsion for an added electron than S's 3p shell.",
+          "exam_trap": "The same size/repulsion explanation applies to O versus S."
+        },
+        {
+          "title": "Be, Mg and N",
+          "scope": "period-wise",
+          "elements": [
+            "Be",
+            "Mg",
+            "N"
+          ],
+          "explanation": "Be and Mg have filled ns² subshells; N has half-filled np³. Electron addition disrupts these arrangements.",
+          "exam_trap": "Distinguish electron-gain enthalpy sign from electron-affinity wording."
+        },
+        {
+          "title": "Noble gases",
+          "scope": "group-wise",
+          "elements": [
+            "He",
+            "Ne",
+            "Ar",
+            "Kr",
+            "Xe"
+          ],
+          "explanation": "An incoming electron must enter a higher principal shell in a closed-shell atom, making addition unfavourable.",
+          "exam_trap": "Positive electron-gain enthalpy means energy is absorbed under ΔegH convention."
+        }
+      ]
+    },
+    {
+      "id": "electronegativity",
+      "title": "Electronegativity",
+      "accent": "yellow",
+      "anomalies": [
+        {
+          "title": "Fluorine is highest",
+          "scope": "group-wise",
+          "elements": [
+            "F",
+            "Cl",
+            "Br",
+            "I"
+          ],
+          "explanation": "Fluorine has the highest Pauling electronegativity due to its small size and strong attraction for shared electrons.",
+          "exam_trap": "Electronegativity is a relative bond property, not an isolated-atom energy."
+        },
+        {
+          "title": "Noble-gas caveat",
+          "scope": "group-wise",
+          "elements": [
+            "Ne",
+            "Ar",
+            "Kr",
+            "Xe"
+          ],
+          "explanation": "Values are often omitted or scale-dependent because noble gases rarely form ordinary covalent bonds.",
+          "exam_trap": "Do not assign universal values to every noble gas."
+        },
+        {
+          "title": "Environment dependence",
+          "scope": "chemical-environment",
+          "elements": [
+            "Fe",
+            "Cu",
+            "Cl",
+            "O"
+          ],
+          "explanation": "Bonding partner and chemical environment affect effective attraction for shared electrons.",
+          "exam_trap": "Do not confuse electronegativity with electron-gain or ionization enthalpy."
+        }
+      ]
+    },
+    {
+      "id": "oxidation-states",
+      "title": "Oxidation States",
+      "accent": "green",
+      "anomalies": [
+        {
+          "title": "Variable transition-metal states",
+          "scope": "group-wise",
+          "elements": [
+            "Ti",
+            "V",
+            "Cr",
+            "Mn",
+            "Fe",
+            "Co",
+            "Ni"
+          ],
+          "explanation": "The ns and (n−1)d orbitals are close in energy, allowing different numbers of electrons to participate in bonding.",
+          "exam_trap": "Higher states are often stabilised by electronegative ligands such as O and F."
+        },
+        {
+          "title": "Early transition-metal maxima",
+          "scope": "group-wise",
+          "elements": [
+            "V",
+            "Cr",
+            "Mn"
+          ],
+          "explanation": "Early transition metals can access oxidation states approaching their group number; ligand and compound determine stability.",
+          "exam_trap": "Maximum possible is not necessarily the most stable state."
+        },
+        {
+          "title": "Heavier p-block lower states",
+          "scope": "group-wise",
+          "elements": [
+            "Tl",
+            "Pb",
+            "Bi"
+          ],
+          "explanation": "The inert pair effect makes ns² less available for bonding down groups 13–15.",
+          "exam_trap": "Tl(I), Pb(II) and Bi(III) are common examples, not absolute limits."
+        }
+      ]
+    },
+    {
+      "id": "inert-pair-effect",
+      "title": "Inert Pair Effect",
+      "accent": "magenta",
+      "anomalies": [
+        {
+          "title": "Group 13: Tl(I)",
+          "scope": "group-wise",
+          "elements": [
+            "B",
+            "Al",
+            "Ga",
+            "In",
+            "Tl"
+          ],
+          "explanation": "The ns² pair becomes less available for bonding down the group; Tl(I) is more stable than Tl(III) in many compounds.",
+          "exam_trap": "Tl(III) exists but is comparatively oxidising and less stable."
+        },
+        {
+          "title": "Group 14: Pb(II)",
+          "scope": "group-wise",
+          "elements": [
+            "C",
+            "Si",
+            "Ge",
+            "Sn",
+            "Pb"
+          ],
+          "explanation": "The inert pair effect favours Pb(II) over Pb(IV) in many contexts; Pb(IV) compounds can be oxidising agents.",
+          "exam_trap": "Sn(II) and Sn(IV) are both important."
+        },
+        {
+          "title": "Group 15: Bi(III)",
+          "scope": "group-wise",
+          "elements": [
+            "N",
+            "P",
+            "As",
+            "Sb",
+            "Bi"
+          ],
+          "explanation": "Bi(III) is generally more stable than Bi(V), consistent with increasing reluctance of ns² participation.",
+          "exam_trap": "It is a bonding/energetic trend, not literal immobility of two electrons."
+        }
+      ]
+    },
+    {
+      "id": "contraction",
+      "title": "Lanthanide & Actinide Contraction",
+      "accent": "blue",
+      "anomalies": [
+        {
+          "title": "Poor 4f shielding",
+          "scope": "lanthanide-series",
+          "elements": [
+            "La",
+            "Ce",
+            "Gd",
+            "Lu"
+          ],
+          "explanation": "Across lanthanides, increasing nuclear charge and imperfect 4f shielding pull the electron cloud inward.",
+          "exam_trap": "Contraction affects size, basicity and separation chemistry."
+        },
+        {
+          "title": "Zr and Hf similarity",
+          "scope": "group-wise",
+          "elements": [
+            "Zr",
+            "Hf"
+          ],
+          "explanation": "Lanthanide contraction offsets the expected size increase from Zr to Hf, making their radii and chemistry unusually similar.",
+          "exam_trap": "A classic application of lanthanide contraction."
+        },
+        {
+          "title": "5f shielding",
+          "scope": "actinide-series",
+          "elements": [
+            "Ac",
+            "Th",
+            "U",
+            "Lr"
+          ],
+          "explanation": "Poor 5f shielding contributes to actinide contraction, with irregularity from close 5f, 6d and 7s energies.",
+          "exam_trap": "Actinide oxidation states are more variable than lanthanide oxidation states."
+        }
+      ]
+    }
+  ]
+}
