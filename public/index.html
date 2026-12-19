@@ -18,6 +18,7 @@
  </select>
  <label id="temperature-wrap" class="temperature-wrap hidden"><span id="temperature-label">298 K</span><input id="temperature" type="range" min="0" max="6000" value="298" step="1" aria-label="Temperature"></label>
 </header>
+<div id="compare-banner" class="compare-banner hidden" role="status"><span id="compare-banner-text">Compare Mode: Select 1st element on the table</span><button id="compare-cancel" type="button">Cancel</button></div>
 <section id="search-overlay" class="search-overlay hidden" role="dialog" aria-modal="true" aria-label="Search elements">
  <div class="search-card"><label for="element-search">SEARCH THE PERIODIC TABLE</label><div class="search-line"><span>⌕</span><input id="element-search" placeholder="Name, symbol or atomic number…" autocomplete="off"><kbd>ESC</kbd></div><p>Matches are highlighted live. Press Enter to open the first match.</p></div>
 </section>
@@ -37,6 +38,7 @@
  <div id="elements" class="elements"></div>
  <div id="lanthanides" class="f-series"></div>
  <div id="actinides" class="f-series"></div>
+ <aside id="heatmap-legend" class="heatmap-legend hidden" aria-live="polite"></aside>
  <div id="block-legend" class="block-legend"><span><i class="s"></i>s-block</span><span><i class="p"></i>p-block</span><span><i class="d"></i>d-block</span><span><i class="f"></i>f-block</span></div>
 </main>
 <aside id="inspector" class="inspector" aria-label="Element inspector"></aside>
