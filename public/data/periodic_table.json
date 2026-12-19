@@ -4940,9 +4940,12 @@
     "block": "d",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d8",
     "actual_electronic_configuration": "[Rn] 5f14 6d9 7s1",
-    "has_aufbau_exception": false,
-    "exception_types": [],
-    "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d9 7s1. Its post-core subshell occupancies are 5f^14, 6d^9, 7s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
+    "has_aufbau_exception": true,
+    "exception_types": [
+      "Predicted Aufbau deviation",
+      "relativistic heavy-element configuration"
+    ],
+    "summary_note": "The commonly tabulated predicted ground-state assignment is [Rn]5f¹⁴6d⁹7s¹ rather than the simple [Rn]5f¹⁴6d⁸7s² filling. For a superheavy atom, strong relativistic effects and close 6d/7s energies make the orbital ordering model-dependent; treat this as a theoretical configuration, not a directly measured neutral-atom spectrum.",
     "standard_atomic_weight": 281,
     "category": "Unknown",
     "series": "Unknown",
@@ -4959,9 +4962,12 @@
     "melting_point_k": null,
     "boiling_point_k": null,
     "physical_data_confidence": "predicted_or_unmeasured",
-    "exception_categories": [],
-    "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d9 7s1. Its post-core subshell occupancies are 5f^14, 6d^9, 7s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
+    "exception_categories": [
+      "Predicted Aufbau deviation",
+      "relativistic heavy-element configuration"
+    ],
+    "configuration_analysis": "The commonly tabulated predicted ground-state assignment is [Rn]5f¹⁴6d⁹7s¹ rather than the simple [Rn]5f¹⁴6d⁸7s² filling. For a superheavy atom, strong relativistic effects and close 6d/7s energies make the orbital ordering model-dependent; treat this as a theoretical configuration, not a directly measured neutral-atom spectrum.",
+    "configuration_source_note": "The configuration is a theoretical prediction for a short-lived superheavy element; experimental confirmation is limited.",
     "second_ionization_energy_kj_mol": null,
     "common_oxidation_states": []
   },
@@ -4975,9 +4981,12 @@
     "block": "d",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d9",
     "actual_electronic_configuration": "[Rn] 5f14 6d10 7s1",
-    "has_aufbau_exception": false,
-    "exception_types": [],
-    "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s1. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
+    "has_aufbau_exception": true,
+    "exception_types": [
+      "Predicted Aufbau deviation",
+      "relativistic heavy-element configuration"
+    ],
+    "summary_note": "The predicted ground-state assignment is [Rn]5f¹⁴6d¹⁰7s¹ rather than the simple [Rn]5f¹⁴6d⁹7s² filling. Relativistic stabilisation and contraction of the 7s orbital, together with the detailed 6d/7s energy balance, favour the 6d¹⁰7s¹ arrangement in common theoretical tables. Experimental confirmation is limited.",
     "standard_atomic_weight": 282,
     "category": "Unknown",
     "series": "Unknown",
@@ -4994,9 +5003,12 @@
     "melting_point_k": null,
     "boiling_point_k": null,
     "physical_data_confidence": "predicted_or_unmeasured",
-    "exception_categories": [],
-    "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s1. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
+    "exception_categories": [
+      "Predicted Aufbau deviation",
+      "relativistic heavy-element configuration"
+    ],
+    "configuration_analysis": "The predicted ground-state assignment is [Rn]5f¹⁴6d¹⁰7s¹ rather than the simple [Rn]5f¹⁴6d⁹7s² filling. Relativistic stabilisation and contraction of the 7s orbital, together with the detailed 6d/7s energy balance, favour the 6d¹⁰7s¹ arrangement in common theoretical tables. Experimental confirmation is limited.",
+    "configuration_source_note": "The configuration is a theoretical prediction for a short-lived superheavy element; experimental confirmation is limited.",
     "second_ionization_energy_kj_mol": null,
     "common_oxidation_states": []
   },
