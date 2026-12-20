@@ -706,3 +706,18 @@ body.compare-mode #doubt-modal{display:none!important}
 .doubt-dialog .chat-assistant-message .katex-display{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:5px 0}
 .doubt-dialog .chat-thinking{color:#9eabc0;font-size:15px!important}
 @media(max-width:600px){.doubt-dialog .chat-log,.doubt-dialog .chat-user-message,.doubt-dialog .chat-assistant-message,.doubt-dialog .chat-assistant-message p,.doubt-dialog .chat-assistant-message li{font-size:14.5px!important}.doubt-dialog .chat-assistant-message h1{font-size:19px}.doubt-dialog .chat-assistant-message h2{font-size:18px}}
+
+
+/* Prevent accidental line breaks inside chemical notation and equations */
+.doubt-dialog .chat-assistant-message{overflow-wrap:break-word!important;word-break:normal!important}
+.doubt-dialog .chat-assistant-message .katex,
+.doubt-dialog .chat-assistant-message .katex *{white-space:nowrap!important;word-break:normal!important;overflow-wrap:normal!important}
+.doubt-dialog .chat-assistant-message .katex{display:inline-block;max-width:100%}
+.doubt-dialog .chat-assistant-message .katex-display{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden;white-space:nowrap!important}
+.doubt-dialog .chat-assistant-message p{margin:7px 0!important}
+.doubt-dialog .chat-assistant-message h1,
+.doubt-dialog .chat-assistant-message h2,
+.doubt-dialog .chat-assistant-message h3,
+.doubt-dialog .chat-assistant-message h4{margin-top:14px!important;margin-bottom:6px!important}
+.doubt-dialog .chat-assistant-message ul,
+.doubt-dialog .chat-assistant-message ol{margin-top:6px!important;margin-bottom:8px!important}
