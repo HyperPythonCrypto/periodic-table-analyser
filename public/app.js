@@ -82,7 +82,14 @@ function openSearch(){$("#search-dock").classList.add("expanded");renderTiles();
 function closeSearch(){$("#search-dock").classList.remove("expanded");$("#element-search").blur();$("#element-search").value="";renderTiles()}
 function showTrends(){state.trendFilter="all";renderTrends();$("#trends-modal").classList.remove("hidden")}
 function renderTrends(){const cats=state.trends.categories.filter(c=>state.trendFilter==="all"||c.id===state.trendFilter);$("#trend-filters").innerHTML='<button data-id="all">All Topics</button>'+state.trends.categories.map(c=>'<button data-id="'+c.id+'">'+esc(c.title)+'</button>').join("");$("#trend-filters").querySelectorAll("button").forEach(b=>{b.classList.toggle("active",b.dataset.id===state.trendFilter);b.onclick=()=>{state.trendFilter=b.dataset.id;renderTrends()}});$("#trend-content").innerHTML=cats.map(c=>'<section><h2>'+esc(c.title)+'</h2><p class="trend-definition">'+esc(c.definition||"")+'</p>'+c.anomalies.map(a=>'<article class="trend-item" style="--accent:var(--'+esc(c.accent)+')"><h3>'+esc(a.title)+'</h3>'+(a.order?'<div class="order">'+esc(a.order)+'</div>':"")+'<p>'+esc(a.explanation)+'</p><p class="trap"><b>EXAM TRAP</b> · '+esc(a.exam_trap)+'</p><div>'+a.elements.map(s=>'<button class="element-chip" data-symbol="'+esc(s)+'">'+esc(s)+'</button>').join("")+'</div></article>').join("")+'</section>').join("");renderMath($("#trend-content"));$("#trend-content").querySelectorAll("[data-symbol]").forEach(b=>b.onclick=()=>{const e=state.elements.find(x=>x.symbol===b.dataset.symbol);$("#trends-modal").classList.add("hidden");if(e)selectElement(e)})}
-async function apiAsk(body){const r=await fetch("/api/ask",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});const d=await r.json();if(!r.ok)throw Error(d.error||"AI request failed");return d.answer}
+async function apiAsk(body){
+ const response=await fetch("/api/ask",{method:"POST",headers:{"content-type":"application/json"},cache:"no-store",body:JSON.stringify(body)});
+ let data;
+ try{data=await response.json()}catch{throw new Error("The chemistry service returned an unreadable response. Please try again.")}
+ if(!response.ok)throw new Error(data?.error||"AI request failed (HTTP "+response.status+").");
+ if(typeof data?.answer!=="string"||!data.answer.trim())throw new Error("The chemistry service returned an empty answer. Please try again.");
+ return data.answer.trim();
+}
 function inlineMarkdown(value){
  const math=[];
  let source=String(value??"").replace(/\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$\$[\s\S]*?\$\$|\$(?!\s)[^$\n]+?\$/g,match=>{
@@ -133,7 +140,31 @@ function renderMath(container){
 }
 async function elementMustKnows(){const e=state.preview||state.selected;if(!e)return;const key="pt-analyser-must-knows-v1:"+e.symbol,old=localStorage.getItem(key);$("#ai-output").innerHTML='<div class="analysis-card">Finding the most interesting things about '+esc(e.name)+'…</div>';if(old){$("#ai-output").innerHTML='<div class="analysis-card">'+markdown(old)+'</div>';renderMath($("#ai-output"));return}try{const answer=await apiAsk({mode:"must_knows",elementData:e});localStorage.setItem(key,answer);$("#ai-output").innerHTML='<div class="analysis-card">'+markdown(answer)+'</div>';renderMath($("#ai-output"))}catch(err){$("#ai-output").innerHTML='<div class="analysis-card">'+esc(err.message)+'</div>'}}
 function closeDoubt(){$("#doubt-modal").classList.remove("open");$("#doubt-modal").classList.add("hidden")}function showChat(){const e=state.selected||state.preview;$("#doubt-context").textContent=e?"Currently discussing "+e.name+" ("+e.symbol+", Z = "+e.atomic_number+"). You can also ask a general chemistry question.":"No element selected. Ask a general chemistry question, or select an element first.";$("#doubt-output").innerHTML='<section class="chat-box"><h3>DOUBT MODE</h3><div class="chat-log" id="chat-log" aria-live="polite"></div><form class="chat-form" id="chat-form"><input id="chat-question" placeholder="Ask your chemistry doubt…" required autocomplete="off"><button type="submit">Send</button></form></section>';$("#doubt-modal").classList.remove("hidden");$("#doubt-modal").classList.add("open");$("#chat-form").onsubmit=sendChat;requestAnimationFrame(()=>$("#chat-question")?.focus())}
-async function sendChat(ev){ev.preventDefault();const q=$("#chat-question").value.trim();if(!q)return;$("#chat-question").value="";const log=$("#chat-log");log.innerHTML+='<p class="chat-user-message"><b>You:</b> '+esc(q)+'</p><div class="chat-assistant-message" id="chat-pending"><p class="chat-thinking">Thinking…</p></div>';log.scrollTop=log.scrollHeight;state.chatHistory.push({role:"user",content:q});try{const answer=await apiAsk({mode:"doubt",elementData:state.selected,userDoubt:q,chatHistory:state.chatHistory.slice(-8)});$("#chat-pending").innerHTML=markdown(answer);renderMath($("#chat-pending"));state.chatHistory.push({role:"assistant",content:answer})}catch(err){$("#chat-pending").textContent=err.message}finally{requestAnimationFrame(()=>{log.scrollTop=log.scrollHeight})}}
+async function sendChat(ev){
+ ev.preventDefault();
+ const input=$("#chat-question"),form=$("#chat-form"),log=$("#chat-log");
+ const q=input?.value.trim();
+ if(!q||!form||!log)return;
+ const sendButton=form.querySelector('button[type="submit"]');
+ input.value="";
+ if(sendButton)sendButton.disabled=true;
+ const pendingId="chat-pending-"+Date.now();
+ log.insertAdjacentHTML("beforeend",'<p class="chat-user-message"><b>You:</b> '+esc(q)+'</p><div class="chat-assistant-message" id="'+pendingId+'"><p class="chat-thinking">Thinking…</p></div>');
+ const previousHistory=state.chatHistory.slice(-8);
+ requestAnimationFrame(()=>{log.scrollTop=log.scrollHeight});
+ try{
+  const answer=await apiAsk({mode:"doubt",elementData:state.selected||state.preview||null,userDoubt:q,chatHistory:previousHistory});
+  state.chatHistory.push({role:"user",content:q},{role:"assistant",content:answer});
+  const pending=document.getElementById(pendingId);
+  if(pending){pending.innerHTML=markdown(answer);renderMath(pending);}
+ }catch(err){
+  const pending=document.getElementById(pendingId);
+  if(pending)pending.textContent=err?.message||"Unable to retrieve an answer. Please try again.";
+ }finally{
+  if(sendButton)sendButton.disabled=false;
+  requestAnimationFrame(()=>{const current=$("#chat-log");if(current)current.scrollTop=current.scrollHeight;});
+ }
+}
 function updateMode(direction=1){if(state.compareMode)return;const i=MODE_CYCLE.findIndex(m=>m.id===state.propertyMode),next=MODE_CYCLE[(i+direction+MODE_CYCLE.length)%MODE_CYCLE.length];state.propertyMode=next.id;state.filter=next.kind==="filter"?next.filter:"all";if(next.kind==="temperature")$("#temperature-wrap")?.classList.remove("hidden");else $("#temperature-wrap")?.classList.add("hidden");renderTiles();renderHeatmapLegend()}
 function renderHeatmapLegend(){
  const box=$("#heatmap-legend"),m=activeMode();
