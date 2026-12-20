@@ -35,7 +35,16 @@ export async function onRequestPost({request,env}){
    continue;
   }
   const data=await response.json(),answer=data.choices?.[0]?.message?.content;
-  if(answer)return json({answer:answer.trim(),provider:p.name});
+  if(typeof answer==="string"&&answer.trim()){
+   const cleaned=answer.trim();
+   const letterCount=(cleaned.match(/[a-z]/gi)||[]).length;
+   const lowercaseTCount=(cleaned.match(/t/g)||[]).length;
+   if(cleaned.length>240&&letterCount>120&&lowercaseTCount/letterCount<0.006){
+    lastFailure={status:502,error:"Provider returned malformed text (character-integrity check failed)."};
+    continue;
+   }
+   return json({answer:cleaned,provider:p.name});
+  }
   lastFailure={status:502,error:"Provider error: "+p.name+" returned no answer."};
  }catch(err){lastFailure={status:502,error:"Provider error: "+p.name+" request failed: "+String(err?.message||err)};}}
  return json(lastFailure||{status:502,error:"Provider error: No provider completed the request."},lastFailure?.status||502);
