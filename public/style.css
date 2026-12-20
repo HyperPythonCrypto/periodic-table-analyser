@@ -658,3 +658,24 @@ button{transform-origin:center;}
 #search-overlay .search-card{z-index:3001!important}
 .modal{z-index:3100!important}
 .definitions-modal{z-index:3200!important}
+
+
+/* Centred Ask-a-Doubt dialog */
+.doubt-modal{position:fixed!important;inset:0!important;z-index:3400!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:22px!important}
+.doubt-modal.hidden{display:none!important}
+.doubt-backdrop{position:absolute;inset:0;background:rgba(2,5,12,.72);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)}
+.doubt-dialog{position:relative;z-index:1;width:min(620px,94vw);max-height:min(78vh,760px);display:flex;flex-direction:column;overflow:hidden;padding:20px;border:1px solid rgba(190,215,255,.2);border-radius:18px;background:linear-gradient(145deg,rgba(17,25,39,.97),rgba(7,11,19,.98));box-shadow:0 28px 100px #000c,0 0 40px #4b9cff18;color:#e9f0fa}
+.doubt-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid rgba(220,232,255,.12)}
+.doubt-eyebrow{color:#8ba9cf;font:800 9px 'Inter',sans-serif;letter-spacing:.14em}
+.doubt-header h2{margin:5px 0 4px;font:800 22px 'Inter',sans-serif}
+.doubt-header p{margin:0;color:#9eabc0;font:11px/1.5 'Inter',sans-serif}
+.doubt-dialog .chat-box{margin:14px 0 0;padding:0;border:0;background:transparent}
+.doubt-dialog .chat-box h3{display:none}
+.doubt-dialog .chat-log{min-height:70px;max-height:42vh;overflow:auto;padding:8px 2px;color:#d1d9e6;font:13px/1.65 'Inter',sans-serif}
+.doubt-dialog .chat-log p{margin:8px 0;padding:9px 11px;border:1px solid rgba(220,232,255,.1);border-radius:10px;background:rgba(255,255,255,.045)}
+.doubt-dialog .chat-form{display:flex;gap:8px;padding-top:12px;border-top:1px solid rgba(220,232,255,.12)}
+.doubt-dialog .chat-form input{min-width:0;flex:1;padding:12px 13px;border:1px solid rgba(220,232,255,.16);border-radius:10px;outline:none;background:rgba(2,6,13,.72);color:#f2f6fc;font:13px 'Inter',sans-serif}
+.doubt-dialog .chat-form input:focus{border-color:#72b8ff;box-shadow:0 0 0 3px #72b8ff20}
+.doubt-dialog .chat-form button{min-width:76px;border:1px solid #6aaeff66;border-radius:10px;background:linear-gradient(145deg,#2677c8,#15518e);color:#fff;font:800 11px 'Inter',sans-serif}
+body.compare-mode #doubt-modal{display:none!important}
+@media(max-width:600px){.doubt-modal{padding:10px!important}.doubt-dialog{width:100%;max-height:86vh;padding:14px;border-radius:14px}.doubt-header h2{font-size:19px}.doubt-dialog .chat-log{max-height:48vh}}
