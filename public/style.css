@@ -802,32 +802,51 @@ body.compare-mode #doubt-modal{display:none!important}
 }
 
 
-/* AI answer legibility safeguard: isolate the generated prose from font-feature
-   and inherited text effects that can make glyphs disappear or collide. */
-.doubt-dialog .chat-assistant-message,
-.doubt-dialog .chat-assistant-message p,
-.doubt-dialog .chat-assistant-message li,
-.doubt-dialog .chat-assistant-message h1,
-.doubt-dialog .chat-assistant-message h2,
-.doubt-dialog .chat-assistant-message h3,
-.doubt-dialog .chat-assistant-message h4,
-.doubt-dialog .chat-assistant-message strong,
-.doubt-dialog .chat-assistant-message em{
-  font-family:Arial,Helvetica,sans-serif!important;
-  font-variant-ligatures:none!important;
-  font-feature-settings:"liga" 0,"clig" 0!important;
-  font-kerning:none!important;
-  font-synthesis:none!important;
-  text-rendering:geometricPrecision;
+/* Stable native typography for generated prose. Let KaTeX own every
+   mathematical font so its Main/Math/AMS glyph mappings remain intact. */
+.doubt-dialog .chat-assistant-message{
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;
+  font-variant:normal!important;
+  font-variant-ligatures:normal!important;
+  font-feature-settings:normal!important;
+  font-kerning:auto!important;
+  font-synthesis:weight style!important;
+  text-rendering:auto!important;
+  letter-spacing:normal!important;
+  word-spacing:normal!important;
   transform:none!important;
   filter:none!important;
 }
 .doubt-dialog .chat-assistant-message .katex,
+.doubt-dialog .chat-assistant-message .katex-display{
+  font-family:KaTeX_Main,serif;
+  letter-spacing:normal!important;
+  word-spacing:normal!important;
+}
 .doubt-dialog .chat-assistant-message .katex *{
-  font-family:KaTeX_Main,KaTeX_Math,serif!important;
-  font-variant-ligatures:normal!important;
-  font-feature-settings:normal!important;
-  font-kerning:normal!important;
   transform:none!important;
   filter:none!important;
+}
+
+
+/* Final modal sizing and scroll contract */
+.doubt-dialog{
+  width:min(960px,94vw)!important;
+  height:min(860px,90dvh)!important;
+  max-height:90dvh!important;
+  min-height:0!important;
+}
+.doubt-dialog .doubt-header{flex:0 0 auto!important}
+#doubt-output{flex:1 1 0!important;min-height:0!important;overflow:hidden!important}
+.doubt-dialog .chat-box{height:100%!important;max-height:100%!important;margin:14px 0 0!important}
+.doubt-dialog .chat-log{flex:1 1 0!important;height:0!important;min-height:0!important;max-height:none!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain!important}
+.doubt-dialog .chat-form{flex:0 0 auto!important}
+.doubt-dialog .chat-form button:disabled{opacity:.55;cursor:wait}
+.doubt-dialog .chat-assistant-message{overflow-wrap:anywhere!important;word-break:normal!important}
+.doubt-dialog .chat-assistant-message .katex{display:inline-block!important;max-width:100%!important;white-space:nowrap!important}
+.doubt-dialog .chat-assistant-message .katex-display{display:block!important;max-width:100%!important;overflow-x:auto!important;overflow-y:hidden!important;white-space:nowrap!important}
+@media(max-width:600px){
+ .doubt-dialog{width:calc(100vw - 16px)!important;height:calc(100dvh - 24px)!important;max-height:calc(100dvh - 24px)!important;padding:14px!important}
+ #doubt-output,.doubt-dialog .chat-box{min-height:0!important}
+ .doubt-dialog .chat-log{height:0!important;min-height:0!important}
 }
