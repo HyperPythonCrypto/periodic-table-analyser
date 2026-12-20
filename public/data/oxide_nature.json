@@ -1,0 +1,1605 @@
+{
+  "1": {
+    "symbol": "H",
+    "name": "Hydrogen",
+    "summary": "Neutral",
+    "oxides": [
+      {
+        "formula": "H2O",
+        "os": "+1",
+        "nature": "Neutral"
+      },
+      {
+        "formula": "H2O2",
+        "os": "-1",
+        "nature": "Weakly Acidic"
+      }
+    ],
+    "note": "H2O is amphoteric in Bronsted-Lowry sense, neutral on litmus."
+  },
+  "2": {
+    "symbol": "He",
+    "name": "Helium",
+    "summary": "None",
+    "oxides": [],
+    "note": "Forms no stable oxides."
+  },
+  "3": {
+    "symbol": "Li",
+    "name": "Lithium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Li2O",
+        "os": "+1",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Forms only normal monoxide in excess air."
+  },
+  "4": {
+    "symbol": "Be",
+    "name": "Beryllium",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "BeO",
+        "os": "+2",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Key JEE exception: Only Group 2 oxide that is amphoteric and covalent."
+  },
+  "5": {
+    "symbol": "B",
+    "name": "Boron",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "B2O3",
+        "os": "+3",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Weakly acidic; reacts with basic oxides to form metaborates."
+  },
+  "6": {
+    "symbol": "C",
+    "name": "Carbon",
+    "summary": "Acidic / Neutral",
+    "oxides": [
+      {
+        "formula": "CO",
+        "os": "+2",
+        "nature": "Neutral"
+      },
+      {
+        "formula": "CO2",
+        "os": "+4",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "CO is one of the 3 neutral non-metal oxides in NCERT."
+  },
+  "7": {
+    "symbol": "N",
+    "name": "Nitrogen",
+    "summary": "Acidic / Neutral",
+    "oxides": [
+      {
+        "formula": "N2O",
+        "os": "+1",
+        "nature": "Neutral"
+      },
+      {
+        "formula": "NO",
+        "os": "+2",
+        "nature": "Neutral"
+      },
+      {
+        "formula": "N2O3",
+        "os": "+3",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "NO2",
+        "os": "+4",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "N2O5",
+        "os": "+5",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Acidity increases strictly with oxidation state (+1/+2 neutral, +3/+4/+5 acidic)."
+  },
+  "8": {
+    "symbol": "O",
+    "name": "Oxygen",
+    "summary": "None",
+    "oxides": [],
+    "note": "Forms fluorides (OF2, O2F2) rather than oxides."
+  },
+  "9": {
+    "symbol": "F",
+    "name": "Fluorine",
+    "summary": "None",
+    "oxides": [],
+    "note": "More electronegative than O; forms oxygen fluorides (OF2, O2F2)."
+  },
+  "10": {
+    "symbol": "Ne",
+    "name": "Neon",
+    "summary": "None",
+    "oxides": [],
+    "note": "Forms no oxides."
+  },
+  "11": {
+    "symbol": "Na",
+    "name": "Sodium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Na2O",
+        "os": "+1",
+        "nature": "Basic"
+      },
+      {
+        "formula": "Na2O2",
+        "os": "-1",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Strongly basic; reacts vigorously with water to form NaOH."
+  },
+  "12": {
+    "symbol": "Mg",
+    "name": "Magnesium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "MgO",
+        "os": "+2",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic oxide; sparingly soluble in water."
+  },
+  "13": {
+    "symbol": "Al",
+    "name": "Aluminum",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "Al2O3",
+        "os": "+3",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Reacts with both HCl and NaOH."
+  },
+  "14": {
+    "symbol": "Si",
+    "name": "Silicon",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "SiO2",
+        "os": "+4",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Giant covalent network; dissolves in hot concentrated NaOH and HF."
+  },
+  "15": {
+    "symbol": "P",
+    "name": "Phosphorus",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "P4O6",
+        "os": "+3",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "P4O10",
+        "os": "+5",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "P4O10 is strongly acidic and acts as a powerful dehydrating agent."
+  },
+  "16": {
+    "symbol": "S",
+    "name": "Sulfur",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "SO2",
+        "os": "+4",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "SO3",
+        "os": "+6",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "SO3 is more acidic than SO2 due to higher oxidation state."
+  },
+  "17": {
+    "symbol": "Cl",
+    "name": "Chlorine",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "Cl2O",
+        "os": "+1",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "ClO2",
+        "os": "+4",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "Cl2O6",
+        "os": "+6",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "Cl2O7",
+        "os": "+7",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Cl2O7 is the most acidic oxide in the entire periodic table (anhydride of HClO4)."
+  },
+  "18": {
+    "symbol": "Ar",
+    "name": "Argon",
+    "summary": "None",
+    "oxides": [],
+    "note": "Forms no stable oxides."
+  },
+  "19": {
+    "symbol": "K",
+    "name": "Potassium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "K2O",
+        "os": "+1",
+        "nature": "Basic"
+      },
+      {
+        "formula": "KO2",
+        "os": "-0.5",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Forms paramagnetic superoxide KO2."
+  },
+  "20": {
+    "symbol": "Ca",
+    "name": "Calcium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "CaO",
+        "os": "+2",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Quicklime; strongly basic."
+  },
+  "21": {
+    "symbol": "Sc",
+    "name": "Scandium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Sc2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Only +3 oxidation state; strictly basic."
+  },
+  "22": {
+    "symbol": "Ti",
+    "name": "Titanium",
+    "summary": "Amphoteric / Basic",
+    "oxides": [
+      {
+        "formula": "TiO",
+        "os": "+2",
+        "nature": "Basic"
+      },
+      {
+        "formula": "Ti2O3",
+        "os": "+3",
+        "nature": "Basic"
+      },
+      {
+        "formula": "TiO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "TiO2 is predominantly amphoteric (weakly acidic)."
+  },
+  "23": {
+    "symbol": "V",
+    "name": "Vanadium",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "VO",
+        "os": "+2",
+        "nature": "Basic"
+      },
+      {
+        "formula": "V2O3",
+        "os": "+3",
+        "nature": "Basic"
+      },
+      {
+        "formula": "VO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      },
+      {
+        "formula": "V2O5",
+        "os": "+5",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "NCERT Class 12: V2O5 is amphoteric though mainly acidic."
+  },
+  "24": {
+    "symbol": "Cr",
+    "name": "Chromium",
+    "summary": "Basic / Amphoteric / Acidic",
+    "oxides": [
+      {
+        "formula": "CrO",
+        "os": "+2",
+        "nature": "Basic"
+      },
+      {
+        "formula": "Cr2O3",
+        "os": "+3",
+        "nature": "Amphoteric"
+      },
+      {
+        "formula": "CrO3",
+        "os": "+6",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Classic JEE example of oxidation state governing oxide nature."
+  },
+  "25": {
+    "symbol": "Mn",
+    "name": "Manganese",
+    "summary": "Basic / Amphoteric / Acidic",
+    "oxides": [
+      {
+        "formula": "MnO",
+        "os": "+2",
+        "nature": "Basic"
+      },
+      {
+        "formula": "Mn2O3",
+        "os": "+3",
+        "nature": "Basic"
+      },
+      {
+        "formula": "MnO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      },
+      {
+        "formula": "Mn2O7",
+        "os": "+7",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Mn2O7 is covalent, green oil, and forms permanganic acid (HMnO4)."
+  },
+  "26": {
+    "symbol": "Fe",
+    "name": "Iron",
+    "summary": "Basic / Amphoteric",
+    "oxides": [
+      {
+        "formula": "FeO",
+        "os": "+2",
+        "nature": "Basic"
+      },
+      {
+        "formula": "Fe2O3",
+        "os": "+3",
+        "nature": "Amphoteric"
+      },
+      {
+        "formula": "Fe3O4",
+        "os": "+2,+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "FeO is basic; Fe2O3 is weakly amphoteric (mostly basic)."
+  },
+  "27": {
+    "symbol": "Co",
+    "name": "Cobalt",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "CoO",
+        "os": "+2",
+        "nature": "Basic"
+      },
+      {
+        "formula": "Co3O4",
+        "os": "+2,+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Lower oxidation state oxides dominate and are basic."
+  },
+  "28": {
+    "symbol": "Ni",
+    "name": "Nickel",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "NiO",
+        "os": "+2",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic oxide."
+  },
+  "29": {
+    "symbol": "Cu",
+    "name": "Copper",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Cu2O",
+        "os": "+1",
+        "nature": "Basic"
+      },
+      {
+        "formula": "CuO",
+        "os": "+2",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Both +1 and +2 oxides are basic."
+  },
+  "30": {
+    "symbol": "Zn",
+    "name": "Zinc",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "ZnO",
+        "os": "+2",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Key JEE amphoteric oxide; forms zincates with NaOH."
+  },
+  "31": {
+    "symbol": "Ga",
+    "name": "Gallium",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "Ga2O3",
+        "os": "+3",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Like Al2O3, Ga2O3 is amphoteric."
+  },
+  "32": {
+    "symbol": "Ge",
+    "name": "Germanium",
+    "summary": "Amphoteric / Acidic",
+    "oxides": [
+      {
+        "formula": "GeO",
+        "os": "+2",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "GeO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "NCERT Class 11: GeO is distinctly acidic; GeO2 is weakly amphoteric/acidic."
+  },
+  "33": {
+    "symbol": "As",
+    "name": "Arsenic",
+    "summary": "Amphoteric / Acidic",
+    "oxides": [
+      {
+        "formula": "As2O3",
+        "os": "+3",
+        "nature": "Amphoteric"
+      },
+      {
+        "formula": "As2O5",
+        "os": "+5",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Group 15: E2O3 is amphoteric for As and Sb."
+  },
+  "34": {
+    "symbol": "Se",
+    "name": "Selenium",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "SeO2",
+        "os": "+4",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "SeO3",
+        "os": "+6",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Forms selenous and selenic acids."
+  },
+  "35": {
+    "symbol": "Br",
+    "name": "Bromine",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "Br2O",
+        "os": "+1",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "BrO2",
+        "os": "+4",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "BrO3",
+        "os": "+6",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Unstable, strongly acidic oxides."
+  },
+  "36": {
+    "symbol": "Kr",
+    "name": "Krypton",
+    "summary": "None",
+    "oxides": [],
+    "note": "Forms no stable oxides."
+  },
+  "37": {
+    "symbol": "Rb",
+    "name": "Rubidium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Rb2O",
+        "os": "+1",
+        "nature": "Basic"
+      },
+      {
+        "formula": "RbO2",
+        "os": "-0.5",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Strongly basic."
+  },
+  "38": {
+    "symbol": "Sr",
+    "name": "Strontium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "SrO",
+        "os": "+2",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Strongly basic."
+  },
+  "39": {
+    "symbol": "Y",
+    "name": "Yttrium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Y2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Strictly basic."
+  },
+  "40": {
+    "symbol": "Zr",
+    "name": "Zirconium",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "ZrO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Very high melting point; amphoteric."
+  },
+  "41": {
+    "symbol": "Nb",
+    "name": "Niobium",
+    "summary": "Acidic / Amphoteric",
+    "oxides": [
+      {
+        "formula": "Nb2O5",
+        "os": "+5",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Predominantly acidic, weakly amphoteric."
+  },
+  "42": {
+    "symbol": "Mo",
+    "name": "Molybdenum",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "MoO3",
+        "os": "+6",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Forms molybdates in alkali."
+  },
+  "43": {
+    "symbol": "Tc",
+    "name": "Technetium",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "Tc2O7",
+        "os": "+7",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Analogous to Mn2O7."
+  },
+  "44": {
+    "symbol": "Ru",
+    "name": "Ruthenium",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "RuO2",
+        "os": "+4",
+        "nature": "Basic"
+      },
+      {
+        "formula": "RuO4",
+        "os": "+8",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Exhibits +8 oxidation state in RuO4."
+  },
+  "45": {
+    "symbol": "Rh",
+    "name": "Rhodium",
+    "summary": "Basic / Amphoteric",
+    "oxides": [
+      {
+        "formula": "Rh2O3",
+        "os": "+3",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Weakly amphoteric."
+  },
+  "46": {
+    "symbol": "Pd",
+    "name": "Palladium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "PdO",
+        "os": "+2",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic oxide."
+  },
+  "47": {
+    "symbol": "Ag",
+    "name": "Silver",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Ag2O",
+        "os": "+1",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Moist Ag2O behaves as AgOH (basic)."
+  },
+  "48": {
+    "symbol": "Cd",
+    "name": "Cadmium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "CdO",
+        "os": "+2",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Unlike ZnO, CdO is basic (basicity increases down Group 12)."
+  },
+  "49": {
+    "symbol": "In",
+    "name": "Indium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "In2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basicity increases down Group 13 (B acidic -> Al, Ga amphoteric -> In, Tl basic)."
+  },
+  "50": {
+    "symbol": "Sn",
+    "name": "Tin",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "SnO",
+        "os": "+2",
+        "nature": "Amphoteric"
+      },
+      {
+        "formula": "SnO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "NCERT Class 11: Both SnO and SnO2 are amphoteric."
+  },
+  "51": {
+    "symbol": "Sb",
+    "name": "Antimony",
+    "summary": "Amphoteric / Acidic",
+    "oxides": [
+      {
+        "formula": "Sb2O3",
+        "os": "+3",
+        "nature": "Amphoteric"
+      },
+      {
+        "formula": "Sb2O5",
+        "os": "+5",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Sb2O3 is amphoteric; Sb2O5 is acidic."
+  },
+  "52": {
+    "symbol": "Te",
+    "name": "Tellurium",
+    "summary": "Amphoteric / Acidic",
+    "oxides": [
+      {
+        "formula": "TeO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      },
+      {
+        "formula": "TeO3",
+        "os": "+6",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "TeO2 shows amphoteric behavior."
+  },
+  "53": {
+    "symbol": "I",
+    "name": "Iodine",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "I2O5",
+        "os": "+5",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "I2O5 is the most stable halogen oxide; used to estimate CO."
+  },
+  "54": {
+    "symbol": "Xe",
+    "name": "Xenon",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "XeO3",
+        "os": "+6",
+        "nature": "Acidic"
+      },
+      {
+        "formula": "XeO4",
+        "os": "+8",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "NCERT Class 12: XeO3 is explosive and weakly acidic (forms xenate ion)."
+  },
+  "55": {
+    "symbol": "Cs",
+    "name": "Cesium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Cs2O",
+        "os": "+1",
+        "nature": "Basic"
+      },
+      {
+        "formula": "CsO2",
+        "os": "-0.5",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Cs2O is the most basic oxide in the periodic table."
+  },
+  "56": {
+    "symbol": "Ba",
+    "name": "Barium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "BaO",
+        "os": "+2",
+        "nature": "Basic"
+      },
+      {
+        "formula": "BaO2",
+        "os": "-1",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Strongly basic."
+  },
+  "57": {
+    "symbol": "La",
+    "name": "Lanthanum",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "La2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Most basic among lanthanoid oxides."
+  },
+  "58": {
+    "symbol": "Ce",
+    "name": "Cerium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Ce2O3",
+        "os": "+3",
+        "nature": "Basic"
+      },
+      {
+        "formula": "CeO2",
+        "os": "+4",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Lanthanoid oxides (Ln2O3) are basic like CaO."
+  },
+  "59": {
+    "symbol": "Pr",
+    "name": "Praseodymium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Pr2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic lanthanoid oxide."
+  },
+  "60": {
+    "symbol": "Nd",
+    "name": "Neodymium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Nd2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic lanthanoid oxide."
+  },
+  "61": {
+    "symbol": "Pm",
+    "name": "Promethium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Pm2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Radioactive; basic oxide."
+  },
+  "62": {
+    "symbol": "Sm",
+    "name": "Samarium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Sm2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic lanthanoid oxide."
+  },
+  "63": {
+    "symbol": "Eu",
+    "name": "Europium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Eu2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic lanthanoid oxide."
+  },
+  "64": {
+    "symbol": "Gd",
+    "name": "Gadolinium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Gd2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic lanthanoid oxide."
+  },
+  "65": {
+    "symbol": "Tb",
+    "name": "Terbium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Tb2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic lanthanoid oxide."
+  },
+  "66": {
+    "symbol": "Dy",
+    "name": "Dysprosium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Dy2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic lanthanoid oxide."
+  },
+  "67": {
+    "symbol": "Ho",
+    "name": "Holmium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Ho2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic lanthanoid oxide."
+  },
+  "68": {
+    "symbol": "Er",
+    "name": "Erbium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Er2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic lanthanoid oxide."
+  },
+  "69": {
+    "symbol": "Tm",
+    "name": "Thulium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Tm2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic lanthanoid oxide."
+  },
+  "70": {
+    "symbol": "Yb",
+    "name": "Ytterbium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Yb2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic lanthanoid oxide."
+  },
+  "71": {
+    "symbol": "Lu",
+    "name": "Lutetium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Lu2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Least basic lanthanoid oxide due to lanthanoid contraction."
+  },
+  "72": {
+    "symbol": "Hf",
+    "name": "Hafnium",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "HfO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Nearly identical properties to ZrO2."
+  },
+  "73": {
+    "symbol": "Ta",
+    "name": "Tantalum",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "Ta2O5",
+        "os": "+5",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Weakly amphoteric."
+  },
+  "74": {
+    "symbol": "W",
+    "name": "Tungsten",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "WO3",
+        "os": "+6",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Forms tungstates in alkali."
+  },
+  "75": {
+    "symbol": "Re",
+    "name": "Rhenium",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "Re2O7",
+        "os": "+7",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Forms perrhenic acid."
+  },
+  "76": {
+    "symbol": "Os",
+    "name": "Osmium",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "OsO4",
+        "os": "+8",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Volatile, toxic, weakly acidic (+8 state)."
+  },
+  "77": {
+    "symbol": "Ir",
+    "name": "Iridium",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "IrO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Weakly amphoteric."
+  },
+  "78": {
+    "symbol": "Pt",
+    "name": "Platinum",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "PtO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Adams' catalyst; amphoteric."
+  },
+  "79": {
+    "symbol": "Au",
+    "name": "Gold",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "Au2O3",
+        "os": "+3",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Weakly amphoteric; decomposes on heating."
+  },
+  "80": {
+    "symbol": "Hg",
+    "name": "Mercury",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "HgO",
+        "os": "+2",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic oxide; decomposes to Hg and O2 on heating."
+  },
+  "81": {
+    "symbol": "Tl",
+    "name": "Thallium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Tl2O",
+        "os": "+1",
+        "nature": "Basic"
+      },
+      {
+        "formula": "Tl2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Tl2O is strongly basic (TlOH is soluble like NaOH) due to inert pair effect."
+  },
+  "82": {
+    "symbol": "Pb",
+    "name": "Lead",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "PbO",
+        "os": "+2",
+        "nature": "Amphoteric"
+      },
+      {
+        "formula": "PbO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      },
+      {
+        "formula": "Pb3O4",
+        "os": "+2,+4",
+        "nature": "Basic / Amphoteric"
+      }
+    ],
+    "note": "NCERT Class 11: Both PbO and PbO2 are amphoteric."
+  },
+  "83": {
+    "symbol": "Bi",
+    "name": "Bismuth",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Bi2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "NCERT Class 12: Bi2O3 is distinctly basic (only purely basic oxide in Group 15)."
+  },
+  "84": {
+    "symbol": "Po",
+    "name": "Polonium",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "PoO2",
+        "os": "+4",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "Radioactive; predominantly basic/amphoteric."
+  },
+  "85": {
+    "symbol": "At",
+    "name": "Astatine",
+    "summary": "Acidic / Amphoteric",
+    "oxides": [],
+    "note": "Radioactive halogen; oxides poorly characterized."
+  },
+  "86": {
+    "symbol": "Rn",
+    "name": "Radon",
+    "summary": "None",
+    "oxides": [],
+    "note": "Radioactive noble gas; no stable oxides."
+  },
+  "87": {
+    "symbol": "Fr",
+    "name": "Francium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Fr2O",
+        "os": "+1",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Radioactive alkali metal; expected strongly basic."
+  },
+  "88": {
+    "symbol": "Ra",
+    "name": "Radium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "RaO",
+        "os": "+2",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Radioactive alkaline earth metal; strongly basic."
+  },
+  "89": {
+    "symbol": "Ac",
+    "name": "Actinium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Ac2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "More basic than La2O3."
+  },
+  "90": {
+    "symbol": "Th",
+    "name": "Thorium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "ThO2",
+        "os": "+4",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Basic oxide."
+  },
+  "91": {
+    "symbol": "Pa",
+    "name": "Protactinium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Pa2O5",
+        "os": "+5",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Weakly basic."
+  },
+  "92": {
+    "symbol": "U",
+    "name": "Uranium",
+    "summary": "Amphoteric",
+    "oxides": [
+      {
+        "formula": "UO2",
+        "os": "+4",
+        "nature": "Basic"
+      },
+      {
+        "formula": "UO3",
+        "os": "+6",
+        "nature": "Amphoteric"
+      }
+    ],
+    "note": "UO3 forms uranates with bases and uranyl salts with acids."
+  },
+  "93": {
+    "symbol": "Np",
+    "name": "Neptunium",
+    "summary": "Basic / Amphoteric",
+    "oxides": [
+      {
+        "formula": "NpO2",
+        "os": "+4",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Transuranic actinoid."
+  },
+  "94": {
+    "symbol": "Pu",
+    "name": "Plutonium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "PuO2",
+        "os": "+4",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Transuranic actinoid."
+  },
+  "95": {
+    "symbol": "Am",
+    "name": "Americium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Am2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Transuranic actinoid."
+  },
+  "96": {
+    "symbol": "Cm",
+    "name": "Curium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Cm2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Transuranic actinoid."
+  },
+  "97": {
+    "symbol": "Bk",
+    "name": "Berkelium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Bk2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Transuranic actinoid."
+  },
+  "98": {
+    "symbol": "Cf",
+    "name": "Californium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Cf2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Transuranic actinoid."
+  },
+  "99": {
+    "symbol": "Es",
+    "name": "Einsteinium",
+    "summary": "Basic",
+    "oxides": [
+      {
+        "formula": "Es2O3",
+        "os": "+3",
+        "nature": "Basic"
+      }
+    ],
+    "note": "Synthetic actinoid."
+  },
+  "100": {
+    "symbol": "Fm",
+    "name": "Fermium",
+    "summary": "Basic",
+    "oxides": [],
+    "note": "Synthetic; expected +3 basic."
+  },
+  "101": {
+    "symbol": "Md",
+    "name": "Mendelevium",
+    "summary": "Basic",
+    "oxides": [],
+    "note": "Synthetic; expected +3 basic."
+  },
+  "102": {
+    "symbol": "No",
+    "name": "Nobelium",
+    "summary": "Basic",
+    "oxides": [],
+    "note": "Synthetic; +2 state unusually stable."
+  },
+  "103": {
+    "symbol": "Lr",
+    "name": "Lawrencium",
+    "summary": "Basic",
+    "oxides": [],
+    "note": "Synthetic; expected +3 basic."
+  },
+  "104": {
+    "symbol": "Rf",
+    "name": "Rutherfordium",
+    "summary": "Amphoteric",
+    "oxides": [],
+    "note": "Superheavy Group 4; expected like HfO2."
+  },
+  "105": {
+    "symbol": "Db",
+    "name": "Dubnium",
+    "summary": "Amphoteric",
+    "oxides": [],
+    "note": "Superheavy Group 5; expected like Ta2O5."
+  },
+  "106": {
+    "symbol": "Sg",
+    "name": "Seaborgium",
+    "summary": "Acidic",
+    "oxides": [],
+    "note": "Superheavy Group 6; expected like WO3."
+  },
+  "107": {
+    "symbol": "Bh",
+    "name": "Bohrium",
+    "summary": "Acidic",
+    "oxides": [],
+    "note": "Superheavy Group 7; expected like Re2O7."
+  },
+  "108": {
+    "symbol": "Hs",
+    "name": "Hassium",
+    "summary": "Acidic",
+    "oxides": [
+      {
+        "formula": "HsO4",
+        "os": "+8",
+        "nature": "Acidic"
+      }
+    ],
+    "note": "Volatile tetroxide experimentally observed."
+  },
+  "109": {
+    "symbol": "Mt",
+    "name": "Meitnerium",
+    "summary": "Unknown",
+    "oxides": [],
+    "note": "Superheavy synthetic element."
+  },
+  "110": {
+    "symbol": "Ds",
+    "name": "Darmstadtium",
+    "summary": "Unknown",
+    "oxides": [],
+    "note": "Superheavy synthetic element."
+  },
+  "111": {
+    "symbol": "Rg",
+    "name": "Roentgenium",
+    "summary": "Unknown",
+    "oxides": [],
+    "note": "Superheavy synthetic element."
+  },
+  "112": {
+    "symbol": "Cn",
+    "name": "Copernicium",
+    "summary": "Unknown",
+    "oxides": [],
+    "note": "Superheavy synthetic element."
+  },
+  "113": {
+    "symbol": "Nh",
+    "name": "Nihonium",
+    "summary": "Unknown",
+    "oxides": [],
+    "note": "Superheavy synthetic element."
+  },
+  "114": {
+    "symbol": "Fl",
+    "name": "Flerovium",
+    "summary": "Unknown",
+    "oxides": [],
+    "note": "Superheavy synthetic element."
+  },
+  "115": {
+    "symbol": "Mc",
+    "name": "Moscovium",
+    "summary": "Unknown",
+    "oxides": [],
+    "note": "Superheavy synthetic element."
+  },
+  "116": {
+    "symbol": "Lv",
+    "name": "Livermorium",
+    "summary": "Unknown",
+    "oxides": [],
+    "note": "Superheavy synthetic element."
+  },
+  "117": {
+    "symbol": "Ts",
+    "name": "Tennessine",
+    "summary": "Unknown",
+    "oxides": [],
+    "note": "Superheavy synthetic element."
+  },
+  "118": {
+    "symbol": "Og",
+    "name": "Oganesson",
+    "summary": "Unknown",
+    "oxides": [],
+    "note": "Superheavy synthetic element."
+  }
+}

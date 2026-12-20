@@ -11,24 +11,6 @@
 </head>
 <body>
 <div class="app-shell">
- <aside class="left-rail" aria-label="Controls and element information">
-  <header class="dock" aria-label="Periodic table controls">
-   <button id="rail-toggle" class="rail-toggle" type="button" aria-label="Collapse left panel" aria-expanded="true" title="Collapse left panel">‹</button>
-   <button id="search-open" class="dock-search" title="Search elements (/)">🔍</button>
-   <button id="compare-open" class="dock-button compare">⇄ Compare</button>
-   <button id="trends-open" class="dock-button trends">↗ Trends</button>
-   <button id="definitions-open" class="dock-button definitions">Defs</button>
-
-  </header>
-  <div id="compare-banner" class="compare-banner hidden" role="status"><span id="compare-banner-text">Compare Mode: Select 1st element on the table</span><button id="compare-cancel" type="button">Cancel</button></div>
-  <section id="rail-default-content" class="rail-default-content">
-   <section class="rail-card preview-card"><div class="card-heading">ELEMENT PREVIEW</div><div id="preview-content" class="preview-content"></div></section>
-   <section class="rail-card series-card"><div class="card-heading">CHEMICAL SERIES</div><div id="series-matrix" class="series-matrix"></div></section>
-
-   
-  </section>
-  <aside id="inspector" class="inspector" aria-label="Element inspector"></aside>
- </aside>
  <main class="right-stage" aria-label="Periodic table stage">
   <div id="periodic-grid" class="periodic-grid" aria-label="Periodic table">
    <div id="elements" class="elements"></div>
@@ -37,13 +19,35 @@
    <aside id="heatmap-legend" class="heatmap-legend hidden" aria-live="polite"></aside>
   </div>
  </main>
+ <aside id="inspector" class="inspector" aria-label="Element information card"></aside>
+ <button id="element-card-restore" class="element-card-restore hidden" type="button" aria-label="Restore element card" title="Restore element card">H</button>
 </div>
-<section id="search-overlay" class="search-overlay hidden" role="dialog" aria-modal="true" aria-label="Search elements">
- <div class="search-card"><label for="element-search">SEARCH THE PERIODIC TABLE</label><div class="search-line"><span>⌕</span><input id="element-search" placeholder="Name, symbol or atomic number…" autocomplete="off"><kbd>ESC</kbd></div><p>Matches are highlighted live. Press Enter to open the first match.</p></div>
-</section>
+<div id="compare-banner" class="compare-banner hidden" role="status"><span id="compare-banner-text">Compare Mode: Select 1st element on the table</span><button id="compare-cancel" type="button">Cancel</button></div>
+<nav id="tool-menu" class="tool-menu collapsed" aria-label="Analysis tools">
+ <div class="tool-menu-items">
+  <button id="definitions-open" class="tool-menu-button definitions" type="button">Definitions</button>
+  <button id="compare-open" class="tool-menu-button compare" type="button">Compare</button>
+  <button id="trends-open" class="tool-menu-button trends" type="button">Trends</button>
+  <button id="oxide-nature-open" class="tool-menu-button oxides" type="button">Oxide Nature</button>
+ </div>
+ <button id="tool-menu-toggle" class="tool-menu-toggle" type="button" aria-label="Expand tools menu" aria-expanded="false" title="Expand tools menu">☰</button>
+</nav>
+<div id="search-dock" class="search-dock" aria-label="Element search">
+ <button id="search-open" class="search-open" type="button" aria-label="Open element search" title="Search elements (/)">⌕</button>
+ <div class="search-field"><input id="element-search" placeholder="Name, symbol or atomic number…" autocomplete="off" aria-label="Search elements"><kbd>↵</kbd></div>
+</div>
+
 <section id="compare-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Compare elements"><div class="modal-card compare-card"><header class="modal-header"><h2>Compare Elements</h2><button data-close="compare-modal" class="close-button">×</button></header><p class="modal-hint" id="compare-hint">Select two elements from the periodic table.</p><div id="compare-content"></div><button id="compare-reset" class="secondary-button">Choose another pair</button></div></section>
 <section id="trends-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Periodic trends"><div class="modal-card trends-card"><header class="modal-header"><h2>Periodic Trends · JEE / NCERT</h2><button data-close="trends-modal" class="close-button">×</button></header><nav id="trend-filters" class="trend-filters"></nav><div id="trend-content" class="trend-content"></div></div></section>
 <section id="definitions-modal" class="definitions-modal hidden" role="dialog" aria-modal="true" aria-labelledby="definitions-title"><div class="definitions-backdrop"></div><div class="definitions-dialog"><header class="definitions-header"><div><span class="eyebrow">CHEMISTRY REFERENCE</span><h2 id="definitions-title">Periodic Trends Definitions <small>· CBSE / JEE Advanced</small></h2></div><button id="definitions-close" class="close-button" aria-label="Close definitions">×</button></header><nav id="trend-definition-tabs" class="definitions-tabs" aria-label="Trend definition topics"></nav><div id="trend-definition-content" class="definitions-content"></div></div></section>
+<section id="oxide-nature-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Oxide nature of elements">
+ <div class="modal-card oxide-modal-card">
+  <header class="modal-header"><div><h2>Oxide Nature</h2><p class="modal-hint">Oxides and their acid–base character across the periodic table.</p></div><button data-close="oxide-nature-modal" class="close-button" aria-label="Close oxide nature dialog">×</button></header>
+  <div class="oxide-search-wrap"><input id="oxide-search" type="search" placeholder="Filter by element, symbol, atomic number or oxide formula…" autocomplete="off"></div>
+  <div id="oxide-content" class="oxide-content"></div>
+ </div>
+</section>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script type="module" src="/app.js"></script>

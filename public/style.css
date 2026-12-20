@@ -335,3 +335,42 @@ html,body{width:100%;height:100%;overflow:hidden}
  background:rgba(39,174,255,.14);border-color:var(--accent,#32b9ff);
  color:var(--accent,#55c5ff);
 }
+
+/* Floating glassmorphic interface */
+.app-shell{display:block!important;width:100vw;height:100dvh;overflow:hidden}
+.right-stage{width:100vw;height:100dvh;min-width:0;min-height:0}
+.left-rail,.dock{display:none!important}
+.inspector{position:fixed!important;top:14px!important;left:14px!important;right:auto!important;bottom:auto!important;width:min(370px,calc(100vw - 28px))!important;max-width:calc(100vw - 28px)!important;height:min(82dvh,900px)!important;max-height:calc(100dvh - 28px)!important;overflow:auto!important;padding:16px!important;z-index:850!important;background:rgba(10,13,20,.68)!important;backdrop-filter:blur(24px) saturate(165%)!important;-webkit-backdrop-filter:blur(24px) saturate(165%)!important;border:1px solid rgba(220,232,255,.19)!important;border-radius:18px!important;box-shadow:0 18px 55px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.08)!important;transform:translateX(-115%);visibility:hidden;opacity:0;transition:visibility .25s,opacity .25s}
+.inspector.open{transform:translateX(0);visibility:visible;opacity:1}
+#inspector .inspector-title{font-size:22px;line-height:1.25}
+#inspector .inspector-title small{line-height:1.7;white-space:normal}
+#inspector .config-grid,#inspector .property-grid{grid-template-columns:1fr!important}
+#inspector .config-grid{gap:7px;margin:10px 0}
+#inspector .config-card,#inspector .orbital-card,#inspector .data-card,#inspector .analysis-card{background:rgba(5,8,14,.55);border-color:rgba(220,232,255,.13)}
+#inspector .property{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:8px 9px}
+#inspector .property span{flex:0 0 42%;font-size:10px}
+#inspector .property b{flex:1;text-align:right;font-size:10px;overflow-wrap:anywhere}
+#inspector .action-row{flex-wrap:wrap}
+.element-card-restore{position:fixed;top:14px;left:14px;z-index:850;width:54px;height:54px;border:1px solid rgba(220,232,255,.22);border-radius:16px;background:rgba(10,13,20,.68);backdrop-filter:blur(24px) saturate(165%);-webkit-backdrop-filter:blur(24px) saturate(165%);box-shadow:0 14px 38px #0008;color:#fff;font:800 17px 'DM Mono',monospace}
+.tool-menu{position:fixed;left:14px;bottom:14px;z-index:920;display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:54px;padding:8px;border:1px solid rgba(220,232,255,.18);border-radius:16px;background:rgba(10,13,20,.68);backdrop-filter:blur(24px) saturate(165%);-webkit-backdrop-filter:blur(24px) saturate(165%);box-shadow:0 14px 38px #0008}
+.tool-menu-items{display:flex;flex-direction:column;gap:7px;overflow:hidden;max-height:260px;opacity:1;transition:max-height .25s ease,opacity .2s ease}
+.tool-menu.collapsed .tool-menu-items{max-height:0;opacity:0;pointer-events:none}
+.tool-menu-button,.tool-menu-toggle{height:38px;min-width:38px;padding:0 13px;border:1px solid rgba(220,232,255,.14);border-radius:10px;background:rgba(255,255,255,.055);font-size:11px;font-weight:800;white-space:nowrap}
+.tool-menu-button{width:100%;text-align:left}
+.tool-menu-button.compare{color:var(--blue)}.tool-menu-button.trends{color:var(--magenta)}.tool-menu-button.definitions{color:#dce5f4}.tool-menu-button.oxides{color:var(--green)}
+.tool-menu-toggle{width:38px;padding:0;font-size:18px;line-height:1}
+.search-dock{position:fixed;top:14px;right:14px;z-index:930;display:flex;align-items:center;gap:8px;width:54px;height:54px;padding:7px;border:1px solid rgba(220,232,255,.18);border-radius:16px;background:rgba(10,13,20,.68);backdrop-filter:blur(24px) saturate(165%);-webkit-backdrop-filter:blur(24px) saturate(165%);box-shadow:0 14px 38px #0008;transition:width .28s cubic-bezier(.2,.8,.2,1)}
+.search-dock.expanded{width:min(360px,calc(100vw - 28px))}
+.search-open{flex:0 0 38px;width:38px;height:38px;border:1px solid rgba(220,232,255,.14);border-radius:10px;background:rgba(255,255,255,.06);color:#eaf3ff;font-size:25px;line-height:1}
+.search-field{display:flex;align-items:center;gap:8px;min-width:0;flex:1;opacity:0;visibility:hidden;transition:opacity .18s ease}
+.search-dock.expanded .search-field{opacity:1;visibility:visible}
+.search-field input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--text);font-size:12px}
+.search-field kbd{color:#9ba6b8;font:10px 'DM Mono',monospace}
+.compare-banner{position:fixed!important;top:14px!important;left:50%!important;bottom:auto!important;transform:translateX(-50%)!important;z-index:840!important;max-width:min(90vw,520px);white-space:normal!important;background:rgba(7,15,24,.82)!important;backdrop-filter:blur(18px);border:1px solid rgba(0,217,255,.35)}
+.oxide-modal-card{width:min(980px,96vw);display:flex;flex-direction:column;gap:12px}
+.oxide-search-wrap input{width:100%;padding:11px 13px;border:1px solid #343a48;border-radius:9px;background:rgba(4,7,12,.72);color:var(--text);outline:none}
+.oxide-content{display:flex;flex-direction:column;gap:7px;max-height:62vh;overflow:auto;padding-right:3px}
+.oxide-row{display:grid;grid-template-columns:minmax(140px,1.2fr) minmax(100px,.8fr) minmax(240px,2fr);gap:8px;align-items:center;padding:10px;border:1px solid rgba(220,232,255,.12);border-radius:10px;background:rgba(5,8,14,.48)}
+.oxide-identity{display:flex;align-items:center;gap:8px;min-width:0}.oxide-identity b{font:800 16px 'DM Mono',monospace}.oxide-identity span:last-child{font-size:11px;color:#aeb8c8}.oxide-z{color:#778397;font:10px 'DM Mono',monospace}
+.oxide-summary{font-size:10px;font-weight:800}.oxide-formulas{display:flex;flex-wrap:wrap;gap:5px}.oxide-chip{display:inline-flex;align-items:center;gap:6px;padding:5px 7px;border:1px solid #333b4b;border-radius:7px;background:#ffffff08;font-size:10px}.oxide-chip code{font:11px 'DM Mono',monospace}.oxide-chip small{color:#8792a4}.oxide-chip b{font-size:9px;color:var(--green)}.oxide-row p{grid-column:1/-1;margin:0;color:#9ba6b7;font-size:10px;line-height:1.45}.oxide-empty{color:#9ba6b7;font-size:11px}
+@media(max-width:700px){.inspector{top:8px!important;left:8px!important;width:min(330px,calc(100vw - 16px))!important;max-height:calc(100dvh - 86px)!important;height:auto!important}.tool-menu{left:8px;bottom:8px}.search-dock{top:8px;right:8px}.search-dock.expanded{width:min(340px,calc(100vw - 16px))}.element-card-restore{top:8px;left:8px}.oxide-row{grid-template-columns:1fr;gap:6px}.oxide-row p{grid-column:auto}.oxide-content{max-height:58vh}}
