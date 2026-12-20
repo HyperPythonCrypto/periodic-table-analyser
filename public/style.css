@@ -115,3 +115,14 @@ html,body{width:100%;height:100%;overflow:hidden}
   .search-card{left:12px;right:12px;top:10px;width:auto;max-width:none}
   #heatmap-legend.heatmap-legend{grid-column:3 / 13;grid-row:1 / 4;width:auto;max-width:none}
 }
+
+
+/* Keep the table's element slots as direct grid participants so the heatmap
+   occupies only the genuinely empty Group 3–12 cells in periods 1–3. */
+#elements.elements{display:contents}
+@media(max-width:900px){
+  .search-card{left:312px;right:12px}
+}
+@media(max-width:680px){
+  .search-card{left:12px;right:12px}
+}
