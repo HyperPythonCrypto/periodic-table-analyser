@@ -124,7 +124,7 @@ function bind(){
   const typing=/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.target.isContentEditable;
   if(!state.compareMode&&!typing&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&(e.key==="ArrowRight"||e.key==="ArrowLeft")&&!$("#search-dock").classList.contains("expanded")&&!document.querySelector(".modal:not(.hidden)")){e.preventDefault();updateMode(e.key==="ArrowRight"?1:-1);return}
   if(e.key==="/"&&!typing&&!state.compareMode){e.preventDefault();openSearch()}
-  if(e.key==="Escape"){$("#definitions-modal").classList.add("hidden");$("#oxide-nature-modal").classList.add("hidden");if($("#search-dock").classList.contains("expanded"))closeSearch();document.querySelectorAll(".modal:not(.hidden)").forEach(m=>m.classList.add("hidden"));if($("#inspector").classList.contains("open"))closeInspector();state.compareMode=false;state.compare=[];$("#compare-banner").classList.add("hidden");renderTiles()}
+  if(e.key==="Escape"){$("#definitions-modal").classList.add("hidden");$("#oxide-nature-modal").classList.add("hidden");if($("#search-dock").classList.contains("expanded"))closeSearch();document.querySelectorAll(".modal:not(.hidden)").forEach(m=>m.classList.add("hidden"));if($("#inspector").classList.contains("open"))closeInspector();state.compare=[];setCompareMode(false);const menu=$("#tool-menu"),toggle=$("#tool-menu-toggle");if(menu&&!menu.classList.contains("collapsed")){menu.classList.add("collapsed");if(toggle){toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-label","Expand tools menu");toggle.title="Expand tools menu";toggle.textContent="☰";}}renderTiles()}
  });
 }
 function renderOxideNature(){
