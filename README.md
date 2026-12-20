@@ -1,62 +1,70 @@
 # Periodic Table Analyser
 
-An interactive, full-screen periodic-table reference for exploring all 118 elements, electron configurations, periodic trends, physical properties, oxide chemistry and selected ionic properties. Designed as a chemistry learning and analysis tool with NCERT and JEE-focused explanations.
+An interactive, full-screen periodic-table reference for exploring all 118 chemical elements. It combines element data, electronic-configuration analysis, periodic trends, property heatmaps, oxide chemistry, selected ionic properties, element comparison and optional AI-assisted chemistry explanations.
 
-The interface uses the Inter typeface throughout.
-
-The application is a static front end with Cloudflare Pages Functions for merged element data and optional AI-assisted explanations.
+The project is designed as a learning and analysis tool, with particular emphasis on NCERT and JEE-level chemistry. The interface uses **Inter** throughout, with KaTeX for mathematical notation and GSAP for restrained interface motion.
 
 ## Contents
 
+- [Overview](#overview)
 - [Features](#features)
+- [Getting started](#getting-started)
 - [Using the application](#using-the-application)
 - [Keyboard controls](#keyboard-controls)
-- [Element data and sources](#element-data-and-sources)
+- [Data architecture](#data-architecture)
 - [Property definitions and conventions](#property-definitions-and-conventions)
-- [AI explanations](#ai-explanations)
+- [AI features and API](#ai-features-and-api)
 - [Project structure](#project-structure)
-- [Run locally](#run-locally)
-- [Deploy to Cloudflare Pages](#deploy-to-cloudflare-pages)
-- [Data limitations](#data-limitations)
+- [Local development](#local-development)
+- [Deployment](#deployment)
+- [Configuration and secrets](#configuration-and-secrets)
+- [Troubleshooting](#troubleshooting)
+- [Data quality and limitations](#data-quality-and-limitations)
 - [Attribution](#attribution)
+
+## Overview
+
+The application is a static front end served from the `public/` directory, with Cloudflare Pages Functions providing server-side endpoints:
+
+- `GET /api/elements` merges the repository's curated element data with local reference data and optional PubChem enrichment.
+- `POST /api/ask` provides the optional Element Must-Knows and Ask a Doubt AI features.
+
+The application can still load its core periodic-table data from local JSON files if the element-enrichment endpoint is unavailable. AI features require at least one configured provider API key; the rest of the application does not.
 
 ## Features
 
 ### 1. Interactive periodic table
 
-- Complete table covering elements 1–118.
-- Standard periodic-table layout, with lanthanides and actinides displayed in separate rows.
-- Element tiles show atomic number, symbol and the currently selected value or state.
-- Element tiles are colour-coded by s-, p-, d- and f-block styling.
-- Configuration exceptions are marked with a visual indicator.
-- Hover or keyboard-focus an element to preview its information card; click a tile to pin/select the card.
-- The information card is positioned on the opposite side of the hovered element to reduce obstruction of the table.
-- The card can be closed and restored.
-- Category controls can highlight element families, including alkali metals, alkaline-earth metals, transition metals, post-transition metals, metalloids, reactive nonmetals, halogens, noble gases, lanthanides and actinides.
+- Covers all 118 currently recognised elements.
+- Uses the standard periodic-table arrangement, with lanthanides and actinides in separate rows.
+- Displays atomic number, symbol and the value or state associated with the active view.
+- Distinguishes the s-, p-, d- and f-blocks visually.
+- Marks curated electronic-configuration exceptions.
+- Supports pointer hover, keyboard focus and click-to-select interactions.
+- Positions the element inspector contextually and allows it to be closed and restored.
+- Provides element-family highlighting for categories such as alkali metals, alkaline-earth metals, transition metals, post-transition metals, metalloids, reactive nonmetals, halogens, noble gases, lanthanides and actinides.
 
-### 2. Element information and electron configurations
+### 2. Element inspector and electronic configurations
 
-The element inspector presents the available data for the selected element, including:
+The element inspector presents available information for the selected element, including:
 
 - Atomic number, name, symbol, group, period and block.
 - Expected Aufbau configuration and tabulated actual ground-state configuration.
-- A distinction between genuine configuration exceptions and configurations that follow the standard Aufbau assignment.
-- Orbital-box diagrams for configuration exceptions, showing the expected and actual orbital occupancy.
-- Atomic and physical properties available in the merged dataset.
-- Oxide information and ionic-property information where supplied.
+- Curated identification of configuration exceptions.
+- Orbital-box diagrams for selected exceptions, comparing expected and actual occupancy.
+- Atomic, physical, chemical and ionic-property information where available.
+- Oxide summaries and listed oxide classifications.
 
-The inspector's atomic-property section includes available values such as atomic mass, electronegativity, atomic radius, first and second ionization enthalpy, electron affinity, electron-gain enthalpy, oxidation states, melting point and boiling point.
+Available atomic-property fields include atomic mass, electronegativity, atomic radius, first and second ionization enthalpy, electron affinity, electron-gain enthalpy, oxidation states, melting point and boiling point. A missing field is shown as unavailable rather than silently treated as zero.
 
 ### 3. Property heatmaps and filters
 
-Use the heatmap title or the navigation arrows to cycle through the available views. The current view changes the value shown on every element tile and, for numerical properties, colours the table according to the relative value.
+Use the heatmap heading or its navigation arrows to cycle through the available views. Numerical views colour the table according to the relative value and show the available minimum and maximum.
 
-Available views:
-
-| View | What it displays |
+| View | Information |
 |---|---|
 | All Elements | Standard element overview |
-| Aufbau Exceptions | Elements marked as configuration exceptions |
+| Aufbau Exceptions | Curated electronic-configuration exceptions |
 | Ionization Anomalies | Elements involved in curated ionization-enthalpy anomalies |
 | Inert Pair Effect | Elements highlighted for inert-pair behaviour |
 | Electronegativity | Pauling electronegativity |
@@ -69,14 +77,14 @@ Available views:
 | Melting Point | Melting point, in kelvin |
 | Boiling Point | Boiling point, in kelvin |
 | Atomic Mass | Standard atomic weight, in u |
-| Aqueous Ionic Mobility | Aqueous limiting ionic mobility, in 10⁻⁴ cm² V⁻¹ s⁻¹ |
-| Lattice Dissociation Enthalpy | Dissociation enthalpy for the listed reference ionic compound, in kJ mol⁻¹ |
+| Aqueous Ionic Mobility | Limiting aqueous ionic mobility, in 10⁻⁴ cm² V⁻¹ s⁻¹ |
+| Lattice Dissociation Enthalpy | Dissociation enthalpy of the listed reference ionic compound, in kJ mol⁻¹ |
 
-Numerical heatmaps show the available minimum and maximum values. Missing values are shown as `N/A`; they are not treated as zero.
+Missing numerical values are represented as `N/A`; they are not plotted as zero.
 
-#### Atomic-radius conventions
+#### Atomic-radius selector
 
-The Atomic Radius view provides a selector for:
+The Atomic Radius view supports the following radius conventions:
 
 - Empirical
 - Calculated
@@ -85,131 +93,124 @@ The Atomic Radius view provides a selector for:
 - Covalent triple-bond
 - Metallic
 
-Radius values are convention-dependent. Compare values using the same radius definition.
+Atomic radius is not a single universally defined measurement. Compare values only when they use the same convention.
 
-#### State at temperature
+#### Temperature view
 
-- The temperature slider changes the displayed phase of each element.
-- The display uses melting and boiling points where available.
+- The temperature slider updates the displayed phase of each element.
+- Melting and boiling points are used where available.
 - The initial temperature is 298 K.
-- Where transition temperatures are unavailable, the standard-state information or an unknown state is used as a fallback.
+- Where transition-temperature data are unavailable, the application uses available standard-state information or displays an unknown state.
 
-### 4. Periodic trends and anomaly explanations
+### 4. Periodic trends and definitions
 
-The Trends panel contains curated periodic-trend topics, their general definitions, important orders, explanations and exam traps. It includes topics such as:
+The **Trends** panel contains curated periodic-trend topics, definitions, directional patterns, important orders, explanations and exam traps. Topics include atomic and ionic radius, ionization enthalpy, electron-gain enthalpy, inert-pair effect, lanthanoid contraction and related irregularities.
 
-- Atomic and ionic radius
-- Ionization enthalpy
-- Electron-gain enthalpy
-- Inert-pair effect
-- Lanthanoid contraction and related irregularities
+Trend explanations can identify the elements involved. Selecting an element chip opens that element in the inspector.
 
-Trend entries can identify the elements involved. Selecting an element chip in a trend explanation opens that element in the inspector.
-
-The Definitions panel provides a separate topic-by-topic reference with definitions, directional trends, standard orders, explanations and NCERT/JEE exam traps. Its additional definition topics include effective nuclear charge, electronegativity, oxide acid–base character, oxidation states and contraction effects.
+The separate **Definitions** panel provides topic-by-topic reference material, including effective nuclear charge, electronegativity, oxide acid–base character, oxidation states and contraction effects. The material is intended to support conceptual understanding and NCERT/JEE revision; trend statements are qualified where important exceptions exist.
 
 ### 5. Element comparison
 
-Compare mode supports **2–5 elements**.
+Compare mode supports **two to five elements**.
 
-1. Open Compare from the Tools menu.
+1. Open **Compare** from the Tools menu.
 2. Select elements directly from the periodic table.
-3. Select at least two elements and choose Compare selected, or select five to reach the maximum.
-4. Review the side-by-side comparison table.
+3. Select at least two elements and choose **Compare selected**.
+4. Review the side-by-side comparison.
 
-The comparison includes:
+The comparison includes available values for atomic number, atomic mass, block, period, group, atomic radius, first and second ionization enthalpy, electron affinity, electronegativity, oxidation states, and expected and actual electronic configurations.
 
-- Atomic number and atomic mass
-- Block, period and group
-- Atomic radius
-- First and second ionization enthalpy
-- Electron affinity
-- Electronegativity
-- Oxidation states
-- Expected and actual electronic configurations
-
-Compare mode is designed as a focused selection workflow. Normal search and analysis controls are disabled while selecting elements. Cancel exits the mode; the comparison can also be reset to choose another set.
+Compare mode is a focused selection workflow. Search, menu and heatmap controls are unavailable while selecting elements; the periodic table and element selection remain active. **Cancel** exits the mode. The comparison can be reset to select another set. The Escape key also exits Compare mode.
 
 ### 6. Oxide Nature
 
-The Oxide Nature panel provides an element-wise reference for known oxides and their acid–base character.
+The **Oxide Nature** panel is an element-wise reference for known oxides and their acid–base character.
 
-- Summarises the oxide nature for each element.
-- Lists oxide formulae, oxidation states and classifications.
-- Includes notes for important chemical behaviour and exceptions.
-- Supports searching by element name, symbol, atomic number or oxide formula.
-- The element inspector also includes the selected element's oxide summary and listed oxides.
+- Summarises the listed oxide behaviour for each element.
+- Shows oxide formulae, oxidation states and classifications.
+- Includes element-specific notes for important behaviour and exceptions.
+- Supports filtering by element name, symbol, atomic number or oxide formula.
+- Also displays the selected element's oxide summary in the inspector.
 
-Classifications in the dataset include acidic, basic, amphoteric, neutral and mixed/qualified descriptions. An entry stating that no stable oxide is listed, or that data are insufficient, should not be interpreted as proof that no compound can exist under any conditions.
+Classifications include acidic, basic, amphoteric, neutral and qualified or mixed descriptions. A record saying that no stable oxide is listed, or that information is insufficient, is not proof that no oxide can exist under any conditions.
 
-### 7. Search and navigation
+### 7. Search, tools and interface behaviour
 
 - Search by element name, symbol or atomic number.
-- Use the glass-style Ask a doubt control between Search and the Tools menu to ask about the currently selected element.\n- Press Enter to select an exact match.
-- The Tools menu can be expanded or collapsed. Buttons use subtle GSAP hover, press and focus motion, respecting reduced-motion preferences.
-- The Tools menu closes after a tool is selected.
-- The Escape key closes open overlays, search and the element card, and exits Compare mode.
-- On desktop, the Search and Tools controls are grouped near the upper-right of the table; the element inspector remains contextual to the selected tile.
+- Press Enter to select an exact match.
+- The **Ask a Doubt** launcher sits beside Search and the Tools menu.
+- The Tools menu can be expanded or collapsed and closes after a tool is selected.
+- Buttons use GSAP hover, press and focus motion when GSAP is available.
+- Motion is disabled when the operating system requests reduced motion.
+- Escape closes open overlays, search and the element inspector, and exits Compare mode.
+- On desktop, Search and Tools are grouped near the upper-right of the table.
 
-### 8. AI element analysis and doubt mode
+### 8. AI-assisted chemistry features
 
-When an AI provider key is configured, the element inspector offers two AI-assisted actions:
+AI features are optional and require a provider key on the server.
 
-**Element Must-Knows**
-- Replaces the former AI Deep Dive action with a five-part, everyday-language profile of the selected element.
-- Covers appearance and sensory characteristics, familiar real-world uses, its main industrial advantage, natural sources and extraction, and one memorable unusual fact.
-- Distinguishes elemental uses from compounds and alloys, qualifies uncertain claims, and avoids unsupported statistics or unsafe handling suggestions.
-- Reuses a locally cached response for the same element when available.
+#### Element Must-Knows
 
-**Ask a Doubt**
-- Opens a question-and-answer interface for the selected element.
-- Sends the element's verified data with the question.
-- Retains a short recent conversation history for follow-up questions.
+The element inspector's **Element Must-Knows** action provides a five-part profile of the selected element:
 
-AI explanations are supplementary. The tabulated dataset remains the source of record for numerical values and configurations. The application does not intentionally fill missing measurements with guesses.
+1. What it looks and feels like, using established facts and appropriate safety context.
+2. Where the element or its compounds are encountered in everyday life.
+3. Its main practical or industrial advantage.
+4. Where it occurs naturally and how it is generally obtained.
+5. One unusual but accurate fact.
+
+The explanation distinguishes an element from compounds and alloys containing it, qualifies uncertain claims and avoids unsupported numerical claims or unsafe handling suggestions. A response may be cached locally for reuse.
+
+#### Ask a Doubt
+
+**Ask a Doubt** opens a chemistry question-and-answer interface. It can use the selected element's verified data and a short recent conversation history for follow-up questions. A general chemistry question can also be asked without selecting an element.
+
+AI explanations are supplementary. The tabulated repository data remains the source of record for the application's numerical values and curated configurations. AI-generated statements should be checked against authoritative references when accuracy is critical.
+
+## Getting started
+
+Open the deployed application URL if you have one. The repository itself does not require a front-end package installation or build step: the static site is served from `public/`.
+
+To run the application locally with its Cloudflare Pages Functions, use the Wrangler workflow described in [Local development](#local-development).
 
 ## Using the application
 
-1. Open the periodic table.
-2. Hover or focus a tile to preview an element, or click it to keep its information card open.
-3. Use the heatmap title or arrow controls to cycle through properties and anomaly filters.
-4. Use the temperature slider when viewing State at Temperature.
-5. Open Trends or Definitions for explanations and exam-oriented notes.
-6. Use Compare to select two to five elements.
-7. Use Oxide Nature to search oxide classifications.
+1. Hover or keyboard-focus an element tile to preview its information.
+2. Click an element tile to keep its inspector open.
+3. Use the heatmap heading or arrows to browse property and anomaly views.
+4. Adjust the temperature slider in the State at Temperature view.
+5. Open **Trends** or **Definitions** for explanations and exam-oriented notes.
+6. Open **Compare** to select two to five elements.
+7. Open **Oxide Nature** to browse oxide classifications.
 8. Use Search to jump to an element by name, symbol or atomic number.
+9. Use **Ask a Doubt** or **Element Must-Knows** for optional AI-assisted explanations.
 
 ## Keyboard controls
 
 | Key | Action |
 |---|---|
-| `/` | Open element search (when not typing in a field and not in Compare mode) |
+| `/` | Open element search, when not typing in a field and not in Compare mode |
 | `Enter` | Select an exact search match |
-| `ArrowRight` | Advance to the next heatmap/filter view |
-| `ArrowLeft` | Return to the previous heatmap/filter view |
-| `Escape` | Close open panels/search/card and exit Compare mode |
+| `ArrowRight` | Advance to the next heatmap or filter view |
+| `ArrowLeft` | Return to the previous heatmap or filter view |
+| `Escape` | Close open overlays/search/inspector and exit Compare mode |
 
-The left/right arrow shortcuts are ignored while typing, while Search is expanded, while a modal is open, or during Compare selection.
+The left and right arrow shortcuts are ignored while typing, while Search is expanded, while a modal is open, or during Compare selection.
 
-## Element data and sources
+## Data architecture
 
-The app expects exactly 118 element records. It uses a layered data strategy to combine repository-curated chemistry data with public reference datasets.
+The application expects 118 element records and uses a layered data strategy to combine curated chemistry data with public reference datasets.
 
-### Primary curated dataset
+### Curated element data
 
-`public/data/periodic_table.json` contains the repository's curated element records, including JEE-specific configuration analysis and exception annotations. Existing curated values take precedence over enrichment data.
+`public/data/periodic_table.json` is the repository's curated element dataset. It contains the element records and project-specific chemistry annotations, including JEE-focused configuration analysis and exception metadata. Curated values take precedence over enrichment values.
 
 ### Bowserinator Periodic Table JSON
 
-The project also uses a local copy of [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) at `public/data/PeriodicTableJSON.json`.
+A local copy of [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) is stored at `public/data/PeriodicTableJSON.json`.
 
-It supplies or enriches fields such as:
-
-- Atomic mass and element classification
-- Electron configurations and shell distributions
-- Electronegativity and atomic radii
-- Ionization-energy series and electron affinity
-- Melting point, boiling point and density
+It supplies or enriches fields such as atomic mass, element classification, electron configurations, shell distributions, electronegativity, atomic radii, ionization-energy series, electron affinity, melting point, boiling point and density.
 
 ### PubChem Periodic Table
 
@@ -217,23 +218,23 @@ The Cloudflare Pages Function attempts to retrieve the [PubChem PUG REST Periodi
 
 ### Merge precedence
 
-The browser first requests `/api/elements`. The server-side function merges the curated dataset, Bowserinator data and PubChem data using a non-destructive strategy:
+The browser first requests `/api/elements`. The server-side function combines the datasets using this precedence:
 
 1. Repository-curated values and JEE-specific fields remain authoritative.
-2. Bowserinator fills missing fields.
+2. Bowserinator data fills supported missing fields.
 3. PubChem fills remaining supported gaps.
 
-If the API endpoint is unavailable, the browser falls back to the local curated and Bowserinator JSON files. This fallback does not depend on PubChem.
+The merge is non-destructive: enrichment should not overwrite an existing curated value. If the API endpoint is unavailable, the browser falls back to the local curated and Bowserinator JSON files. The local fallback does not depend on PubChem.
 
-### Periodic-trend dataset
+### Periodic-trend data
 
-`public/data/trends.json` stores trend definitions, anomaly records, element lists, comparison orders, explanations and exam traps. The Definitions panel also contains additional curated topics in the application code.
+`public/data/trends.json` stores trend definitions, anomaly records, element lists, comparison orders, explanations and exam traps. Additional definition topics are curated in the application code.
 
-### Oxide dataset
+### Oxide data
 
 `public/data/oxide_nature.json` stores oxide formulae, oxidation states, acid–base classifications and element-specific notes.
 
-### Ionic-property dataset
+### Ionic-property data
 
 `public/data/ionic_properties.json` contains 118 element-indexed records and metadata describing the dataset's scope and validation.
 
@@ -245,52 +246,56 @@ Fields include:
 - Lattice dissociation enthalpy
 - Reference ionic compound
 
-The mobility data represent hydrated-ion transport in water at 25 °C and infinite dilution. They are calculated from limiting ionic molar conductivity and ionic charge. This dataset does **not** provide a second independent unhydrated-ion mobility series.
+The mobility data represent hydrated-ion transport in water at 25 °C and infinite dilution. They are calculated from limiting ionic molar conductivity and ionic charge. The dataset does not provide a second independent unhydrated-ion mobility series.
 
-Lattice enthalpy is associated with the reference compound named in the record. It is not an intrinsic property of an isolated element. Null entries indicate unavailable or unsupported values, not zero.
+Lattice enthalpy belongs to the reference compound named in each record; it is not an intrinsic property of an isolated element. Null entries indicate unavailable or unsupported values, not zero.
 
-The JSON includes an audit section recording structural checks, the mobility/conductivity equation check, selected external corrections and reference links. Not every transition-metal, lanthanide, actinide or less-common entry has been independently verified against an external source.
+The JSON includes audit metadata for structural checks, the mobility/conductivity equation check, selected external corrections and reference links. Not every transition-metal, lanthanide, actinide or less-common entry has been independently verified against an external source.
 
-### Data endpoint
+### Element data endpoint
 
 `GET /api/elements` returns a JSON object containing:
 
 - `elements`: the merged 118-element array.
 - `meta`: record count, source information, fallback status and the electron-affinity convention.
 
-The endpoint uses Cloudflare's asset binding to read local JSON files and attempts to fetch PubChem data. Its response is edge-cacheable.
+The endpoint reads local JSON files through the Cloudflare Pages asset binding and attempts to fetch PubChem data. Its response is cacheable at the edge.
 
 ## Property definitions and conventions
 
-- **Electron affinity (EA):** represented as the energy released when an electron is added; positive values therefore indicate an exothermic electron attachment under this convention.
-- **Electron-gain enthalpy (ΔegH):** uses the NCERT thermochemical sign convention. Exothermic electron addition has a negative value. Where EA is stored as positive energy released, ΔegH = −EA.
+- **Electron affinity (EA):** represented as the energy released when an electron is added. Under this convention, a positive value indicates exothermic electron attachment.
+- **Electron-gain enthalpy (ΔegH):** follows the NCERT thermochemical sign convention. Exothermic electron addition has a negative value. Where EA is stored as positive energy released, ΔegH = −EA.
+- **Electronegativity:** a relative measure of an atom's tendency to attract shared electron density in a chemical bond. It is not the same quantity as electron affinity or electron-gain enthalpy.
 - **Atomic radius:** depends on the selected empirical, calculated, covalent, metallic or van der Waals convention. Different conventions should not be mixed in a trend comparison.
-- **Ionization enthalpy:** values are in kJ mol⁻¹ and refer to removal of electrons from gaseous atoms/ions as tabulated.
+- **Ionization enthalpy:** values are in kJ mol⁻¹ and refer to removal of electrons from gaseous atoms or ions, as tabulated.
 - **Aqueous ionic mobility:** limiting ionic mobility at 25 °C and infinite dilution in water; it describes hydrated ions.
 - **Lattice dissociation enthalpy:** positive enthalpy for separating the specified ionic solid into gaseous ions. The reference formula is shown because values depend on the compound and its stoichiometry.
 - **Temperature:** expressed in kelvin in the phase heatmap.
 
-## AI explanations
+## AI features and API
 
 The AI endpoint is `POST /api/ask`.
 
-Supported request modes:
+### Request modes
 
 - `must_knows`
 - `doubt`
 
-The request includes the selected element data. Doubt mode can also include a user question and recent chat history. The endpoint filters the element record to a known set of fields before sending it to a provider.
+The request includes selected element data when applicable. Doubt mode can also include a user question, an optional comparison record and recent chat history. The endpoint filters element records to an explicit set of supported fields before sending them to a provider.
 
-Provider order:
+### Provider order
 
 1. Groq
-2. Gemini, as fallback if Groq is unavailable or returns an error
+2. Gemini, used as fallback if Groq is unavailable or returns an error
 
-Provider API keys are read from Cloudflare environment secrets and are never sent to the browser.
+The current implementation uses:
 
-The current implementation uses the Groq chat-completions endpoint with `qwen/qwen3-32b`, and the Gemini OpenAI-compatible chat-completions endpoint with `gemini-3.5-flash-lite`.
+- Groq chat-completions API with `qwen/qwen3-32b`.
+- Gemini's OpenAI-compatible chat-completions API with `gemini-3.5-flash-lite`.
 
-If no provider key is configured, the AI actions return a configuration error. The rest of the periodic-table application remains usable.
+Provider keys are read from Cloudflare environment secrets and are never sent to browser code. If no provider key is configured, the AI actions return a configuration error. The periodic table and its non-AI features remain usable.
+
+The endpoint validates incoming request modes and element data, limits doubt-question length and recent history, and checks provider responses before returning an answer. It does not guarantee that generated chemistry explanations are error-free.
 
 ## Project structure
 
@@ -298,70 +303,117 @@ If no provider key is configured, the AI actions return a configuration error. T
 .
 ├── functions/
 │   └── api/
-│       ├── ask.js                 # AI deep-dive and doubt endpoint
-│       └── elements.js            # Element data merge/enrichment endpoint
+│       ├── ask.js                  # AI Must-Knows and Ask a Doubt endpoint
+│       └── elements.js             # Element data merge/enrichment endpoint
 ├── public/
-│   ├── app.js                     # UI, interactions, rendering and application logic
-│   ├── index.html                 # Application markup
-│   ├── style.css                  # Layout, responsive styling and visual design
+│   ├── app.js                      # UI, interactions, data loading and rendering
+│   ├── index.html                  # Application markup and external library loading
+│   ├── style.css                   # Layout, responsive styling and visual design
 │   └── data/
-│       ├── periodic_table.json    # Curated 118-element dataset
-│       ├── PeriodicTableJSON.json # Local Bowserinator dataset
-│       ├── trends.json            # Periodic trends and anomaly reference
-│       ├── oxide_nature.json      # Oxide classifications and notes
-│       └── ionic_properties.json  # Ionic mobility/conductivity and lattice data
+│       ├── periodic_table.json     # Curated 118-element dataset
+│       ├── PeriodicTableJSON.json  # Local Bowserinator dataset
+│       ├── trends.json             # Periodic trends and anomaly reference
+│       ├── oxide_nature.json       # Oxide classifications and notes
+│       └── ionic_properties.json   # Ionic mobility/conductivity and lattice data
+├── .gitignore
+├── wrangler.toml                   # Cloudflare Pages / Wrangler configuration
 └── README.md
 ```
 
-## Run locally
+## Local development
 
-The site is a static front end with Cloudflare Pages Functions. The recommended local preview uses Wrangler.
+### Requirements
 
-1. Install Node.js and Wrangler.
-2. From the repository root, run:
+- Node.js (a current supported LTS release is recommended).
+- npm/npx, included with Node.js.
+- Wrangler, invoked through `npx`.
+
+### Run the Pages project
+
+From the repository root:
 
 ```bash
 npx wrangler pages dev public
 ```
 
-Open the local URL printed by Wrangler.
+Wrangler prints a local development URL. Open that URL in a browser. Running a simple static file server is sufficient to preview the front end, but it will not execute the Cloudflare Pages Functions; use Wrangler to test the API routes locally.
 
-For AI features in the local Pages environment, provide the relevant secrets through Wrangler's supported local environment-variable/secrets workflow. Do not place provider keys in client-side JavaScript or commit them to the repository.
+For local AI testing, provide provider keys through Wrangler's supported local environment-variable or secrets workflow. Never put API keys in `public/app.js`, `public/index.html`, another browser-delivered file, or a committed configuration file.
 
-## Deploy to Cloudflare Pages
+## Deployment
 
-1. Connect this GitHub repository to Cloudflare Pages.
+The project is configured for Cloudflare Pages.
+
+1. Connect the GitHub repository to Cloudflare Pages.
 2. Set the production branch to `main`.
-3. Set the framework preset to **None**.
+3. Choose the **None** framework preset.
 4. Leave the build command empty.
 5. Set the build output directory to `public`.
 6. Set the root directory to `/`.
-7. Add the following encrypted environment secrets if AI features are required:
-   - `GROQ_API_KEY`
-   - `GEMINI_API_KEY`
-8. Configure at least one provider key. If both are configured, Groq is attempted first and Gemini is the fallback.
-9. Deploy or trigger a new deployment after changing Pages settings.
+7. Add the AI provider secrets described in [Configuration and secrets](#configuration-and-secrets), if AI features are required.
+8. Deploy, or trigger a new deployment after changing the Pages configuration.
 
-GitHub commits to the connected production branch should trigger Cloudflare Pages deployments automatically when automatic deployments are enabled.
+When automatic deployments are enabled, commits pushed to the connected production branch trigger a Cloudflare Pages deployment.
 
-## Data limitations
+The repository's `wrangler.toml` sets the Pages build output directory to `./public` and declares the project name and compatibility date.
 
-- The app distinguishes unavailable data from numerical zero.
-- Public datasets can disagree because of measurement conditions, conventions, rounding and reference choices.
-- Some superheavy-element values are predicted or unavailable rather than experimentally established.
+## Configuration and secrets
+
+Set these as encrypted Cloudflare Pages environment secrets:
+
+| Secret | Required for |
+|---|---|
+| `GROQ_API_KEY` | Groq AI provider |
+| `GEMINI_API_KEY` | Gemini fallback provider |
+
+At least one key is required for AI features. If both are configured, Groq is attempted first and Gemini is used as a fallback. Do not commit real keys or expose them in client-side code.
+
+## Troubleshooting
+
+**The periodic table does not load**
+
+- Check that the `public/data/` JSON files are present and valid.
+- Check the browser Network panel for failed requests to `/data/trends.json`, `/data/periodic_table.json` or `/data/PeriodicTableJSON.json`.
+- Check the Cloudflare Pages Function logs for errors from `/api/elements`.
+- Confirm that the curated dataset contains 118 valid element records.
+
+**Element values are missing**
+
+- Check whether the field is absent or null in the curated and enrichment datasets.
+- Check the data-source metadata returned by `/api/elements`.
+- Remember that some measurements are unavailable, convention-dependent or predicted rather than experimentally established.
+
+**AI actions return a configuration or provider error**
+
+- Confirm that at least one provider secret is configured in the correct Cloudflare Pages environment.
+- Check the secret name for exact spelling: `GROQ_API_KEY` or `GEMINI_API_KEY`.
+- Redeploy after changing environment configuration if required by the Pages environment.
+- Inspect the `/api/ask` response and Pages Function logs for provider errors. Do not share API keys when reporting an issue.
+
+**A change does not appear after deployment**
+
+- Confirm that the expected commit reached the production branch.
+- Check the Cloudflare Pages deployment status and deployed commit.
+- Hard-refresh the browser to bypass cached assets.
+
+## Data quality and limitations
+
+- The application distinguishes unavailable data from numerical zero.
+- Public datasets can disagree because of measurement conditions, definitions, conventions, rounding and reference choices.
+- Some values for superheavy elements are predicted or unavailable rather than experimentally established.
 - Radius comparisons require a consistent radius convention.
-- The oxide dataset is a curated educational reference; classifications can depend on oxidation state, structure and reaction conditions.
-- The ionic mobility dataset contains aqueous limiting mobility values, not separate hydrated and bare-ion mobility datasets.
-- Lattice dissociation enthalpy values refer to the listed ionic compounds and must not be interpreted as elemental constants.
+- Oxide classifications can depend on oxidation state, structure and reaction conditions.
+- Ionic mobility values describe hydrated ions in aqueous solution, not isolated bare ions.
+- Lattice dissociation enthalpies refer to the listed ionic compounds and must not be interpreted as elemental constants.
 - Some less-common ionic-property values have not been independently verified. Consult the audit metadata and cited references before using them as primary research data.
-- AI-generated explanations can contain errors. Verify high-stakes academic or scientific claims against authoritative references.
+- AI-generated explanations can contain errors. Verify important academic or scientific claims against authoritative references.
 
 ## Attribution
 
-- [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) is used as an upstream element-data source. Its dataset is distributed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); attribution and ShareAlike terms apply to adapted dataset content. See the upstream [license file](https://github.com/Bowserinator/Periodic-Table-JSON/blob/master/LICENSE.md).
+- [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) is used as an upstream element-data source. Its dataset is distributed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); attribution and ShareAlike terms apply to adapted dataset content. See the upstream [licence file](https://github.com/Bowserinator/Periodic-Table-JSON/blob/master/LICENSE.md).
 - [PubChem](https://pubchem.ncbi.nlm.nih.gov/) is used as an enrichment source through its [PUG REST API](https://pubchem.ncbi.nlm.nih.gov/pug_rest/PUG_REST.html). Consult PubChem's documentation for source and usage details.
 - Ionic-property reference links and selected corrections are recorded in `public/data/ionic_properties.json`.
 
 ---
 
-**Periodic Table Analyser** · Chemistry reference and exploration tool for NCERT / JEE learning.
+**Periodic Table Analyser** · An interactive chemistry reference and exploration tool for NCERT and JEE learning.
