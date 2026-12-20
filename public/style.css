@@ -87,8 +87,13 @@ html,body{width:100%;height:100%;overflow:hidden}
   width:auto;
   max-width:none;
   margin:0;
-  z-index:2;
-  pointer-events:none;
+  z-index:6;
+  pointer-events:auto;
+}
+#heatmap-legend .heatmap-cycle,
+#heatmap-legend .heatmap-cycle *{
+  pointer-events:auto;
+  cursor:pointer;
 }
 .search-card{
   position:fixed;
