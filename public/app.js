@@ -104,6 +104,7 @@ function renderTrendDefinitions(){const cats=[...(state.trends?.categories||[]),
 function bind(){
  const menu=$("#tool-menu"),menuToggle=$("#tool-menu-toggle");
  menuToggle.onclick=()=>{if(state.compareMode)return;const collapsed=menu.classList.toggle("collapsed");menuToggle.setAttribute("aria-expanded",String(!collapsed));menuToggle.setAttribute("aria-label",collapsed?"Expand tools menu":"Minimize tools menu");menuToggle.title=collapsed?"Expand tools menu":"Minimize tools menu";menuToggle.textContent=collapsed?"☰":"×";};
+  menu.addEventListener("click",e=>{if(!e.target.closest(".tool-menu-button"))return;menu.classList.add("collapsed");menuToggle.setAttribute("aria-expanded","false");menuToggle.setAttribute("aria-label","Expand tools menu");menuToggle.title="Expand tools menu";menuToggle.textContent="☰";});
  $("#search-open").onclick=()=>{if(state.compareMode)return;$("#search-dock").classList.contains("expanded")?closeSearch():openSearch()};
  $("#element-search").oninput=()=>{if(!state.compareMode)renderTiles()};
  $("#element-search").onkeydown=e=>{if(e.key==="Enter"){const match=state.elements.find(x=>[x.name,x.symbol,String(x.atomic_number)].some(v=>v.toLowerCase()===e.target.value.trim().toLowerCase()));if(match){closeSearch();selectElement(match)}}};
