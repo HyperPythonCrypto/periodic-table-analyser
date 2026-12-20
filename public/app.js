@@ -93,7 +93,7 @@ function inlineMarkdown(value){
 function markdown(source){
  const lines=String(source??"").replace(/\r\n?/g,"\n").split("\n"),out=[];
  let paragraph=[],listType=null,listItems=[],quote=[];
- const flushParagraph=()=>{if(paragraph.length){out.push("<p>"+paragraph.map(inlineMarkdown).join("<br>")+"</p>");paragraph=[]}};
+ const flushParagraph=()=>{if(paragraph.length){out.push("<p>"+inlineMarkdown(paragraph.map(line=>line.replace(/[ \\t]+/g," ").trim()).join(" "))+"</p>");paragraph=[]}};
  const flushList=()=>{if(listItems.length){const tag=listType==="ol"?"ol":"ul";out.push("<"+tag+">"+listItems.map(x=>"<li>"+inlineMarkdown(x)+"</li>").join("")+"</"+tag+">");listItems=[];listType=null}};
  const flushQuote=()=>{if(quote.length){out.push("<blockquote>"+quote.map(x=>"<p>"+inlineMarkdown(x)+"</p>").join("")+"</blockquote>");quote=[]}};
  for(let i=0;i<lines.length;i++){
