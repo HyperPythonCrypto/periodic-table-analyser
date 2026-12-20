@@ -259,3 +259,14 @@ html,body{width:100%;height:100%;overflow:hidden}
     max-width:360px;
   }
 }
+
+
+/* Click-to-cycle heatmap selector: compact, always docked in the table gap. */
+#heatmap-legend.heatmap-legend{width:min(100%,440px);max-width:440px;padding:10px 12px;gap:7px}
+.heatmap-cycle{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;padding:0;border:0;background:transparent;color:#f1f5fb;text-align:left;cursor:pointer;font:800 11px 'DM Mono',monospace;letter-spacing:.025em}
+.heatmap-cycle:hover{color:var(--blue)}
+.heatmap-cycle .cycle-arrow{display:inline-grid;place-items:center;flex:0 0 22px;width:22px;height:22px;border:1px solid #ffffff30;border-radius:6px;color:var(--blue);font-size:14px;transition:transform .18s,border-color .18s}
+.heatmap-cycle:hover .cycle-arrow{transform:translateX(2px);border-color:var(--blue)}
+.heatmap-filter-count{margin-top:5px;color:#aab4c5;font:10px 'DM Mono',monospace}
+.heatmap-temperature{display:flex;align-items:center;gap:10px;margin-top:8px;color:#d9e1ed;font:10px 'DM Mono',monospace}
+.heatmap-temperature input{flex:1;min-width:0;accent-color:var(--yellow)}
