@@ -37,6 +37,16 @@
  <div class="search-field"><input id="element-search" placeholder="Name, symbol or atomic number…" autocomplete="off" aria-label="Search elements"><kbd>↵</kbd></div>
 </div>
 <button id="ask-doubt-launcher" class="ask-doubt-launcher" type="button" aria-label="Ask a doubt" title="Ask a doubt about the selected element">?</button>
+<section id="doubt-modal" class="doubt-modal hidden" role="dialog" aria-modal="true" aria-labelledby="doubt-title">
+ <div class="doubt-backdrop" data-close-doubt></div>
+ <div class="doubt-dialog">
+  <header class="doubt-header">
+   <div><span class="doubt-eyebrow">PERIODIC TABLE ANALYSER</span><h2 id="doubt-title">Ask a Doubt</h2><p id="doubt-context">Ask a chemistry question.</p></div>
+   <button id="doubt-close" class="close-button" type="button" aria-label="Close doubt dialog">×</button>
+  </header>
+  <div id="doubt-output"></div>
+ </div>
+</section>
 
 <section id="compare-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Compare elements"><div class="modal-card compare-card"><header class="modal-header"><h2>Compare Elements</h2><button data-close="compare-modal" class="close-button">×</button></header><p class="modal-hint" id="compare-hint">Select two elements from the periodic table.</p><div id="compare-content"></div><button id="compare-reset" class="secondary-button">Choose another pair</button></div></section>
 <section id="trends-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Periodic trends"><div class="modal-card trends-card"><header class="modal-header"><h2>Periodic Trends · JEE / NCERT</h2><button data-close="trends-modal" class="close-button">×</button></header><nav id="trend-filters" class="trend-filters"></nav><div id="trend-content" class="trend-content"></div></div></section>
