@@ -819,7 +819,6 @@ body.compare-mode #doubt-modal{display:none!important}
 }
 .doubt-dialog .chat-assistant-message .katex,
 .doubt-dialog .chat-assistant-message .katex-display{
-  font-family:KaTeX_Main,serif;
   letter-spacing:normal!important;
   word-spacing:normal!important;
 }
