@@ -126,3 +126,13 @@ html,body{width:100%;height:100%;overflow:hidden}
 @media(max-width:680px){
   .search-card{left:12px;right:12px}
 }
+
+
+/* Improve readability of the per-element property / mass readout. */
+.element-tile .metric{
+  font-size:clamp(8px,.75vw,11px);
+  font-weight:700;
+  line-height:1.15;
+  white-space:nowrap;
+  padding:2px 3px;
+}
