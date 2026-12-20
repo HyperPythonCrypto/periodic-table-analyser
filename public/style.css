@@ -184,3 +184,62 @@ html,body{width:100%;height:100%;overflow:hidden}
 .dock #definitions-open{grid-column:5;grid-row:1}
 .dock #anomaly-filter{grid-column:1/4;grid-row:2}
 .dock #property-mode{grid-column:4/6;grid-row:2}
+
+
+/* True zero-width rail: the table receives the entire released stage width.
+   The floating handle remains reachable without reserving space in the rail. */
+.app-shell{
+  grid-template-columns:350px minmax(0,1fr);
+  transition:grid-template-columns .32s cubic-bezier(.22,.7,.2,1);
+}
+.app-shell.rail-collapsed{
+  grid-template-columns:0px minmax(0,1fr);
+}
+.app-shell.rail-collapsed .left-rail{
+  width:0;
+  min-width:0;
+  padding:0;
+  border:0;
+  gap:0;
+  overflow:hidden;
+  visibility:hidden;
+}
+.app-shell.rail-collapsed .rail-toggle{
+  position:fixed;
+  left:6px;
+  top:8px;
+  z-index:1000;
+  display:grid;
+  width:36px;
+  height:36px;
+  min-width:36px;
+  flex:0 0 36px;
+  visibility:visible;
+  box-shadow:0 2px 12px #0009;
+}
+@media(max-width:900px) and (min-width:681px){
+  .app-shell{grid-template-columns:300px minmax(0,1fr)}
+  .app-shell.rail-collapsed{grid-template-columns:0px minmax(0,1fr)}
+}
+@media(max-width:680px){
+  .app-shell.rail-collapsed{
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:0px minmax(520px,1fr);
+  }
+  .app-shell.rail-collapsed .left-rail{
+    width:auto;
+    height:0;
+    min-height:0;
+    max-height:0;
+    padding:0;
+    border:0;
+    visibility:hidden;
+  }
+  .app-shell.rail-collapsed .rail-toggle{
+    left:6px;
+    top:6px;
+    width:36px;
+    height:36px;
+    min-width:36px;
+  }
+}
