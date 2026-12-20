@@ -752,3 +752,51 @@ body.compare-mode #doubt-modal{display:none!important}
     min-height:160px!important;
   }
 }
+
+
+/* Correct modal layout: the conversation owns the scrolling region */
+.doubt-dialog{
+  display:flex!important;
+  flex-direction:column!important;
+  min-height:0!important;
+}
+#doubt-output{
+  display:flex!important;
+  flex:1 1 auto!important;
+  flex-direction:column!important;
+  min-height:0!important;
+  width:100%!important;
+}
+.doubt-dialog .chat-box{
+  display:flex!important;
+  flex:1 1 auto!important;
+  flex-direction:column!important;
+  min-height:0!important;
+  width:100%!important;
+}
+.doubt-dialog .chat-log{
+  display:block!important;
+  flex:1 1 auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow-y:auto!important;
+  overflow-x:hidden!important;
+  overscroll-behavior:contain;
+  scrollbar-gutter:stable;
+}
+.doubt-dialog .chat-form{
+  flex:0 0 auto!important;
+}
+.doubt-dialog .chat-assistant-message{
+  overflow-wrap:break-word!important;
+  word-break:normal!important;
+}
+.doubt-dialog .chat-assistant-message .katex-display{
+  max-width:100%!important;
+  overflow-x:auto!important;
+  overflow-y:hidden!important;
+}
+@media(max-width:600px){
+  #doubt-output,.doubt-dialog .chat-box{min-height:0!important}
+  .doubt-dialog .chat-log{min-height:0!important}
+}
