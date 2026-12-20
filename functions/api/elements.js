@@ -23,8 +23,7 @@ function mergeElement(local,bowser,pubchem){
  // Bowserinator reports electron affinity in kJ mol-1, positive for exothermic attachment.
  // PubChem reports electron affinity in eV, also positive for energy released.
  const ea=num(b.electron_affinity)??(num(p.ElectronAffinity)!==null?num(p.ElectronAffinity)*EV_TO_KJ_MOL:null);
- put(e,"electron_affinity_kj_mol",ea);
- put(e,"electron_gain_enthalpy_kj_mol",ea===null?null:-ea);
+ if(ea!==null){e.electron_affinity_kj_mol=ea;e.electron_gain_enthalpy_kj_mol=-ea;}
  put(e,"melting_point_k",num(b.melt)??num(p.MeltingPoint));
  put(e,"boiling_point_k",num(b.boil)??num(p.BoilingPoint));
  if(!Array.isArray(e.oxidation_states)||!e.oxidation_states.length){const ox=(p.OxidationStates||"").split(",").map(x=>x.trim()).filter(Boolean);if(ox.length)e.oxidation_states=ox;}
