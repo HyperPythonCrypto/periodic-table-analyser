@@ -679,3 +679,30 @@ button{transform-origin:center;}
 .doubt-dialog .chat-form button{min-width:76px;border:1px solid #6aaeff66;border-radius:10px;background:linear-gradient(145deg,#2677c8,#15518e);color:#fff;font:800 11px 'Inter',sans-serif}
 body.compare-mode #doubt-modal{display:none!important}
 @media(max-width:600px){.doubt-modal{padding:10px!important}.doubt-dialog{width:100%;max-height:86vh;padding:14px;border-radius:14px}.doubt-header h2{font-size:19px}.doubt-dialog .chat-log{max-height:48vh}}
+
+
+/* Readable AI conversation typography and structured Markdown output */
+.doubt-dialog .chat-log{font-size:15.5px!important;line-height:1.78!important}
+.doubt-dialog .chat-log .chat-user-message{margin:12px 0 14px!important;padding:12px 14px!important;border:1px solid rgba(112,178,255,.25)!important;border-radius:12px!important;background:rgba(67,132,204,.12)!important;color:#f2f7ff!important;font-size:15.5px!important;line-height:1.7!important}
+.doubt-dialog .chat-user-message b{display:inline-block;margin-right:5px;color:#91c8ff;font-size:15px!important;font-weight:800}
+.doubt-dialog .chat-assistant-message{padding:2px 4px 8px;color:#e1e8f2;font-size:15.5px!important;line-height:1.78!important;overflow-wrap:anywhere}
+.doubt-dialog .chat-assistant-message p{margin:10px 0!important;padding:0!important;border:0!important;background:transparent!important;color:inherit!important;font-size:15.5px!important;line-height:1.78!important}
+.doubt-dialog .chat-assistant-message h1,.doubt-dialog .chat-assistant-message h2,.doubt-dialog .chat-assistant-message h3,.doubt-dialog .chat-assistant-message h4{margin:18px 0 8px;color:#f4f7fc;font-weight:800;line-height:1.3}
+.doubt-dialog .chat-assistant-message h1{font-size:21px}.doubt-dialog .chat-assistant-message h2{font-size:19px}.doubt-dialog .chat-assistant-message h3{display:block;font-size:17px}.doubt-dialog .chat-assistant-message h4{font-size:16px}
+.doubt-dialog .chat-assistant-message ul,.doubt-dialog .chat-assistant-message ol{margin:9px 0 12px;padding-left:25px}
+.doubt-dialog .chat-assistant-message li{margin:5px 0;padding-left:3px;color:#e1e8f2;font-size:15.5px;line-height:1.7}
+.doubt-dialog .chat-assistant-message strong{color:#fff;font-weight:800}
+.doubt-dialog .chat-assistant-message em{color:#d9e8fa}
+.doubt-dialog .chat-assistant-message a{color:#8fc8ff;text-decoration:underline;text-underline-offset:3px}
+.doubt-dialog .chat-assistant-message code{padding:2px 5px;border:1px solid rgba(220,232,255,.12);border-radius:5px;background:rgba(255,255,255,.07);font: .9em ui-monospace,monospace}
+.doubt-dialog .chat-assistant-message pre{max-width:100%;overflow:auto;margin:10px 0;padding:12px;border:1px solid rgba(220,232,255,.12);border-radius:9px;background:rgba(0,0,0,.3);font-size:13px;line-height:1.55}
+.doubt-dialog .chat-assistant-message blockquote{margin:10px 0;padding:7px 13px;border-left:3px solid #6eaff0;background:rgba(110,175,240,.07);color:#cbd8e8}
+.doubt-dialog .chat-assistant-message hr{margin:15px 0;border:0;border-top:1px solid rgba(220,232,255,.14)}
+.doubt-dialog .md-table-wrap{max-width:100%;overflow-x:auto;margin:12px 0}
+.doubt-dialog .chat-assistant-message table{width:100%;border-collapse:collapse;font-size:14px}
+.doubt-dialog .chat-assistant-message th,.doubt-dialog .chat-assistant-message td{padding:8px 10px;border:1px solid rgba(220,232,255,.14);text-align:left;vertical-align:top}
+.doubt-dialog .chat-assistant-message th{background:rgba(120,175,235,.12);color:#f2f7ff;font-weight:800}
+.doubt-dialog .chat-assistant-message .katex{font-size:1.04em}
+.doubt-dialog .chat-assistant-message .katex-display{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:5px 0}
+.doubt-dialog .chat-thinking{color:#9eabc0;font-size:15px!important}
+@media(max-width:600px){.doubt-dialog .chat-log,.doubt-dialog .chat-user-message,.doubt-dialog .chat-assistant-message,.doubt-dialog .chat-assistant-message p,.doubt-dialog .chat-assistant-message li{font-size:14.5px!important}.doubt-dialog .chat-assistant-message h1{font-size:19px}.doubt-dialog .chat-assistant-message h2{font-size:18px}}
