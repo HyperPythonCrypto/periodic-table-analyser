@@ -15,8 +15,8 @@ function mergeElement(local,bowser,pubchem){
  put(e,"standard_state_298k",b.phase||p.StandardState);put(e,"state_298k",b.phase||p.StandardState);
  put(e,"actual_electronic_configuration",b.electron_configuration_semantic||b.electron_configuration||p.ElectronConfiguration);
  put(e,"electronegativity_pauling",num(b.electronegativity_pauling)??num(p.Electronegativity));
- put(e,"atomic_radius_pm",num(b.atomic_radii?.calculated?.[0])??num(p.AtomicRadius));
- put(e,"atomic_radius_type",b.atomic_radii?.calculated?"calculated":"PubChem atomic radius");
+ put(e,"atomic_radius_pm",num(p.AtomicRadius)??num(b.atomic_radii?.empirical?.[0]));
+ put(e,"atomic_radius_type",p.AtomicRadius?"PubChem atomic radius":b.atomic_radii?.empirical?"Bowserinator empirical radius":e.atomic_radius_type);
  const ion=b.ionization_energies||[];
  put(e,"first_ionization_energy_kj_mol",num(ion[0])??(num(p.IonizationEnergy)!==null?num(p.IonizationEnergy)*EV_TO_KJ_MOL:null));
  put(e,"second_ionization_energy_kj_mol",num(ion[1]));
