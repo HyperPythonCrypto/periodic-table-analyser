@@ -13,15 +13,15 @@
 <div class="app-shell">
  <aside class="left-rail" aria-label="Controls and element information">
   <header class="dock" aria-label="Periodic table controls">
- <button id="search-open" class="dock-search" title="Search elements (/)">🔍</button>
- <button id="compare-open" class="dock-button compare">⇄ Compare</button>
- <button id="trends-open" class="dock-button trends">↗ Trends</button>
- <select id="anomaly-filter" aria-label="Anomaly filter"><option value="all">All Elements</option><option value="aufbau">Aufbau Exceptions</option><option value="ionization">Ionization Anomalies</option><option value="electron">Electron Affinity</option><option value="radius">Radius &amp; Contraction</option><option value="inert">Inert Pair Effect</option></select>
- <select id="property-mode" aria-label="Property heatmap">
-  <option value="exceptions">Exceptions &amp; Blocks</option><option value="electronegativity">Electronegativity</option><option value="ionization">1st Ionization Enthalpy</option><option value="radius">Atomic Radius</option><option value="temperature">State at Temperature</option>
- </select>
- <label id="temperature-wrap" class="temperature-wrap hidden"><span id="temperature-label">298 K</span><input id="temperature" type="range" min="0" max="6000" value="298" step="1" aria-label="Temperature"></label>
-</header>
+   <button id="search-open" class="dock-search" title="Search elements (/)">🔍</button>
+   <button id="compare-open" class="dock-button compare">⇄ Compare</button>
+   <button id="trends-open" class="dock-button trends">↗ Trends</button>
+   <select id="anomaly-filter" aria-label="Anomaly filter"><option value="all">All Elements</option><option value="aufbau">Aufbau Exceptions</option><option value="ionization">Ionization Anomalies</option><option value="electron">Electron Affinity</option><option value="radius">Radius &amp; Contraction</option><option value="inert">Inert Pair Effect</option></select>
+   <select id="property-mode" aria-label="Property heatmap">
+    <option value="exceptions">Exceptions &amp; Blocks</option><option value="electronegativity">Electronegativity</option><option value="ionization">1st Ionization Enthalpy</option><option value="radius">Atomic Radius</option><option value="temperature">State at Temperature</option>
+   </select>
+   <label id="temperature-wrap" class="temperature-wrap hidden"><span id="temperature-label">298 K</span><input id="temperature" type="range" min="0" max="6000" value="298" step="1" aria-label="Temperature"></label>
+  </header>
   <div id="compare-banner" class="compare-banner hidden" role="status"><span id="compare-banner-text">Compare Mode: Select 1st element on the table</span><button id="compare-cancel" type="button">Cancel</button></div>
   <section id="rail-default-content" class="rail-default-content">
    <section class="rail-card preview-card"><div class="card-heading">ELEMENT PREVIEW</div><div id="preview-content" class="preview-content"></div></section>
@@ -35,32 +35,16 @@
   <aside id="inspector" class="inspector" aria-label="Element inspector"></aside>
  </aside>
  <main class="right-stage" aria-label="Periodic table stage">
-  <main id="periodic-grid" class="periodic-grid" aria-label="Periodic table">
-
- <div id="elements" class="elements"></div>
- <div id="lanthanides" class="f-series"></div>
- <div id="actinides" class="f-series"></div>
- <aside id="heatmap-legend" class="heatmap-legend hidden" aria-live="polite"></aside>
-
-</main>
+  <div id="periodic-grid" class="periodic-grid" aria-label="Periodic table">
+   <div id="elements" class="elements"></div>
+   <div id="lanthanides" class="f-series"></div>
+   <div id="actinides" class="f-series"></div>
+  </div>
  </main>
 </div>
 <section id="search-overlay" class="search-overlay hidden" role="dialog" aria-modal="true" aria-label="Search elements">
  <div class="search-card"><label for="element-search">SEARCH THE PERIODIC TABLE</label><div class="search-line"><span>⌕</span><input id="element-search" placeholder="Name, symbol or atomic number…" autocomplete="off"><kbd>ESC</kbd></div><p>Matches are highlighted live. Press Enter to open the first match.</p></div>
 </section>
-<main id="periodic-grid" class="periodic-grid" aria-label="Periodic table">
- <section class="dashboard">
-  <article class="dash-card preview-card"><div class="card-heading">ELEMENT PREVIEW</div><div id="preview-content" class="preview-content"></div></article>
-  <article class="dash-card series-card"><div class="card-heading">CHEMICAL SERIES</div><div id="series-matrix" class="series-matrix"></div></article>
-
- </section>
- <div id="elements" class="elements"></div>
- <div id="lanthanides" class="f-series"></div>
- <div id="actinides" class="f-series"></div>
- <aside id="heatmap-legend" class="heatmap-legend hidden" aria-live="polite"></aside>
-
-</main>
-<aside id="inspector" class="inspector" aria-label="Element inspector"></aside>
 <section id="compare-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Compare elements"><div class="modal-card compare-card"><header class="modal-header"><h2>Compare Elements</h2><button data-close="compare-modal" class="close-button">×</button></header><p class="modal-hint" id="compare-hint">Select two elements from the periodic table.</p><div id="compare-content"></div><button id="compare-reset" class="secondary-button">Choose another pair</button></div></section>
 <section id="trends-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Periodic trends"><div class="modal-card trends-card"><header class="modal-header"><h2>Periodic Trends · JEE / NCERT</h2><button data-close="trends-modal" class="close-button">×</button></header><nav id="trend-filters" class="trend-filters"></nav><div id="trend-content" class="trend-content"></div></div></section>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
