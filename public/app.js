@@ -83,8 +83,47 @@ function closeSearch(){$("#search-dock").classList.remove("expanded");$("#elemen
 function showTrends(){state.trendFilter="all";renderTrends();$("#trends-modal").classList.remove("hidden")}
 function renderTrends(){const cats=state.trends.categories.filter(c=>state.trendFilter==="all"||c.id===state.trendFilter);$("#trend-filters").innerHTML='<button data-id="all">All Topics</button>'+state.trends.categories.map(c=>'<button data-id="'+c.id+'">'+esc(c.title)+'</button>').join("");$("#trend-filters").querySelectorAll("button").forEach(b=>{b.classList.toggle("active",b.dataset.id===state.trendFilter);b.onclick=()=>{state.trendFilter=b.dataset.id;renderTrends()}});$("#trend-content").innerHTML=cats.map(c=>'<section><h2>'+esc(c.title)+'</h2><p class="trend-definition">'+esc(c.definition||"")+'</p>'+c.anomalies.map(a=>'<article class="trend-item" style="--accent:var(--'+esc(c.accent)+')"><h3>'+esc(a.title)+'</h3>'+(a.order?'<div class="order">'+esc(a.order)+'</div>':"")+'<p>'+esc(a.explanation)+'</p><p class="trap"><b>EXAM TRAP</b> · '+esc(a.exam_trap)+'</p><div>'+a.elements.map(s=>'<button class="element-chip" data-symbol="'+esc(s)+'">'+esc(s)+'</button>').join("")+'</div></article>').join("")+'</section>').join("");renderMath($("#trend-content"));$("#trend-content").querySelectorAll("[data-symbol]").forEach(b=>b.onclick=()=>{const e=state.elements.find(x=>x.symbol===b.dataset.symbol);$("#trends-modal").classList.add("hidden");if(e)selectElement(e)})}
 async function apiAsk(body){const r=await fetch("/api/ask",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});const d=await r.json();if(!r.ok)throw Error(d.error||"AI request failed");return d.answer}
-function markdown(s){return esc(s).replace(/\*\*(.*?)\*\*/g,"<b>$1</b>").replace(/^### (.*)$/gm,"<b>$1</b>").replace(/\n/g,"<br>")}
-function renderMath(container){if(typeof window.renderMathInElement==="function"&&container)window.renderMathInElement(container,{displayMode:false,delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});}
+function inlineMarkdown(value){
+ let html=esc(value);
+ html=html.replace(/`([^`]+)`/g,"<code>$1</code>");
+ html=html.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\*(.+?)\*/g,"<em>$1</em>").replace(/~~(.+?)~~/g,"<del>$1</del>");
+ html=html.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+ return html;
+}
+function markdown(source){
+ const lines=String(source??"").replace(/\r\n?/g,"\n").split("\n"),out=[];
+ let paragraph=[],listType=null,listItems=[],quote=[];
+ const flushParagraph=()=>{if(paragraph.length){out.push("<p>"+paragraph.map(inlineMarkdown).join("<br>")+"</p>");paragraph=[]}};
+ const flushList=()=>{if(listItems.length){const tag=listType==="ol"?"ol":"ul";out.push("<"+tag+">"+listItems.map(x=>"<li>"+inlineMarkdown(x)+"</li>").join("")+"</"+tag+">");listItems=[];listType=null}};
+ const flushQuote=()=>{if(quote.length){out.push("<blockquote>"+quote.map(x=>"<p>"+inlineMarkdown(x)+"</p>").join("")+"</blockquote>");quote=[]}};
+ for(let i=0;i<lines.length;i++){
+  const line=lines[i],trim=line.trim();
+  if(/^\`\`\`/.test(trim)){
+   flushParagraph();flushList();flushQuote();const lang=trim.slice(3).trim();let code=[];
+   while(i+1<lines.length&&!/^\`\`\`/.test(lines[i+1].trim()))code.push(lines[++i]);
+   if(i+1<lines.length)i++;
+   out.push('<pre><code'+(lang?' class="language-'+esc(lang)+'"':'')+'>'+esc(code.join("\n"))+'</code></pre>');continue;
+  }
+  if(!trim){flushParagraph();flushList();flushQuote();continue}
+  if(/^\s*([-*_])(?:\s*\1){2,}\s*$/.test(line)){flushParagraph();flushList();flushQuote();out.push("<hr>");continue}
+  const heading=trim.match(/^(#{1,6})\s+(.+)$/);
+  if(heading){flushParagraph();flushList();flushQuote();const level=heading[1].length;out.push("<h"+level+">"+inlineMarkdown(heading[2])+"</h"+level+">");continue}
+  if(/^>\s?/.test(trim)){flushParagraph();flushList();quote.push(trim.replace(/^>\s?/,""));continue}else flushQuote();
+  const item=trim.match(/^([-+*])\s+(.+)$/)||trim.match(/^\d+[.)]\s+(.+)$/);
+  if(item){flushParagraph();const type=/^\d/.test(trim)?"ol":"ul";if(listType&&listType!==type)flushList();listType=type;listItems.push(item[item.length-1]);continue}else flushList();
+  if(trim.includes("|")&&i+1<lines.length&&/^\s*\|?\s*:?-{3,}/.test(lines[i+1])){
+   flushParagraph();flushQuote();const cells=row=>row.trim().replace(/^\|/,"").replace(/\|$/,"").split("|").map(x=>x.trim());
+   const headers=cells(trim);i++;const body=[];
+   while(i+1<lines.length&&lines[i+1].includes("|")&&lines[i+1].trim())body.push(cells(lines[++i]));
+   out.push("<div class=\"md-table-wrap\"><table><thead><tr>"+headers.map(x=>"<th>"+inlineMarkdown(x)+"</th>").join("")+"</tr></thead><tbody>"+body.map(r=>"<tr>"+headers.map((_,n)=>"<td>"+inlineMarkdown(r[n]||"")+"</td>").join("")+"</tr>").join("")+"</tbody></table></div>");continue;
+  }
+  paragraph.push(trim);
+ }
+ flushParagraph();flushList();flushQuote();return out.join("");
+}
+function renderMath(container){
+ if(typeof window.renderMathInElement==="function"&&container)window.renderMathInElement(container,{delimiters:[{left:"$",right:"$",display:true},{left:"\\[",right:"\\]",display:true},{left:"$",right:"$",display:false},{left:"\\(",right:"\\)",display:false}],throwOnError:false,strict:"ignore"});
+}
 async function elementMustKnows(){const e=state.preview||state.selected;if(!e)return;const key="pt-analyser-must-knows-v1:"+e.symbol,old=localStorage.getItem(key);$("#ai-output").innerHTML='<div class="analysis-card">Finding the most interesting things about '+esc(e.name)+'…</div>';if(old){$("#ai-output").innerHTML='<div class="analysis-card">'+markdown(old)+'</div>';renderMath($("#ai-output"));return}try{const answer=await apiAsk({mode:"must_knows",elementData:e});localStorage.setItem(key,answer);$("#ai-output").innerHTML='<div class="analysis-card">'+markdown(answer)+'</div>';renderMath($("#ai-output"))}catch(err){$("#ai-output").innerHTML='<div class="analysis-card">'+esc(err.message)+'</div>'}}
 function closeDoubt(){$("#doubt-modal").classList.remove("open");$("#doubt-modal").classList.add("hidden")}function showChat(){const e=state.selected||state.preview;$("#doubt-context").textContent=e?"Currently discussing "+e.name+" ("+e.symbol+", Z = "+e.atomic_number+"). You can also ask a general chemistry question.":"No element selected. Ask a general chemistry question, or select an element first.";$("#doubt-output").innerHTML='<section class="chat-box"><h3>DOUBT MODE</h3><div class="chat-log" id="chat-log" aria-live="polite"></div><form class="chat-form" id="chat-form"><input id="chat-question" placeholder="Ask your chemistry doubt…" required autocomplete="off"><button type="submit">Send</button></form></section>';$("#doubt-modal").classList.remove("hidden");$("#doubt-modal").classList.add("open");$("#chat-form").onsubmit=sendChat;requestAnimationFrame(()=>$("#chat-question")?.focus())}
 async function sendChat(ev){ev.preventDefault();const q=$("#chat-question").value.trim();if(!q)return;$("#chat-question").value="";const log=$("#chat-log");log.innerHTML+='<p><b>You:</b> '+esc(q)+'</p><p id="chat-pending">Thinking…</p>';state.chatHistory.push({role:"user",content:q});try{const answer=await apiAsk({mode:"doubt",elementData:state.selected,userDoubt:q,chatHistory:state.chatHistory.slice(-8)});$("#chat-pending").innerHTML=markdown(answer);renderMath($("#chat-pending"));state.chatHistory.push({role:"assistant",content:answer})}catch(err){$("#chat-pending").textContent=err.message}}
