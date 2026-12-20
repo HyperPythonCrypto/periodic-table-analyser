@@ -531,3 +531,21 @@ html,body{width:100%;height:100%;overflow:hidden}
  .search-dock.expanded{left:calc(50% - 48px)!important;top:10px!important}
  #inspector .inspector-head{top:-16px!important}
 }
+
+
+/* Compare mode is a focused two-selection workflow. */
+body.compare-mode #tool-menu-items,
+body.compare-mode .tool-menu-items{pointer-events:none!important;opacity:.25!important}
+body.compare-mode #tool-menu-toggle,
+body.compare-mode #search-dock,
+body.compare-mode #element-card-restore,
+body.compare-mode #inspector{pointer-events:none!important;opacity:.22!important}
+body.compare-mode #heatmap-legend .heatmap-back,
+body.compare-mode #heatmap-legend .heatmap-cycle,
+body.compare-mode #heatmap-legend [data-radius-type],
+body.compare-mode #heatmap-legend input[type="range"],
+body.compare-mode .series-pill{pointer-events:none!important;opacity:.28!important}
+body.compare-mode .element-tile{cursor:crosshair!important}
+body.compare-mode .element-tile:not(.compare-selected){filter:saturate(.82)}
+body.compare-mode .element-tile.compare-selected{outline:2px solid var(--cyan,#00d9ff)!important;outline-offset:2px!important}
+body.compare-mode .compare-banner{pointer-events:auto!important}
