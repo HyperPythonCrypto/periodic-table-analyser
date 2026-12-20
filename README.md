@@ -145,8 +145,8 @@ Classifications in the dataset include acidic, basic, amphoteric, neutral and mi
 ### 7. Search and navigation
 
 - Search by element name, symbol or atomic number.
-- Press Enter to select an exact match.
-- The Tools menu can be expanded or collapsed.
+- Use the glass-style Ask a doubt control between Search and the Tools menu to ask about the currently selected element.\n- Press Enter to select an exact match.
+- The Tools menu can be expanded or collapsed. Buttons use subtle GSAP hover, press and focus motion, respecting reduced-motion preferences.
 - The Tools menu closes after a tool is selected.
 - The Escape key closes open overlays, search and the element card, and exits Compare mode.
 - On desktop, the Search and Tools controls are grouped near the upper-right of the table; the element inspector remains contextual to the selected tile.
