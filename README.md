@@ -2,6 +2,8 @@
 
 An interactive, full-screen periodic-table reference for exploring all 118 elements, electron configurations, periodic trends, physical properties, oxide chemistry and selected ionic properties. Designed as a chemistry learning and analysis tool with NCERT and JEE-focused explanations.
 
+The interface uses the Inter typeface throughout.
+
 The application is a static front end with Cloudflare Pages Functions for merged element data and optional AI-assisted explanations.
 
 ## Contents
@@ -153,9 +155,10 @@ Classifications in the dataset include acidic, basic, amphoteric, neutral and mi
 
 When an AI provider key is configured, the element inspector offers two AI-assisted actions:
 
-**Deep Dive**
-- Produces an exam-oriented analysis of the selected element.
-- Covers expected versus actual configuration, orbital/energetic explanation, relevant properties and NCERT/JEE exam traps.
+**Element Must-Knows**
+- Replaces the former AI Deep Dive action with a five-part, everyday-language profile of the selected element.
+- Covers appearance and sensory characteristics, familiar real-world uses, its main industrial advantage, natural sources and extraction, and one memorable unusual fact.
+- Distinguishes elemental uses from compounds and alloys, qualifies uncertain claims, and avoids unsupported statistics or unsafe handling suggestions.
 - Reuses a locally cached response for the same element when available.
 
 **Ask a Doubt**
@@ -273,7 +276,7 @@ The AI endpoint is `POST /api/ask`.
 
 Supported request modes:
 
-- `deep_dive`
+- `must_knows`
 - `doubt`
 
 The request includes the selected element data. Doubt mode can also include a user question and recent chat history. The endpoint filters the element record to a known set of fields before sending it to a provider.
