@@ -800,3 +800,34 @@ body.compare-mode #doubt-modal{display:none!important}
   #doubt-output,.doubt-dialog .chat-box{min-height:0!important}
   .doubt-dialog .chat-log{min-height:0!important}
 }
+
+
+/* AI answer legibility safeguard: isolate the generated prose from font-feature
+   and inherited text effects that can make glyphs disappear or collide. */
+.doubt-dialog .chat-assistant-message,
+.doubt-dialog .chat-assistant-message p,
+.doubt-dialog .chat-assistant-message li,
+.doubt-dialog .chat-assistant-message h1,
+.doubt-dialog .chat-assistant-message h2,
+.doubt-dialog .chat-assistant-message h3,
+.doubt-dialog .chat-assistant-message h4,
+.doubt-dialog .chat-assistant-message strong,
+.doubt-dialog .chat-assistant-message em{
+  font-family:Arial,Helvetica,sans-serif!important;
+  font-variant-ligatures:none!important;
+  font-feature-settings:"liga" 0,"clig" 0!important;
+  font-kerning:none!important;
+  font-synthesis:none!important;
+  text-rendering:geometricPrecision;
+  transform:none!important;
+  filter:none!important;
+}
+.doubt-dialog .chat-assistant-message .katex,
+.doubt-dialog .chat-assistant-message .katex *{
+  font-family:KaTeX_Main,KaTeX_Math,serif!important;
+  font-variant-ligatures:normal!important;
+  font-feature-settings:normal!important;
+  font-kerning:normal!important;
+  transform:none!important;
+  filter:none!important;
+}
