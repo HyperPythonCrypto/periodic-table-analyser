@@ -578,3 +578,26 @@ body.compare-mode #lanthanides,
 body.compare-mode #actinides{
  pointer-events:auto!important;
 }
+
+/* Final desktop placement override: keep the control pair at the upper-right.
+   These declarations intentionally come after the legacy top-centre rules. */
+@media(min-width:761px){
+ .tool-menu{
+  left:auto!important;
+  right:100px!important;
+  top:12px!important;
+  bottom:auto!important;
+  transform:none!important;
+ }
+ .search-dock,
+ .search-dock:not(.expanded),
+ .search-dock.expanded{
+  left:auto!important;
+  right:162px!important;
+  top:12px!important;
+  transform:none!important;
+ }
+ .search-dock.expanded{
+  width:min(340px,calc(100vw - 240px))!important;
+ }
+}
