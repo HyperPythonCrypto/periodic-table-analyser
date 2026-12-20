@@ -22,8 +22,8 @@
     "atomic_radius_pm": 25,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 1312,
-    "electron_affinity_kj_mol": 72.8,
-    "electron_gain_enthalpy_kj_mol": -72.8,
+    "electron_affinity_kj_mol": 72.769,
+    "electron_gain_enthalpy_kj_mol": -72.769,
     "oxidation_states": [
       "-1",
       "+1"
@@ -63,8 +63,8 @@
     "atomic_radius_pm": 120,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 2372.3,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -48,
+    "electron_gain_enthalpy_kj_mol": 48,
     "oxidation_states": [],
     "melting_point_k": 0.95,
     "boiling_point_k": 4.222,
@@ -98,8 +98,8 @@
     "atomic_radius_pm": 145,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 520.2,
-    "electron_affinity_kj_mol": 59.6,
-    "electron_gain_enthalpy_kj_mol": -59.6,
+    "electron_affinity_kj_mol": 59.6326,
+    "electron_gain_enthalpy_kj_mol": -59.6326,
     "oxidation_states": [
       "+1"
     ],
@@ -137,8 +137,8 @@
     "atomic_radius_pm": 105,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 899.5,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -48,
+    "electron_gain_enthalpy_kj_mol": 48,
     "oxidation_states": [
       "+1",
       "+2"
@@ -178,8 +178,8 @@
     "atomic_radius_pm": 85,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 800.6,
-    "electron_affinity_kj_mol": 26.7,
-    "electron_gain_enthalpy_kj_mol": -26.7,
+    "electron_affinity_kj_mol": 26.989,
+    "electron_gain_enthalpy_kj_mol": -26.989,
     "oxidation_states": [
       "+1",
       "+2",
@@ -221,8 +221,8 @@
     "atomic_radius_pm": 70,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 1086.5,
-    "electron_affinity_kj_mol": 153.9,
-    "electron_gain_enthalpy_kj_mol": -153.9,
+    "electron_affinity_kj_mol": 121.7763,
+    "electron_gain_enthalpy_kj_mol": -121.7763,
     "oxidation_states": [
       "-4",
       "-3",
@@ -274,8 +274,8 @@
     "atomic_radius_pm": 65,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 1402.3,
-    "electron_affinity_kj_mol": 7,
-    "electron_gain_enthalpy_kj_mol": -7,
+    "electron_affinity_kj_mol": -6.8,
+    "electron_gain_enthalpy_kj_mol": 6.8,
     "oxidation_states": [
       "-3",
       "-2",
@@ -327,8 +327,8 @@
     "atomic_radius_pm": 60,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 1313.9,
-    "electron_affinity_kj_mol": 141,
-    "electron_gain_enthalpy_kj_mol": -141,
+    "electron_affinity_kj_mol": 140.976,
+    "electron_gain_enthalpy_kj_mol": -140.976,
     "oxidation_states": [
       "-2",
       "-1",
@@ -372,8 +372,8 @@
     "atomic_radius_pm": 50,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 1681,
-    "electron_affinity_kj_mol": 328,
-    "electron_gain_enthalpy_kj_mol": -328,
+    "electron_affinity_kj_mol": 328.1649,
+    "electron_gain_enthalpy_kj_mol": -328.1649,
     "oxidation_states": [
       "-1"
     ],
@@ -411,8 +411,8 @@
     "atomic_radius_pm": 160,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 2080.7,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -116,
+    "electron_gain_enthalpy_kj_mol": 116,
     "oxidation_states": [],
     "melting_point_k": 24.56,
     "boiling_point_k": 27.104,
@@ -446,8 +446,8 @@
     "atomic_radius_pm": 180,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 495.8,
-    "electron_affinity_kj_mol": 52.8,
-    "electron_gain_enthalpy_kj_mol": -52.8,
+    "electron_affinity_kj_mol": 52.867,
+    "electron_gain_enthalpy_kj_mol": -52.867,
     "oxidation_states": [
       "-1",
       "+1"
@@ -487,8 +487,8 @@
     "atomic_radius_pm": 150,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 737.7,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -40,
+    "electron_gain_enthalpy_kj_mol": 40,
     "oxidation_states": [
       "+1",
       "+2"
@@ -528,8 +528,8 @@
     "atomic_radius_pm": 125,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 577.5,
-    "electron_affinity_kj_mol": 42.5,
-    "electron_gain_enthalpy_kj_mol": -42.5,
+    "electron_affinity_kj_mol": 41.762,
+    "electron_gain_enthalpy_kj_mol": -41.762,
     "oxidation_states": [
       "+1",
       "+2",
@@ -571,8 +571,8 @@
     "atomic_radius_pm": 110,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 786.5,
-    "electron_affinity_kj_mol": 133.6,
-    "electron_gain_enthalpy_kj_mol": -133.6,
+    "electron_affinity_kj_mol": 134.0684,
+    "electron_gain_enthalpy_kj_mol": -134.0684,
     "oxidation_states": [
       "-4",
       "-3",
@@ -624,8 +624,8 @@
     "atomic_radius_pm": 100,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 1011.8,
-    "electron_affinity_kj_mol": 72,
-    "electron_gain_enthalpy_kj_mol": -72,
+    "electron_affinity_kj_mol": 72.037,
+    "electron_gain_enthalpy_kj_mol": -72.037,
     "oxidation_states": [
       "-3",
       "-2",
@@ -677,8 +677,8 @@
     "atomic_radius_pm": 100,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 999.6,
-    "electron_affinity_kj_mol": 200,
-    "electron_gain_enthalpy_kj_mol": -200,
+    "electron_affinity_kj_mol": 200.4101,
+    "electron_gain_enthalpy_kj_mol": -200.4101,
     "oxidation_states": [
       "-2",
       "-1",
@@ -730,8 +730,8 @@
     "atomic_radius_pm": 100,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 1251.2,
-    "electron_affinity_kj_mol": 349,
-    "electron_gain_enthalpy_kj_mol": -349,
+    "electron_affinity_kj_mol": 348.575,
+    "electron_gain_enthalpy_kj_mol": -348.575,
     "oxidation_states": [
       "-1",
       "+1",
@@ -783,8 +783,8 @@
     "atomic_radius_pm": 71,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 1520.6,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -96,
+    "electron_gain_enthalpy_kj_mol": 96,
     "oxidation_states": [],
     "melting_point_k": 83.81,
     "boiling_point_k": 87.302,
@@ -818,8 +818,8 @@
     "atomic_radius_pm": 220,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 418.8,
-    "electron_affinity_kj_mol": 48.4,
-    "electron_gain_enthalpy_kj_mol": -48.4,
+    "electron_affinity_kj_mol": 48.383,
+    "electron_gain_enthalpy_kj_mol": -48.383,
     "oxidation_states": [
       "-1",
       "+1"
@@ -900,8 +900,8 @@
     "atomic_radius_pm": 160,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 633.1,
-    "electron_affinity_kj_mol": 18.1,
-    "electron_gain_enthalpy_kj_mol": -18.1,
+    "electron_affinity_kj_mol": 18,
+    "electron_gain_enthalpy_kj_mol": -18,
     "oxidation_states": [
       "+1",
       "+2",
@@ -943,8 +943,8 @@
     "atomic_radius_pm": 140,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 658.8,
-    "electron_affinity_kj_mol": 7.6,
-    "electron_gain_enthalpy_kj_mol": -7.6,
+    "electron_affinity_kj_mol": 7.289,
+    "electron_gain_enthalpy_kj_mol": -7.289,
     "oxidation_states": [
       "-1",
       "+2",
@@ -988,8 +988,8 @@
     "atomic_radius_pm": 135,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 650.9,
-    "electron_affinity_kj_mol": 50.6,
-    "electron_gain_enthalpy_kj_mol": -50.6,
+    "electron_affinity_kj_mol": 50.911,
+    "electron_gain_enthalpy_kj_mol": -50.911,
     "oxidation_states": [
       "-1",
       "+1",
@@ -1040,8 +1040,8 @@
     "atomic_radius_pm": 140,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 652.9,
-    "electron_affinity_kj_mol": 64.3,
-    "electron_gain_enthalpy_kj_mol": -64.3,
+    "electron_affinity_kj_mol": 65.21,
+    "electron_gain_enthalpy_kj_mol": -65.21,
     "oxidation_states": [
       "-2",
       "-1",
@@ -1096,8 +1096,8 @@
     "atomic_radius_pm": 140,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 717.3,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -50,
+    "electron_gain_enthalpy_kj_mol": 50,
     "oxidation_states": [
       "-3",
       "-2",
@@ -1153,8 +1153,8 @@
     "atomic_radius_pm": 140,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 762.5,
-    "electron_affinity_kj_mol": 15.7,
-    "electron_gain_enthalpy_kj_mol": -15.7,
+    "electron_affinity_kj_mol": 14.785,
+    "electron_gain_enthalpy_kj_mol": -14.785,
     "oxidation_states": [
       "-2",
       "-1",
@@ -1206,8 +1206,8 @@
     "atomic_radius_pm": 135,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 760.4,
-    "electron_affinity_kj_mol": 63.7,
-    "electron_gain_enthalpy_kj_mol": -63.7,
+    "electron_affinity_kj_mol": 63.898,
+    "electron_gain_enthalpy_kj_mol": -63.898,
     "oxidation_states": [
       "-1",
       "+1",
@@ -1255,8 +1255,8 @@
     "atomic_radius_pm": 135,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 737.1,
-    "electron_affinity_kj_mol": 112,
-    "electron_gain_enthalpy_kj_mol": -112,
+    "electron_affinity_kj_mol": 111.65,
+    "electron_gain_enthalpy_kj_mol": -111.65,
     "oxidation_states": [
       "-1",
       "+1",
@@ -1305,8 +1305,8 @@
     "atomic_radius_pm": 135,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 745.5,
-    "electron_affinity_kj_mol": 118.4,
-    "electron_gain_enthalpy_kj_mol": -118.4,
+    "electron_affinity_kj_mol": 119.235,
+    "electron_gain_enthalpy_kj_mol": -119.235,
     "oxidation_states": [
       "+1",
       "+2",
@@ -1353,8 +1353,8 @@
     "atomic_radius_pm": 135,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 906.4,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -58,
+    "electron_gain_enthalpy_kj_mol": 58,
     "oxidation_states": [
       "+1",
       "+2"
@@ -1394,8 +1394,8 @@
     "atomic_radius_pm": 130,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 578.8,
-    "electron_affinity_kj_mol": 28.9,
-    "electron_gain_enthalpy_kj_mol": -28.9,
+    "electron_affinity_kj_mol": 41,
+    "electron_gain_enthalpy_kj_mol": -41,
     "oxidation_states": [
       "+1",
       "+2",
@@ -1437,8 +1437,8 @@
     "atomic_radius_pm": 125,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 762,
-    "electron_affinity_kj_mol": 119,
-    "electron_gain_enthalpy_kj_mol": -119,
+    "electron_affinity_kj_mol": 118.9352,
+    "electron_gain_enthalpy_kj_mol": -118.9352,
     "oxidation_states": [
       "-4",
       "+1",
@@ -1484,8 +1484,8 @@
     "atomic_radius_pm": 115,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 947,
-    "electron_affinity_kj_mol": 78,
-    "electron_gain_enthalpy_kj_mol": -78,
+    "electron_affinity_kj_mol": 77.65,
+    "electron_gain_enthalpy_kj_mol": -77.65,
     "oxidation_states": [
       "-3",
       "+2",
@@ -1529,8 +1529,8 @@
     "atomic_radius_pm": 115,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 941,
-    "electron_affinity_kj_mol": 195,
-    "electron_gain_enthalpy_kj_mol": -195,
+    "electron_affinity_kj_mol": 194.9587,
+    "electron_gain_enthalpy_kj_mol": -194.9587,
     "oxidation_states": [
       "-2",
       "+1",
@@ -1576,8 +1576,8 @@
     "atomic_radius_pm": 115,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 1139.9,
-    "electron_affinity_kj_mol": 324.6,
-    "electron_gain_enthalpy_kj_mol": -324.6,
+    "electron_affinity_kj_mol": 324.537,
+    "electron_gain_enthalpy_kj_mol": -324.537,
     "oxidation_states": [
       "-1",
       "+1",
@@ -1625,8 +1625,8 @@
     "atomic_radius_pm": 117,
     "atomic_radius_type": "covalent single",
     "first_ionization_energy_kj_mol": 1350.8,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -96,
+    "electron_gain_enthalpy_kj_mol": 96,
     "oxidation_states": [
       "+2"
     ],
@@ -1664,8 +1664,8 @@
     "atomic_radius_pm": 235,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 403,
-    "electron_affinity_kj_mol": 46.9,
-    "electron_gain_enthalpy_kj_mol": -46.9,
+    "electron_affinity_kj_mol": 46.884,
+    "electron_gain_enthalpy_kj_mol": -46.884,
     "oxidation_states": [
       "-1",
       "+1"
@@ -1705,8 +1705,8 @@
     "atomic_radius_pm": 200,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 549.5,
-    "electron_affinity_kj_mol": 5.03,
-    "electron_gain_enthalpy_kj_mol": -5.03,
+    "electron_affinity_kj_mol": 5.023,
+    "electron_gain_enthalpy_kj_mol": -5.023,
     "oxidation_states": [
       "+1",
       "+2"
@@ -1789,8 +1789,8 @@
     "atomic_radius_pm": 155,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 640.1,
-    "electron_affinity_kj_mol": 41.1,
-    "electron_gain_enthalpy_kj_mol": -41.1,
+    "electron_affinity_kj_mol": 41.806,
+    "electron_gain_enthalpy_kj_mol": -41.806,
     "oxidation_states": [
       "+1",
       "+2",
@@ -1837,8 +1837,8 @@
     "atomic_radius_pm": 145,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 652.1,
-    "electron_affinity_kj_mol": 86.1,
-    "electron_gain_enthalpy_kj_mol": -86.1,
+    "electron_affinity_kj_mol": 88.516,
+    "electron_gain_enthalpy_kj_mol": -88.516,
     "oxidation_states": [
       "-1",
       "+2",
@@ -1890,8 +1890,8 @@
     "atomic_radius_pm": 145,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 684.3,
-    "electron_affinity_kj_mol": 71.9,
-    "electron_gain_enthalpy_kj_mol": -71.9,
+    "electron_affinity_kj_mol": 72.1,
+    "electron_gain_enthalpy_kj_mol": -72.1,
     "oxidation_states": [
       "-2",
       "-1",
@@ -2004,8 +2004,8 @@
     "atomic_radius_pm": 130,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 710.2,
-    "electron_affinity_kj_mol": 101.3,
-    "electron_gain_enthalpy_kj_mol": -101.3,
+    "electron_affinity_kj_mol": 100.96,
+    "electron_gain_enthalpy_kj_mol": -100.96,
     "oxidation_states": [
       "-2",
       "+1",
@@ -2065,8 +2065,8 @@
     "atomic_radius_pm": 135,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 719.7,
-    "electron_affinity_kj_mol": 109.7,
-    "electron_gain_enthalpy_kj_mol": -109.7,
+    "electron_affinity_kj_mol": 110.27,
+    "electron_gain_enthalpy_kj_mol": -110.27,
     "oxidation_states": [
       "-1",
       "+1",
@@ -2122,8 +2122,8 @@
     "atomic_radius_pm": 140,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 804.4,
-    "electron_affinity_kj_mol": 53.7,
-    "electron_gain_enthalpy_kj_mol": -53.7,
+    "electron_affinity_kj_mol": 54.24,
+    "electron_gain_enthalpy_kj_mol": -54.24,
     "oxidation_states": [
       "+2",
       "+4"
@@ -2169,8 +2169,8 @@
     "atomic_radius_pm": 160,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 731,
-    "electron_affinity_kj_mol": 125.6,
-    "electron_gain_enthalpy_kj_mol": -125.6,
+    "electron_affinity_kj_mol": 125.862,
+    "electron_gain_enthalpy_kj_mol": -125.862,
     "oxidation_states": [
       "+1",
       "+2",
@@ -2217,8 +2217,8 @@
     "atomic_radius_pm": 155,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 867.8,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -68,
+    "electron_gain_enthalpy_kj_mol": 68,
     "oxidation_states": [
       "+1",
       "+2"
@@ -2258,8 +2258,8 @@
     "atomic_radius_pm": 155,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 558.3,
-    "electron_affinity_kj_mol": 28.9,
-    "electron_gain_enthalpy_kj_mol": -28.9,
+    "electron_affinity_kj_mol": 37.043,
+    "electron_gain_enthalpy_kj_mol": -37.043,
     "oxidation_states": [
       "+1",
       "+2",
@@ -2301,8 +2301,8 @@
     "atomic_radius_pm": 145,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 708.6,
-    "electron_affinity_kj_mol": 107.3,
-    "electron_gain_enthalpy_kj_mol": -107.3,
+    "electron_affinity_kj_mol": 107.2984,
+    "electron_gain_enthalpy_kj_mol": -107.2984,
     "oxidation_states": [
       "-4",
       "+2",
@@ -2344,8 +2344,8 @@
     "atomic_radius_pm": 145,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 834,
-    "electron_affinity_kj_mol": 103.2,
-    "electron_gain_enthalpy_kj_mol": -103.2,
+    "electron_affinity_kj_mol": 101.059,
+    "electron_gain_enthalpy_kj_mol": -101.059,
     "oxidation_states": [
       "-3",
       "+3",
@@ -2387,8 +2387,8 @@
     "atomic_radius_pm": 140,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 869.3,
-    "electron_affinity_kj_mol": 190.2,
-    "electron_gain_enthalpy_kj_mol": -190.2,
+    "electron_affinity_kj_mol": 190.161,
+    "electron_gain_enthalpy_kj_mol": -190.161,
     "oxidation_states": [
       "-2",
       "+2",
@@ -2434,8 +2434,8 @@
     "atomic_radius_pm": 140,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 1008.4,
-    "electron_affinity_kj_mol": 295.2,
-    "electron_gain_enthalpy_kj_mol": -295.2,
+    "electron_affinity_kj_mol": 295.1531,
+    "electron_gain_enthalpy_kj_mol": -295.1531,
     "oxidation_states": [
       "-1",
       "+1",
@@ -2483,8 +2483,8 @@
     "atomic_radius_pm": 131,
     "atomic_radius_type": "covalent single",
     "first_ionization_energy_kj_mol": 1170.4,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -77,
+    "electron_gain_enthalpy_kj_mol": 77,
     "oxidation_states": [
       "+2",
       "+4",
@@ -2528,8 +2528,8 @@
     "atomic_radius_pm": 260,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 375.7,
-    "electron_affinity_kj_mol": 45.5,
-    "electron_gain_enthalpy_kj_mol": -45.5,
+    "electron_affinity_kj_mol": 45.505,
+    "electron_gain_enthalpy_kj_mol": -45.505,
     "oxidation_states": [
       "-1",
       "+1"
@@ -2569,8 +2569,8 @@
     "atomic_radius_pm": 215,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 502.9,
-    "electron_affinity_kj_mol": 13.95,
-    "electron_gain_enthalpy_kj_mol": -13.95,
+    "electron_affinity_kj_mol": 13.954,
+    "electron_gain_enthalpy_kj_mol": -13.954,
     "oxidation_states": [
       "+2"
     ],
@@ -2611,8 +2611,8 @@
     "atomic_radius_pm": 195,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 538.1,
-    "electron_affinity_kj_mol": 48,
-    "electron_gain_enthalpy_kj_mol": -48,
+    "electron_affinity_kj_mol": 53,
+    "electron_gain_enthalpy_kj_mol": -53,
     "oxidation_states": [
       "+2",
       "+3"
@@ -2658,8 +2658,8 @@
     "atomic_radius_pm": 185,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 534.4,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 55,
+    "electron_gain_enthalpy_kj_mol": -55,
     "oxidation_states": [
       "+2",
       "+3",
@@ -2704,8 +2704,8 @@
     "atomic_radius_pm": 185,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 527,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 93,
+    "electron_gain_enthalpy_kj_mol": -93,
     "oxidation_states": [
       "+2",
       "+3",
@@ -2747,8 +2747,8 @@
     "atomic_radius_pm": 185,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 533.1,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 184.87,
+    "electron_gain_enthalpy_kj_mol": -184.87,
     "oxidation_states": [
       "+2",
       "+3"
@@ -2788,8 +2788,8 @@
     "atomic_radius_pm": 185,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 540,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 12.45,
+    "electron_gain_enthalpy_kj_mol": -12.45,
     "oxidation_states": [
       "+3"
     ],
@@ -2827,8 +2827,8 @@
     "atomic_radius_pm": 185,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 544.5,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 15.63,
+    "electron_gain_enthalpy_kj_mol": -15.63,
     "oxidation_states": [
       "+2",
       "+3"
@@ -2868,8 +2868,8 @@
     "atomic_radius_pm": 185,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 547.1,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 11.2,
+    "electron_gain_enthalpy_kj_mol": -11.2,
     "oxidation_states": [
       "+2",
       "+3"
@@ -2912,8 +2912,8 @@
     "atomic_radius_pm": 180,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 593.4,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 13.22,
+    "electron_gain_enthalpy_kj_mol": -13.22,
     "oxidation_states": [
       "+1",
       "+2",
@@ -2958,8 +2958,8 @@
     "atomic_radius_pm": 175,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 565.8,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 112.4,
+    "electron_gain_enthalpy_kj_mol": -112.4,
     "oxidation_states": [
       "+1",
       "+3",
@@ -3001,8 +3001,8 @@
     "atomic_radius_pm": 175,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 573,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 33.96,
+    "electron_gain_enthalpy_kj_mol": -33.96,
     "oxidation_states": [
       "+2",
       "+3"
@@ -3042,8 +3042,8 @@
     "atomic_radius_pm": 175,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 581,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 32.61,
+    "electron_gain_enthalpy_kj_mol": -32.61,
     "oxidation_states": [
       "+3"
     ],
@@ -3081,8 +3081,8 @@
     "atomic_radius_pm": 175,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 589.3,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 30.1,
+    "electron_gain_enthalpy_kj_mol": -30.1,
     "oxidation_states": [
       "+3"
     ],
@@ -3120,8 +3120,8 @@
     "atomic_radius_pm": 175,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 596.7,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 99,
+    "electron_gain_enthalpy_kj_mol": -99,
     "oxidation_states": [
       "+2",
       "+3"
@@ -3161,8 +3161,8 @@
     "atomic_radius_pm": 175,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 603.4,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": -1.93,
+    "electron_gain_enthalpy_kj_mol": 1.93,
     "oxidation_states": [
       "+2",
       "+3"
@@ -3202,8 +3202,8 @@
     "atomic_radius_pm": 175,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 523.5,
-    "electron_affinity_kj_mol": 50,
-    "electron_gain_enthalpy_kj_mol": -50,
+    "electron_affinity_kj_mol": 33.4,
+    "electron_gain_enthalpy_kj_mol": -33.4,
     "oxidation_states": [
       "+3"
     ],
@@ -3241,8 +3241,8 @@
     "atomic_radius_pm": 155,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 658.5,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": 17.18,
+    "electron_gain_enthalpy_kj_mol": -17.18,
     "oxidation_states": [
       "+2",
       "+3",
@@ -3331,8 +3331,8 @@
     "atomic_radius_pm": 135,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 770,
-    "electron_affinity_kj_mol": 78.6,
-    "electron_gain_enthalpy_kj_mol": -78.6,
+    "electron_affinity_kj_mol": 78.76,
+    "electron_gain_enthalpy_kj_mol": -78.76,
     "oxidation_states": [
       "-2",
       "-1",
@@ -3384,8 +3384,8 @@
     "atomic_radius_pm": 135,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 760,
-    "electron_affinity_kj_mol": 14.5,
-    "electron_gain_enthalpy_kj_mol": -14.5,
+    "electron_affinity_kj_mol": 5.8273,
+    "electron_gain_enthalpy_kj_mol": -5.8273,
     "oxidation_states": [
       "-3",
       "-1",
@@ -3439,8 +3439,8 @@
     "atomic_radius_pm": 130,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 840,
-    "electron_affinity_kj_mol": 106.1,
-    "electron_gain_enthalpy_kj_mol": -106.1,
+    "electron_affinity_kj_mol": 103.99,
+    "electron_gain_enthalpy_kj_mol": -103.99,
     "oxidation_states": [
       "-2",
       "+1",
@@ -3494,8 +3494,8 @@
     "atomic_radius_pm": 135,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 880,
-    "electron_affinity_kj_mol": 151,
-    "electron_gain_enthalpy_kj_mol": -151,
+    "electron_affinity_kj_mol": 150.94,
+    "electron_gain_enthalpy_kj_mol": -150.94,
     "oxidation_states": [
       "-3",
       "-1",
@@ -3554,8 +3554,8 @@
     "atomic_radius_pm": 135,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 870,
-    "electron_affinity_kj_mol": 205.3,
-    "electron_gain_enthalpy_kj_mol": -205.3,
+    "electron_affinity_kj_mol": 205.041,
+    "electron_gain_enthalpy_kj_mol": -205.041,
     "oxidation_states": [
       "+2",
       "+4",
@@ -3605,8 +3605,8 @@
     "atomic_radius_pm": 135,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 890.1,
-    "electron_affinity_kj_mol": 222.8,
-    "electron_gain_enthalpy_kj_mol": -222.8,
+    "electron_affinity_kj_mol": 222.747,
+    "electron_gain_enthalpy_kj_mol": -222.747,
     "oxidation_states": [
       "-1",
       "+1",
@@ -3655,8 +3655,8 @@
     "atomic_radius_pm": 150,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 1007.1,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -48,
+    "electron_gain_enthalpy_kj_mol": 48,
     "oxidation_states": [
       "+1",
       "+2",
@@ -3698,8 +3698,8 @@
     "atomic_radius_pm": 190,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 589.4,
-    "electron_affinity_kj_mol": 19.2,
-    "electron_gain_enthalpy_kj_mol": -19.2,
+    "electron_affinity_kj_mol": 36.4,
+    "electron_gain_enthalpy_kj_mol": -36.4,
     "oxidation_states": [
       "+1",
       "+3"
@@ -3739,8 +3739,8 @@
     "atomic_radius_pm": 180,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 715.6,
-    "electron_affinity_kj_mol": 35.1,
-    "electron_gain_enthalpy_kj_mol": -35.1,
+    "electron_affinity_kj_mol": 34.4204,
+    "electron_gain_enthalpy_kj_mol": -34.4204,
     "oxidation_states": [
       "-4",
       "+2",
@@ -3782,8 +3782,8 @@
     "atomic_radius_pm": 160,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 703,
-    "electron_affinity_kj_mol": 91.2,
-    "electron_gain_enthalpy_kj_mol": -91.2,
+    "electron_affinity_kj_mol": 90.924,
+    "electron_gain_enthalpy_kj_mol": -90.924,
     "oxidation_states": [
       "-3",
       "+3",
@@ -3825,8 +3825,8 @@
     "atomic_radius_pm": 190,
     "atomic_radius_type": "empirical",
     "first_ionization_energy_kj_mol": 812.1,
-    "electron_affinity_kj_mol": 183.3,
-    "electron_gain_enthalpy_kj_mol": -183.3,
+    "electron_affinity_kj_mol": 136,
+    "electron_gain_enthalpy_kj_mol": -136,
     "oxidation_states": [
       "-2",
       "+2",
@@ -3870,8 +3870,8 @@
     "atomic_radius_pm": 147,
     "atomic_radius_type": "covalent single",
     "first_ionization_energy_kj_mol": 899.003,
-    "electron_affinity_kj_mol": 270.1,
-    "electron_gain_enthalpy_kj_mol": -270.1,
+    "electron_affinity_kj_mol": 233,
+    "electron_gain_enthalpy_kj_mol": -233,
     "oxidation_states": [
       "-1",
       "+1",
@@ -3917,8 +3917,8 @@
     "atomic_radius_pm": 142,
     "atomic_radius_type": "covalent single",
     "first_ionization_energy_kj_mol": 1037,
-    "electron_affinity_kj_mol": 0,
-    "electron_gain_enthalpy_kj_mol": 0,
+    "electron_affinity_kj_mol": -68,
+    "electron_gain_enthalpy_kj_mol": 68,
     "oxidation_states": [
       "+2"
     ],
@@ -4723,8 +4723,8 @@
     "atomic_radius_pm": null,
     "atomic_radius_type": "calculated",
     "first_ionization_energy_kj_mol": 580,
-    "electron_affinity_kj_mol": null,
-    "electron_gain_enthalpy_kj_mol": null,
+    "electron_affinity_kj_mol": 0,
+    "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
       "+4"
     ],
@@ -4762,8 +4762,8 @@
     "atomic_radius_pm": null,
     "atomic_radius_type": "calculated",
     "first_ionization_energy_kj_mol": null,
-    "electron_affinity_kj_mol": null,
-    "electron_gain_enthalpy_kj_mol": null,
+    "electron_affinity_kj_mol": 0,
+    "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
       "+5"
     ],
@@ -4801,8 +4801,8 @@
     "atomic_radius_pm": null,
     "atomic_radius_type": "calculated",
     "first_ionization_energy_kj_mol": null,
-    "electron_affinity_kj_mol": null,
-    "electron_gain_enthalpy_kj_mol": null,
+    "electron_affinity_kj_mol": 0,
+    "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
       "+6"
     ],
@@ -4840,8 +4840,8 @@
     "atomic_radius_pm": null,
     "atomic_radius_type": "calculated",
     "first_ionization_energy_kj_mol": null,
-    "electron_affinity_kj_mol": null,
-    "electron_gain_enthalpy_kj_mol": null,
+    "electron_affinity_kj_mol": 0,
+    "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
       "+7"
     ],
@@ -4879,8 +4879,8 @@
     "atomic_radius_pm": null,
     "atomic_radius_type": "calculated",
     "first_ionization_energy_kj_mol": null,
-    "electron_affinity_kj_mol": null,
-    "electron_gain_enthalpy_kj_mol": null,
+    "electron_affinity_kj_mol": 0,
+    "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
       "+8"
     ],
@@ -4918,8 +4918,8 @@
     "atomic_radius_pm": null,
     "atomic_radius_type": "calculated",
     "first_ionization_energy_kj_mol": null,
-    "electron_affinity_kj_mol": null,
-    "electron_gain_enthalpy_kj_mol": null,
+    "electron_affinity_kj_mol": 0,
+    "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
     "melting_point_k": null,
     "boiling_point_k": null,
@@ -4956,8 +4956,8 @@
     "atomic_radius_pm": null,
     "atomic_radius_type": "calculated",
     "first_ionization_energy_kj_mol": null,
-    "electron_affinity_kj_mol": null,
-    "electron_gain_enthalpy_kj_mol": null,
+    "electron_affinity_kj_mol": 0,
+    "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
     "melting_point_k": null,
     "boiling_point_k": null,
@@ -5035,8 +5035,8 @@
     "atomic_radius_pm": null,
     "atomic_radius_type": "calculated",
     "first_ionization_energy_kj_mol": null,
-    "electron_affinity_kj_mol": null,
-    "electron_gain_enthalpy_kj_mol": null,
+    "electron_affinity_kj_mol": 0,
+    "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
     "melting_point_k": 283,
     "boiling_point_k": 340,
@@ -5105,8 +5105,8 @@
     "atomic_radius_pm": null,
     "atomic_radius_type": "calculated",
     "first_ionization_energy_kj_mol": null,
-    "electron_affinity_kj_mol": null,
-    "electron_gain_enthalpy_kj_mol": null,
+    "electron_affinity_kj_mol": 0,
+    "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
     "melting_point_k": 340,
     "boiling_point_k": 420,
