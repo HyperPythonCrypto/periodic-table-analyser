@@ -136,7 +136,24 @@ function markdown(source){
  flushParagraph();flushList();flushQuote();return out.join("");
 }
 function renderMath(container){
- if(typeof window.renderMathInElement==="function"&&container)window.renderMathInElement(container,{delimiters:[{left:"\\[",right:"\\]",display:true},{left:"$$",right:"$$",display:true},{left:"\\(",right:"\\)",display:false},{left:"$",right:"$",display:false}],throwOnError:false,strict:"ignore",ignoredTags:["script","noscript","style","textarea","pre","code"]});
+ if(!container)return;
+ if(typeof window.renderMathInElement!=="function"){
+  console.error("KaTeX auto-render is unavailable. Check the KaTeX script request and load order.");
+  return;
+ }
+ try{
+  window.renderMathInElement(container,{
+   delimiters:[
+    {left:"\\[",right:"\\]",display:true},
+    {left:"$",right:"$",display:true},
+    {left:"\\(",right:"\\)",display:false},
+    {left:"$",right:"$",display:false}
+   ],
+   throwOnError:false,
+   strict:"ignore",
+   ignoredTags:["script","noscript","style","textarea","pre","code"]
+  });
+ }catch(error){console.error("KaTeX rendering failed:",error);}
 }
 async function elementMustKnows(){const e=state.preview||state.selected;if(!e)return;const key="pt-analyser-must-knows-v1:"+e.symbol,old=localStorage.getItem(key);$("#ai-output").innerHTML='<div class="analysis-card">Finding the most interesting things about '+esc(e.name)+'…</div>';if(old){$("#ai-output").innerHTML='<div class="analysis-card">'+markdown(old)+'</div>';renderMath($("#ai-output"));return}try{const answer=await apiAsk({mode:"must_knows",elementData:e});localStorage.setItem(key,answer);$("#ai-output").innerHTML='<div class="analysis-card">'+markdown(answer)+'</div>';renderMath($("#ai-output"))}catch(err){$("#ai-output").innerHTML='<div class="analysis-card">'+esc(err.message)+'</div>'}}
 function closeDoubt(){$("#doubt-modal").classList.remove("open");$("#doubt-modal").classList.add("hidden")}function showChat(){const e=state.selected||state.preview;$("#doubt-context").textContent=e?"Currently discussing "+e.name+" ("+e.symbol+", Z = "+e.atomic_number+"). You can also ask a general chemistry question.":"No element selected. Ask a general chemistry question, or select an element first.";$("#doubt-output").innerHTML='<section class="chat-box"><h3>DOUBT MODE</h3><div class="chat-log" id="chat-log" aria-live="polite"></div><form class="chat-form" id="chat-form"><input id="chat-question" placeholder="Ask your chemistry doubt…" required autocomplete="off"><button type="submit">Send</button></form></section>';$("#doubt-modal").classList.remove("hidden");$("#doubt-modal").classList.add("open");$("#chat-form").onsubmit=sendChat;requestAnimationFrame(()=>$("#chat-question")?.focus())}
