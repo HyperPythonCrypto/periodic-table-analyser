@@ -37,10 +37,17 @@ export async function onRequestPost({request,env}){
   const data=await response.json(),answer=data.choices?.[0]?.message?.content;
   if(typeof answer==="string"&&answer.trim()){
    const cleaned=answer.trim();
-   const letterCount=(cleaned.match(/[a-z]/gi)||[]).length;
-   const lowercaseTCount=(cleaned.match(/t/g)||[]).length;
-   if(cleaned.length>240&&letterCount>120&&lowercaseTCount/letterCount<0.006){
-    lastFailure={status:502,error:"Provider returned malformed text (character-integrity check failed)."};
+   // Validate ordinary prose separately from equations: a provider that has
+   // dropped lowercase 't' must not silently return visibly corrupted text.
+   const prose=cleaned
+    .replace(/\$\$[\s\S]*?\$\$/g," ")
+    .replace(/\\\[[\s\S]*?\\\]/g," ")
+    .replace(/\\\([\s\S]*?\\\)/g," ")
+    .replace(/\$(?!\s)[^$\n]+?\$/g," ");
+   const letterCount=(prose.match(/[a-z]/gi)||[]).length;
+   const lowercaseTCount=(prose.match(/t/g)||[]).length;
+   if(letterCount>=80&&lowercaseTCount/letterCount<0.006){
+    lastFailure={status:502,error:"Provider returned malformed prose (lowercase-t integrity check failed)."};
     continue;
    }
    return json({answer:cleaned,provider:p.name});
