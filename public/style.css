@@ -802,16 +802,17 @@ body.compare-mode #doubt-modal{display:none!important}
 }
 
 
-/* Stable native typography for generated prose. Let KaTeX own every
-   mathematical font so its Main/Math/AMS glyph mappings remain intact. */
-.doubt-dialog .chat-assistant-message{
-  font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;
+/* Isolate generated prose from webfont glyph/feature issues. KaTeX keeps
+   its bundled math fonts; the rest of the application continues using Inter. */
+.doubt-dialog .chat-assistant-message,
+#ai-output .analysis-card{
+  font-family:Arial,"Liberation Sans",sans-serif!important;
   font-variant:normal!important;
-  font-variant-ligatures:normal!important;
-  font-feature-settings:normal!important;
-  font-kerning:auto!important;
+  font-variant-ligatures:none!important;
+  font-feature-settings:"liga" 0,"clig" 0,"calt" 0!important;
+  font-kerning:none!important;
   font-synthesis:weight style!important;
-  text-rendering:auto!important;
+  text-rendering:optimizeLegibility!important;
   letter-spacing:normal!important;
   word-spacing:normal!important;
   transform:none!important;
