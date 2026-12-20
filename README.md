@@ -15,8 +15,18 @@ Install Wrangler, then run `wrangler pages dev public`.
 ## AI endpoint
 POST `/api/ask` with `mode` (`deep_dive` or `doubt`), `elementData`, optional `userDoubt`, and optional `chatHistory`. Provider keys remain server-side. Groq is attempted first; Gemini is fallback.
 
-## Data notes
-Expected configurations are generated from the simple Madelung filling sequence. Actual configurations use the source dataset's semantic configuration strings with a curated set of commonly taught transition/f-block cases. The simple Aufbau sequence is a teaching baseline, not a full many-electron calculation. Heavy-element configurations and energy-close cases can vary by reference; verify exam-specific treatment against the prescribed text. Trend notes are qualitative.
+## Data pipeline
+
+The browser loads the merged element records from `/api/elements`. The Cloudflare Pages Function fetches two public, machine-readable sources and merges them with the repository's curated JEE dataset:
+
+1. **Primary reference — Bowserinator/Periodic-Table-JSON**: atomic masses, group/period/block, element categories, electron configurations, shells, electron affinities, ionization-energy series, electronegativities, melting/boiling points and density. The upstream dataset is licensed CC BY-SA 3.0; attribution and the ShareAlike terms apply to adapted dataset content.
+2. **Secondary reference — PubChem PUG REST Periodic Table**: independent fallback/enrichment for atomic mass, electronegativity, atomic radius, first ionization energy, electron affinity, oxidation states, standard state, melting/boiling points and density. PubChem is maintained by the U.S. National Library of Medicine; U.S. government-produced data are generally public domain.
+
+The merge is deliberately non-destructive: existing repository values and JEE-specific fields remain authoritative; Bowserinator fills missing fields first, and PubChem fills remaining gaps. The local `public/data/periodic_table.json` remains the offline fallback if either external source or the API endpoint is unavailable.
+
+**Unit/sign normalization:** Bowserinator ionization energies and electron affinities are in kJ mol⁻¹. PubChem's periodic-table ionization energy and electron affinity are in eV and are converted using 1 eV per particle = 96.4853321233 kJ mol⁻¹. Electron affinity is positive for energy released; NCERT electron-gain enthalpy is stored with the opposite sign, ΔegH = −EA. PubChem's atomic radius is in pm. Gas densities are converted from g L⁻¹ to g cm⁻³ where applicable.
+
+The endpoint caches upstream responses at the Cloudflare edge to reduce repeated requests. If both sources fail, the app falls back to the committed local dataset.
 
 ## Source
 Element properties and semantic configurations are based on Bowserinator/Periodic-Table-JSON (https://github.com/Bowserinator/Periodic-Table-JSON).
