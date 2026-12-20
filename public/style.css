@@ -318,3 +318,20 @@ html,body{width:100%;height:100%;overflow:hidden}
  font:500 13px/1.55 "DM Mono",monospace;white-space:normal;
  box-shadow:0 12px 40px rgba(0,0,0,.35);
 }
+
+
+.radius-type-controls{
+ display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;
+}
+.radius-type-controls button{
+ flex:1 1 auto;min-width:calc(33.333% - 5px);padding:6px 7px;
+ border:1px solid var(--border,#343943);border-radius:6px;
+ background:rgba(255,255,255,.035);color:var(--muted,#a7afbd);
+ font:500 10px/1.25 inherit;cursor:pointer;white-space:normal;
+ transition:background .16s ease,border-color .16s ease,color .16s ease;
+}
+.radius-type-controls button:hover{border-color:var(--accent,#32b9ff);color:var(--text,#f2f5fa)}
+.radius-type-controls button.active{
+ background:rgba(39,174,255,.14);border-color:var(--accent,#32b9ff);
+ color:var(--accent,#55c5ff);
+}
