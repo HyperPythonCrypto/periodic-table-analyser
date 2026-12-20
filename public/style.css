@@ -721,3 +721,34 @@ body.compare-mode #doubt-modal{display:none!important}
 .doubt-dialog .chat-assistant-message h4{margin-top:14px!important;margin-bottom:6px!important}
 .doubt-dialog .chat-assistant-message ul,
 .doubt-dialog .chat-assistant-message ol{margin-top:6px!important;margin-bottom:8px!important}
+
+
+/* Larger Ask-a-Doubt workspace */
+.doubt-dialog{
+  width:min(920px,94vw)!important;
+  height:min(820px,88vh)!important;
+  max-height:88vh!important;
+  padding:26px!important;
+}
+.doubt-dialog .chat-box{
+  display:flex!important;
+  flex:1 1 auto!important;
+  min-height:0!important;
+  flex-direction:column!important;
+}
+.doubt-dialog .chat-log{
+  flex:1 1 auto!important;
+  min-height:220px!important;
+  max-height:none!important;
+}
+@media(max-width:600px){
+  .doubt-dialog{
+    width:100%!important;
+    height:90vh!important;
+    max-height:90vh!important;
+    padding:15px!important;
+  }
+  .doubt-dialog .chat-log{
+    min-height:160px!important;
+  }
+}
