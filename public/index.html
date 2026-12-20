@@ -16,6 +16,7 @@
    <button id="search-open" class="dock-search" title="Search elements (/)">🔍</button>
    <button id="compare-open" class="dock-button compare">⇄ Compare</button>
    <button id="trends-open" class="dock-button trends">↗ Trends</button>
+   <button id="definitions-open" class="dock-button definitions">Defs</button>
    <select id="anomaly-filter" aria-label="Anomaly filter"><option value="all">All Elements</option><option value="aufbau">Aufbau Exceptions</option><option value="ionization">Ionization Anomalies</option><option value="electron">Electron Affinity</option><option value="radius">Radius &amp; Contraction</option><option value="inert">Inert Pair Effect</option></select>
    <select id="property-mode" aria-label="Property heatmap">
     <option value="exceptions">Exceptions &amp; Blocks</option><option value="electronegativity">Electronegativity</option><option value="ionization">1st Ionization Enthalpy</option><option value="radius">Atomic Radius</option><option value="temperature">State at Temperature</option>
@@ -26,11 +27,8 @@
   <section id="rail-default-content" class="rail-default-content">
    <section class="rail-card preview-card"><div class="card-heading">ELEMENT PREVIEW</div><div id="preview-content" class="preview-content"></div></section>
    <section class="rail-card series-card"><div class="card-heading">CHEMICAL SERIES</div><div id="series-matrix" class="series-matrix"></div></section>
-   <section class="rail-card trend-definition-card">
-    <button id="trend-definition-toggle" class="trend-definition-toggle" aria-expanded="true"><span>PERIODIC TRENDS · DEFINITIONS</span><span class="toggle-mark">−</span></button>
-    <div id="trend-definition-body"><nav id="trend-definition-tabs" class="trend-definition-tabs"></nav><div id="trend-definition-content" class="trend-definition-content"></div></div>
-   </section>
-   <aside id="heatmap-legend" class="heatmap-legend hidden" aria-live="polite"></aside>
+
+   
   </section>
   <aside id="inspector" class="inspector" aria-label="Element inspector"></aside>
  </aside>
@@ -40,6 +38,7 @@
    <div id="lanthanides" class="f-series"></div>
    <div id="actinides" class="f-series"></div>
   </div>
+  <aside id="heatmap-legend" class="heatmap-legend hidden" aria-live="polite"></aside>
  </main>
 </div>
 <section id="search-overlay" class="search-overlay hidden" role="dialog" aria-modal="true" aria-label="Search elements">
@@ -47,6 +46,7 @@
 </section>
 <section id="compare-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Compare elements"><div class="modal-card compare-card"><header class="modal-header"><h2>Compare Elements</h2><button data-close="compare-modal" class="close-button">×</button></header><p class="modal-hint" id="compare-hint">Select two elements from the periodic table.</p><div id="compare-content"></div><button id="compare-reset" class="secondary-button">Choose another pair</button></div></section>
 <section id="trends-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Periodic trends"><div class="modal-card trends-card"><header class="modal-header"><h2>Periodic Trends · JEE / NCERT</h2><button data-close="trends-modal" class="close-button">×</button></header><nav id="trend-filters" class="trend-filters"></nav><div id="trend-content" class="trend-content"></div></div></section>
+<section id="definitions-modal" class="definitions-modal hidden" role="dialog" aria-modal="true" aria-labelledby="definitions-title"><div class="definitions-backdrop"></div><div class="definitions-dialog"><header class="definitions-header"><div><span class="eyebrow">CHEMISTRY REFERENCE</span><h2 id="definitions-title">Periodic Trends Definitions <small>· CBSE / JEE Advanced</small></h2></div><button id="definitions-close" class="close-button" aria-label="Close definitions">×</button></header><nav id="trend-definition-tabs" class="definitions-tabs" aria-label="Trend definition topics"></nav><div id="trend-definition-content" class="definitions-content"></div></div></section>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script type="module" src="/app.js"></script>
