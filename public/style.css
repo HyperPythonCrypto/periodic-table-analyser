@@ -549,3 +549,31 @@ body.compare-mode .element-tile{cursor:crosshair!important}
 body.compare-mode .element-tile:not(.compare-selected){filter:saturate(.82)}
 body.compare-mode .element-tile.compare-selected{outline:2px solid var(--cyan,#00d9ff)!important;outline-offset:2px!important}
 body.compare-mode .compare-banner{pointer-events:auto!important}
+
+
+/* Compare mode: remove analyser controls entirely, leaving only the table and selection banner. */
+body.compare-mode #tool-menu,
+body.compare-mode #search-dock,
+body.compare-mode #heatmap-legend,
+body.compare-mode #element-card-restore,
+body.compare-mode #inspector,
+body.compare-mode .series-matrix,
+body.compare-mode #series-matrix,
+body.compare-mode .dock,
+body.compare-mode .dashboard{
+ display:none!important;
+ visibility:hidden!important;
+ pointer-events:none!important;
+}
+body.compare-mode .compare-banner{
+ display:flex!important;
+ visibility:visible!important;
+ pointer-events:auto!important;
+}
+body.compare-mode .right-stage,
+body.compare-mode #periodic-grid,
+body.compare-mode #elements,
+body.compare-mode #lanthanides,
+body.compare-mode #actinides{
+ pointer-events:auto!important;
+}
