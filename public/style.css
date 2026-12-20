@@ -638,3 +638,23 @@ button{transform-origin:center;}
 }
 #search-open{font-size:25px!important;line-height:1!important}
 #tool-menu-toggle{font-size:18px!important;line-height:1!important}
+
+
+/* ELEMENT CARD STACKING FIX
+   The inspector is the primary interactive surface and must sit above table
+   decorations and floating controls. Intentional blocking dialogs remain above it. */
+#inspector{
+  z-index:2000!important;
+  isolation:isolate;
+}
+#inspector .inspector-head{z-index:5!important}
+#element-card-restore{z-index:1900!important}
+.tool-menu{z-index:1800!important}
+.search-dock{z-index:1800!important}
+.ask-doubt-launcher{z-index:1800!important}
+.compare-banner{z-index:1900!important}
+#heatmap-legend{z-index:1000!important}
+#search-overlay{z-index:3000!important}
+#search-overlay .search-card{z-index:3001!important}
+.modal{z-index:3100!important}
+.definitions-modal{z-index:3200!important}
