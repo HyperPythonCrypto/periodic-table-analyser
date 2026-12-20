@@ -1,1 +1,1195 @@
-{"metadata":{"source":"User-supplied 118-element ionic properties dataset","temperature_K":298.15,"concentration":"Infinite dilution","lattice_convention":"Lattice dissociation enthalpy; cations benchmarked against Cl− and anions against Na+","columns":["ion","mobility_1e4","conductivity_S_cm2_mol","lattice_kJ_mol","lattice_ref"]},"elements":[["H+",36.23,349.6,null,"None (Covalent)"],[null,null,null,null,"None"],["Li+",4.01,38.7,853,"LiCl"],["Be2+",4.66,90,3020,"BeCl2 (Theor.)"],[null,null,null,null,"None (Covalent)"],[null,null,null,null,"None (Covalent)"],["N3-",null,null,5360,"Na3N (Theor.)"],["O2-",null,null,2478,"Na2O (Hydrolyzes in H2O)"],["F-",5.74,55.4,923,"NaF"],[null,null,null,null,"None"],["Na+",5.19,50.1,787,"NaCl"],["Mg2+",5.5,106.1,2526,"MgCl2"],["Al3+",6.53,189,5492,"AlCl3 (Theor.)"],[null,null,null,null,"None (Covalent)"],[null,null,null,null,"None (Covalent)"],["S2-",null,null,2203,"Na2S (Hydrolyzes to HS-)"],["Cl-",7.91,76.3,787,"NaCl"],[null,null,null,null,"None"],["K+",7.62,73.5,715,"KCl"],["Ca2+",6.17,119,2258,"CaCl2"],["Sc3+",6.7,194.1,5025,"ScCl3"],["Ti3+",null,null,4845,"TiCl3"],["V2+",5.39,104,2594,"VCl2"],["Cr3+",6.94,201,5443,"CrCl3"],["Mn2+",5.55,107,2551,"MnCl2"],["Fe2+",5.6,108,2631,"FeCl2"],["Co2+",5.7,110,2691,"CoCl2"],["Ni2+",5.14,99.2,2772,"NiCl2"],["Cu2+",5.56,107.2,2811,"CuCl2"],["Zn2+",5.47,105.6,2734,"ZnCl2"],["Ga3+",6.22,180,5490,"GaCl3 (Theor.)"],[null,null,null,null,"None (Covalent)"],[null,null,null,null,"None (Covalent)"],["Se2-",null,null,2088,"Na2Se"],["Br-",8.09,78.1,747,"NaBr"],[null,null,null,null,"None"],["Rb+",8.06,77.8,689,"RbCl"],["Sr2+",6.16,118.9,2156,"SrCl2"],["Y3+",6.43,186,4653,"YCl3"],["Zr4+",null,null,8840,"ZrCl4 (Theor.)"],[null,null,null,null,"None (Covalent)"],[null,null,null,null,"None (Covalent)"],[null,null,null,null,"None"],["Ru3+",null,null,4910,"RuCl3"],["Rh3+",null,null,4980,"RhCl3"],["Pd2+",5.39,104,2778,"PdCl2"],["Ag+",6.42,61.9,915,"AgCl"],["Cd2+",5.6,108,2552,"CdCl2"],["In3+",6.43,186.3,5060,"InCl3"],["Sn2+",5.7,110,2305,"SnCl2"],[null,null,null,null,"None (Covalent)"],["Te2-",null,null,1954,"Na2Te"],["I-",7.96,76.8,704,"NaI"],[null,null,null,null,"None"],["Cs+",8,77.2,659,"CsCl"],["Ba2+",6.6,127.3,2056,"BaCl2"],["La3+",7.22,209.1,4381,"LaCl3"],["Ce3+",7.23,209.4,4423,"CeCl3"],["Pr3+",7.21,208.8,4456,"PrCl3"],["Nd3+",7.19,208.2,4481,"NdCl3"],["Pm3+",7.16,207.3,4510,"PmCl3 (Est.)"],["Sm3+",7.1,205.5,4535,"SmCl3"],["Eu3+",7.03,203.4,4556,"EuCl3"],["Gd3+",6.98,201.9,4581,"GdCl3"],["Tb3+",6.89,199.5,4607,"TbCl3"],["Dy3+",6.8,196.8,4632,"DyCl3"],["Ho3+",6.87,198.9,4657,"HoCl3"],["Er3+",6.83,197.7,4682,"ErCl3"],["Tm3+",6.78,196.2,4707,"TmCl3"],["Yb3+",6.8,196.8,4732,"YbCl3"],["Lu3+",6.71,194.1,4757,"LuCl3"],["Hf4+",null,null,8910,"HfCl4 (Theor.)"],[null,null,null,null,"None (Covalent)"],[null,null,null,null,"None (Covalent)"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],["Pt2+",null,null,2840,"PtCl2"],["Au+",null,null,1033,"AuCl"],["Hg2+",6.59,127.2,2653,"HgCl2 (Largely covalent)"],["Tl+",7.74,74.7,732,"TlCl"],["Pb2+",7.36,142,2269,"PbCl2"],["Bi3+",null,null,4620,"BiCl3 (Hydrolyzes to BiOCl)"],[null,null,null,null,"None (Radioactive)"],["At-",null,null,680,"NaAt (Est.)"],[null,null,null,null,"None"],["Fr+",8.05,77.7,648,"FrCl (Est.)"],["Ra2+",6.92,133.6,2008,"RaCl2"],["Ac3+",null,null,4230,"AcCl3"],["Th4+",6.74,260,7980,"ThCl4"],[null,null,null,null,"None"],["U3+",null,null,4380,"UCl3"],[null,null,null,null,"None"],["Pu3+",null,null,4450,"PuCl3"],["Am3+",null,null,4480,"AmCl3"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"],[null,null,null,null,"None"]]}
+{
+  "metadata": {
+    "title": "Ionic properties by element",
+    "version": 1,
+    "source_file": "Pasted markdown(2).md",
+    "record_count": 118,
+    "reference_temperature_C": 25,
+    "aqueous_basis": "Limiting ionic molar conductivity at infinite dilution in water",
+    "mobility_definition": "Aqueous limiting ionic mobility, calculated from lambda_0/(|z|F); this represents hydrated-ion transport in water.",
+    "mobility_unit": "10^-4 cm^2 V^-1 s^-1",
+    "conductivity_unit": "S cm^2 mol^-1",
+    "lattice_enthalpy_unit": "kJ mol^-1",
+    "lattice_enthalpy_sign_convention": "Positive dissociation enthalpy for separating the solid into gaseous ions",
+    "lattice_enthalpy_scope": "Values refer to the specific reference compound listed for each element, not to an isolated element.",
+    "missing_data": "null means no value supplied or no sufficiently supported value included; it is not zero.",
+    "quality_note": "Only values directly compared with the cited reference tables are marked as corrected below. Remaining transition-metal, lanthanide, actinide and other less-common entries are retained from the uploaded file and are not all independently verified."
+  },
+  "audit": {
+    "structural_checks": [
+      "118 records parsed",
+      "Atomic numbers 1 through 118 are contiguous",
+      "Element symbols retained from uploaded file"
+    ],
+    "equation_check": "All non-null mobility values recalculated from the stored conductivity and ionic charge using F = 96485.33212 C mol^-1.",
+    "external_corrections": [
+      {
+        "Z": 4,
+        "field": "lattice_kJ_mol",
+        "from": null,
+        "to": 3017,
+        "ref": "BeCl2",
+        "why": "Published 25 °C lattice enthalpy table reports BeCl2 = 3017 kJ mol−1.",
+        "status": "added from reference"
+      },
+      {
+        "Z": 3,
+        "field": "lattice_kJ_mol",
+        "from": 853,
+        "to": 861,
+        "ref": "LiCl",
+        "why": "Published 25 °C lattice enthalpy table reports LiCl = 861 kJ mol−1."
+      },
+      {
+        "Z": 9,
+        "field": "lattice_kJ_mol",
+        "from": 923,
+        "to": 929,
+        "ref": "NaF",
+        "why": "Published 25 °C lattice enthalpy table reports NaF = 929 kJ mol−1."
+      },
+      {
+        "Z": 35,
+        "field": "lattice_kJ_mol",
+        "from": 747,
+        "to": 751,
+        "ref": "NaBr",
+        "why": "Published 25 °C lattice enthalpy table reports NaBr = 751 kJ mol−1."
+      },
+      {
+        "Z": 53,
+        "field": "lattice_kJ_mol",
+        "from": 704,
+        "to": 700,
+        "ref": "NaI",
+        "why": "Published 25 °C lattice enthalpy table reports NaI = 700 kJ mol−1."
+      },
+      {
+        "Z": 19,
+        "field": "lattice_kJ_mol",
+        "from": 715,
+        "to": 717,
+        "ref": "KCl",
+        "why": "Published 25 °C lattice enthalpy table reports KCl = 717 kJ mol−1."
+      },
+      {
+        "Z": 12,
+        "field": "lattice_kJ_mol",
+        "from": 2526,
+        "to": 2524,
+        "ref": "MgCl2",
+        "why": "Published 25 °C lattice enthalpy table reports MgCl2 = 2524 kJ mol−1."
+      },
+      {
+        "Z": 20,
+        "field": "lattice_kJ_mol",
+        "from": 2258,
+        "to": 2260,
+        "ref": "CaCl2",
+        "why": "Published 25 °C lattice enthalpy table reports CaCl2 = 2260 kJ mol−1."
+      },
+      {
+        "Z": 38,
+        "field": "lattice_kJ_mol",
+        "from": 2156,
+        "to": 2153,
+        "ref": "SrCl2",
+        "why": "Published 25 °C lattice enthalpy table reports SrCl2 = 2153 kJ mol−1."
+      },
+      {
+        "Z": 47,
+        "field": "lattice_kJ_mol",
+        "from": 915,
+        "to": 916,
+        "ref": "AgCl",
+        "why": "Published 25 °C lattice enthalpy table reports AgCl = 916 kJ mol−1."
+      },
+      {
+        "Z": 13,
+        "field": "conductivity_S_cm2_mol",
+        "from": 189,
+        "to": 183,
+        "ref": "Al3+",
+        "why": "Published aqueous limiting ionic conductivity table gives 183.0 S cm² mol−1 for Al3+."
+      }
+    ],
+    "references": [
+      {
+        "description": "Limiting ionic molar conductivities at 25 °C",
+        "url": "https://www.egyankosh.ac.in/bitstream/123456789/43344/1/Unit-4.pdf"
+      },
+      {
+        "description": "Alternative limiting ionic conductivity table",
+        "url": "https://diverdi.colostate.edu/C431/experiments/electrochemistry%20-%20cyclic%20voltammetry/references/electroanalytical%20methods%202010.pdf"
+      },
+      {
+        "description": "Lattice enthalpies at 25 °C",
+        "url": "https://www.chem.tamu.edu/class/majors/chem102h/chem/Topic_6I%20-%20Solubility%20Equilibria.pdf"
+      }
+    ]
+  },
+  "elements": {
+    "1": {
+      "atomic_number": 1,
+      "symbol": "H",
+      "ion": "H+",
+      "mobility_1e4": 36.23,
+      "conductivity_S_cm2_mol": 349.6,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "2": {
+      "atomic_number": 2,
+      "symbol": "He",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "3": {
+      "atomic_number": 3,
+      "symbol": "Li",
+      "ion": "Li+",
+      "mobility_1e4": 4.01,
+      "conductivity_S_cm2_mol": 38.7,
+      "lattice_kJ_mol": 861,
+      "lattice_ref": "LiCl"
+    },
+    "4": {
+      "atomic_number": 4,
+      "symbol": "Be",
+      "ion": "Be2+",
+      "mobility_1e4": 4.66,
+      "conductivity_S_cm2_mol": 90,
+      "lattice_kJ_mol": 3017,
+      "lattice_ref": "BeCl2"
+    },
+    "5": {
+      "atomic_number": 5,
+      "symbol": "B",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "6": {
+      "atomic_number": 6,
+      "symbol": "C",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "7": {
+      "atomic_number": 7,
+      "symbol": "N",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "8": {
+      "atomic_number": 8,
+      "symbol": "O",
+      "ion": "O2-",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 2478,
+      "lattice_ref": "Na2O"
+    },
+    "9": {
+      "atomic_number": 9,
+      "symbol": "F",
+      "ion": "F-",
+      "mobility_1e4": 5.74,
+      "conductivity_S_cm2_mol": 55.4,
+      "lattice_kJ_mol": 929,
+      "lattice_ref": "NaF"
+    },
+    "10": {
+      "atomic_number": 10,
+      "symbol": "Ne",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "11": {
+      "atomic_number": 11,
+      "symbol": "Na",
+      "ion": "Na+",
+      "mobility_1e4": 5.19,
+      "conductivity_S_cm2_mol": 50.1,
+      "lattice_kJ_mol": 787,
+      "lattice_ref": "NaCl"
+    },
+    "12": {
+      "atomic_number": 12,
+      "symbol": "Mg",
+      "ion": "Mg2+",
+      "mobility_1e4": 5.5,
+      "conductivity_S_cm2_mol": 106.1,
+      "lattice_kJ_mol": 2524,
+      "lattice_ref": "MgCl2"
+    },
+    "13": {
+      "atomic_number": 13,
+      "symbol": "Al",
+      "ion": "Al3+",
+      "mobility_1e4": 6.32,
+      "conductivity_S_cm2_mol": 183,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "14": {
+      "atomic_number": 14,
+      "symbol": "Si",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "15": {
+      "atomic_number": 15,
+      "symbol": "P",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "16": {
+      "atomic_number": 16,
+      "symbol": "S",
+      "ion": "S2-",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 2203,
+      "lattice_ref": "Na2S"
+    },
+    "17": {
+      "atomic_number": 17,
+      "symbol": "Cl",
+      "ion": "Cl-",
+      "mobility_1e4": 7.91,
+      "conductivity_S_cm2_mol": 76.3,
+      "lattice_kJ_mol": 787,
+      "lattice_ref": "NaCl"
+    },
+    "18": {
+      "atomic_number": 18,
+      "symbol": "Ar",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "19": {
+      "atomic_number": 19,
+      "symbol": "K",
+      "ion": "K+",
+      "mobility_1e4": 7.62,
+      "conductivity_S_cm2_mol": 73.5,
+      "lattice_kJ_mol": 717,
+      "lattice_ref": "KCl"
+    },
+    "20": {
+      "atomic_number": 20,
+      "symbol": "Ca",
+      "ion": "Ca2+",
+      "mobility_1e4": 6.17,
+      "conductivity_S_cm2_mol": 119,
+      "lattice_kJ_mol": 2260,
+      "lattice_ref": "CaCl2"
+    },
+    "21": {
+      "atomic_number": 21,
+      "symbol": "Sc",
+      "ion": "Sc3+",
+      "mobility_1e4": 6.71,
+      "conductivity_S_cm2_mol": 194.1,
+      "lattice_kJ_mol": 5025,
+      "lattice_ref": "ScCl3"
+    },
+    "22": {
+      "atomic_number": 22,
+      "symbol": "Ti",
+      "ion": "Ti3+",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 4845,
+      "lattice_ref": "TiCl3"
+    },
+    "23": {
+      "atomic_number": 23,
+      "symbol": "V",
+      "ion": "V2+",
+      "mobility_1e4": 5.39,
+      "conductivity_S_cm2_mol": 104,
+      "lattice_kJ_mol": 2594,
+      "lattice_ref": "VCl2"
+    },
+    "24": {
+      "atomic_number": 24,
+      "symbol": "Cr",
+      "ion": "Cr3+",
+      "mobility_1e4": 6.94,
+      "conductivity_S_cm2_mol": 201,
+      "lattice_kJ_mol": 5443,
+      "lattice_ref": "CrCl3"
+    },
+    "25": {
+      "atomic_number": 25,
+      "symbol": "Mn",
+      "ion": "Mn2+",
+      "mobility_1e4": 5.54,
+      "conductivity_S_cm2_mol": 107,
+      "lattice_kJ_mol": 2551,
+      "lattice_ref": "MnCl2"
+    },
+    "26": {
+      "atomic_number": 26,
+      "symbol": "Fe",
+      "ion": "Fe2+",
+      "mobility_1e4": 5.6,
+      "conductivity_S_cm2_mol": 108,
+      "lattice_kJ_mol": 2631,
+      "lattice_ref": "FeCl2"
+    },
+    "27": {
+      "atomic_number": 27,
+      "symbol": "Co",
+      "ion": "Co2+",
+      "mobility_1e4": 5.7,
+      "conductivity_S_cm2_mol": 110,
+      "lattice_kJ_mol": 2691,
+      "lattice_ref": "CoCl2"
+    },
+    "28": {
+      "atomic_number": 28,
+      "symbol": "Ni",
+      "ion": "Ni2+",
+      "mobility_1e4": 5.14,
+      "conductivity_S_cm2_mol": 99.2,
+      "lattice_kJ_mol": 2772,
+      "lattice_ref": "NiCl2"
+    },
+    "29": {
+      "atomic_number": 29,
+      "symbol": "Cu",
+      "ion": "Cu2+",
+      "mobility_1e4": 5.56,
+      "conductivity_S_cm2_mol": 107.2,
+      "lattice_kJ_mol": 2811,
+      "lattice_ref": "CuCl2"
+    },
+    "30": {
+      "atomic_number": 30,
+      "symbol": "Zn",
+      "ion": "Zn2+",
+      "mobility_1e4": 5.47,
+      "conductivity_S_cm2_mol": 105.6,
+      "lattice_kJ_mol": 2734,
+      "lattice_ref": "ZnCl2"
+    },
+    "31": {
+      "atomic_number": 31,
+      "symbol": "Ga",
+      "ion": "Ga3+",
+      "mobility_1e4": 6.22,
+      "conductivity_S_cm2_mol": 180,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "32": {
+      "atomic_number": 32,
+      "symbol": "Ge",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "33": {
+      "atomic_number": 33,
+      "symbol": "As",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "34": {
+      "atomic_number": 34,
+      "symbol": "Se",
+      "ion": "Se2-",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 2088,
+      "lattice_ref": "Na2Se"
+    },
+    "35": {
+      "atomic_number": 35,
+      "symbol": "Br",
+      "ion": "Br-",
+      "mobility_1e4": 8.09,
+      "conductivity_S_cm2_mol": 78.1,
+      "lattice_kJ_mol": 751,
+      "lattice_ref": "NaBr"
+    },
+    "36": {
+      "atomic_number": 36,
+      "symbol": "Kr",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "37": {
+      "atomic_number": 37,
+      "symbol": "Rb",
+      "ion": "Rb+",
+      "mobility_1e4": 8.06,
+      "conductivity_S_cm2_mol": 77.8,
+      "lattice_kJ_mol": 689,
+      "lattice_ref": "RbCl"
+    },
+    "38": {
+      "atomic_number": 38,
+      "symbol": "Sr",
+      "ion": "Sr2+",
+      "mobility_1e4": 6.16,
+      "conductivity_S_cm2_mol": 118.9,
+      "lattice_kJ_mol": 2153,
+      "lattice_ref": "SrCl2"
+    },
+    "39": {
+      "atomic_number": 39,
+      "symbol": "Y",
+      "ion": "Y3+",
+      "mobility_1e4": 6.43,
+      "conductivity_S_cm2_mol": 186,
+      "lattice_kJ_mol": 4653,
+      "lattice_ref": "YCl3"
+    },
+    "40": {
+      "atomic_number": 40,
+      "symbol": "Zr",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "41": {
+      "atomic_number": 41,
+      "symbol": "Nb",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "42": {
+      "atomic_number": 42,
+      "symbol": "Mo",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "43": {
+      "atomic_number": 43,
+      "symbol": "Tc",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "44": {
+      "atomic_number": 44,
+      "symbol": "Ru",
+      "ion": "Ru3+",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 4910,
+      "lattice_ref": "RuCl3"
+    },
+    "45": {
+      "atomic_number": 45,
+      "symbol": "Rh",
+      "ion": "Rh3+",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 4980,
+      "lattice_ref": "RhCl3"
+    },
+    "46": {
+      "atomic_number": 46,
+      "symbol": "Pd",
+      "ion": "Pd2+",
+      "mobility_1e4": 5.39,
+      "conductivity_S_cm2_mol": 104,
+      "lattice_kJ_mol": 2778,
+      "lattice_ref": "PdCl2"
+    },
+    "47": {
+      "atomic_number": 47,
+      "symbol": "Ag",
+      "ion": "Ag+",
+      "mobility_1e4": 6.42,
+      "conductivity_S_cm2_mol": 61.9,
+      "lattice_kJ_mol": 916,
+      "lattice_ref": "AgCl"
+    },
+    "48": {
+      "atomic_number": 48,
+      "symbol": "Cd",
+      "ion": "Cd2+",
+      "mobility_1e4": 5.6,
+      "conductivity_S_cm2_mol": 108,
+      "lattice_kJ_mol": 2552,
+      "lattice_ref": "CdCl2"
+    },
+    "49": {
+      "atomic_number": 49,
+      "symbol": "In",
+      "ion": "In3+",
+      "mobility_1e4": 6.44,
+      "conductivity_S_cm2_mol": 186.3,
+      "lattice_kJ_mol": 5060,
+      "lattice_ref": "InCl3"
+    },
+    "50": {
+      "atomic_number": 50,
+      "symbol": "Sn",
+      "ion": "Sn2+",
+      "mobility_1e4": 5.7,
+      "conductivity_S_cm2_mol": 110,
+      "lattice_kJ_mol": 2305,
+      "lattice_ref": "SnCl2"
+    },
+    "51": {
+      "atomic_number": 51,
+      "symbol": "Sb",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "52": {
+      "atomic_number": 52,
+      "symbol": "Te",
+      "ion": "Te2-",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 1954,
+      "lattice_ref": "Na2Te"
+    },
+    "53": {
+      "atomic_number": 53,
+      "symbol": "I",
+      "ion": "I-",
+      "mobility_1e4": 7.96,
+      "conductivity_S_cm2_mol": 76.8,
+      "lattice_kJ_mol": 700,
+      "lattice_ref": "NaI"
+    },
+    "54": {
+      "atomic_number": 54,
+      "symbol": "Xe",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "55": {
+      "atomic_number": 55,
+      "symbol": "Cs",
+      "ion": "Cs+",
+      "mobility_1e4": 8,
+      "conductivity_S_cm2_mol": 77.2,
+      "lattice_kJ_mol": 659,
+      "lattice_ref": "CsCl"
+    },
+    "56": {
+      "atomic_number": 56,
+      "symbol": "Ba",
+      "ion": "Ba2+",
+      "mobility_1e4": 6.6,
+      "conductivity_S_cm2_mol": 127.3,
+      "lattice_kJ_mol": 2056,
+      "lattice_ref": "BaCl2"
+    },
+    "57": {
+      "atomic_number": 57,
+      "symbol": "La",
+      "ion": "La3+",
+      "mobility_1e4": 7.22,
+      "conductivity_S_cm2_mol": 209.1,
+      "lattice_kJ_mol": 4381,
+      "lattice_ref": "LaCl3"
+    },
+    "58": {
+      "atomic_number": 58,
+      "symbol": "Ce",
+      "ion": "Ce3+",
+      "mobility_1e4": 7.23,
+      "conductivity_S_cm2_mol": 209.4,
+      "lattice_kJ_mol": 4423,
+      "lattice_ref": "CeCl3"
+    },
+    "59": {
+      "atomic_number": 59,
+      "symbol": "Pr",
+      "ion": "Pr3+",
+      "mobility_1e4": 7.21,
+      "conductivity_S_cm2_mol": 208.8,
+      "lattice_kJ_mol": 4456,
+      "lattice_ref": "PrCl3"
+    },
+    "60": {
+      "atomic_number": 60,
+      "symbol": "Nd",
+      "ion": "Nd3+",
+      "mobility_1e4": 7.19,
+      "conductivity_S_cm2_mol": 208.2,
+      "lattice_kJ_mol": 4481,
+      "lattice_ref": "NdCl3"
+    },
+    "61": {
+      "atomic_number": 61,
+      "symbol": "Pm",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "62": {
+      "atomic_number": 62,
+      "symbol": "Sm",
+      "ion": "Sm3+",
+      "mobility_1e4": 7.1,
+      "conductivity_S_cm2_mol": 205.5,
+      "lattice_kJ_mol": 4535,
+      "lattice_ref": "SmCl3"
+    },
+    "63": {
+      "atomic_number": 63,
+      "symbol": "Eu",
+      "ion": "Eu3+",
+      "mobility_1e4": 7.03,
+      "conductivity_S_cm2_mol": 203.4,
+      "lattice_kJ_mol": 4556,
+      "lattice_ref": "EuCl3"
+    },
+    "64": {
+      "atomic_number": 64,
+      "symbol": "Gd",
+      "ion": "Gd3+",
+      "mobility_1e4": 6.98,
+      "conductivity_S_cm2_mol": 201.9,
+      "lattice_kJ_mol": 4581,
+      "lattice_ref": "GdCl3"
+    },
+    "65": {
+      "atomic_number": 65,
+      "symbol": "Tb",
+      "ion": "Tb3+",
+      "mobility_1e4": 6.89,
+      "conductivity_S_cm2_mol": 199.5,
+      "lattice_kJ_mol": 4607,
+      "lattice_ref": "TbCl3"
+    },
+    "66": {
+      "atomic_number": 66,
+      "symbol": "Dy",
+      "ion": "Dy3+",
+      "mobility_1e4": 6.8,
+      "conductivity_S_cm2_mol": 196.8,
+      "lattice_kJ_mol": 4632,
+      "lattice_ref": "DyCl3"
+    },
+    "67": {
+      "atomic_number": 67,
+      "symbol": "Ho",
+      "ion": "Ho3+",
+      "mobility_1e4": 6.87,
+      "conductivity_S_cm2_mol": 198.9,
+      "lattice_kJ_mol": 4657,
+      "lattice_ref": "HoCl3"
+    },
+    "68": {
+      "atomic_number": 68,
+      "symbol": "Er",
+      "ion": "Er3+",
+      "mobility_1e4": 6.83,
+      "conductivity_S_cm2_mol": 197.7,
+      "lattice_kJ_mol": 4682,
+      "lattice_ref": "ErCl3"
+    },
+    "69": {
+      "atomic_number": 69,
+      "symbol": "Tm",
+      "ion": "Tm3+",
+      "mobility_1e4": 6.78,
+      "conductivity_S_cm2_mol": 196.2,
+      "lattice_kJ_mol": 4707,
+      "lattice_ref": "TmCl3"
+    },
+    "70": {
+      "atomic_number": 70,
+      "symbol": "Yb",
+      "ion": "Yb3+",
+      "mobility_1e4": 6.8,
+      "conductivity_S_cm2_mol": 196.8,
+      "lattice_kJ_mol": 4732,
+      "lattice_ref": "YbCl3"
+    },
+    "71": {
+      "atomic_number": 71,
+      "symbol": "Lu",
+      "ion": "Lu3+",
+      "mobility_1e4": 6.71,
+      "conductivity_S_cm2_mol": 194.1,
+      "lattice_kJ_mol": 4757,
+      "lattice_ref": "LuCl3"
+    },
+    "72": {
+      "atomic_number": 72,
+      "symbol": "Hf",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "73": {
+      "atomic_number": 73,
+      "symbol": "Ta",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "74": {
+      "atomic_number": 74,
+      "symbol": "W",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "75": {
+      "atomic_number": 75,
+      "symbol": "Re",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "76": {
+      "atomic_number": 76,
+      "symbol": "Os",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "77": {
+      "atomic_number": 77,
+      "symbol": "Ir",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "78": {
+      "atomic_number": 78,
+      "symbol": "Pt",
+      "ion": "Pt2+",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 2840,
+      "lattice_ref": "PtCl2"
+    },
+    "79": {
+      "atomic_number": 79,
+      "symbol": "Au",
+      "ion": "Au+",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 1033,
+      "lattice_ref": "AuCl"
+    },
+    "80": {
+      "atomic_number": 80,
+      "symbol": "Hg",
+      "ion": "Hg2+",
+      "mobility_1e4": 6.59,
+      "conductivity_S_cm2_mol": 127.2,
+      "lattice_kJ_mol": 2653,
+      "lattice_ref": "HgCl2"
+    },
+    "81": {
+      "atomic_number": 81,
+      "symbol": "Tl",
+      "ion": "Tl+",
+      "mobility_1e4": 7.74,
+      "conductivity_S_cm2_mol": 74.7,
+      "lattice_kJ_mol": 732,
+      "lattice_ref": "TlCl"
+    },
+    "82": {
+      "atomic_number": 82,
+      "symbol": "Pb",
+      "ion": "Pb2+",
+      "mobility_1e4": 7.36,
+      "conductivity_S_cm2_mol": 142,
+      "lattice_kJ_mol": 2269,
+      "lattice_ref": "PbCl2"
+    },
+    "83": {
+      "atomic_number": 83,
+      "symbol": "Bi",
+      "ion": "Bi3+",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 4620,
+      "lattice_ref": "BiCl3"
+    },
+    "84": {
+      "atomic_number": 84,
+      "symbol": "Po",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "85": {
+      "atomic_number": 85,
+      "symbol": "At",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "86": {
+      "atomic_number": 86,
+      "symbol": "Rn",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "87": {
+      "atomic_number": 87,
+      "symbol": "Fr",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "88": {
+      "atomic_number": 88,
+      "symbol": "Ra",
+      "ion": "Ra2+",
+      "mobility_1e4": 6.92,
+      "conductivity_S_cm2_mol": 133.6,
+      "lattice_kJ_mol": 2008,
+      "lattice_ref": "RaCl2"
+    },
+    "89": {
+      "atomic_number": 89,
+      "symbol": "Ac",
+      "ion": "Ac3+",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 4230,
+      "lattice_ref": "AcCl3"
+    },
+    "90": {
+      "atomic_number": 90,
+      "symbol": "Th",
+      "ion": "Th4+",
+      "mobility_1e4": 6.74,
+      "conductivity_S_cm2_mol": 260,
+      "lattice_kJ_mol": 7980,
+      "lattice_ref": "ThCl4"
+    },
+    "91": {
+      "atomic_number": 91,
+      "symbol": "Pa",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "92": {
+      "atomic_number": 92,
+      "symbol": "U",
+      "ion": "U3+",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 4380,
+      "lattice_ref": "UCl3"
+    },
+    "93": {
+      "atomic_number": 93,
+      "symbol": "Np",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "94": {
+      "atomic_number": 94,
+      "symbol": "Pu",
+      "ion": "Pu3+",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 4450,
+      "lattice_ref": "PuCl3"
+    },
+    "95": {
+      "atomic_number": 95,
+      "symbol": "Am",
+      "ion": "Am3+",
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": 4480,
+      "lattice_ref": "AmCl3"
+    },
+    "96": {
+      "atomic_number": 96,
+      "symbol": "Cm",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "97": {
+      "atomic_number": 97,
+      "symbol": "Bk",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "98": {
+      "atomic_number": 98,
+      "symbol": "Cf",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "99": {
+      "atomic_number": 99,
+      "symbol": "Es",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "100": {
+      "atomic_number": 100,
+      "symbol": "Fm",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "101": {
+      "atomic_number": 101,
+      "symbol": "Md",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "102": {
+      "atomic_number": 102,
+      "symbol": "No",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "103": {
+      "atomic_number": 103,
+      "symbol": "Lr",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "104": {
+      "atomic_number": 104,
+      "symbol": "Rf",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "105": {
+      "atomic_number": 105,
+      "symbol": "Db",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "106": {
+      "atomic_number": 106,
+      "symbol": "Sg",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "107": {
+      "atomic_number": 107,
+      "symbol": "Bh",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "108": {
+      "atomic_number": 108,
+      "symbol": "Hs",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "109": {
+      "atomic_number": 109,
+      "symbol": "Mt",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "110": {
+      "atomic_number": 110,
+      "symbol": "Ds",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "111": {
+      "atomic_number": 111,
+      "symbol": "Rg",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "112": {
+      "atomic_number": 112,
+      "symbol": "Cn",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "113": {
+      "atomic_number": 113,
+      "symbol": "Nh",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "114": {
+      "atomic_number": 114,
+      "symbol": "Fl",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "115": {
+      "atomic_number": 115,
+      "symbol": "Mc",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "116": {
+      "atomic_number": 116,
+      "symbol": "Lv",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "117": {
+      "atomic_number": 117,
+      "symbol": "Ts",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    },
+    "118": {
+      "atomic_number": 118,
+      "symbol": "Og",
+      "ion": null,
+      "mobility_1e4": null,
+      "conductivity_S_cm2_mol": null,
+      "lattice_kJ_mol": null,
+      "lattice_ref": null
+    }
+  }
+}
