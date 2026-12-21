@@ -1133,3 +1133,19 @@ body.menu-open{overflow:hidden!important}
 #inspector{z-index:3000!important}
 .tool-menu{z-index:4000!important}
 #tool-menu-toggle{z-index:2010!important}
+
+
+/* Remove the unwanted blue panel/focus surface behind the full-screen menu labels. */
+#tool-menu,
+#tool-menu .tool-menu-items,
+#tool-menu .tool-menu-button,
+#tool-menu .tool-menu-button:focus,
+#tool-menu .tool-menu-button:focus-visible{
+  background:transparent!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+}
+#tool-menu .tool-menu-button{
+  -webkit-tap-highlight-color:transparent!important;
+}
