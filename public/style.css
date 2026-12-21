@@ -1186,3 +1186,33 @@ body.menu-open{overflow:hidden!important}
   .block-selector{left:8px!important;bottom:8px!important;width:184px!important;padding:8px!important}
   .block-selector-options button{height:28px!important}
 }
+
+
+/* Back arrow control in the upper-right corner of the full-screen menu. */
+#menu-back-button{
+  position:absolute!important;
+  top:clamp(18px,3vh,30px)!important;
+  right:clamp(18px,3vw,42px)!important;
+  z-index:5!important;
+  display:grid!important;
+  place-items:center!important;
+  width:54px!important;
+  height:54px!important;
+  padding:0!important;
+  border:1px solid rgba(230,240,255,.22)!important;
+  border-radius:50%!important;
+  background:rgba(255,255,255,.055)!important;
+  color:#f5f7fb!important;
+  font:400 30px/1 'Inter',sans-serif!important;
+  cursor:pointer!important;
+  box-shadow:none!important;
+  transition:background .2s ease,border-color .2s ease,transform .2s ease!important;
+}
+#menu-back-button:hover{
+  background:rgba(255,255,255,.13)!important;
+  border-color:rgba(255,255,255,.5)!important;
+  transform:translateX(-3px)!important;
+}
+@media(max-width:760px){
+  #menu-back-button{top:12px!important;right:12px!important;width:46px!important;height:46px!important;font-size:27px!important}
+}
