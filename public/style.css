@@ -1149,3 +1149,15 @@ body.menu-open{overflow:hidden!important}
 #tool-menu .tool-menu-button{
   -webkit-tap-highlight-color:transparent!important;
 }
+
+
+/* Preserve the full-screen black menu; only the label surfaces stay transparent. */
+#tool-menu{
+  background:#030304!important;
+}
+#tool-menu .tool-menu-items,
+#tool-menu .tool-menu-button,
+#tool-menu .tool-menu-button:focus,
+#tool-menu .tool-menu-button:focus-visible{
+  background:transparent!important;
+}
