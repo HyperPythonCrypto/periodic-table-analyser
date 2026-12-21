@@ -2,13 +2,90 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#050507"><meta name="description" content="Interactive full-screen periodic table, electron configuration exception analyser and JEE chemistry reference.">
-<title>Periodic Table Analyser</title>
+<meta name="theme-color" content="#050507">
+<meta name="description" content="Explore interactive periodic trends, compare elements, study acidic, basic, amphoteric and neutral oxides, and revise chemistry for JEE, NEET and CBSE exams.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="canonical" href="https://periodic-table-analyser.pages.dev/">
+<meta property="og:title" content="Periodic Table Analyser – Interactive JEE &amp; NCERT Chemistry Tool">
+<meta property="og:description" content="Explore interactive periodic trends, compare elements, study acidic, basic, amphoteric and neutral oxides, and revise chemistry for JEE, NEET and CBSE exams.">
+<meta property="og:url" content="https://periodic-table-analyser.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://periodic-table-analyser.pages.dev/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Periodic Table Analyser – Interactive JEE &amp; NCERT Chemistry Tool">
+<meta name="twitter:description" content="Explore interactive periodic trends, compare elements, study acidic, basic, amphoteric and neutral oxides, and revise chemistry for JEE, NEET and CBSE exams.">
+<meta name="twitter:image" content="https://periodic-table-analyser.pages.dev/og-preview.png">
+<title>Periodic Table Analyser – Interactive JEE &amp; NCERT Chemistry Tool</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://periodic-table-analyser.pages.dev/#application",
+      "name": "Periodic Table Analyser",
+      "url": "https://periodic-table-analyser.pages.dev/",
+      "description": "An interactive chemistry learning application for exploring all 118 elements, periodic trends, element comparisons and oxide nature.",
+      "applicationCategory": "EducationalApplication",
+      "educationalLevel": "High School / JEE / NEET",
+      "isAccessibleForFree": true,
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript and a modern web browser.",
+      "featureList": [
+        "Interactive periodic table of all 118 elements",
+        "Periodic trends and NCERT/JEE exceptions",
+        "Atomic radius, ionization enthalpy, electron-gain enthalpy and electronegativity views",
+        "Acidic, basic, amphoteric and neutral oxide reference",
+        "Side-by-side comparison of two to five elements",
+        "Electronic configuration and Aufbau exception analysis",
+        "Chemistry doubt assistance"
+      ]
+    },
+    {
+      "@type": "LearningResource",
+      "@id": "https://periodic-table-analyser.pages.dev/#learning-resource",
+      "name": "Periodic Table and Periodic Trends: JEE, NEET and NCERT Chemistry Reference",
+      "url": "https://periodic-table-analyser.pages.dev/",
+      "description": "A free interactive learning resource covering periodic properties, important exceptions, oxide classifications and element comparison.",
+      "learningResourceType": [
+        "Interactive reference",
+        "Study tool",
+        "Chemistry revision resource"
+      ],
+      "educationalLevel": "High School / JEE / NEET",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "about": [
+        "Periodic table",
+        "Periodic trends",
+        "Atomic radius",
+        "Ionization enthalpy",
+        "Electron-gain enthalpy",
+        "Electronegativity",
+        "Oxide nature",
+        "Element comparison"
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <link rel="stylesheet" href="/style.css?v=20261221-menu-back-arrow-2">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261221-1">
+<style>
+.seo-reference{position:relative;z-index:0;width:min(1100px,calc(100% - 32px));margin:28px auto 48px;color:#c8cbd2;font:400 14px/1.7 Inter,system-ui,sans-serif}
+.seo-reference details{border-top:1px solid #25262b;padding:18px 0}
+.seo-reference summary{cursor:pointer;color:#f2f2f4;font-size:15px;font-weight:700}
+.seo-reference-content{max-width:900px;padding:12px 0 0}
+.seo-reference-content h2{margin:22px 0 8px;color:#f4f4f5;font-size:19px}
+.seo-reference-content h3{margin:16px 0 5px;color:#e4e5e8;font-size:15px}
+.seo-reference-content p,.seo-reference-content li{color:#b7bac3}
+.seo-reference-content ul{padding-left:22px}
+</style>
 </head>
 <body>
 <div class="app-shell">
@@ -24,6 +101,46 @@
  <aside id="inspector" class="inspector" aria-label="Element information card"></aside>
  <button id="element-card-restore" class="element-card-restore hidden" type="button" aria-label="Restore element card" title="Restore element card">H</button>
 </div>
+<section class="seo-reference" aria-labelledby="seo-reference-title">
+ <details>
+  <summary id="seo-reference-title">Chemistry reference: periodic trends, oxide nature and element comparison</summary>
+  <div class="seo-reference-content">
+   <h2>Periodic trends across periods and groups</h2>
+   <p>Periodic trends arise from changes in effective nuclear charge, shielding, principal energy level and electron configuration. They are general patterns, not exception-free rules.</p>
+   <h3>Atomic and ionic radius</h3>
+   <p>Across a period, atomic radius generally decreases because nuclear charge increases while added electrons enter the same principal shell. Down a group, atomic radius generally increases because additional electron shells are occupied. For ions, cations are generally smaller than their parent atoms and anions are generally larger. In an isoelectronic series, radius decreases as nuclear charge increases.</p>
+   <h3>First ionization enthalpy</h3>
+   <p>First ionization enthalpy generally increases across a period and decreases down a group. Important second-period exceptions include Be having a higher first ionization enthalpy than B, and N having a higher value than O. The Be/B difference involves removal from a higher-energy 2p orbital in B; the N/O difference involves electron pairing in an oxygen 2p orbital.</p>
+   <h3>Electron-gain enthalpy</h3>
+   <p>Electron-gain enthalpy generally becomes more negative across a period, but the pattern is irregular. Chlorine has a more negative electron-gain enthalpy than fluorine because the compact 2p shell of fluorine produces greater electron–electron repulsion for the incoming electron. Sulfur likewise has a more negative value than oxygen. Group 2, group 15 and noble-gas configurations produce important departures from a simple trend. Noble gases generally have positive electron-gain enthalpy for electron addition.</p>
+   <h3>Electronegativity</h3>
+   <p>Electronegativity generally increases from left to right across a period and decreases down a group. Fluorine is the most electronegative element on the Pauling scale. Electronegativity describes attraction for shared electron density in a bond; it is not the same as electron affinity or electron-gain enthalpy.</p>
+   <h2>Oxide nature across the periodic table</h2>
+   <p>Oxides are commonly described as basic, acidic, amphoteric or neutral. Across a period, oxide character often changes from basic through amphoteric to acidic as metallic character decreases. This is a broad pattern: oxidation state, structure and reaction conditions matter.</p>
+   <ul>
+    <li><strong>Basic oxides:</strong> commonly react with acids to form salt and water. Examples include Na₂O, MgO and CaO.</li>
+    <li><strong>Acidic oxides:</strong> commonly react with bases. Examples include CO₂, SO₃, P₄O₁₀ and SiO₂.</li>
+    <li><strong>Amphoteric oxides:</strong> react with both acids and bases. Important examples include Al₂O₃, ZnO, BeO and SnO₂.</li>
+    <li><strong>Neutral oxides:</strong> show neither ordinary acidic nor basic behaviour. Common examples include CO, NO and N₂O.</li>
+   </ul>
+   <p>For many elements, increasing oxidation state makes an oxide more acidic. For example, CrO is basic, Cr₂O₃ is amphoteric and CrO₃ is acidic. Treat this as a useful trend rather than a universal rule for every oxide.</p>
+   <h2>Element comparison for JEE and NEET</h2>
+   <p>A reliable comparison starts by identifying the property and its convention. Compare atomic radii only when the same radius definition is used. For ionization enthalpy, consider shell, subshell stability and electron pairing. For electron-gain enthalpy, state the sign convention. For electronegativity, use a consistent scale. Also compare electronic configurations, oxidation states, metallic character and the actual oxides formed.</p>
+   <p>For an exam-style comparison, first establish whether the elements lie in the same period, the same group or an isoelectronic series. Then apply the relevant trend and check for known exceptions such as Be/B, N/O, F/Cl and O/S. The interactive Compare tool can display the available tabulated properties of two to five selected elements side by side.</p>
+   <h2>Frequently asked chemistry questions</h2>
+   <h3>Why does atomic radius generally decrease across a period?</h3>
+   <p>Proton number increases while added electrons enter the same main shell. The resulting increase in effective nuclear attraction pulls the electron cloud closer to the nucleus.</p>
+   <h3>Why is the first ionization enthalpy of nitrogen greater than oxygen?</h3>
+   <p>Nitrogen has a relatively stable half-filled 2p³ configuration. Oxygen has a paired electron in one 2p orbital, and electron–electron repulsion makes removal of one paired electron comparatively easier.</p>
+   <h3>Why is chlorine's electron-gain enthalpy more negative than fluorine's?</h3>
+   <p>The incoming electron enters fluorine's compact 2p orbital, where repulsion is relatively high. Chlorine's larger 3p orbital accommodates the electron with less repulsion, making the process more exothermic.</p>
+   <h3>Is aluminium oxide acidic or basic?</h3>
+   <p>Aluminium oxide, Al₂O₃, is amphoteric: it reacts with both acids and strong bases.</p>
+   <h3>What is the difference between electron affinity and electron-gain enthalpy?</h3>
+   <p>They are closely related descriptions of electron addition but sign conventions can differ. This application reports electron affinity as positive energy released where applicable, while NCERT electron-gain enthalpy is negative for an exothermic electron-addition process.</p>
+  </div>
+ </details>
+</section>
 <div id="compare-banner" class="compare-banner hidden" role="status"><span id="compare-banner-text">0 of 5 selected · select at least 2 elements</span><button id="compare-finish" class="hidden" type="button" disabled>Compare selected</button><button id="compare-cancel" type="button">Cancel</button></div>
 <nav id="tool-menu" class="tool-menu collapsed" aria-label="Main menu" aria-hidden="true">
  <button id="menu-back-button" class="menu-back-button" type="button" aria-label="Close menu" title="Back">←</button>
