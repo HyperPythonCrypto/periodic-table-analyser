@@ -1238,3 +1238,45 @@ body.menu-open{overflow:hidden!important}
 .keyboard-help kbd{display:inline-block;min-width:28px;padding:5px 7px;border:1px solid #46566d;border-bottom-width:2px;border-radius:6px;background:#151d2a;color:#f5f8ff;font:800 10px Inter,sans-serif;text-align:center}
 .keyboard-help-grid>span:nth-child(even){color:#c3ccda;font-size:12px}
 @media(max-width:520px){.keyboard-help-card{padding:18px}.keyboard-help-grid{gap:8px 10px}.keyboard-help-grid>span:nth-child(even){font-size:11px}}
+
+
+/* Minimal typography-only treatment for the three top controls. */
+#search-dock,
+#search-dock.expanded{
+ border:0!important;
+ border-radius:0!important;
+ background:transparent!important;
+ box-shadow:none!important;
+ -webkit-backdrop-filter:none!important;
+ backdrop-filter:none!important;
+}
+#search-dock .search-open,
+#ask-doubt-launcher,
+#tool-menu-toggle{
+ border:0!important;
+ border-radius:0!important;
+ background:transparent!important;
+ box-shadow:none!important;
+ -webkit-backdrop-filter:none!important;
+ backdrop-filter:none!important;
+ color:#f3f7ff!important;
+ font-weight:900!important;
+}
+#search-dock .search-open{font-size:29px!important;font-weight:900!important}
+#ask-doubt-launcher{font-size:23px!important;font-weight:900!important}
+#tool-menu-toggle{font-size:27px!important;font-weight:900!important}
+#search-dock .search-open:hover,
+#ask-doubt-launcher:hover,
+#tool-menu-toggle:hover{
+ border:0!important;
+ border-radius:0!important;
+ background:transparent!important;
+ box-shadow:none!important;
+ color:#8edfff!important;
+}
+#search-dock .search-open:focus-visible,
+#ask-doubt-launcher:focus-visible,
+#tool-menu-toggle:focus-visible{
+ outline:2px solid rgba(142,223,255,.85)!important;
+ outline-offset:3px!important;
+}
