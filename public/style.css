@@ -990,3 +990,26 @@ body.compare-mode #doubt-modal{display:none!important}
 }
 #inspector .orbital-row{display:flex!important;flex-wrap:wrap!important;overflow:hidden!important}
 #inspector .orbital-sub{max-width:100%!important;flex:0 1 auto!important}
+
+
+/* Periodic trend deviation analysis */
+#inspector .trend-deviation-card{border-color:rgba(119,190,255,.25)!important;background:linear-gradient(145deg,rgba(12,24,42,.96),rgba(7,10,17,.96))!important}
+#inspector .deviation-intro{margin:0 0 12px;color:#91a1b8;font-size:10px;line-height:1.6}
+#inspector .deviation-row{padding:10px 0;border-top:1px solid rgba(180,205,240,.1)}
+#inspector .deviation-title{color:#c5eaff;font-size:11px;font-weight:800}
+#inspector .deviation-values{display:flex;flex-wrap:wrap;gap:6px 12px;margin:7px 0;color:#9eabc0;font-size:10px}
+#inspector .deviation-values b{color:#f0f6ff;font-weight:700}
+#inspector .deviation-values small{width:100%;color:#71839d}
+#inspector .deviation-delta{font-weight:800}
+#inspector .deviation-delta.positive{color:#ffbd78}
+#inspector .deviation-delta.negative{color:#7ee4bd}
+#inspector .deviation-row p{margin:5px 0 0;color:#aab8ca;font-size:10px;line-height:1.55}
+#inspector .deviation-muted{color:#8190a5;font-size:10px;line-height:1.5}
+#inspector .deviation-insights{margin-top:12px;padding-top:10px;border-top:1px solid rgba(180,205,240,.13)}
+#inspector .deviation-insights h4{margin:0 0 8px;color:#9feeff;font-size:9px;letter-spacing:.09em}
+#inspector .deviation-insights article{display:grid;gap:4px;padding:9px;margin:7px 0;border:1px solid rgba(125,180,235,.14);border-radius:8px;background:rgba(255,255,255,.025)}
+#inspector .deviation-insights article small{color:#7fa6cb;font-size:9px;text-transform:uppercase;letter-spacing:.06em}
+#inspector .deviation-insights article>b{color:#eef5ff;font-size:11px}
+#inspector .deviation-insights article>span{color:#b5d8ef;font-size:10px}
+#inspector .deviation-insights article p{margin:2px 0;color:#aebdd0;font-size:10px;line-height:1.6}
+#inspector .deviation-insights .deviation-trap{color:#e7c89d}
