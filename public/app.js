@@ -304,7 +304,7 @@ function bind(){
  document.addEventListener("keydown",e=>{
   const typing=/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.target.isContentEditable;
   const plainKey=!typing&&!state.compareMode&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!document.querySelector(".modal:not(.hidden)");
-  if(plainKey&&["s","p","d","f"].includes(e.key.toLowerCase())){e.preventDefault();state.blockFilter=e.key.toLowerCase();document.querySelectorAll("#block-selector [data-block-filter]").forEach(b=>{const active=b.dataset.blockFilter===state.blockFilter;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active))});renderTiles();return}
+  if(plainKey&&["a","s","p","d","f"].includes(e.key.toLowerCase())){e.preventDefault();state.blockFilter=e.key.toLowerCase()==="a"?"all":e.key.toLowerCase();document.querySelectorAll("#block-selector [data-block-filter]").forEach(b=>{const active=b.dataset.blockFilter===state.blockFilter;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active))});renderTiles();return}
   if(plainKey&&e.key.toLowerCase()==="m"){e.preventDefault();$("#tool-menu-toggle").click();return}
   if(!state.compareMode&&!typing&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&(e.key==="ArrowRight"||e.key==="ArrowLeft")&&!$("#search-dock").classList.contains("expanded")&&!document.querySelector(".modal:not(.hidden)")){e.preventDefault();updateMode(e.key==="ArrowRight"?1:-1);return}
   if(e.key==="/"&&!typing&&!state.compareMode){e.preventDefault();openSearch()}
