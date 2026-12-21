@@ -850,3 +850,11 @@ body.compare-mode #doubt-modal{display:none!important}
  #doubt-output,.doubt-dialog .chat-box{min-height:0!important}
  .doubt-dialog .chat-log{height:0!important;min-height:0!important}
 }
+
+/* Full, expanded electronic configuration */
+.full-config-card{margin:12px 0;padding:12px;border:1px solid #34415a;border-radius:10px;background:linear-gradient(145deg,#0b1425,#090a0e)}
+.full-config-card h3{margin:0 0 10px;color:#9feeff;font-size:11px;letter-spacing:.08em}
+.full-config-lines{display:grid;gap:5px;padding:10px 12px;border:1px solid #26364e;border-radius:7px;background:#050a14}
+.full-config-line{color:#e5f6ff;font:600 13px/1.55 'Inter',monospace;letter-spacing:.02em;white-space:nowrap}
+.full-config-line sup{position:relative;top:-.12em;margin-left:1px;color:#76dfff;font-size:.72em}
+.full-config-note{margin:8px 0 0;color:#8796ac;font-size:10px;line-height:1.5}
