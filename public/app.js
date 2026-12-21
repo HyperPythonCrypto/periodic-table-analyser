@@ -181,6 +181,8 @@ function setAppRoute(path,replace=false){
  set('meta[name="twitter:description"]',"content",meta.description);
 }
 function openRoute(path){
+ document.querySelectorAll(".modal:not(.hidden),.definitions-modal:not(.hidden),#doubt-modal:not(.hidden)").forEach(m=>{m.classList.add("hidden");m.classList.remove("open")});
+ if(state.compareMode){state.compare=[];setCompareMode(false)}
  setAppRoute(path);
  if(path==="/trends")showTrends(false);
  else if(path==="/definitions"){$("#definitions-modal").classList.remove("hidden");renderTrendDefinitions();}
@@ -192,11 +194,11 @@ function closeAppRoute(){if(location.pathname!=="/")setAppRoute("/");}
 function restoreRoute(){
  const path=location.pathname.endsWith("/")&&location.pathname!=="/"?location.pathname.slice(0,-1):location.pathname;
  if(ROUTE_META[path]&&path!=="/")openRoute(path);
- else setAppRoute("/",true);
+ else{document.querySelectorAll(".modal:not(.hidden),.definitions-modal:not(.hidden),#doubt-modal:not(.hidden)").forEach(m=>{m.classList.add("hidden");m.classList.remove("open")});if(state.compareMode){state.compare=[];setCompareMode(false)}setAppRoute("/",true);}
 }
 window.addEventListener("popstate",restoreRoute);
 function showTrends(updateRoute=true){if(updateRoute)setAppRoute("/trends");state.trendFilter="all";renderTrends();$("#trends-modal").classList.remove("hidden")}
-function renderTrends(){const cats=state.trends.categories.filter(c=>state.trendFilter==="all"||c.id===state.trendFilter);$("#trend-filters").innerHTML='<button data-id="all">All Topics</button>'+state.trends.categories.map(c=>'<button data-id="'+c.id+'">'+esc(c.title)+'</button>').join("");$("#trend-filters").querySelectorAll("button").forEach(b=>{b.classList.toggle("active",b.dataset.id===state.trendFilter);b.onclick=()=>{state.trendFilter=b.dataset.id;renderTrends()}});$("#trend-content").innerHTML=cats.map(c=>'<section><h2>'+esc(c.title)+'</h2><p class="trend-definition">'+esc(c.definition||"")+'</p>'+c.anomalies.map(a=>'<article class="trend-item" style="--accent:var(--'+esc(c.accent)+')"><h3>'+esc(a.title)+'</h3>'+(a.order?'<div class="order">'+esc(a.order)+'</div>':"")+'<p>'+esc(a.explanation)+'</p><p class="trap"><b>EXAM TRAP</b> · '+esc(a.exam_trap)+'</p><div>'+a.elements.map(s=>'<button class="element-chip" data-symbol="'+esc(s)+'">'+esc(s)+'</button>').join("")+'</div></article>').join("")+'</section>').join("");renderMath($("#trend-content"));$("#trend-content").querySelectorAll("[data-symbol]").forEach(b=>b.onclick=()=>{const e=state.elements.find(x=>x.symbol===b.dataset.symbol);$("#trends-modal").classList.add("hidden");if(e)selectElement(e)})}
+function renderTrends(){const cats=state.trends.categories.filter(c=>state.trendFilter==="all"||c.id===state.trendFilter);$("#trend-filters").innerHTML='<button data-id="all">All Topics</button>'+state.trends.categories.map(c=>'<button data-id="'+c.id+'">'+esc(c.title)+'</button>').join("");$("#trend-filters").querySelectorAll("button").forEach(b=>{b.classList.toggle("active",b.dataset.id===state.trendFilter);b.onclick=()=>{state.trendFilter=b.dataset.id;renderTrends()}});$("#trend-content").innerHTML=cats.map(c=>'<section><h2>'+esc(c.title)+'</h2><p class="trend-definition">'+esc(c.definition||"")+'</p>'+c.anomalies.map(a=>'<article class="trend-item" style="--accent:var(--'+esc(c.accent)+')"><h3>'+esc(a.title)+'</h3>'+(a.order?'<div class="order">'+esc(a.order)+'</div>':"")+'<p>'+esc(a.explanation)+'</p><p class="trap"><b>EXAM TRAP</b> · '+esc(a.exam_trap)+'</p><div>'+a.elements.map(s=>'<button class="element-chip" data-symbol="'+esc(s)+'">'+esc(s)+'</button>').join("")+'</div></article>').join("")+'</section>').join("");renderMath($("#trend-content"));$("#trend-content").querySelectorAll("[data-symbol]").forEach(b=>b.onclick=()=>{const e=state.elements.find(x=>x.symbol===b.dataset.symbol);$("#trends-modal").classList.add("hidden");closeAppRoute();if(e)selectElement(e)})}
 async function apiAsk(body){
  const response=await fetch("/api/ask",{method:"POST",headers:{"content-type":"application/json"},cache:"no-store",body:JSON.stringify(body)});
  let data;
@@ -338,7 +340,7 @@ function bind(){
  $("#definitions-modal").onclick=e=>{if(e.target.classList.contains("definitions-backdrop")){closeAppRoute();$("#definitions-modal").classList.add("hidden")}};
  $("#oxide-nature-open").onclick=showOxideNature;
  $("#oxide-search").oninput=renderOxideNature;
- document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>{$("#"+b.dataset.close).classList.add("hidden");if(b.dataset.close==="compare-modal"){state.compare=[];setCompareMode(false)}});
+ document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>{$("#"+b.dataset.close).classList.add("hidden");if(b.dataset.close==="compare-modal"){state.compare=[];setCompareMode(false)}closeAppRoute()});
  ["compare-modal","trends-modal","oxide-nature-modal"].forEach(id=>$("#"+id).onclick=e=>{if(e.target.id===id){$("#"+id).classList.add("hidden");if(id==="compare-modal"){state.compare=[];setCompareMode(false)}closeAppRoute()}});
  $("#compare-reset").onclick=()=>{state.compare=[];setAppRoute("/compare");$("#compare-modal").classList.add("hidden");$("#compare-finish").classList.add("hidden");$("#compare-finish").disabled=true;setCompareMode(true);$("#compare-banner-text").textContent="0 of 5 selected · select at least 2 elements";$("#compare-banner").classList.remove("hidden")};
  document.addEventListener("keydown",e=>{
