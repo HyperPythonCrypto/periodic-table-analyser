@@ -871,3 +871,68 @@ body.compare-mode #doubt-modal{display:none!important}
 #heatmap-legend .heatmap-cycle:hover .cycle-arrow{transform:none!important}
 #heatmap-legend .heatmap-back:hover{background:#ffffff08;border-color:#ffffff30;color:#aeb9c9}
 #heatmap-legend .heatmap-range b:hover{font-size:inherit}
+
+
+/* Heatmap header: stable title centered between independent navigation arrows. */
+#heatmap-legend .heatmap-heading{
+  display:grid!important;
+  grid-template-columns:28px minmax(0,1fr) 28px!important;
+  align-items:center!important;
+  gap:10px!important;
+  width:100%;
+  min-height:28px;
+}
+#heatmap-legend .heatmap-title{
+  display:block!important;
+  min-width:0;
+  margin:0!important;
+  padding:0!important;
+  color:#f1f5fb!important;
+  font:800 11px/1.3 'Inter',sans-serif!important;
+  letter-spacing:.08em!important;
+  text-align:center!important;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  cursor:default!important;
+  transform:none!important;
+  scale:1!important;
+  transition:none!important;
+}
+#heatmap-legend .heatmap-nav-arrow{
+  display:grid!important;
+  place-items:center!important;
+  width:28px!important;
+  height:26px!important;
+  min-width:28px!important;
+  padding:0!important;
+  border:1px solid #ffffff30!important;
+  border-radius:7px!important;
+  background:#ffffff08!important;
+  color:#72d5ff!important;
+  font:500 22px/1 'Inter',sans-serif!important;
+  cursor:pointer!important;
+  transform:none!important;
+  scale:1!important;
+  transition:none!important;
+  box-shadow:none!important;
+}
+#heatmap-legend .heatmap-nav-arrow:hover,
+#heatmap-legend .heatmap-nav-arrow:focus-visible,
+#heatmap-legend .heatmap-nav-arrow:active{
+  width:28px!important;
+  height:26px!important;
+  padding:0!important;
+  border-color:#ffffff30!important;
+  background:#ffffff08!important;
+  color:#72d5ff!important;
+  transform:none!important;
+  scale:1!important;
+  box-shadow:none!important;
+  font-size:22px!important;
+  transition:none!important;
+}
+#heatmap-legend .heatmap-heading *,
+#heatmap-legend .heatmap-heading *:hover{
+  animation:none!important;
+}
