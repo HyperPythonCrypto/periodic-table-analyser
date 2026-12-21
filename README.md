@@ -44,14 +44,20 @@ The application can still load its core periodic-table data from local JSON file
 - Positions the element inspector contextually and allows it to be closed and restored.
 - Provides element-family highlighting for categories such as alkali metals, alkaline-earth metals, transition metals, post-transition metals, metalloids, reactive nonmetals, halogens, noble gases, lanthanides and actinides.
 
-### 2. Element inspector and electronic configurations
+### 2. Element inspector and electronic-configuration intelligence
 
 The element inspector presents available information for the selected element, including:
 
 - Atomic number, name, symbol, group, period and block.
 - Expected Aufbau configuration and tabulated actual ground-state configuration.
 - Curated identification of configuration exceptions.
-- Orbital-box diagrams for selected exceptions, comparing expected and actual occupancy.
+- Complete expanded electron configurations, including noble-gas-core expansion.
+- Orbital-box diagrams showing subshell occupancy and unpaired electrons.
+- Shell-wise and subshell-wise electron distributions.
+- Valence-electron and unpaired-electron counts.
+- Predicted configurations for superheavy elements where experimental data are unavailable.
+- Paramagnetic or diamagnetic classification for the isolated neutral ground-state atom.
+- Explanations of the Aufbau principle, Pauli exclusion principle and Hund's rule.
 - Atomic, physical, chemical and ionic-property information where available.
 - Oxide summaries and listed oxide classifications.
 
@@ -59,7 +65,7 @@ Available atomic-property fields include atomic mass, electronegativity, atomic 
 
 ### 3. Property heatmaps and filters
 
-Use the heatmap heading or its navigation arrows to cycle through the available views. Numerical views colour the table according to the relative value and show the available minimum and maximum.
+Use the heatmap heading or its navigation arrows to cycle through the available views. Numerical views colour the table according to the relative value and show the available minimum and maximum. A block selector filters the table by s-, p-, d- or f-block; the All option restores the complete table.
 
 | View | Information |
 |---|---|
@@ -102,9 +108,11 @@ Atomic radius is not a single universally defined measurement. Compare values on
 - The initial temperature is 298 K.
 - Where transition-temperature data are unavailable, the application uses available standard-state information or displays an unknown state.
 
-### 4. Periodic trends and definitions
+### 4. Periodic trends, deviation analysis and definitions
 
 The **Trends** panel contains curated periodic-trend topics, definitions, directional patterns, important orders, explanations and exam traps. Topics include atomic and ionic radius, ionization enthalpy, electron-gain enthalpy, inert-pair effect, lanthanoid contraction and related irregularities.
+
+The element inspector also includes a **Periodic Trend Deviation Analysis** section for supported numerical properties. It compares an element's value with a local, same-period linear interpolation between the nearest available elements to its left and right. It reports the interpolated baseline, actual-minus-baseline deviation and percentage deviation where the data permit. Curated anomaly notes may be shown alongside the calculation. This is a local diagnostic, not a universal physical law or a claim that periodic trends must be linear. Period-edge elements and missing measurements may not have a calculable baseline.
 
 Trend explanations can identify the elements involved. Selecting an element chip opens that element in the inspector.
 
@@ -135,9 +143,10 @@ The **Oxide Nature** panel is an element-wise reference for known oxides and the
 
 Classifications include acidic, basic, amphoteric, neutral and qualified or mixed descriptions. A record saying that no stable oxide is listed, or that information is insufficient, is not proof that no oxide can exist under any conditions.
 
-### 7. Search, tools and interface behaviour
+### 7. Search, block filtering, tools and interface behaviour
 
 - Search by element name, symbol or atomic number.
+- Filter the periodic table by s-, p-, d- or f-block using the block selector; choose All to clear the filter.
 - Press Enter to select an exact match.
 - The **Ask a Doubt** launcher sits beside Search and the Tools menu.
 - The Tools menu can be expanded or collapsed and closes after a tool is selected.
