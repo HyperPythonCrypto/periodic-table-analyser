@@ -199,13 +199,18 @@ To run the application locally with its Cloudflare Pages Functions, use the Wran
 
 | Key | Action |
 |---|---|
+| `S` | Filter the periodic table to the s-block |
+| `P` | Filter the periodic table to the p-block |
+| `D` | Filter the periodic table to the d-block |
+| `F` | Filter the periodic table to the f-block |
+| `M` | Open or close the full-screen Tools menu |
 | `/` | Open element search, when not typing in a field and not in Compare mode |
 | `Enter` | Select an exact search match |
 | `ArrowRight` | Advance to the next heatmap or filter view |
 | `ArrowLeft` | Return to the previous heatmap or filter view |
 | `Escape` | Close open overlays/search/inspector and exit Compare mode |
 
-The left and right arrow shortcuts are ignored while typing, while Search is expanded, while a modal is open, or during Compare selection.
+The block-selection (`S`, `P`, `D`, `F`) and menu (`M`) shortcuts are ignored while typing in a field, while a modal is open, or during Compare selection. The left and right arrow shortcuts are ignored while typing, while Search is expanded, while a modal is open, or during Compare selection.
 
 ## Data architecture
 
