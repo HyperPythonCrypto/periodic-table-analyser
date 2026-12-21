@@ -72,10 +72,10 @@ const NOBLE_GAS_CORES={
 const ORBITAL_ORDER={s:0,p:1,d:2,f:3};
 function expandConfiguration(config){
  const cores={He:"1s2",Ne:"1s2 2s2 2p6",Ar:"1s2 2s2 2p6 3s2 3p6",Kr:"1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6",Xe:"1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6",Rn:"1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6"};
- return String(config||"").replace(/\\[(He|Ne|Ar|Kr|Xe|Rn)\\]/g,(_,core)=>cores[core]||"");
+ return String(config||"").replace(/\[(He|Ne|Ar|Kr|Xe|Rn)\]/g,(_,core)=>cores[core]||"");
 }
 function parseOrbitals(config){
- const found=[...expandConfiguration(config).matchAll(/(\\d+)([spdf])(\\d+)/g)].map(m=>({n:Number(m[1]),l:m[2],count:Number(m[3])}));
+ const found=[...expandConfiguration(config).matchAll(/(\d+)([spdf])(\d+)/g)].map(m=>({n:Number(m[1]),l:m[2],count:Number(m[3])}));
  const seen=new Set();return found.filter(o=>{const k=o.n+o.l;if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>(a.n+ORBITAL_ORDER[a.l])-(b.n+ORBITAL_ORDER[b.l])||a.n-b.n);
 }
 function electronConfigurationData(config){
