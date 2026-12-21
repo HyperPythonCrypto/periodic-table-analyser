@@ -1280,3 +1280,26 @@ body.menu-open{overflow:hidden!important}
  outline:2px solid rgba(142,223,255,.85)!important;
  outline-offset:3px!important;
 }
+
+
+/* Element inspector: directional slide-in preview */
+.inspector{
+  display:block!important;
+  visibility:hidden!important;
+  opacity:0!important;
+  transform:translateX(24px)!important;
+  pointer-events:none!important;
+  transition:opacity .32s ease,transform .42s cubic-bezier(.22,1,.36,1),visibility 0s linear .42s!important;
+}
+.inspector[data-side="left"]{transform:translateX(-24px)!important}
+.inspector[data-side="right"]{transform:translateX(24px)!important}
+.inspector.open{
+  visibility:visible!important;
+  opacity:1!important;
+  transform:translateX(0)!important;
+  pointer-events:auto!important;
+  transition:opacity .32s ease,transform .42s cubic-bezier(.22,1,.36,1),visibility 0s!important;
+}
+@media(prefers-reduced-motion:reduce){
+  .inspector,.inspector.open{transition:none!important;transform:none!important}
+}
