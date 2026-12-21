@@ -132,7 +132,7 @@ function trendDeviationMarkup(e){
  ];
  const peers=state.elements.filter(x=>x.period===e.period);
  const rows=specs.map(s=>{
-  const actual=Number(e[s.key]);if(!Number.isFinite(actual))return null;
+  const actual=Number(e[s.key]);if(e[s.key]==null||!Number.isFinite(actual))return null;
   const lower=peers.filter(x=>x.atomic_number<e.atomic_number&&Number.isFinite(Number(x[s.key]))).sort((a,b)=>b.atomic_number-a.atomic_number)[0];
   const upper=peers.filter(x=>x.atomic_number>e.atomic_number&&Number.isFinite(Number(x[s.key]))).sort((a,b)=>a.atomic_number-b.atomic_number)[0];
   if(!lower||!upper)return {label:s.label,actual,unit:s.unit,baseline:null,cause:s.cause};
