@@ -86,8 +86,9 @@ function electronConfigurationData(config){
 function electronShellDistribution(config){const d=electronConfigurationData(config);return Object.keys(d.shells).sort((a,b)=>+a-+b).map(n=>d.shells[n]).join(", ")||"—"}
 function valenceElectronCount(e,d){
  const n=Math.max(...Object.keys(d.shells).map(Number));
- if(e.block==="d")return (d.shells[n]||0)+(d.shells[n-1]||0);
- if(e.block==="f")return (d.shells[n]||0)+(d.shells[n-1]||0)+(d.shells[n-2]||0);
+ const count=(shell,subshell)=>d.orbitals.find(o=>o.n===shell&&o.l===subshell)?.count||0;
+ if(e.block==="d")return count(n,"s")+count(n-1,"d");
+ if(e.block==="f")return count(n,"s")+count(n-1,"d")+count(n-2,"f");
  return d.shells[n]||0;
 }
 function fullConfigurationMarkup(config){
