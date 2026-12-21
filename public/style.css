@@ -1127,3 +1127,9 @@ body.menu-open{overflow:hidden!important}
   #search-dock{right:calc(5.5556vw + 116px)!important;left:auto!important}
   #search-dock.expanded{width:min(290px,calc(100vw - 5.5556vw - 156px))!important;max-width:min(290px,calc(100vw - 5.5556vw - 156px))!important}
 }
+
+/* Element inspector must sit above every interface layer except the full-screen menu.
+   Keep the menu toggle below the inspector so it cannot cover the element card. */
+#inspector{z-index:3000!important}
+.tool-menu{z-index:4000!important}
+#tool-menu-toggle{z-index:2010!important}
