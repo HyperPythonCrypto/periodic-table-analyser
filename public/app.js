@@ -70,8 +70,8 @@ const NOBLE_GAS_CORES={
  Rn:"1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6"
 };
 function fullConfigurationMarkup(config){
- const expanded=String(config||"").replace(/\\[(He|Ne|Ar|Kr|Xe|Rn)\\]/g,(_,core)=>NOBLE_GAS_CORES[core]);
- const orbitals=[...expanded.matchAll(/(\\d+)([spdf])(\\d+)/g)].map(m=>({n:Number(m[1]),l:m[2],count:Number(m[3])}));
+ const expanded=String(config||"").replace(/\[(He|Ne|Ar|Kr|Xe|Rn)\]/g,(_,core)=>NOBLE_GAS_CORES[core]);
+ const orbitals=[...expanded.matchAll(/(\d+)([spdf])(\d+)/g)].map(m=>({n:Number(m[1]),l:m[2],count:Number(m[3])}));
  const order={s:0,p:1,d:2,f:3};
  orbitals.sort((a,b)=>a.n-b.n||order[a.l]-order[b.l]);
  const shells=[...new Set(orbitals.map(o=>o.n))];
