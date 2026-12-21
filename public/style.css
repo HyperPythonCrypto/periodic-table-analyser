@@ -1223,7 +1223,6 @@ body.menu-open{overflow:hidden!important}
 }
 
 /* Keyboard-only shortcut reference and element search suggestions. */
-.search-dock{position:relative}
 .search-suggestions{position:absolute;top:calc(100% + 9px);left:0;right:0;z-index:1200;display:flex;flex-direction:column;gap:3px;padding:6px;border:1px solid rgba(220,232,255,.16);border-radius:11px;background:rgba(8,11,18,.97);box-shadow:0 16px 40px #000b;backdrop-filter:blur(18px)}
 .search-suggestions.hidden{display:none!important}
 .search-suggestion{display:grid;grid-template-columns:42px 1fr auto;gap:9px;align-items:center;width:100%;padding:8px 9px;border:1px solid transparent;border-radius:7px;background:transparent;color:#eaf1fb;text-align:left;cursor:pointer}
