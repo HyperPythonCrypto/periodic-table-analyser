@@ -205,13 +205,21 @@ To run the application locally with its Cloudflare Pages Functions, use the Wran
 | `D` | Filter the periodic table to the d-block |
 | `F` | Filter the periodic table to the f-block |
 | `M` | Open or close the full-screen Tools menu |
+| `C` | Enter Compare mode |
+| `T` | Open Periodic Trends |
+| `G` | Open Definitions |
+| `O` | Open Oxide Nature |
+| `R` | Reset filters and return to the default view |
+| `Home` | Show the All Elements view |
+| `?` | Open or close the keyboard-only shortcut reference |
 | `/` | Open element search, when not typing in a field and not in Compare mode |
+| `ArrowUp` / `ArrowDown` | Move through element search suggestions |
 | `Enter` | Select an exact search match |
 | `ArrowRight` | Advance to the next heatmap or filter view |
 | `ArrowLeft` | Return to the previous heatmap or filter view |
 | `Escape` | Close open overlays/search/inspector and exit Compare mode |
 
-The block-selection (`S`, `P`, `D`, `F`) and menu (`M`) shortcuts are ignored while typing in a field, while a modal is open, or during Compare selection. The left and right arrow shortcuts are ignored while typing, while Search is expanded, while a modal is open, or during Compare selection.
+Most global shortcuts are ignored while typing in a field, while a modal is open, or during Compare selection. Search suggestion navigation (`ArrowUp` / `ArrowDown`) is active only while the search field is focused. The shortcut reference has no on-screen launcher and can be opened only with `?`; press Escape to close it.
 
 ## Data architecture
 
