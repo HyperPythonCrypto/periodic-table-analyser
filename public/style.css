@@ -858,3 +858,16 @@ body.compare-mode #doubt-modal{display:none!important}
 .full-config-line{color:#e5f6ff;font:600 13px/1.55 'Inter',monospace;letter-spacing:.02em;white-space:nowrap}
 .full-config-line sup{position:relative;top:-.12em;margin-left:1px;color:#76dfff;font-size:.72em}
 .full-config-note{margin:8px 0 0;color:#8796ac;font-size:10px;line-height:1.5}
+
+
+/* Keep the heatmap legend controls and values visually stable on hover. */
+#heatmap-legend :is(.heatmap-title,.heatmap-cycle,.heatmap-back,.heatmap-range,.heatmap-range b,.cycle-arrow):hover{
+  transform:none!important;
+  scale:1!important;
+  font-size:inherit;
+  letter-spacing:inherit;
+}
+#heatmap-legend .heatmap-cycle:hover{color:inherit}
+#heatmap-legend .heatmap-cycle:hover .cycle-arrow{transform:none!important}
+#heatmap-legend .heatmap-back:hover{background:#ffffff08;border-color:#ffffff30;color:#aeb9c9}
+#heatmap-legend .heatmap-range b:hover{font-size:inherit}
