@@ -1112,3 +1112,18 @@ body.menu-open{overflow:hidden!important}
   #ask-doubt-launcher{right:58px!important}
   #tool-menu-toggle{right:8px!important}
 }
+
+
+/* Place the three floating controls immediately to the left of the helium tile. */
+@media(min-width:761px){
+  #tool-menu-toggle{right:calc(5.5556vw + 12px)!important;left:auto!important}
+  #ask-doubt-launcher{right:calc(5.5556vw + 80px)!important;left:auto!important}
+  #search-dock{right:calc(5.5556vw + 148px)!important;left:auto!important}
+  #search-dock.expanded{width:min(340px,calc(100vw - 5.5556vw - 188px))!important;max-width:min(340px,calc(100vw - 5.5556vw - 188px))!important}
+}
+@media(max-width:760px){
+  #tool-menu-toggle{right:calc(5.5556vw + 8px)!important;left:auto!important}
+  #ask-doubt-launcher{right:calc(5.5556vw + 62px)!important;left:auto!important}
+  #search-dock{right:calc(5.5556vw + 116px)!important;left:auto!important}
+  #search-dock.expanded{width:min(290px,calc(100vw - 5.5556vw - 156px))!important;max-width:min(290px,calc(100vw - 5.5556vw - 156px))!important}
+}
