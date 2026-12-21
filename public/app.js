@@ -158,6 +158,43 @@ function renderCompare(){const box=$("#compare-content"),hint=$("#compare-hint")
 function openSearch(){$("#search-dock").classList.add("expanded");renderTiles();$("#element-search").focus();updateSearchSuggestions()}
 function closeSearch(){$("#search-dock").classList.remove("expanded");$("#element-search").blur();$("#element-search").value="";searchSuggestionIndex=-1;$("#search-suggestions").classList.add("hidden");renderTiles()}
 function updateSearchSuggestions(){const box=$("#search-suggestions"),q=$("#element-search").value.trim().toLowerCase();if(!q){box.classList.add("hidden");box.innerHTML="";searchSuggestionIndex=-1;return}const matches=state.elements.filter(e=>[e.name,e.symbol,String(e.atomic_number)].some(v=>String(v).toLowerCase().includes(q))).slice(0,8);if(!matches.length){box.classList.add("hidden");box.innerHTML="";searchSuggestionIndex=-1;return}if(searchSuggestionIndex>=matches.length)searchSuggestionIndex=-1;box.innerHTML=matches.map((e,i)=>'<button type="button" class="search-suggestion '+(i===searchSuggestionIndex?"active":"")+'" data-z="'+e.atomic_number+'"><b>'+esc(e.symbol)+'</b><span>'+esc(e.name)+'</span><small>'+e.atomic_number+'</small></button>').join("");box.classList.remove("hidden");box.querySelectorAll("[data-z]").forEach(b=>b.onclick=()=>{const e=state.elements[Number(b.dataset.z)-1];closeSearch();if(e)selectElement(e)})}
+const ROUTE_META={
+ "/":{title:"Periodic Table Analyser – Interactive JEE & NCERT Chemistry Tool",description:"Explore interactive periodic trends, compare elements, study acidic, basic, amphoteric and neutral oxides, and revise chemistry for JEE, NEET and CBSE exams."},
+ "/trends":{title:"Periodic Trends – JEE & NCERT Chemistry | Periodic Table Analyser",description:"Study atomic radius, ionization enthalpy, electron-gain enthalpy and electronegativity trends, including important NCERT and JEE exceptions."},
+ "/definitions":{title:"Periodic Trends Definitions – CBSE & JEE Advanced Chemistry",description:"Understand effective nuclear charge, atomic and ionic radius, ionization enthalpy, electron-gain enthalpy, electronegativity and oxide character."},
+ "/oxide-nature":{title:"Oxide Nature – Acidic, Basic, Amphoteric & Neutral Oxides",description:"Explore oxide formulas and classifications across the periodic table, including acidic, basic, amphoteric and neutral oxides for chemistry revision."},
+ "/compare":{title:"Compare Chemical Elements – JEE & NEET Chemistry Tool",description:"Compare two to five elements by atomic radius, ionization enthalpy, electronegativity, electron configuration and oxidation states."},
+ "/ask-a-doubt":{title:"Ask a Chemistry Doubt – Periodic Table Analyser",description:"Ask chemistry questions with optional element context using the Periodic Table Analyser chemistry doubt assistant."}
+};
+function setAppRoute(path,replace=false){
+ const clean=ROUTE_META[path]?path:"/";
+ if(location.pathname!==clean){const method=replace?"replaceState":"pushState";history[method]({ptaRoute:clean},"",clean);}
+ const meta=ROUTE_META[clean];
+ document.title=meta.title;
+ const set=(selector,attribute,value)=>{const node=document.querySelector(selector);if(node)node.setAttribute(attribute,value)};
+ set('meta[name="description"]',"content",meta.description);
+ set('link[rel="canonical"]',"href","https://periodic-table-analyser.pages.dev"+(clean==="/"?"/":clean));
+ set('meta[property="og:title"]',"content",meta.title);
+ set('meta[property="og:description"]',"content",meta.description);
+ set('meta[property="og:url"]',"content","https://periodic-table-analyser.pages.dev"+(clean==="/"?"/":clean));
+ set('meta[name="twitter:title"]',"content",meta.title);
+ set('meta[name="twitter:description"]',"content",meta.description);
+}
+function openRoute(path){
+ setAppRoute(path);
+ if(path==="/trends")showTrends(false);
+ else if(path==="/definitions"){$("#definitions-modal").classList.remove("hidden");renderTrendDefinitions();}
+ else if(path==="/oxide-nature")showOxideNature(false);
+ else if(path==="/compare"){$("#compare-modal").classList.add("hidden");state.compare=[];$("#compare-finish").classList.add("hidden");$("#compare-finish").disabled=true;setCompareMode(true);$("#compare-banner-text").textContent="0 of 5 selected · select at least 2 elements";$("#compare-banner").classList.remove("hidden");}
+ else if(path==="/ask-a-doubt"){state.chatHistory=[];showChat(false);}
+}
+function closeAppRoute(){if(location.pathname!=="/")setAppRoute("/");}
+function restoreRoute(){
+ const path=location.pathname.endsWith("/")&&location.pathname!=="/"?location.pathname.slice(0,-1):location.pathname;
+ if(ROUTE_META[path]&&path!=="/")openRoute(path);
+ else setAppRoute("/",true);
+}
+window.addEventListener("popstate",restoreRoute);
 function showTrends(updateRoute=true){if(updateRoute)setAppRoute("/trends");state.trendFilter="all";renderTrends();$("#trends-modal").classList.remove("hidden")}
 function renderTrends(){const cats=state.trends.categories.filter(c=>state.trendFilter==="all"||c.id===state.trendFilter);$("#trend-filters").innerHTML='<button data-id="all">All Topics</button>'+state.trends.categories.map(c=>'<button data-id="'+c.id+'">'+esc(c.title)+'</button>').join("");$("#trend-filters").querySelectorAll("button").forEach(b=>{b.classList.toggle("active",b.dataset.id===state.trendFilter);b.onclick=()=>{state.trendFilter=b.dataset.id;renderTrends()}});$("#trend-content").innerHTML=cats.map(c=>'<section><h2>'+esc(c.title)+'</h2><p class="trend-definition">'+esc(c.definition||"")+'</p>'+c.anomalies.map(a=>'<article class="trend-item" style="--accent:var(--'+esc(c.accent)+')"><h3>'+esc(a.title)+'</h3>'+(a.order?'<div class="order">'+esc(a.order)+'</div>':"")+'<p>'+esc(a.explanation)+'</p><p class="trap"><b>EXAM TRAP</b> · '+esc(a.exam_trap)+'</p><div>'+a.elements.map(s=>'<button class="element-chip" data-symbol="'+esc(s)+'">'+esc(s)+'</button>').join("")+'</div></article>').join("")+'</section>').join("");renderMath($("#trend-content"));$("#trend-content").querySelectorAll("[data-symbol]").forEach(b=>b.onclick=()=>{const e=state.elements.find(x=>x.symbol===b.dataset.symbol);$("#trends-modal").classList.add("hidden");if(e)selectElement(e)})}
 async function apiAsk(body){
