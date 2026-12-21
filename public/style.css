@@ -949,3 +949,11 @@ body.compare-mode #doubt-modal{display:none!important}
 #inspector .orbital-sub small{min-width:19px;text-align:center}
 #inspector .orbital-box{flex:0 0 17px;font-style:normal;font-size:12px;line-height:1}
 @media(max-width:700px){#inspector .orbital-row{gap:5px}#inspector .orbital-sub{gap:2px;padding:3px}#inspector .orbital-box{flex-basis:15px;width:15px;height:19px;font-size:11px}}
+
+/* Prevent long expanded electron configurations from widening the inspector. */
+.full-config-card,
+.full-config-lines,
+.full-config-line{box-sizing:border-box;min-width:0;max-width:100%;width:100%}
+.full-config-lines{overflow:hidden}
+.full-config-line{white-space:normal;overflow-wrap:anywhere;word-break:normal}
+.full-config-line sup{white-space:nowrap}
