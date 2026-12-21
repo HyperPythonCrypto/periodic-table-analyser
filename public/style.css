@@ -936,3 +936,16 @@ body.compare-mode #doubt-modal{display:none!important}
 #heatmap-legend .heatmap-heading *:hover{
   animation:none!important;
 }
+
+/* Electronic Configuration Intelligence */
+#inspector .electron-summary{border-color:rgba(118,223,255,.24)!important}
+#inspector .electron-summary h3{color:#9feeff!important}
+#inspector .electron-config-footnote{margin:9px 0 0;color:#8998ad;font-size:10px;line-height:1.55}
+#inspector .electron-principles{border-color:rgba(118,223,255,.18)!important}
+#inspector .electron-principles p{margin:7px 0 0}
+#inspector .electron-config-warning{padding:9px 10px;border:1px solid rgba(255,91,112,.32);border-radius:7px;background:rgba(255,59,92,.07);color:#ffc0ca!important}
+#inspector .orbital-row{align-items:flex-start;gap:6px}
+#inspector .orbital-sub{flex-wrap:nowrap;gap:3px;padding:4px 5px}
+#inspector .orbital-sub small{min-width:19px;text-align:center}
+#inspector .orbital-box{flex:0 0 17px;font-style:normal;font-size:12px;line-height:1}
+@media(max-width:700px){#inspector .orbital-row{gap:5px}#inspector .orbital-sub{gap:2px;padding:3px}#inspector .orbital-box{flex-basis:15px;width:15px;height:19px;font-size:11px}}
