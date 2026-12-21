@@ -199,6 +199,7 @@ To run the application locally with its Cloudflare Pages Functions, use the Wran
 
 | Key | Action |
 |---|---|
+| `A` | Show all elements (clear the block filter) |
 | `S` | Filter the periodic table to the s-block |
 | `P` | Filter the periodic table to the p-block |
 | `D` | Filter the periodic table to the d-block |
