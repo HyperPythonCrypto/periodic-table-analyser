@@ -543,6 +543,6 @@ async function init(){
  }
  if(enriched.length!==118)throw Error("Expected exactly 118 element records; received "+enriched.length+".");
  state.elements=enriched;state.dataSources=sourceMeta;state.trends=await trendsResponse.json();try{const ionicResponse=await fetch("/data/ionic_properties.json");if(ionicResponse.ok){const ionicData=await ionicResponse.json();if(ionicData.elements&&Object.keys(ionicData.elements).length===118){state.elements.forEach(e=>{const p=ionicData.elements[String(e.atomic_number)];e.ionic_properties=p?{ion:p.ion??null,mobility_1e4:p.mobility_1e4??null,conductivity_S_cm2_mol:p.conductivity_S_cm2_mol??null,lattice_kJ_mol:p.lattice_kJ_mol??null,lattice_ref:p.lattice_ref??null}:null})}}}catch(error){console.warn("Ionic-property data unavailable:",error)}try{const oxideResponse=await fetch("/data/oxide_nature.json?v=20261221-oxide-dataset-2");if(oxideResponse.ok)state.oxideNature=await oxideResponse.json()}catch(error){console.warn("Oxide-nature data unavailable:",error)}
- renderTrendDefinitions();renderHeatmapLegend();state.preview=null;$("#inspector").classList.remove("open");renderMatrix();renderTiles();bind();
+ /* Definitions renderer moved to definitions-drawer.js. */state.preview=null;$("#inspector").classList.remove("open");renderMatrix();renderTiles();bind();
 }
 init().catch(err=>{const stage=$(".right-stage");if(stage)stage.insertAdjacentHTML("afterbegin",'<div class="load-error" role="alert">Periodic table failed to load: '+esc(err.message)+'</div>');console.error("Periodic Table Analyser startup failed:",err)});
