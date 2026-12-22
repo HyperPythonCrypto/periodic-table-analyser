@@ -1,3 +1,4 @@
+/* Definitions Drawer UI controller — loaded by index.html after GSAP. */
 (()=>{"use strict";
 const $=s=>document.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],root=$("#definitions-drawer");if(!root)return;
 const tagColors={NCERT:"#55d6a5",JEE:"#f0bd61",Olympiad:"#b59aff"};
