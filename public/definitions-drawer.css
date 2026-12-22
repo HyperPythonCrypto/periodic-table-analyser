@@ -5,3 +5,32 @@
 @media(max-width:900px){.definitions-drawer__panel{width:min(100vw,760px);grid-template-columns:230px minmax(0,1fr)}.definitions-inspector__header{padding:15px}.definitions-header-actions{max-width:135px}}
 @media(max-width:640px){.definitions-drawer__panel{width:100vw;grid-template-columns:1fr;grid-template-rows:auto 1fr}.definitions-rail{max-height:33vh;border-right:0;border-bottom:1px solid #ffffff18}.definitions-rail header{padding:10px 13px 7px}.definitions-rail h2{font-size:14px;margin-top:4px}.definitions-search{margin:7px 10px;height:30px;padding:5px}.definitions-tier-filters{margin:0 10px 7px}.definitions-index{display:flex;gap:8px;overflow-x:auto;overflow-y:hidden;padding:0 9px 7px}.definitions-category{flex:0 0 auto;margin:0}.definitions-category__items{display:flex;gap:4px}.definitions-category__toggle{width:auto;white-space:nowrap;padding:5px 7px}.definitions-trend-link{width:max-content;max-width:190px;padding:5px 7px}.definitions-rail footer{display:none}.definitions-inspector__header{padding:11px;gap:6px}.definitions-inspector__identity h1{margin:4px 0 7px}.definitions-trend-heading h2{font-size:17px}.definitions-header-actions{max-width:106px;gap:3px}.definitions-header-actions button{width:27px;min-width:27px;padding:0;font-size:0}.definitions-header-actions button kbd{display:none}.definitions-inspector__scroll{padding:0 12px 14px}.definitions-section{padding:13px 0}.definitions-definition{font-size:13px}.definitions-direction-grid{gap:6px}.definitions-direction-grid article{padding:9px}.definitions-direction-grid p{font-size:10px}.definitions-verification{padding:8px 10px;grid-template-columns:18px 1fr 1fr}.definitions-verification p{font-size:8px}}
 @media(prefers-reduced-motion:reduce){.definitions-drawer__scrim,.definitions-drawer__panel{transition:none!important}}
+
+/* Definitions drawer typography and scientific notation */
+.definitions-drawer{font-size:14px}
+.definitions-rail h2{font-size:19px}
+.definitions-kicker,.definitions-inspector__eyebrow,.definitions-section h3,.definitions-verification small{font-size:10px}
+.definitions-search input{font-size:13px}
+.definitions-category__toggle{font-size:10px}
+.definitions-trend-link{font-size:12px;line-height:1.4;padding:9px}
+.definitions-inspector__identity h1{font-size:12px}
+.definitions-trend-heading h2{font-size:clamp(21px,2.1vw,27px)}
+.definitions-trend-heading code{font-size:13px}
+.definitions-exam-tag{font-size:9px}
+.definitions-header-actions button{font-size:10px}
+.definitions-definition{font-size:16px;line-height:1.72}
+.definitions-formula-card>div:first-child{font-size:15px;line-height:1.75}
+.definitions-direction-grid b{font-size:10px}
+.definitions-direction-grid p{font-size:13px;line-height:1.7}
+.definitions-driver-chip{font-size:12px}
+.definitions-section>button{font-size:12px}
+.definitions-section li{font-size:12px;line-height:1.7}
+.definitions-exam-note b{font-size:10px}
+.definitions-exam-note p{font-size:13px;line-height:1.7}
+.definitions-verification strong,.definitions-verification p{font-size:10px;line-height:1.5}
+.definitions-formula-card .definitions-math{font-size:1.22em;line-height:1.65;white-space:normal;overflow-wrap:anywhere}
+.definitions-formula-qualifier{display:block;margin-top:5px;color:#b9c5d4;font:12px/1.65 var(--def-sans)}
+.definitions-drawer sub,.definitions-drawer sup{font-size:.72em;line-height:0;position:relative;vertical-align:baseline}
+.definitions-drawer sub{bottom:-.28em}
+.definitions-drawer sup{top:-.48em}
+@media(max-width:640px){.definitions-trend-link{font-size:11px}.definitions-definition{font-size:14px}.definitions-direction-grid p,.definitions-exam-note p{font-size:12px}.definitions-formula-card>div:first-child{font-size:13px}}
