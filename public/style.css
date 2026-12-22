@@ -1303,3 +1303,7 @@ body.menu-open{overflow:hidden!important}
 @media(prefers-reduced-motion:reduce){
   .inspector,.inspector.open{transition:none!important;transform:none!important}
 }
+
+
+/* Temperature-unit controls for melting and boiling heatmaps */
+.temperature-unit-controls{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:12px 0 2px}.temperature-unit-controls button{min-width:42px;padding:6px 10px;border:1px solid #343640;border-radius:7px;background:#111217;color:#c7cad2;font:700 11px/1 Inter,system-ui,sans-serif;cursor:pointer}.temperature-unit-controls button.active{border-color:#58a6ff;background:#172b42;color:#fff}.phase-legend .unknown{display:inline-block;width:8px;height:8px;border-radius:50%;background:#777;margin-right:5px}
