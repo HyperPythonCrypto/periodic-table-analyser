@@ -12,13 +12,13 @@
     const style = document.createElement("style");
     style.id = STYLE_ID;
     style.textContent = `
-      #${ROOT_ID}{width:min(100%,390px);margin:14px 0 4px;padding:12px 13px;border:1px solid rgba(148,163,184,.22);border-radius:12px;background:rgba(12,15,22,.72);color:inherit;font:inherit;box-sizing:border-box}
-      #${ROOT_ID} .pta-temp-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:9px}
+      #${ROOT_ID}{width:min(100%,390px);margin:8px 0 2px;padding:7px 10px;border:1px solid rgba(148,163,184,.22);border-radius:12px;background:rgba(12,15,22,.72);color:inherit;font:inherit;box-sizing:border-box}
+      #${ROOT_ID} .pta-temp-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:2px}
       #${ROOT_ID} .pta-temp-title{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;opacity:.72}
-      #${ROOT_ID} output{font-variant-numeric:tabular-nums;font-size:15px;font-weight:750;white-space:nowrap}
-      #${ROOT_ID} input[type=range]{display:block;width:100%;height:22px;margin:0;accent-color:#8ab4f8;cursor:ew-resize;touch-action:pan-y}
-      #${ROOT_ID} .pta-temp-scale{display:flex;justify-content:space-between;margin-top:2px;font-size:10px;opacity:.58;font-variant-numeric:tabular-nums}
-      #${ROOT_ID} .pta-temp-hint{margin-top:7px;font-size:10px;opacity:.58}
+      #${ROOT_ID} output{font-variant-numeric:tabular-nums;font-size:13px;font-weight:750;white-space:nowrap}
+      #${ROOT_ID} input[type=range]{display:block;width:100%;height:16px;margin:0;accent-color:#8ab4f8;cursor:ew-resize;touch-action:pan-y}
+      #${ROOT_ID} .pta-temp-scale{display:flex;justify-content:space-between;margin-top:0;font-size:9px;opacity:.58;font-variant-numeric:tabular-nums}
+      #${ROOT_ID} .pta-temp-hint{margin-top:3px;font-size:9px;opacity:.58}
     `;
     document.head.appendChild(style);
   }
