@@ -476,6 +476,8 @@ function bind(){
  $("#compare-reset").onclick=()=>{state.compare=[];setAppRoute("/compare");$("#compare-modal").classList.add("hidden");$("#compare-finish").classList.add("hidden");$("#compare-finish").disabled=true;setCompareMode(true);$("#compare-banner-text").textContent="0 of 5 selected · select at least 2 elements";$("#compare-banner").classList.remove("hidden")};
  document.addEventListener("keydown",e=>{
   const typing=/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.target.isContentEditable;
+  const drawerOpen=!!document.querySelector("#definitions-drawer[data-state=\"open\"]");
+  if(drawerOpen)return;
   const modalOpen=!!document.querySelector(".modal:not(.hidden),#doubt-modal:not(.hidden)");
   const helpOpen=!$("#keyboard-help").classList.contains("hidden");
   const plainKey=!typing&&!state.compareMode&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!modalOpen&&!helpOpen;
