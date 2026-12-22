@@ -180,7 +180,7 @@ function configurationAnomalyMarkup(e){
  for(const cat of state.trends?.categories||[])for(const anomaly of cat.anomalies||[])if((anomaly.elements||[]).includes(e.symbol))matches.push(anomaly);
  let note="";
  if(e.has_aufbau_exception)note="Aufbau exception: the accepted ground-state configuration differs from the simple Aufbau prediction.";
- else if(matches.length)note=String(matches[0].explanation||matches[0].title||"").split(/(?<=[.!?])\\s/)[0];
+ else if(matches.length)note=String(matches[0].explanation||matches[0].title||"").split(/[.!?]/)[0];
  if(!note)return "";
  return '<p class="electron-config-footnote"><b>Anomaly / trend:</b> '+esc(note)+'</p>';
 }
