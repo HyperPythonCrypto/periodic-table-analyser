@@ -1411,3 +1411,6 @@ body.menu-open{overflow:hidden!important}
 
 /* Dedicated Definitions drawer highlight state */
 .element-tile.analyser-definition-highlight{z-index:30!important;opacity:1!important;filter:none!important;border-color:#8bcbff!important;box-shadow:0 0 0 2px #8bcbff6b,0 0 22px #5aafffc7!important;transform:scale(1.045)}
+
+/* Drawer module visual sync */
+.element-tile.analyser-definition-highlight{z-index:30!important;opacity:1!important;filter:none!important;border-color:#8bcbff!important;box-shadow:0 0 0 2px #8bcbff6b,0 0 22px #5aafffc7!important;transform:scale(1.045)}
