@@ -5,6 +5,7 @@
   const STYLE_ID = "pta-temperature-slider-style";
   const MIN = 0;
   const MAX = 6000;
+  const TARGET_TITLE = "State at Temperature (K)";
 
   function installStyle() {
     if (document.getElementById(STYLE_ID)) return;
@@ -22,11 +23,20 @@
     document.head.appendChild(style);
   }
 
-  function mount() {
+  function sync() {
     const host = document.getElementById("heatmap-legend");
-    if (!host || document.getElementById(ROOT_ID)) return;
-    installStyle();
+    if (!host) return;
 
+    const title = host.querySelector(".heatmap-title")?.textContent.trim();
+    const existing = document.getElementById(ROOT_ID);
+
+    if (title !== TARGET_TITLE) {
+      existing?.remove();
+      return;
+    }
+    if (existing) return;
+
+    installStyle();
     const panel = document.createElement("section");
     panel.id = ROOT_ID;
     panel.setAttribute("aria-label", "Temperature control");
@@ -48,10 +58,6 @@
       const temperature = Math.max(MIN, Math.min(MAX, Number(value)));
       range.value = String(temperature);
       output.textContent = temperature + " K";
-      panel.dispatchEvent(new CustomEvent("pta:temperature-change", {
-        bubbles: true,
-        detail: { temperatureK: temperature }
-      }));
       document.dispatchEvent(new CustomEvent("pta:temperature-change", {
         detail: { temperatureK: temperature }
       }));
@@ -61,37 +67,25 @@
     range.addEventListener("wheel", event => {
       event.preventDefault();
       if (event.deltaY === 0) return;
-      const direction = event.deltaY < 0 ? 1 : -1;
-      publish(Number(range.value) + direction);
+      publish(Number(range.value) + (event.deltaY < 0 ? 1 : -1));
     }, { passive: false });
-
-    publish(range.value);
   }
 
   function start() {
-    mount();
     const host = document.getElementById("heatmap-legend");
-    if (!host) {
-      const wait = new MutationObserver(() => {
-        if (document.getElementById("heatmap-legend")) {
-          wait.disconnect();
-          observeHost();
-        }
-      });
-      wait.observe(document.documentElement, { childList: true, subtree: true });
+    if (host) {
+      new MutationObserver(sync).observe(host, { childList: true, subtree: true });
+      sync();
       return;
     }
-    observeHost();
-  }
-
-  function observeHost() {
-    const host = document.getElementById("heatmap-legend");
-    if (!host) return;
-    const observer = new MutationObserver(() => {
-      if (!document.getElementById(ROOT_ID)) mount();
+    const wait = new MutationObserver(() => {
+      const readyHost = document.getElementById("heatmap-legend");
+      if (!readyHost) return;
+      wait.disconnect();
+      new MutationObserver(sync).observe(readyHost, { childList: true, subtree: true });
+      sync();
     });
-    observer.observe(host, { childList: true });
-    mount();
+    wait.observe(document.documentElement, { childList: true, subtree: true });
   }
 
   if (document.readyState === "loading") {
