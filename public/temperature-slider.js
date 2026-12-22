@@ -64,10 +64,14 @@
     }
 
     range.addEventListener("input", () => publish(range.value));
-    range.addEventListener("wheel", event => {
+
+    // Scrolling anywhere over the temperature control adjusts the value;
+    // the user does not need to place the pointer precisely on the track.
+    panel.addEventListener("wheel", event => {
       event.preventDefault();
       if (event.deltaY === 0) return;
-      publish(Number(range.value) + (event.deltaY < 0 ? 1 : -1));
+      const direction = event.deltaY < 0 ? 1 : -1;
+      publish(Number(range.value) + direction);
     }, { passive: false });
   }
 
