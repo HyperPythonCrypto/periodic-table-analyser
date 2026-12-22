@@ -234,15 +234,15 @@ function renderInspector(e,tile){
  const phaseValue=(value,unit='',digits=2)=>value==null||value===''?'Not in dataset':fmt(value,digits)+(unit?' '+unit:'');
  const phaseRows=[
   property('Physical state at '+temperature+' K',phaseState&&phaseState!=='unknown'?String(phaseState).toUpperCase():'Not in dataset'),
-  property('Melting temperature',phaseValue(phaseEntry.melting_points?.[e.symbol],'K')),
-  property('Boiling temperature',phaseValue(phaseEntry.boiling_points?.[e.symbol],'K')),
-  property('Sublimation temperature (1 atm)',phaseValue(phaseEntry.sublimation_points_1atm?.[e.symbol],'K')),
-  property('Triple-point temperature',phaseValue(triple.T_K,'K',4)),
-  property('Triple-point pressure',phaseValue(triple.P_kPa,'kPa',4)),
-  property('Molar enthalpy of fusion · ΔHfus',phaseValue(phaseEntry.enthalpy_fusion_kj_mol?.[e.symbol],'kJ mol⁻¹')),
-  property('Molar enthalpy of vaporization · ΔHvap',phaseValue(phaseEntry.enthalpy_vaporization_kj_mol?.[e.symbol],'kJ mol⁻¹')),
-  property('Molar entropy of fusion · ΔSfus',phaseValue(phaseEntry.entropy_fusion_j_mol_k?.[e.symbol],'J mol⁻¹ K⁻¹')),
-  property('Molar entropy of vaporization · ΔSvap',phaseValue(phaseEntry.entropy_vaporization_j_mol_k?.[e.symbol],'J mol⁻¹ K⁻¹'))
+  property('Melting point (Tₘ)',phaseValue(phaseEntry.melting_points?.[e.symbol],'K')),
+  property('Boiling point (Tᵦ)',phaseValue(phaseEntry.boiling_points?.[e.symbol],'K')),
+  property('Sublimation temperature at 1 atm',phaseValue(phaseEntry.sublimation_points_1atm?.[e.symbol],'K')),
+  property('Triple-point temperature (Tₜ)',phaseValue(triple.T_K,'K',4)),
+  property('Triple-point pressure (Pₜ)',phaseValue(triple.P_kPa,'kPa',4)),
+  property('Molar enthalpy of fusion (ΔfusH)',phaseValue(phaseEntry.enthalpy_fusion_kj_mol?.[e.symbol],'kJ mol⁻¹')),
+  property('Molar enthalpy of vaporization (ΔvapH)',phaseValue(phaseEntry.enthalpy_vaporization_kj_mol?.[e.symbol],'kJ mol⁻¹')),
+  property('Molar entropy of fusion (ΔfusS)',phaseValue(phaseEntry.entropy_fusion_j_mol_k?.[e.symbol],'J mol⁻¹ K⁻¹')),
+  property('Molar entropy of vaporization (ΔvapS)',phaseValue(phaseEntry.entropy_vaporization_j_mol_k?.[e.symbol],'J mol⁻¹ K⁻¹'))
  ].join('');
  const highlights=thermodynamicExamHighlights(e).map(x=>'<span class="thermo-highlight">'+esc(x)+'</span>').join('');
  const examNote=state.phaseData?.exam_notes?.[e.symbol];
@@ -262,7 +262,7 @@ function renderInspector(e,tile){
   '<header class="inspector-head"><div class="inspector-title">'+esc(e.symbol)+' · '+esc(e.name)+'<small>ATOMIC NUMBER '+e.atomic_number+' · PERIOD '+e.period+' · GROUP '+(e.group??'—')+' · '+e.block.toUpperCase()+' BLOCK</small></div><button class="close-button" id="inspector-close" aria-label="Close element card">×</button></header>'+
   '<section class="data-card"><h3>IDENTIFICATION &amp; ATOMIC PROPERTIES</h3><div class="property-grid">'+atomicRows+'</div><p class="electron-config-footnote">Electron affinity is shown as positive energy released; electron-gain enthalpy is shown with its thermodynamic sign (negative for exothermic electron addition).</p></section>'+
   '<section class="data-card configuration-card"><h3>ELECTRONIC CONFIGURATION</h3>'+config+orbital+'</section>'+
-  '<section class="data-card thermo-data-card"><h3>PHYSICAL STATE &amp; THERMODYNAMIC PROPERTIES</h3><div class="property-grid">'+phaseRows+'</div><p class="electron-config-footnote">“Not in dataset” means no value is currently supplied in the project data; it does not mean the property is physically undefined.</p>'+
+  '<section class="data-card thermo-data-card"><h3>PHASE &amp; THERMODYNAMIC PROPERTIES</h3><div class="property-grid">'+phaseRows+'</div><p class="electron-config-footnote">“Not in dataset” means no value is currently supplied in the project data; it does not mean the property is physically undefined.</p>'+
   (highlights?'<div class="thermo-highlights"><h4>JEE / OLYMPIAD FLAGS</h4><div class="thermo-highlight-list">'+highlights+'</div></div>':'')+
   (examNote?'<p class="thermo-exam-note"><b>Exam note:</b> '+esc(examNote)+'</p>':'')+'</section>'+
   ((radii||additionalRadii)?'<section class="data-card"><h3>COVALENT / METALLIC / IONIC RADII</h3>'+(radii?'<div class="property-grid">'+radii+'</div>':'')+additionalRadiiMarkup+'</section>':'')+
