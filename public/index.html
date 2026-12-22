@@ -75,6 +75,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <link rel="stylesheet" href="/style.css?v=20261222-type-math-1">
+<link rel="stylesheet" href="/definitions-drawer.css?v=20261222-master-detail-1">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261221-1">
 <style>
 .seo-reference{position:relative;z-index:0;width:min(1100px,calc(100% - 32px));margin:28px auto 48px;color:#c8cbd2;font:400 14px/1.7 Inter,system-ui,sans-serif}
@@ -173,9 +174,35 @@
  </div>
 </section>
 
+
+<section id="definitions-drawer" class="definitions-drawer" data-state="closed" aria-hidden="true" inert>
+ <div class="definitions-drawer__scrim" data-definitions-close></div>
+ <div class="definitions-drawer__panel" role="dialog" aria-modal="true" aria-labelledby="definitions-drawer-title">
+  <aside class="definitions-rail" aria-label="Trend index">
+   <header><span class="definitions-kicker">PERIODIC TABLE ANALYSER</span><h2>Trend index <small id="definitions-total-count">43</small></h2></header>
+   <label class="definitions-search">⌕ <input id="definitions-search-input" type="search" placeholder="Filter 43 trends…"><kbd>/</kbd></label>
+   <div class="definitions-tier-filters" role="group" aria-label="Exam tier"><button data-tier="all" aria-pressed="true" class="is-active">All</button><button data-tier="NCERT" aria-pressed="false">NCERT</button><button data-tier="JEE" aria-pressed="false">JEE</button><button data-tier="Olympiad" aria-pressed="false">Olympiad</button></div>
+   <nav id="definitions-index" class="definitions-index" aria-label="Trend categories">Loading trends…</nav>
+   <footer id="definitions-index-status" aria-live="polite">43 trends · 8 categories</footer>
+  </aside>
+  <section class="definitions-inspector" aria-label="Trend details">
+   <header class="definitions-inspector__header"><div class="definitions-inspector__identity"><div class="definitions-inspector__eyebrow"><span id="definitions-category-label"></span><span id="definitions-position-label"></span></div><h1 id="definitions-drawer-title">Periodic Trends Definitions · CBSE / JEE Advanced</h1><div class="definitions-trend-heading"><h2 id="definitions-trend-name"></h2><code id="definitions-symbol" hidden></code></div><div id="definitions-exam-tags" class="definitions-exam-tags"></div></div>
+    <div class="definitions-header-actions"><button id="definitions-heatmap" type="button" hidden>View Heatmap <kbd>T</kbd></button><button id="definitions-copy" type="button">Copy Definition</button><button id="definitions-prev" type="button" aria-label="Previous trend">[</button><button id="definitions-next" type="button" aria-label="Next trend">]</button><button id="definitions-close" type="button" aria-label="Close">×</button></div>
+   </header>
+   <div class="definitions-inspector__scroll" id="definitions-inspector-scroll" tabindex="0">
+    <section class="definitions-section"><h3>01 · DEFINITION</h3><p class="definitions-definition" id="definitions-definition"></p><div id="definitions-formula-card" class="definitions-formula-card" hidden><div id="definitions-formula"></div><div id="definitions-sign-warning" hidden><strong>Sign convention</strong><p id="definitions-sign-text"></p></div></div></section>
+    <section class="definitions-section"><h3>02 · DIRECTIONAL BEHAVIOUR</h3><div class="definitions-direction-grid"><article><b>ACROSS PERIOD →</b><p id="definitions-across"></p></article><article><b>DOWN GROUP ↓</b><p id="definitions-down"></p></article></div></section>
+    <section class="definitions-section"><h3>03 · PRIMARY DRIVERS</h3><div id="definitions-drivers" class="definitions-driver-list"></div></section>
+    <section class="definitions-section"><button id="definitions-exceptions-toggle" aria-expanded="false" aria-controls="definitions-exceptions-panel"><b>04 · EXCEPTIONS &amp; EXAM TRAPS</b><span id="definitions-exceptions-count"></span></button><div id="definitions-exceptions-panel" hidden><ul id="definitions-exceptions"></ul><article id="definitions-exam-note"><b>JEE / OLYMPIAD INSIGHT</b><p id="definitions-exam-note-text"></p></article></div></section>
+   </div>
+   <footer class="definitions-verification"><span>✓</span><div><small>REFERENCE BASIS</small><strong id="definitions-source-authority"></strong></div><p id="definitions-source-reference"></p></footer>
+  </section>
+ </div><div id="definitions-toast" role="status" aria-live="polite"></div>
+</section>
+
 <section id="compare-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Compare elements"><div class="modal-card compare-card"><header class="modal-header"><h2>Compare Elements</h2><button data-close="compare-modal" class="close-button">×</button></header><p class="modal-hint" id="compare-hint">Select two elements from the periodic table.</p><div id="compare-content"></div><button id="compare-reset" class="secondary-button">Choose another pair</button></div></section>
 <section id="trends-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Periodic trends"><div class="modal-card trends-card"><header class="modal-header"><h2>Periodic Trends · JEE / NCERT</h2><button data-close="trends-modal" class="close-button">×</button></header><nav id="trend-filters" class="trend-filters"></nav><section id="exam-quick-filters" class="exam-quick-filters"></section><div id="trend-content" class="trend-content"></div></div></section>
-<section id="definitions-modal" class="definitions-modal hidden" role="dialog" aria-modal="true" aria-labelledby="definitions-title"><div class="definitions-backdrop"></div><div class="definitions-dialog"><header class="definitions-header"><div><span class="eyebrow">CHEMISTRY REFERENCE</span><h2 id="definitions-title">Periodic Trends Definitions <small>· CBSE / JEE Advanced</small></h2></div><button id="definitions-close" class="close-button" aria-label="Close definitions">×</button></header><nav id="trend-definition-tabs" class="definitions-tabs" aria-label="Trend definition topics"></nav><div id="trend-definition-content" class="definitions-content"></div></div></section>
+<!-- Rebuilt master-detail definitions drawer is mounted here by definitions-drawer.html. -->
 <section id="oxide-nature-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Oxide nature of elements">
  <div class="modal-card oxide-modal-card">
   <header class="modal-header"><div><h2>Oxide Nature</h2><p class="modal-hint">Oxides and their acid–base character across the periodic table.</p></div><button data-close="oxide-nature-modal" class="close-button" aria-label="Close oxide nature dialog">×</button></header>
@@ -187,5 +214,6 @@
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script defer src="/app.js?v=20261222-element-card-7"></script>
+<script defer src="/definitions-drawer.js?v=20261222-master-detail-1"></script>
 <script defer src="/temperature-slider.js?v=20261222-compact-panel-1"></script>
 </body></html>
