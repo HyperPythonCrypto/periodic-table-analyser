@@ -13,10 +13,10 @@
     "conventions": "Definitions and thermodynamic signs are stated explicitly; each trend is conditional on the property, species, model and conditions.",
     "tier_policy": {
       "NCERT": "Core senior-secondary definitions and qualitative periodic trends.",
-      "JEE Main": "Core periodicity, standard exceptions, configurations and common comparisons.",
-      "JEE Advanced": "Model-aware explanations, quantitative reasoning and carefully qualified exceptions.",
+      "JEE Main": "Use the latest official NTA syllabus. The 2026 periodicity unit explicitly lists atomic/ionic radii, ionization enthalpy, electron-gain enthalpy, valence, oxidation states and chemical reactivity; electronegativity is not separately named in that unit.",
+      "JEE Advanced": "Use the latest official JEE Advanced syllabus. The 2026 syllabus explicitly includes electronegativity along with the principal periodicity topics.",
       "INChO": "HBCSE states that INChO scope is broadly senior-secondary (CBSE Class XII), with non-conventional and high-difficulty problems. Advanced enrichment is labelled as such, not presented as automatic syllabus.",
-      "IChO": "The current competition's syllabus and preparatory problems govern scope. The cited official IChO syllabus is a historical reference with topic levels; it is not asserted to be the current edition's complete syllabus."
+      "IChO": "The current competition's syllabus and preparatory problems govern scope. The cited official IChO syllabus is historical; it is not asserted to be the current edition's complete syllabus."
     },
     "verification_note": "All 43 records have source_ids. Definitions and qualitative claims are linked to official or specialist references. The dataset avoids unsupported universal rankings; numeric comparisons are retained only where a named data source and conditions are supplied. The drawer's notes distinguish core syllabus from enrichment.",
     "source_policy": "Every trend record has source_ids linked to source_catalog. Introductory scope is grounded in NCERT/IUPAC/RSC/HBCSE; specialist topics use named textbooks or primary literature. The IChO syllabus entry is explicitly historical. Unverified numerical examples have been removed or qualified."
@@ -47,12 +47,14 @@
           ],
           "olympiad_and_jee_notes": "NCERT: Atomic number Z is the number of protons. | JEE Main: Nuclear charge is +Ze; it rises by one unit between successive elements. | JEE Advanced: Separate Z from shielding and effective nuclear charge. | INChO: Use Z in isoelectronic comparisons and electron-counting arguments. | IChO: Apply nuclear charge only as one factor in a model; do not treat it as a direct observable trend in chemical properties.",
           "source_verification": {
-            "authority": "NCERT",
-            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties",
+            "authority": "NCERT; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
-            "ncert-periodicity"
+            "ncert-periodicity",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         },
         {
@@ -79,13 +81,15 @@
           ],
           "olympiad_and_jee_notes": "NCERT: Inner electrons reduce the attraction felt by outer electrons. | JEE Main: Shielding is generally effective for core electrons and weaker for electrons in the same shell. | JEE Advanced: Slater's constants are an approximate model, not measured universal shielding factors; s, p, d and f electrons shield differently. | INChO: Explain contraction and anomalies through imperfect shielding. | IChO: Treat shielding quantitatively only when a model or data are supplied; do not apply one fixed increment to every element.",
           "source_verification": {
-            "authority": "Primary research paper; University-level inorganic chemistry textbook",
-            "reference_term_or_section": "J. C. Slater, Atomic Shielding Constants, Physical Review 36 (1930), 57–64 | Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition",
+            "authority": "Primary research paper; University-level inorganic chemistry textbook; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "J. C. Slater, Atomic Shielding Constants, Physical Review 36 (1930), 57–64 | Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
             "slater-1930",
-            "huheey-inorganic"
+            "huheey-inorganic",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         },
         {
@@ -112,13 +116,15 @@
           ],
           "olympiad_and_jee_notes": "NCERT: Z_eff is the net nuclear attraction experienced by an electron after shielding. | JEE Main: Use Z_eff ≈ Z − σ as a qualitative or model-based relation. | JEE Advanced: State the orbital and shielding model; Slater estimates are not interchangeable with quantum-chemical effective charges. | INChO: Connect Z_eff with size, ionization and periodic anomalies. | IChO: Use the definition and supplied computational/model assumptions; there is no single experimentally measured Z_eff for an atom.",
           "source_verification": {
-            "authority": "Primary research paper; University-level inorganic chemistry textbook",
-            "reference_term_or_section": "J. C. Slater, Atomic Shielding Constants, Physical Review 36 (1930), 57–64 | Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition",
+            "authority": "Primary research paper; University-level inorganic chemistry textbook; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "J. C. Slater, Atomic Shielding Constants, Physical Review 36 (1930), 57–64 | Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
             "slater-1930",
-            "huheey-inorganic"
+            "huheey-inorganic",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         },
         {
@@ -146,13 +152,15 @@
           ],
           "olympiad_and_jee_notes": "NCERT: Atomic size generally decreases across a period and increases down a group. | JEE Main: Compare like with like: covalent with covalent, metallic with metallic, or van der Waals with van der Waals. | JEE Advanced: State bonding environment, coordination and radius convention; transition-metal and contraction effects can disturb simple patterns. | INChO: Interpret tabulated radii using the stated convention. | IChO: Radius is operational and environment-dependent; use the definition and data supplied in the problem.",
           "source_verification": {
-            "authority": "Royal Society of Chemistry; NCERT",
-            "reference_term_or_section": "Royal Society of Chemistry — Atomic data glossary | NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties",
+            "authority": "Royal Society of Chemistry; NCERT; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "Royal Society of Chemistry — Atomic data glossary | NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
             "rsc-atomic-data",
-            "ncert-periodicity"
+            "ncert-periodicity",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         },
         {
@@ -180,13 +188,15 @@
           ],
           "olympiad_and_jee_notes": "NCERT: Cations are usually smaller and anions larger than their parent atoms; in an isoelectronic series, greater nuclear charge generally means smaller radius. | JEE Main: Compare ions only at compatible coordination numbers and spin states when tabulated crystal radii are used. | JEE Advanced: Shannon radii are coordination- and spin-dependent; do not mix conventions. | INChO: Explain isoelectronic ordering from nuclear charge and electron repulsion. | IChO: Treat ionic radii as model-dependent crystal parameters, not hard-sphere universal constants.",
           "source_verification": {
-            "authority": "Primary crystallographic reference; NCERT",
-            "reference_term_or_section": "R. D. Shannon, Revised Effective Ionic Radii, Acta Crystallographica A 32 (1976), 751–767 | NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties",
+            "authority": "Primary crystallographic reference; NCERT; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "R. D. Shannon, Revised Effective Ionic Radii, Acta Crystallographica A 32 (1976), 751–767 | NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
             "shannon-1976",
-            "ncert-periodicity"
+            "ncert-periodicity",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         }
       ]
@@ -220,13 +230,15 @@
           ],
           "olympiad_and_jee_notes": "NCERT: First ionization enthalpy is the enthalpy required for X(g) → X⁺(g) + e⁻; it is positive. | JEE Main: Generally rises across a period and falls down a group, with subshell and pairing exceptions. | JEE Advanced: For successive ionizations, specify the charge state; each successive removal from the same species sequence requires more energy. Explain Be/B and N/O anomalies by orbital energy and pairing. | INChO: Use electronic configurations to justify exceptions, not memorized trend alone. | IChO: The first-ionization trend is a stated main-group topic; use experimental values or data given when ranking close cases.",
           "source_verification": {
-            "authority": "IUPAC; NIST",
-            "reference_term_or_section": "IUPAC Gold Book — Ionization energy (I03199) | NIST Chemistry WebBook, SRD 69 — Gas-phase ion thermochemistry",
+            "authority": "IUPAC; NIST; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "IUPAC Gold Book — Ionization energy (I03199) | NIST Chemistry WebBook, SRD 69 — Gas-phase ion thermochemistry | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
             "iupac-ionization",
-            "nist-ion-thermochemistry"
+            "nist-ion-thermochemistry",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         },
         {
@@ -256,13 +268,15 @@
           ],
           "olympiad_and_jee_notes": "NCERT: Electron-gain enthalpy is ΔH for X(g) + e⁻ → X⁻(g); exothermic addition has a negative value. | JEE Main: Do not confuse this with electron affinity, often quoted as positive energy released. | JEE Advanced: State whether the quantity is ΔH or EA and whether the value is vertical/adiabatic or at a stated temperature. Cl has a more exothermic first electron attachment than F. | INChO: Use the stated sign convention and distinguish first from successive electron attachment. | IChO: Main-group electron affinity is an explicit topic; the official syllabus classifies it as a Level 2 topic in the cited IChO syllabus. Use supplied data for close comparisons.",
           "source_verification": {
-            "authority": "NIST; NCERT",
-            "reference_term_or_section": "NIST Chemistry WebBook, SRD 69 — Gas-phase ion thermochemistry | NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties",
+            "authority": "NIST; NCERT; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NIST Chemistry WebBook, SRD 69 — Gas-phase ion thermochemistry | NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
             "nist-ion-thermochemistry",
-            "ncert-periodicity"
+            "ncert-periodicity",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         },
         {
@@ -288,7 +302,7 @@
             "The numerical scale is relative and environment-dependent; do not treat electronegativity as an immutable atomic constant.",
             "Use the same scale for every value in a comparison."
           ],
-          "olympiad_and_jee_notes": "NCERT: Electronegativity is the relative tendency of a bonded atom to attract shared electron density. | JEE Main: It generally increases across a period and decreases down a group; F is highest on the conventional Pauling scale. | JEE Advanced: Values depend on scale and chemical environment; electronegativity is not a directly measurable isolated-atom property. | INChO: Use the scale specified in the question. | IChO: Pauling electronegativity is listed as a Level 1 main-group trend in the cited IChO syllabus; do not mix values from different scales.",
+          "olympiad_and_jee_notes": "NCERT: Electronegativity is the relative tendency of a bonded atom to attract shared electron density. | JEE Main 2026: Not separately listed in the official periodicity unit; retain it as NCERT background, not a claimed explicit Main syllabus item. | JEE Advanced 2026: Explicitly listed as a periodic property. | INChO: Use the scale specified in the question; the official INChO scope is broadly senior-secondary. | IChO: Pauling electronegativity is listed as a Level 1 main-group trend in the cited historical IChO syllabus; check the current edition's preparatory material.",
           "source_verification": {
             "authority": "IUPAC",
             "reference_term_or_section": "IUPAC Gold Book — Electronegativity (E01990)",
@@ -355,12 +369,14 @@
           ],
           "olympiad_and_jee_notes": "NCERT: Electropositive character describes the tendency to form cations; it is a qualitative descriptor. | JEE Main: It generally increases down metallic groups and decreases across a period. | JEE Advanced: Do not equate electropositivity with aqueous reducing power; solvation and electrode potentials can reverse rankings. | INChO: Separate gas-phase atom properties from solution thermodynamics. | IChO: Use the actual reaction and conditions to compare reducing behaviour.",
           "source_verification": {
-            "authority": "NCERT",
-            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties",
+            "authority": "NCERT; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
-            "ncert-periodicity"
+            "ncert-periodicity",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         }
       ]
@@ -391,13 +407,15 @@
           ],
           "olympiad_and_jee_notes": "NCERT: For main-group elements, valence electrons are those in the outermost shell and help explain group similarities. | JEE Main: For transition elements, both ns and (n−1)d electrons may participate in bonding. | JEE Advanced: Define whether a question means outer-shell electrons, chemically available electrons, or valence-electron count in a model. | INChO: Use the electron configuration rather than a universal group-number shortcut. | IChO: Transition-metal and lanthanoid configurations are treated at different syllabus levels; follow the stated species and model.",
           "source_verification": {
-            "authority": "NCERT; University-level inorganic chemistry textbook",
-            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "authority": "NCERT; University-level inorganic chemistry textbook; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | Housecroft and Sharpe, Inorganic Chemistry, 5th edition | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
             "ncert-periodicity",
-            "housecroft-inorganic"
+            "housecroft-inorganic",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         },
         {
@@ -425,12 +443,14 @@
           ],
           "olympiad_and_jee_notes": "NCERT: Valency is combining capacity; oxidation state is a formal electron-assignment bookkeeping quantity. They are not synonyms. | JEE Main: Calculate oxidation state using charge balance and standard rules. | JEE Advanced: For a bond-based definition, assign heteronuclear bonding electrons to the more electronegative partner and split homonuclear bonds equally; distinguish oxidation state from formal charge and coordination number. | INChO: Handle non-standard compounds by explicit electron assignment and charge balance. | IChO: Oxidation number is an explicit inorganic nomenclature topic; apply the convention consistently.",
           "source_verification": {
-            "authority": "IUPAC",
-            "reference_term_or_section": "IUPAC Gold Book — Oxidation state (O04365)",
+            "authority": "IUPAC; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "IUPAC Gold Book — Oxidation state (O04365) | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
-            "iupac-oxidation-state"
+            "iupac-oxidation-state",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         },
         {
@@ -1162,13 +1182,15 @@
           ],
           "olympiad_and_jee_notes": "NCERT: Metallic character is the tendency to form cations and show metallic properties; it generally decreases across a period and increases down a group. | JEE Main: Use oxide character, ionization enthalpy and bonding as supporting evidence. | JEE Advanced: Metalloids and allotropes make the boundary gradual, not absolute. | INChO: Connect metallic character with actual reactions and oxidation behaviour. | IChO: Metal character is listed as a main-group physical trend in the cited IChO syllabus.",
           "source_verification": {
-            "authority": "NCERT; HBCSE / TIFR",
-            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | HBCSE — Science Olympiad syllabus",
+            "authority": "NCERT; HBCSE / TIFR; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | HBCSE — Science Olympiad syllabus | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
             "ncert-periodicity",
-            "hbsc-incho"
+            "hbsc-incho",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         },
         {
@@ -1195,14 +1217,16 @@
           ],
           "olympiad_and_jee_notes": "NCERT: Reactivity is the tendency to undergo a specified chemical reaction; it depends on the reaction partner and conditions. | JEE Main: For alkali metals, reactivity with water generally increases down the group; for halogens, oxidizing power generally decreases down the group. | JEE Advanced: Do not use one universal U-shaped periodic curve; compare a defined reaction, kinetics and thermodynamics separately. | INChO: Distinguish reaction rate from thermodynamic favourability. | IChO: Use the actual reaction and conditions; the cited syllabus explicitly notes decreasing halogen oxidizing power F₂ to I₂.",
           "source_verification": {
-            "authority": "NCERT; HBCSE / TIFR; IChO official archive",
-            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | HBCSE — Science Olympiad syllabus | International Chemistry Olympiad — Syllabus in the 34th IChO preparatory material",
+            "authority": "NCERT; HBCSE / TIFR; IChO official archive; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | HBCSE — Science Olympiad syllabus | International Chemistry Olympiad — Syllabus in the 34th IChO preparatory material | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
             "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
           },
           "source_ids": [
             "ncert-periodicity",
             "hbsc-incho",
-            "icho-syllabus-archive"
+            "icho-syllabus-archive",
+            "jee-main-2026",
+            "jee-advanced-2026"
           ]
         },
         {
@@ -1596,6 +1620,20 @@
       "url": "https://ncert.nic.in/pdf/syllabus/desm_s_Chemistry.pdf",
       "authority": "NCERT",
       "supports": "Official senior-secondary scope for periodic properties and related chemistry."
+    },
+    {
+      "id": "jee-main-2026",
+      "title": "National Testing Agency — JEE (Main) 2026 Chemistry Syllabus",
+      "url": "https://nta.gov.in/cms/uploads/jee_Syllabus_2025_a16557f3cd.pdf",
+      "authority": "NTA",
+      "supports": "Official 2026 JEE Main periodicity scope: atomic and ionic radii, ionization enthalpy, electron-gain enthalpy, valence, oxidation states and chemical reactivity. Electronegativity is not separately listed in this unit."
+    },
+    {
+      "id": "jee-advanced-2026",
+      "title": "JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+      "url": "https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf",
+      "authority": "JEE Advanced organising institute",
+      "supports": "Official 2026 JEE Advanced periodicity scope, including atomic/ionic radii, ionization enthalpy, electron-gain enthalpy, valence, oxidation states, electronegativity and chemical reactivity."
     }
   ]
 }
