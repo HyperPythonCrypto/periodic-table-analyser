@@ -69,3 +69,6 @@
   text-justify: inter-word;
   hyphens: auto;
 }
+
+/* Preserve the separate exam-tier notes as readable lines. */
+#definitions-exam-note-text{white-space:pre-line;line-height:1.75;}

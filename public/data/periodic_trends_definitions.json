@@ -1,14 +1,25 @@
 {
   "metadata": {
-    "title": "Master Periodic Trends Dataset (NCERT, JEE & Chemistry Olympiad)",
-    "version": "4.0",
+    "title": "Verified Periodic Properties & Inorganic Chemistry Reference",
+    "version": "5.0",
     "total_trends": 43,
     "exam_tiers": [
       "NCERT",
-      "JEE",
-      "Olympiad"
+      "JEE Main",
+      "JEE Advanced",
+      "INChO",
+      "IChO"
     ],
-    "conventions": "IUPAC standard thermodynamic sign conventions"
+    "conventions": "Definitions and thermodynamic signs are stated explicitly; each trend is conditional on the property, species, model and conditions.",
+    "tier_policy": {
+      "NCERT": "Core senior-secondary definitions and qualitative periodic trends.",
+      "JEE Main": "Use the latest official NTA syllabus. The 2026 periodicity unit explicitly lists atomic/ionic radii, ionization enthalpy, electron-gain enthalpy, valence, oxidation states and chemical reactivity; electronegativity is not separately named in that unit.",
+      "JEE Advanced": "Use the latest official JEE Advanced syllabus. The 2026 syllabus explicitly includes electronegativity along with the principal periodicity topics.",
+      "INChO": "HBCSE states that INChO scope is broadly senior-secondary (CBSE Class XII), with non-conventional and high-difficulty problems. Advanced enrichment is labelled as such, not presented as automatic syllabus.",
+      "IChO": "The current competition's syllabus and preparatory problems govern scope. The cited official IChO syllabus is historical; it is not asserted to be the current edition's complete syllabus."
+    },
+    "verification_note": "All 43 records have source_ids. Definitions and qualitative claims are linked to official or specialist references. The dataset avoids unsupported universal rankings; numeric comparisons are retained only where a named data source and conditions are supplied. The drawer's notes distinguish core syllabus from enrichment.",
+    "source_policy": "Every trend record has source_ids linked to source_catalog. Introductory scope is grounded in NCERT/IUPAC/RSC/HBCSE; specialist topics use named textbooks or primary literature. The IChO syllabus entry is explicitly historical. Unverified numerical examples have been removed or qualified."
   },
   "categories": [
     {
@@ -32,13 +43,19 @@
             "Number of protons in the nucleus"
           ],
           "notable_exceptions": [
-            "None; Z strictly defines element identity across the periodic table."
+            "Nuclear charge is not the same as effective nuclear charge; shielding affects the attraction experienced by a particular electron."
           ],
-          "olympiad_and_jee_notes": "Never confuse raw nuclear charge (Z) with effective nuclear charge (Z_eff); Z always increases smoothly without contraction dips or shielding anomalies.",
+          "olympiad_and_jee_notes": "NCERT: Atomic number Z is the number of protons. | JEE Main: Nuclear charge is +Ze; it rises by one unit between successive elements. | JEE Advanced: Separate Z from shielding and effective nuclear charge. | INChO: Use Z in isoelectronic comparisons and electron-counting arguments. | IChO: Apply nuclear charge only as one factor in a model; do not treat it as a direct observable trend in chemical properties.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "atomic number (Z)"
-          }
+            "authority": "NCERT; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         },
         {
           "id": "shielding_screening_effect",
@@ -50,23 +67,30 @@
             "Olympiad"
           ],
           "formula_or_equation": "Z_eff = Z - σ",
-          "definition": "The reduction in the net electrostatic attraction experienced by a target electron due to interelectronic repulsion from inner-shell (core) and same-shell electrons.",
+          "definition": "Shielding (screening) is the reduction in nuclear attraction experienced by an electron because other electrons repel it and partially screen the nucleus. Shielding is orbital-dependent and is not complete.",
           "sign_convention": "Positive dimensionless screening constant subtracted from Z.",
-          "across_period": "Increases modestly from left to right (same-shell electrons shield poorly: ~0.35 per ns/np electron in Slater's rules), lagging behind the +1 increase in Z.",
-          "down_group": "Increases substantially down a group due to the addition of complete inner electron shells (core electrons shield effectively: ~0.85 to 1.00).",
+          "across_period": "Added electrons enter the same principal shell in a period and shield one another imperfectly; nuclear charge therefore usually increases faster than shielding.",
+          "down_group": "Additional inner shells generally increase shielding of the valence shell, although the effectiveness depends on orbital type and radial distribution.",
           "primary_drivers": [
             "Core electron count",
             "Subshell penetration (s > p > d > f)",
             "Radial probability distribution"
           ],
           "notable_exceptions": [
-            "3d and 4f electrons exhibit markedly poor shielding, causing sharp spikes in Z_eff for post-transition (Ga–Br) and post-lanthanoid (Hf–Hg) elements."
+            "Shielding is orbital-dependent; fixed coefficients from Slater's rules are estimates, not exact values."
           ],
-          "olympiad_and_jee_notes": "Shielding efficiency follows s > p > d > f. Poor shielding by 3d10 causes Ga to be slightly smaller than Al, and poor 4f14 shielding causes the lanthanoid contraction.",
+          "olympiad_and_jee_notes": "NCERT: Inner electrons reduce the attraction felt by outer electrons. | JEE Main: Shielding is generally effective for core electrons and weaker for electrons in the same shell. | JEE Advanced: Slater's constants are an approximate model, not measured universal shielding factors; s, p, d and f electrons shield differently. | INChO: Explain contraction and anomalies through imperfect shielding. | IChO: Treat shielding quantitatively only when a model or data are supplied; do not apply one fixed increment to every element.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Huheey, Keiter & Keiter — Inorganic Chemistry: Principles of Structure and Reactivity (Shielding and Effective Nuclear Charge)"
-          }
+            "authority": "Primary research paper; University-level inorganic chemistry textbook; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "J. C. Slater, Atomic Shielding Constants, Physical Review 36 (1930), 57–64 | Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "slater-1930",
+            "huheey-inorganic",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         },
         {
           "id": "effective_nuclear_charge",
@@ -78,23 +102,30 @@
             "Olympiad"
           ],
           "formula_or_equation": "Z_eff = Z - σ",
-          "definition": "The net positive nuclear charge actually experienced by an electron in a polyelectronic atom after accounting for electron-electron repulsion (screening).",
+          "definition": "The effective nuclear charge, Z_eff, is the net attractive charge experienced by a particular electron in a multi-electron atom after accounting for electron–electron repulsion and shielding. Its value depends on which electron and which approximation or computational definition is used.",
           "sign_convention": "Positive dimensionless value (always less than Z for polyelectronic atoms; equals Z for hydrogenic ions).",
-          "across_period": "Increases steadily from left to right (roughly +0.65 per step for s/p valence electrons under Slater's rules), pulling valence orbitals closer to the nucleus.",
-          "down_group": "Increases gradually down a group in more accurate Clementi–Raimondi calculations (though approximately constant for s/p valence shells under basic Slater's rules).",
+          "across_period": "For comparable valence orbitals in a period, Z_eff generally increases because nuclear charge rises faster than shielding. The size of the increase depends on the model and orbital.",
+          "down_group": "There is no single universal down-group rule for Z_eff. Slater estimates, orbital-specific calculations and different effective-charge definitions can give different patterns; state the model before making a comparison.",
           "primary_drivers": [
             "Nuclear charge (Z)",
             "Shielding constant (σ)",
             "Orbital penetration"
           ],
           "notable_exceptions": [
-            "Sharp jumps occur immediately after filled 3d10 (Ga, Ge) and 4f14 (Hf, Ta, W) subshells due to poor screening by diffuse d/f electrons."
+            "Do not quote one Z_eff value without specifying the electron and method. Slater's rules are approximate screening estimates, not exact atomic observables."
           ],
-          "olympiad_and_jee_notes": "Distinguish Slater's Z_eff (constant down a group for main-group valence electrons) from Clementi–Raimondi Z_eff (strictly increases down a group, explaining relativistic and d/f trends).",
+          "olympiad_and_jee_notes": "NCERT: Z_eff is the net nuclear attraction experienced by an electron after shielding. | JEE Main: Use Z_eff ≈ Z − σ as a qualitative or model-based relation. | JEE Advanced: State the orbital and shielding model; Slater estimates are not interchangeable with quantum-chemical effective charges. | INChO: Connect Z_eff with size, ionization and periodic anomalies. | IChO: Use the definition and supplied computational/model assumptions; there is no single experimentally measured Z_eff for an atom.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Miessler, Fischer & Tarr — Inorganic Chemistry (Atomic Structure: Shielding)"
-          }
+            "authority": "Primary research paper; University-level inorganic chemistry textbook; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "J. C. Slater, Atomic Shielding Constants, Physical Review 36 (1930), 57–64 | Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "slater-1930",
+            "huheey-inorganic",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         },
         {
           "id": "atomic_radius",
@@ -106,26 +137,31 @@
             "Olympiad"
           ],
           "formula_or_equation": "r_cov = d(A-A) / 2",
-          "definition": "An operational measure of atomic size defined by the bonding or contact environment: covalent radius (half the single-bond internuclear distance), metallic radius (half the closest packing distance in a metal lattice), or van der Waals radius (half the non-bonded contact distance).",
+          "definition": "Atomic radius is an operational measure of atomic size, not a sharp physical boundary. Common definitions include covalent radius, metallic radius and non-bonded (van der Waals) radius; values depend on bonding, coordination and environment.",
           "sign_convention": "Positive length, typically reported in pm (10^-12 m) or Å (10^-10 m).",
-          "across_period": "Decreases from left to right as Z_eff rises while the principal quantum number (n) remains unchanged.",
-          "down_group": "Increases from top to bottom as n increases, dominating over the increase in Z_eff.",
+          "across_period": "For comparable radius definitions and bonding environments, atomic radius generally decreases across a period as effective nuclear attraction increases. Comparisons across different radius conventions are invalid.",
+          "down_group": "For comparable definitions, atomic radius generally increases down a group as higher principal shells are occupied.",
           "primary_drivers": [
             "Principal quantum number (n)",
             "Effective nuclear charge (Z_eff)",
             "Bonding type (metallic vs. covalent vs. van der Waals)"
           ],
           "notable_exceptions": [
-            "Noble gases show anomalously large reported radii because van der Waals radii (r_vdW > r_metallic > r_cov) are used instead of covalent radii.",
-            "Al > Ga (143 pm vs. 135 pm metallic/covalent context) due to poor 3d10 shielding (scandide contraction).",
-            "Zr ≈ Hf (160 pm vs. 159 pm) due to lanthanoid contraction.",
-            "In 3d series, radius decreases Sc → Mn, plateaus Fe ≈ Co ≈ Ni, then slightly increases at Cu and Zn due to d-d interelectronic repulsion."
+            "Noble-gas non-bonded radii must not be ranked directly against covalent radii of other elements.",
+            "Ga can be comparable to or smaller than Al because of d-block contraction; Zr and Hf have similar sizes because of lanthanoid contraction."
           ],
-          "olympiad_and_jee_notes": "Always check which radius type is quoted before ranking Period 2 elements (e.g., Ne > Li when using van der Waals radius for Ne, whereas F < O < N < C < B < Be < Li for covalent radii).",
+          "olympiad_and_jee_notes": "NCERT: Atomic size generally decreases across a period and increases down a group. | JEE Main: Compare like with like: covalent with covalent, metallic with metallic, or van der Waals with van der Waals. | JEE Advanced: State bonding environment, coordination and radius convention; transition-metal and contraction effects can disturb simple patterns. | INChO: Interpret tabulated radii using the stated convention. | IChO: Radius is operational and environment-dependent; use the definition and data supplied in the problem.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "covalent radius / van der Waals radius"
-          }
+            "authority": "Royal Society of Chemistry; NCERT; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "Royal Society of Chemistry — Atomic data glossary | NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "rsc-atomic-data",
+            "ncert-periodicity",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         },
         {
           "id": "ionic_radius",
@@ -136,11 +172,11 @@
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "r_cation < r_atom < r_anion",
+          "formula_or_equation": "No universal formula; ionic radii are assigned from crystal structures and depend on coordination number, oxidation state and spin state.",
           "definition": "The effective spherical radius assigned to a cation or anion in an ionic crystal lattice (commonly tabulated as Shannon–Prewitt crystal/effective ionic radii at a specified coordination number).",
           "sign_convention": "Positive length in pm or Å, strictly valid only when coordination number (CN) and spin state are specified.",
-          "across_period": "Decreases across an isoelectronic series (e.g., N3- > O2- > F- > Na+ > Mg2+ > Al3+) as Z increases for the same number of electrons.",
-          "down_group": "Increases down a group for ions of the same charge and coordination number due to higher n.",
+          "across_period": "Within an isoelectronic series, ionic radius generally decreases as nuclear charge increases. Across a period, compare only ions of specified charge, coordination number and spin state; there is no single sequence for all ions.",
+          "down_group": "For ions of the same charge and comparable coordination, radius generally increases down a group as the occupied shell becomes larger.",
           "primary_drivers": [
             "Electron-to-proton ratio (e/Z)",
             "Principal quantum number (n)",
@@ -148,15 +184,20 @@
             "Spin state (high-spin > low-spin for d4–d7)"
           ],
           "notable_exceptions": [
-            "H- (hydride, ~154–208 pm) is exceptionally large for a single-shell anion because one proton holds two electrons.",
-            "Zr4+ (72 pm, CN=6) ≈ Hf4+ (71 pm, CN=6) due to lanthanoid contraction.",
-            "High-spin Fe2+ (78 pm) is significantly larger than low-spin Fe2+ (61 pm) due to occupancy of antibonding e_g orbitals."
+            "Ionic radii depend on coordination number, oxidation state and spin state; do not compare values from unlike environments."
           ],
-          "olympiad_and_jee_notes": "For octahedral d-block M2+ ions, ionic radius follows a double-humped curve (crystal field stabilization shrinkage at d3/d8 for high-spin and d6 for low-spin). Always state CN when comparing radii.",
+          "olympiad_and_jee_notes": "NCERT: Cations are usually smaller and anions larger than their parent atoms; in an isoelectronic series, greater nuclear charge generally means smaller radius. | JEE Main: Compare ions only at compatible coordination numbers and spin states when tabulated crystal radii are used. | JEE Advanced: Shannon radii are coordination- and spin-dependent; do not mix conventions. | INChO: Explain isoelectronic ordering from nuclear charge and electron repulsion. | IChO: Treat ionic radii as model-dependent crystal parameters, not hard-sphere universal constants.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Shannon (1976) Revised Effective Ionic Radii; Housecroft & Sharpe — Inorganic Chemistry"
-          }
+            "authority": "Primary crystallographic reference; NCERT; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "R. D. Shannon, Revised Effective Ionic Radii, Acta Crystallographica A 32 (1976), 751–767 | NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "shannon-1976",
+            "ncert-periodicity",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         }
       ]
     },
@@ -173,10 +214,10 @@
             "Olympiad"
           ],
           "formula_or_equation": "X(g) → X+(g) + e-(g), Δ_i H1 > 0",
-          "definition": "The minimum enthalpy change required to remove the most loosely bound electron from an isolated gaseous atom (or ion) in its ground electronic state.",
+          "definition": "First ionization enthalpy is the enthalpy change for removing an electron from an isolated gaseous atom in its ground state: X(g) → X⁺(g) + e⁻. Successive ionization enthalpies refer to removing electrons from the resulting gaseous ions.",
           "sign_convention": "Strictly positive (endothermic) under IUPAC convention; units in kJ mol^-1 (or eV atom^-1, where 1 eV ≈ 96.485 kJ mol^-1).",
-          "across_period": "Generally increases from left to right due to increasing Z_eff and decreasing atomic radius.",
-          "down_group": "Generally decreases from top to bottom due to increasing n and shielding effect.",
+          "across_period": "First ionization enthalpy generally increases across a period, but subshell energies and electron pairing create well-known local exceptions.",
+          "down_group": "First ionization enthalpy generally decreases down a main group as the valence electron is farther from the nucleus and more shielded.",
           "primary_drivers": [
             "Effective nuclear charge (Z_eff)",
             "Atomic/ionic radius",
@@ -184,17 +225,21 @@
             "Half-filled and completely filled subshell exchange/symmetry stability"
           ],
           "notable_exceptions": [
-            "Be > B (2s2 filled vs. 2p1 higher energy/less penetrating) and Mg > Al.",
-            "N > O (half-filled 2p3 vs. 2p4 paired-electron repulsion) and P > S.",
-            "Ga ≈ Al (579 vs. 578 kJ mol^-1) due to poor 3d10 shielding.",
-            "Tl > In (589 vs. 558 kJ mol^-1) and Pb > Sn due to 4f14 lanthanoid contraction and relativistic 6s stabilization.",
-            "Cr (3d5 4s1) and Cu (3d10 4s1) have anomalously high Δ_i H2 because the second electron is removed from a half-filled or full 3d subshell."
+            "Be/B and N/O are standard first-ionization exceptions: subshell energy and electron pairing matter.",
+            "For higher ionization enthalpies, track the configuration and charge of the ion after each removal; do not reuse a neutral-atom trend."
           ],
-          "olympiad_and_jee_notes": "For NCERT/JEE Period 2 order of IE1: Li < B < Be < C < O < N < F < Ne. For Period 3: Na < Al < Mg < Si < S < P < Cl < Ar. For IE2 of Period 2: Be < C < B < N < F < O < Ne < Li (shift configuration by one step!).",
+          "olympiad_and_jee_notes": "NCERT: First ionization enthalpy is the enthalpy required for X(g) → X⁺(g) + e⁻; it is positive. | JEE Main: Generally rises across a period and falls down a group, with subshell and pairing exceptions. | JEE Advanced: For successive ionizations, specify the charge state; each successive removal from the same species sequence requires more energy. Explain Be/B and N/O anomalies by orbital energy and pairing. | INChO: Use electronic configurations to justify exceptions, not memorized trend alone. | IChO: The first-ionization trend is a stated main-group topic; use experimental values or data given when ranking close cases.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "ionization energy / ionization enthalpy"
-          }
+            "authority": "IUPAC; NIST; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "IUPAC Gold Book — Ionization energy (I03199) | NIST Chemistry WebBook, SRD 69 — Gas-phase ion thermochemistry | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "iupac-ionization",
+            "nist-ion-thermochemistry",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         },
         {
           "id": "electron_gain_enthalpy",
@@ -205,11 +250,11 @@
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "X(g) + e-(g) → X-(g); EA ≈ -Δ_eg H (at 0 K; Δ_eg H = -EA - 5/2 RT at 298 K)",
-          "definition": "Electron gain enthalpy (Δ_eg H) is the enthalpy change when a gaseous neutral atom accepts an electron to form a gaseous anion. Electron affinity (EA) is the energy released in the same process (positive when favorable).",
-          "sign_convention": "IUPAC convention: exothermic electron capture gives negative Δ_eg H (e.g., Cl: -349 kJ mol^-1) and positive EA (+349 kJ mol^-1). Successive electron gains (e.g., O- → O2-) are always strongly endothermic (Δ_eg H2 > 0, EA2 < 0).",
-          "across_period": "Becomes increasingly negative (more favorable Δ_eg H) from left to right due to rising Z_eff and smaller radius.",
-          "down_group": "Becomes less negative down a group due to increasing size and distance from the nucleus.",
+          "formula_or_equation": "X(g) + e⁻ → X⁻(g); ΔegH < 0 for exothermic attachment (EA is often defined as −ΔH at 0 K).",
+          "definition": "Electron-gain enthalpy, ΔegH, is the enthalpy change for X(g) + e⁻ → X⁻(g). A negative value means electron addition is exothermic. Electron affinity is commonly reported as the positive energy released, so the signs are opposite under that convention; specify the definition and temperature.",
+          "sign_convention": "For the NCERT enthalpy convention, exothermic first electron addition has negative ΔegH. Electron affinity is often quoted as positive energy released. Successive electron attachment to an already negative ion is generally endothermic in the gas phase.",
+          "across_period": "For many main-group elements, electron-gain enthalpy becomes more negative across a period, but the pattern is irregular because of subshell stability, electron repulsion and the noble-gas configurations.",
+          "down_group": "For many groups, electron attachment becomes less exothermic down the group, but this is not universal; compare measured values for the specified species.",
           "primary_drivers": [
             "Effective nuclear charge (Z_eff)",
             "Atomic radius",
@@ -217,15 +262,22 @@
             "Subshell stability (Be, Mg, N, noble gases)"
           ],
           "notable_exceptions": [
-            "Cl (-349 kJ mol^-1) is more negative than F (-328 kJ mol^-1) because the compact 2p subshell of F causes strong interelectronic repulsion.",
-            "Similarly, S > O, P > N, and Si > C in magnitude of exothermic Δ_eg H.",
-            "N (~0 to +7 kJ mol^-1), Be, Mg, and all noble gases have positive/near-zero Δ_eg H due to half-filled or filled subshells."
+            "Cl has a more exothermic first electron attachment than F because compact F 2p orbitals produce stronger repulsion for the incoming electron.",
+            "S has a more exothermic first electron attachment than O for the analogous reason.",
+            "Electron attachment to an already negative ion is generally endothermic in the gas phase."
           ],
-          "olympiad_and_jee_notes": "Never confuse signs! 'Most negative Δ_eg H' = 'Highest EA' = Cl. In the halogens: Cl > F > Br > I. In chalcogens: S > Se > Te > Po > O (O has the least negative Δ_eg H in Group 16!).",
+          "olympiad_and_jee_notes": "NCERT: Electron-gain enthalpy is ΔH for X(g) + e⁻ → X⁻(g); exothermic addition has a negative value. | JEE Main: Do not confuse this with electron affinity, often quoted as positive energy released. | JEE Advanced: State whether the quantity is ΔH or EA and whether the value is vertical/adiabatic or at a stated temperature. Cl has a more exothermic first electron attachment than F. | INChO: Use the stated sign convention and distinguish first from successive electron attachment. | IChO: Main-group electron affinity is an explicit topic; the official syllabus classifies it as a Level 2 topic in the cited IChO syllabus. Use supplied data for close comparisons.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "electron affinity / electron gain enthalpy"
-          }
+            "authority": "NIST; NCERT; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NIST Chemistry WebBook, SRD 69 — Gas-phase ion thermochemistry | NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "nist-ion-thermochemistry",
+            "ncert-periodicity",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         },
         {
           "id": "pauling_electronegativity",
@@ -236,51 +288,62 @@
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "|χ_A - χ_B| = 0.102 * sqrt(Δ_AB), where Δ_AB = E(A-B) - sqrt(E(A-A)E(B-B)) in kJ mol^-1",
-          "definition": "The dimensionless relative power of an atom in a molecule to attract shared bonding electrons toward itself, derived from bond dissociation energy excess (ionic resonance energy).",
+          "formula_or_equation": "Pauling scale: relative electronegativity differences are inferred from the extra bond energy of heteronuclear A–B bonds compared with A–A and B–B bonds. Use the stated energy units and scale convention for numerical calculations.",
+          "definition": "Pauling electronegativity is a dimensionless, relative scale describing an atom's tendency to attract shared electron density in a chemical bond. It is inferred from bond-energy comparisons; it is not an isolated-atom observable.",
           "sign_convention": "Positive dimensionless scale anchored with F = 3.98 (often rounded to 4.0 in NCERT).",
-          "across_period": "Increases from left to right as Z_eff rises and atomic radius decreases.",
-          "down_group": "Decreases from top to bottom as atomic size increases and valence electrons sit farther from the nucleus.",
+          "across_period": "For many main-group elements, Pauling electronegativity generally increases across a period; values are relative and depend on the bonding model.",
+          "down_group": "For many main-group groups, Pauling electronegativity generally decreases down the group, but the trend is not perfectly monotonic for every group.",
           "primary_drivers": [
             "Effective nuclear charge (Z_eff)",
             "Covalent radius",
             "Oxidation state and hybridization of the atom"
           ],
           "notable_exceptions": [
-            "Group 13 anomaly: B (2.04) > Tl (2.04/1.62 depending on +3/+1) > In (1.78) > Ga (1.81) > Al (1.61) due to poor 3d/4f shielding.",
-            "Electronegativity is not strictly constant for an element; it increases with oxidation state (Fe3+ > Fe2+) and %s-character (sp > sp2 > sp3)."
+            "The numerical scale is relative and environment-dependent; do not treat electronegativity as an immutable atomic constant.",
+            "Use the same scale for every value in a comparison."
           ],
-          "olympiad_and_jee_notes": "Memorize the key Pauling values: F (3.98), O (3.44), Cl (3.16), N (3.04), Br (2.96), I (2.66), S (2.58), C (2.55), P (2.19), H (2.20). Note the factor 0.102 is for kJ mol^-1 (0.208 is for kcal mol^-1).",
+          "olympiad_and_jee_notes": "NCERT: Electronegativity is the relative tendency of a bonded atom to attract shared electron density. | JEE Main 2026: Not separately listed in the official periodicity unit; retain it as NCERT background, not a claimed explicit Main syllabus item. | JEE Advanced 2026: Explicitly listed as a periodic property. | INChO: Use the scale specified in the question; the official INChO scope is broadly senior-secondary. | IChO: Pauling electronegativity is listed as a Level 1 main-group trend in the cited historical IChO syllabus; check the current edition's preparatory material.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "electronegativity (Pauling scale)"
-          }
+            "authority": "IUPAC",
+            "reference_term_or_section": "IUPAC Gold Book — Electronegativity (E01990)",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "iupac-electronegativity"
+          ]
         },
         {
           "id": "allred_rochow_mulliken_allen_electronegativity",
           "name": "Allred-Rochow / Mulliken / Allen Electronegativity",
           "symbol": "χ_AR / χ_M / χ_spec",
           "exam_tags": [
+            "NCERT",
+            "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "χ_AR = 0.359(Z_eff/r_cov^2) + 0.744 (r in Å); χ_M = (IE1 + EA)/2 (eV); χ_spec = (mε_p + nε_s)/(m + n)",
-          "definition": "Alternative quantitative electronegativity scales: Allred-Rochow measures electrostatic force at the covalent radius surface; Mulliken averages IE1 and EA; Allen (spectroscopic) computes average valence-shell one-electron energy.",
+          "formula_or_equation": "Mulliken: χ_M ∝ (IE + EA)/2; Allred–Rochow: χ_AR ∝ Z_eff/r_cov²; Allen: weighted valence-shell orbital-energy average.",
+          "definition": "Alternative electronegativity scales quantify related but non-identical ideas. Mulliken's scale is based on an atom's ionization energy and electron affinity; Allred–Rochow uses an electrostatic model at a covalent-radius distance; Allen's scale uses the average energy of valence-shell electrons in a free atom.",
           "sign_convention": "Positive scales; conversion χ_P ≈ 0.168*(IE1 + EA - 1.23) for eV values in Mulliken conversion.",
-          "across_period": "All three scales increase left to right, closely tracking Pauling values for main-group elements.",
-          "down_group": "Generally decreases down a group, though Allred-Rochow captures the Group 13–15 d-block contraction jump (Ga > Al, Ge > Si) more sharply than Pauling.",
+          "across_period": "For many main-group elements, the scales broadly increase across a period, but values and rankings depend on the scale and the treatment of noble gases.",
+          "down_group": "Many main-group sequences decrease down a group, but deviations occur; compare values from one scale only.",
           "primary_drivers": [
             "Surface electric field (Z_eff/r^2)",
             "Absolute hardness and chemical potential",
             "Average valence orbital energy"
           ],
           "notable_exceptions": [
-            "Noble gases are directly assigned values on the Allen scale (He = 4.16, Ne = 4.79, higher than F = 4.19) because they have well-defined valence-shell ionization energies despite lacking standard covalent bond energies."
+            "Different electronegativity scales can produce different numerical values and rankings; never combine them without conversion."
           ],
-          "olympiad_and_jee_notes": "INChO/IChO problems frequently test converting between Mulliken (eV) and Pauling scales using χ_P = 0.336*(χ_M - 0.615) or using Allen's scale to compare s- vs. p-block bonding energies.",
+          "olympiad_and_jee_notes": "NCERT: These are alternative definitions/scales; they are enrichment beyond the basic NCERT treatment. | JEE Main: Usually not needed unless explicitly stated. | JEE Advanced: Know the physical basis: Mulliken uses ionization energy and electron affinity; Allred–Rochow uses an electrostatic model; Allen uses spectroscopic valence-electron energies. | INChO: Treat as enrichment, not a blanket syllabus requirement. | IChO: The cited syllabus does not make all alternative scales universally examinable; use definitions and conversions only when supplied or taught in preparatory material.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Housecroft & Sharpe — Inorganic Chemistry; Allen (1989) J. Am. Chem. Soc."
-          }
+            "authority": "IUPAC; Primary research paper",
+            "reference_term_or_section": "IUPAC Gold Book — Electronegativity (E01990) | L. C. Allen, Electronegativity Is the Average One-Electron Energy of the Valence-Shell Electrons in Ground-State Free Atoms, Journal of the American Chemical Society 111 (1989)",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "iupac-electronegativity",
+            "allen-1989"
+          ]
         },
         {
           "id": "electropositivity",
@@ -291,24 +354,30 @@
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Qualitative inverse of χ and Δ_i H",
+          "formula_or_equation": "No universal quantitative formula; electropositivity is a qualitative tendency and must be distinguished from solution redox potential.",
           "definition": "The tendency of an atom to lose valence electrons and form positively charged cations in chemical reactions.",
           "sign_convention": null,
-          "across_period": "Decreases from left to right as Δ_i H and electronegativity increase.",
-          "down_group": "Increases from top to bottom as Δ_i H decreases and atomic radius expands.",
+          "across_period": "Electropositive character generally decreases from left to right across a period, but it is a qualitative descriptor rather than a directly measured scale.",
+          "down_group": "Electropositive character generally increases down metallic groups; this does not by itself rank aqueous reducing power.",
           "primary_drivers": [
             "Low ionization enthalpy (Δ_i H)",
             "Large atomic radius",
             "Low effective nuclear charge"
           ],
           "notable_exceptions": [
-            "Among s-block metals, Li is the strongest reducing agent in aqueous solution due to its extreme hydration enthalpy, even though Cs is the most electropositive in the gas phase."
+            "Gas-phase tendency to lose an electron and aqueous reducing power are different quantities because solvation and electrode thermodynamics matter."
           ],
-          "olympiad_and_jee_notes": "Strictly distinguish gas-phase electropositivity (Cs > Rb > K > Na > Li) from aqueous reducing power (Li > K ≈ Ba > Ca > Na).",
+          "olympiad_and_jee_notes": "NCERT: Electropositive character describes the tendency to form cations; it is a qualitative descriptor. | JEE Main: It generally increases down metallic groups and decreases across a period. | JEE Advanced: Do not equate electropositivity with aqueous reducing power; solvation and electrode potentials can reverse rankings. | INChO: Separate gas-phase atom properties from solution thermodynamics. | IChO: Use the actual reaction and conditions to compare reducing behaviour.",
           "source_verification": {
-            "authority": "NCERT",
-            "reference_term_or_section": "Class 11 Chemistry, Unit 3 — Classification of Elements and Periodicity in Properties"
-          }
+            "authority": "NCERT; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         }
       ]
     },
@@ -325,22 +394,29 @@
             "Olympiad"
           ],
           "formula_or_equation": "Main group: ns^a np^b; Transition metals: (n-1)d^a ns^b",
-          "definition": "The electrons occupying the outermost principal shell (and, for transition/inner-transition metals, the partially filled (n-1)d and (n-2)f subshells) that participate in chemical bonding.",
+          "definition": "Valence electrons are the electrons considered available for bonding or chemical change under a stated electron-counting convention. For main-group elements these are usually the outer-shell electrons; transition-metal bonding can also involve (n−1)d electrons.",
           "sign_convention": "Positive integer count.",
-          "across_period": "Increases by 1 per element across s- and p-blocks (1 to 8) and across the d-block (3 to 12).",
-          "down_group": "Remains strictly constant for elements in the same group, producing homologous chemical behavior.",
+          "across_period": "For main-group elements, the number of valence electrons generally increases from left to right within a period. Across transition series, a simple 1-to-8 sequence does not apply uniformly.",
+          "down_group": "Main-group elements in a group usually share the same outer-shell valence-electron count. Transition elements require explicit configurations and a stated counting convention.",
           "primary_drivers": [
             "Aufbau filling sequence",
             "Group number (1–18 IUPAC convention)"
           ],
           "notable_exceptions": [
-            "He has 2 valence electrons despite belonging to Group 18 (noble gases)."
+            "Helium has two valence electrons; transition-metal valence-electron counting depends on the convention and bonding context."
           ],
-          "olympiad_and_jee_notes": "For Group 13–18 elements, valence electrons = Group number - 10. For d-block metals, both ns and (n-1)d electrons count toward total valence electrons (e.g., Cr = 6, Mn = 7).",
+          "olympiad_and_jee_notes": "NCERT: For main-group elements, valence electrons are those in the outermost shell and help explain group similarities. | JEE Main: For transition elements, both ns and (n−1)d electrons may participate in bonding. | JEE Advanced: Define whether a question means outer-shell electrons, chemically available electrons, or valence-electron count in a model. | INChO: Use the electron configuration rather than a universal group-number shortcut. | IChO: Transition-metal and lanthanoid configurations are treated at different syllabus levels; follow the stated species and model.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "valence"
-          }
+            "authority": "NCERT; University-level inorganic chemistry textbook; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | Housecroft and Sharpe, Inorganic Chemistry, 5th edition | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "housecroft-inorganic",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         },
         {
           "id": "valency_oxidation_state",
@@ -351,78 +427,97 @@
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "OS = valence e- - assigned e- (after heterolytic bond cleavage to more electronegative atom)",
-          "definition": "Valency is the combining capacity of an element (usually positive integer). Oxidation state is the hypothetical charge an atom would carry if all its bonds to atoms of different elements were completely ionic.",
+          "formula_or_equation": "Bond-assignment method: OS = formal charge + bond-order contributions after assigning heteronuclear bonding electrons to the more electronegative atom and splitting homonuclear bonds equally.",
+          "definition": "Valency describes combining capacity in a specified bonding context. Oxidation state (oxidation number) is a formal electron-counting assignment: heteronuclear bond electrons are assigned to the more electronegative atom and homonuclear bond electrons are divided equally. Oxidation state is not the actual charge in a covalent molecule.",
           "sign_convention": "Positive, zero, or negative integer (or fractional average in mixed-valence species like Fe3O4, C3O2).",
-          "across_period": "Maximum positive oxidation state increases from +1 to +7 (or +8 in OsO4, RuO4, XeO4) across Periods 2–6; negative oxidation states start at Group 14/15 and approach -1 at Group 17.",
-          "down_group": "Group oxidation state remains similar, but in heavier p-block elements (Groups 13–15), the (group - 2) state becomes progressively more stable (inert pair effect). In d-block Groups 4–8, higher oxidation states become more stable down the group (e.g., WO3 vs. CrO3).",
+          "across_period": "For representative elements, common oxidation states show broad group-related patterns, but maximum oxidation state is not a universal smooth sequence and depends on the element and compounds considered.",
+          "down_group": "Elements in a main-group family often share characteristic oxidation states. The relative stability of those states can change down the group, especially where the inert-pair effect is important.",
           "primary_drivers": [
             "Valence electron count",
             "Inert pair effect (p-block)",
             "Radial expansion of 4d/5d orbitals (d-block)"
           ],
           "notable_exceptions": [
-            "F always exhibits -1 (never positive) in compounds (HOF is the classic trap: O is 0, H is +1, F is -1).",
-            "O shows +2 in OF2 and +1 in O2F2.",
-            "Max oxidation state of Fe is +6 (FeO4^2-), while Ru and Os reach +8 (RuO4, OsO4)."
+            "Oxidation state is a formal assignment, not necessarily the measured charge on an atom.",
+            "Valency, oxidation state, formal charge and coordination number describe different things."
           ],
-          "olympiad_and_jee_notes": "Periodic trap: heavier p-block favors lower OS (Pb2+ > Pb4+, Bi3+ > Bi5+), whereas heavier d-block favors higher OS (Cr(VI) is a strong oxidant; W(VI) and Mo(VI) are very stable).",
+          "olympiad_and_jee_notes": "NCERT: Valency is combining capacity; oxidation state is a formal electron-assignment bookkeeping quantity. They are not synonyms. | JEE Main: Calculate oxidation state using charge balance and standard rules. | JEE Advanced: For a bond-based definition, assign heteronuclear bonding electrons to the more electronegative partner and split homonuclear bonds equally; distinguish oxidation state from formal charge and coordination number. | INChO: Handle non-standard compounds by explicit electron assignment and charge balance. | IChO: Oxidation number is an explicit inorganic nomenclature topic; apply the convention consistently.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "oxidation state (2016 IUPAC Recommendations)"
-          }
+            "authority": "IUPAC; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "IUPAC Gold Book — Oxidation state (O04365) | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "iupac-oxidation-state",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         },
         {
           "id": "subshell_penetration_slaters_rules",
           "name": "Subshell Penetration & Slater's Rules",
           "symbol": "P(r)",
           "exam_tags": [
+            "NCERT",
+            "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Radial probability density = 4πr^2 R_{n,l}^2(r); Slater groups: (1s)(2s,2p)(3s,3p)(3d)(4s,4p)(4d)(4f)...",
-          "definition": "Penetration describes how close an electron's radial probability distribution approaches the nucleus inside inner-shell density. Slater's rules provide empirical screening constants (σ) to approximate Z_eff.",
+          "formula_or_equation": "Approximate relation: Z_eff = Z − σ; Slater's rules estimate σ.",
+          "definition": "Penetration describes the extent to which an orbital's electron density reaches close to the nucleus, inside regions occupied by inner-shell electrons. Slater's rules estimate shielding constants to approximate effective nuclear charge.",
           "sign_convention": "Positive dimensionless probability and screening constants.",
-          "across_period": "Within a given shell n, penetration strictly follows s > p > d > f due to centrifugal barrier term l(l+1)/r^2.",
-          "down_group": "As n increases, outer ns/np orbitals maintain inner radial nodes that penetrate core shells, keeping Z_eff high enough to preserve chemical reactivity.",
+          "across_period": "For orbitals with the same principal quantum number, penetration generally follows s > p > d > f because higher angular momentum reduces electron density close to the nucleus.",
+          "down_group": "Radial distributions and nodes change with principal quantum number; do not infer a simple monotonic penetration or reactivity trend down a group.",
           "primary_drivers": [
             "Orbital angular momentum quantum number (l)",
             "Radial nodes (n - l - 1)",
             "Centrifugal barrier potential"
           ],
           "notable_exceptions": [
-            "Slater's rules group ns and np together with equal shielding (0.35), failing to capture Be > B or N > O anomalies where penetration difference matters."
+            "Slater's rules do not reproduce every orbital-energy anomaly or detailed electron-density effect."
           ],
-          "olympiad_and_jee_notes": "For a 3d electron, all inner (n-1) and lower shells shield by 1.00, while same-group 3d electrons shield by only 0.35. This directly explains why 4s fills before 3d yet ionizes first.",
+          "olympiad_and_jee_notes": "NCERT: For orbitals in the same principal shell, penetration generally follows s > p > d > f. | JEE Main: Greater penetration usually means stronger nuclear attraction and lower orbital energy within a shell. | JEE Advanced: Slater's rules estimate screening; they are approximate and do not reproduce all orbital energies or anomalies. | INChO: Relate penetration to configurations and periodic exceptions. | IChO: Use detailed orbital models when included in preparatory problems; do not present Slater constants as exact physical measurements.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Slater (1930) Phys. Rev. 36, 57; Miessler, Fischer & Tarr — Inorganic Chemistry"
-          }
+            "authority": "Primary research paper; University-level inorganic chemistry textbook",
+            "reference_term_or_section": "J. C. Slater, Atomic Shielding Constants, Physical Review 36 (1930), 57–64 | Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "slater-1930",
+            "huheey-inorganic"
+          ]
         },
         {
           "id": "relativistic_orbital_contraction_expansion",
           "name": "Relativistic Orbital Contraction & Expansion",
           "symbol": "γ",
           "exam_tags": [
+            "NCERT",
+            "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "m = m_0 / sqrt(1 - (v/c)^2); v/c ≈ Z / 137 for 1s electrons",
-          "definition": "In heavy atoms (Z >= 70), inner s and p electrons move at relativistic fractions of the speed of light, increasing their effective mass and contracting s/p orbitals; the resulting enhanced core shielding causes indirect radial expansion and destabilization of outer d and f orbitals.",
+          "formula_or_equation": "Relativistic orbital effects depend on nuclear charge and orbital character; simple hydrogenic estimates are not quantitative models for multi-electron atoms.",
+          "definition": "Relativistic effects alter orbital energies and radial distributions in heavy atoms. Relativistic stabilization and contraction are especially important for orbitals with substantial electron density near the nucleus; indirect changes to shielding and orbital energies affect other subshells and chemical bonding.",
           "sign_convention": "Relative change in radial expectation value  and orbital energy ε.",
-          "across_period": "Negligible for light periods (n <= 4); becomes pronounced in Period 6 (Pt, Au, Hg, Tl, Pb, Bi) and dominant in Period 7 superheavy elements.",
-          "down_group": "Increases sharply as ~Z^2 down a group, dramatically altering Period 6 chemistry relative to Period 5.",
+          "across_period": "Relativistic contributions become increasingly important for high nuclear charge, especially among heavy p-block and coinage-metal elements; they are not a simple across-period numerical trend.",
+          "down_group": "Effects generally become more important for heavier congeners, but their magnitude and chemical consequences depend on the orbital and property being compared.",
           "primary_drivers": [
             "High nuclear charge (Z)",
             "Mass-velocity relativistic increase of s/p electrons",
             "Indirect d/f destabilization"
           ],
           "notable_exceptions": [
-            "Gold (Au) is yellow and Hg is liquid at 298 K solely due to relativistic 6s contraction narrowing the 5d→6s band gap (Au) and weakening Hg–Hg metallic bonding (Hg)."
+            "Gold's colour and mercury's unusually weak metallic cohesion have important relativistic contributions, but neither property should be attributed to a single relativistic effect alone."
           ],
-          "olympiad_and_jee_notes": "Relativistic effects are the primary quantitative reason for the extreme stability of Tl+, Pb2+, and Bi3+ (inert pair effect) and why Au forms the auride anion (Au-) in CsAu.",
+          "olympiad_and_jee_notes": "NCERT: Not a core periodic-trends requirement. | JEE Main: Treat as enrichment unless explicitly included by the question. | JEE Advanced: Heavy-element relativistic effects stabilize and contract orbitals with substantial density near the nucleus, especially s and p₁/₂; indirect effects alter d/f energies and bonding. | INChO: Advanced enrichment, not an automatic syllabus requirement. | IChO: The cited syllabus places lanthanide/actinide details at advanced level; relativistic explanations should be used when introduced by the problem or preparatory set.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Pyykkö (1988) Chem. Rev. 88, 563; Housecroft & Sharpe — Inorganic Chemistry"
-          }
+            "authority": "Peer-reviewed review article; University-level inorganic chemistry textbook",
+            "reference_term_or_section": "P. Pyykkö, Relativistic Effects in Structural Chemistry, Chemical Reviews 88 (1988), 563–594 | Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "pyykko-1988",
+            "housecroft-inorganic"
+          ]
         },
         {
           "id": "spin_only_magnetic_moment",
@@ -433,78 +528,93 @@
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "μ_s = sqrt(n * (n + 2)) BM",
-          "definition": "The effective magnetic moment of a paramagnetic ion arising purely from unpaired electron spins when orbital angular momentum is quenched by the ligand field (typical of 3d ions).",
+          "formula_or_equation": "μ_so = √[n(n + 2)] BM, where n is the number of unpaired electrons and BM denotes the Bohr magneton.",
+          "definition": "The spin-only magnetic moment is an approximation for a paramagnetic species when orbital angular momentum is effectively quenched and spin–orbit contributions are small.",
           "sign_convention": "Positive scalar expressed in Bohr magnetons (BM; 1 BM = 9.274e-24 J T^-1).",
-          "across_period": "In the 3d series (high-spin), rises from Sc3+ (0) to Mn2+/Fe3+ (n=5, 5.92 BM), then falls back to Zn2+ (0).",
-          "down_group": "Decreases in applicability down a d-group because 4d/5d ions have strong spin-orbit coupling and strongly prefer low-spin configurations.",
+          "across_period": "For a specified series of ions with a fixed spin-state assumption, the number of unpaired d electrons can rise and then fall across the d block. This is not a universal measured-moment curve.",
+          "down_group": "Spin-only predictions become less reliable for many 4d and 5d ions because ligand-field splitting and spin–orbit effects are often larger.",
           "primary_drivers": [
             "Number of unpaired electrons (n)",
             "Crystal field strength (Δ_o vs. P)",
             "Orbital quenching"
           ],
           "notable_exceptions": [
-            "Co2+ (d7, 4T1g) shows significant orbital contribution (μ_eff ≈ 4.3–5.2 BM vs. spin-only 3.87 BM).",
-            "High-spin d6 (Fe2+) also slightly exceeds spin-only (5.1–5.5 vs. 4.90 BM)."
+            "High-spin/low-spin state depends on ligand-field splitting relative to pairing energy; the free-ion configuration alone may not determine n."
           ],
-          "olympiad_and_jee_notes": "Quick values: n=1 → 1.73 BM, n=2 → 2.83 BM, n=3 → 3.87 BM, n=4 → 4.90 BM, n=5 → 5.92 BM. Notice the integer part is always equal to n (for n=1 to 5).",
+          "olympiad_and_jee_notes": "NCERT: For suitable transition-metal ions with quenched orbital contribution, μ_so = √[n(n+2)] BM, where n is the number of unpaired electrons. | JEE Main: Determine n from the ion's configuration and ligand-field spin state. | JEE Advanced: The spin-only expression is an approximation; orbital contribution, spin–orbit coupling and temperature can cause deviations. | INChO: Combine electron configuration, spin state and magnetic behaviour. | IChO: Magnetic properties are a Level 2 topic in the cited IChO syllabus; use the assumptions given before applying a spin-only formula.",
           "source_verification": {
-            "authority": "NCERT",
-            "reference_term_or_section": "Class 12 Chemistry, Unit 8 — The d- and f-Block Elements (Magnetic Properties)"
-          }
+            "authority": "NCERT; University-level inorganic chemistry textbook",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "housecroft-inorganic"
+          ]
         },
         {
           "id": "spin_orbit_coupling_lanthanide_magnetism",
           "name": "Spin-Orbit Coupling & Lanthanide Magnetism",
           "symbol": "μ_eff = g_J * sqrt(J(J+1))",
           "exam_tags": [
+            "NCERT",
+            "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "μ_eff = g_J * sqrt(J*(J+1)) BM; g_J = 1 + [J(J+1) + S(S+1) - L(L+1)] / [2J(J+1)]",
-          "definition": "Magnetic moment of ions with unquenched orbital angular momentum (notably 4f lanthanoids, where shielded 4f orbitals interact minimally with ligands), governed by the total angular momentum quantum number J = |L - S| (less than half-filled) or L + S (more than half-filled).",
+          "formula_or_equation": "For a suitable free ion: μ_eff = g_J √[J(J + 1)] BM, with g_J = 1 + [J(J + 1) + S(S + 1) − L(L + 1)] / [2J(J + 1)].",
+          "definition": "Spin–orbit coupling links an electron system's total spin angular momentum S and orbital angular momentum L to total angular momentum J. For a free-ion ground term, Hund's third rule gives J = |L − S| for less-than-half-filled shells and J = L + S for more-than-half-filled shells.",
           "sign_convention": "Positive magnetic moment in Bohr magnetons (BM).",
-          "across_period": "Across the 4f series, μ_eff shows a double-humped curve peaking at Dy3+ and Ho3+ (~10.6 BM), NOT at Gd3+ (7.94 BM, half-filled 4f7 with L=0).",
-          "down_group": "Stronger in 4f/5f and 5d series than in 3d because spin-orbit coupling constant ζ scales roughly as Z^4.",
+          "across_period": "Across the lanthanoids, magnetic moments depend on each ion's L, S and J values and on thermal and ligand-field effects; they do not follow a simple monotonic sequence.",
+          "down_group": "Spin–orbit effects generally become more important for heavier elements, but the observed magnetic moment depends on electronic term and chemical environment.",
           "primary_drivers": [
             "Total angular momentum (J)",
             "Landé g-factor (g_J)",
             "Low-lying excited J states (Eu3+, Sm3+)"
           ],
           "notable_exceptions": [
-            "Eu3+ (4f6, 7F0) has J=0 so formula predicts 0 BM, yet room-temperature μ_eff ≈ 3.4–3.6 BM due to thermal population of low-lying 7F1 and 7F2 states.",
-            "Sm3+ (4f5, 6H5/2) similarly exceeds formula (1.5 vs. 0.85 BM)."
+            "A J = 0 ground state does not guarantee zero measured susceptibility at every temperature because excited states can contribute."
           ],
-          "olympiad_and_jee_notes": "Only Gd3+ (4f7) and Eu2+ (4f7) obey the spin-only formula cleanly among lanthanoids because L = 0 (8S7/2 term).",
+          "olympiad_and_jee_notes": "NCERT: Basic d-block magnetic moment is usually treated with the spin-only model; lanthanoid orbital contributions are more advanced. | JEE Main: Usually use the specified model or tabulated data. | JEE Advanced: For an isolated free ion, consider L, S, J and the Landé factor; ligand fields and thermal population may modify observed moments. | INChO: Treat detailed lanthanoid magnetism as enrichment unless specified. | IChO: Do not assume the free-ion formula alone predicts every measured room-temperature moment.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Housecroft & Sharpe — Inorganic Chemistry (Chapter 25: Lanthanoid Magnetism)"
-          }
+            "authority": "University-level inorganic chemistry textbook",
+            "reference_term_or_section": "Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "housecroft-inorganic"
+          ]
         },
         {
           "id": "nuclear_stability_radioactivity",
           "name": "Nuclear Stability & Radioactivity",
           "symbol": "n/p",
           "exam_tags": [
+            "NCERT",
+            "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "n/p = (A - Z) / Z; stability belt shifts from 1.0 (Z ≤ 20) to ~1.54 (Z = 82)",
-          "definition": "The stability of an atomic nucleus against radioactive decay, governed by the balance between short-range strong nuclear attraction and long-range electrostatic proton-proton repulsion.",
+          "formula_or_equation": "Stability depends on nuclide-specific binding energy, neutron/proton balance, shell structure and pairing; no single n/p formula predicts stability.",
+          "definition": "Nuclear stability is the resistance of a particular nuclide to spontaneous nuclear transformation. It depends on nuclear binding energy, neutron-to-proton balance, shell structure and pairing; it is distinct from chemical stability.",
           "sign_convention": "Dimensionless ratio n/p >= 1 for all stable nuclides except 1H (n/p = 0) and 3He (n/p = 0.5).",
-          "across_period": "Nuclei above the belt of stability (high n/p) undergo β- decay (n → p + e- + ν̄_e); nuclei below (low n/p) undergo β+ emission or electron capture (EC).",
-          "down_group": "Above Z = 82 (Pb), all elements are radioactive; heavy nuclei primarily undergo α-decay (losing 4He) to reduce both A and Z.",
+          "across_period": "No smooth across-period trend predicts the stability of individual nuclides. Isotopes of the same element can have very different stability.",
+          "down_group": "No simple down-group trend applies. Nuclide stability must be assessed from nuclear data and decay energetics.",
           "primary_drivers": [
             "Neutron-to-proton ratio (n/p)",
             "Pairing energy (even-even magic numbers: 2, 8, 20, 28, 50, 82, 126)",
             "Nuclear binding energy per nucleon (peaks at 56Fe / 62Ni)"
           ],
           "notable_exceptions": [
-            "Tc (Z=43) and Pm (Z=61) have no stable isotopes despite lying well below Z=82 (Mattauch's isobar rule)."
+            "Some low- and medium-Z elements have no stable isotopes, while some very heavy nuclides have extremely long half-lives; atomic number alone is not a complete predictor."
           ],
-          "olympiad_and_jee_notes": "Remember the four magic-number stability anchors and Mattauch's rule for odd-Z elements without stable isotopes (Tc, Pm). Bi (Z=83) was long treated as stable, though 209Bi has t_1/2 ≈ 2.0e19 years.",
+          "olympiad_and_jee_notes": "NCERT: Nuclear stability depends on neutron–proton balance and nuclear binding; radioactivity is a nuclear, not chemical periodic, property. | JEE Main: Use neutron/proton ratio only as a qualitative guide; decay mode depends on nuclear energetics. | JEE Advanced: Magic numbers, pairing and shell effects matter; there is no smooth periodic-table trend that predicts each isotope's stability. | INChO: Apply nuclear equations and conservation laws. | IChO: Use the isotope data and decay information supplied; do not infer isotope stability from element position alone.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "IUPAC Gold Book — nuclear stability / radioactivity"
-          }
+            "authority": "HBCSE / TIFR",
+            "reference_term_or_section": "HBCSE — Science Olympiad syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "hbsc-incho"
+          ]
         }
       ]
     },
@@ -516,53 +626,65 @@
           "name": "d-Block (Scandide) & Lanthanoid Contractions",
           "symbol": null,
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Δr(4d vs 5d) ≈ 0 pm (e.g., Zr ≈ Hf = 159–160 pm)",
-          "definition": "The greater-than-expected decrease in atomic and ionic radii across Period 4 post-transition elements (scandide/d-block contraction due to 3d10) and across the 4f lanthanoid series (lanthanoid contraction due to 4f14), caused by the poor shielding efficiency of d and f electrons.",
+          "formula_or_equation": "No single formula; compare radii for the same oxidation state, coordination number and radius convention.",
+          "definition": "The d-block contraction refers to unexpectedly small size changes or size reductions associated with poor shielding by intervening d electrons. Lanthanoid contraction is the gradual decrease in lanthanoid radii caused mainly by increasing nuclear charge and imperfect 4f shielding.",
           "sign_convention": null,
-          "across_period": "Steady shrinkage across the 4f series (La3+ 103 pm → Lu3+ 86 pm) totals ~17 pm, nearly cancelling the size jump from Period 5 to Period 6.",
-          "down_group": "Causes 4d and 5d transition metal pairs (Zr/Hf, Nb/Ta, Mo/W, Ag/Au) to have nearly identical radii and very similar chemical behavior, while increasing 5d density sharply.",
+          "across_period": "Across a transition series, radii change less regularly and usually less dramatically than across a main-group period; d-electron filling and shielding both matter.",
+          "down_group": "The 5d elements are often similar in size to their 4d congeners because lanthanoid contraction offsets much of the expected increase.",
           "primary_drivers": [
             "Poor shielding efficiency (f < d < p < s)",
             "Steady increase in nuclear charge (+14 across 4f)"
           ],
           "notable_exceptions": [
-            "Al ≈ Ga (143 vs. 135 pm) and Ge ≈ Si due to scandide contraction; Zr/Hf separation is famously difficult in mineral processing."
+            "Contraction depends on oxidation state, coordination and the radius definition used."
           ],
-          "olympiad_and_jee_notes": "Lanthanoid contraction directly explains: (1) near-identical Zr/Hf radii, (2) steady drop in basicity of Ln(OH)3 from La(OH)3 to Lu(OH)3, and (3) unusually high density of Os (22.59 g/cm3) and Ir (22.56 g/cm3).",
+          "olympiad_and_jee_notes": "NCERT: Lanthanoid contraction is the gradual decrease in size across the lanthanoid series due to increasing nuclear charge and imperfect 4f shielding. | JEE Main: It contributes to the close similarity of Zr/Hf and affects post-lanthanoid elements. | JEE Advanced: Distinguish d-block contraction after the 3d series from lanthanoid contraction; explain consequences through orbital shielding and size. | INChO: Relate contraction to separation and chemical similarity of 4d/5d congeners. | IChO: Lanthanide chemistry is advanced in the cited syllabus; use the data and preparatory context provided.",
           "source_verification": {
-            "authority": "NCERT",
-            "reference_term_or_section": "Class 12 Chemistry, Unit 8 — Lanthanoid Contraction and its Consequences"
-          }
+            "authority": "NCERT; University-level inorganic chemistry textbook",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "housecroft-inorganic"
+          ]
         },
         {
           "id": "inert_pair_effect",
           "name": "Inert Pair Effect",
           "symbol": null,
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Stable OS = (Group - 10) - 2 for heavy p-block elements",
-          "definition": "The reluctance of the two outermost ns2 electrons in heavier p-block elements (especially Period 6: Tl, Pb, Bi) to participate in bonding, favoring oxidation states two units lower than the group maximum.",
+          "formula_or_equation": "No universal formula; compare the thermodynamic stability of specified oxidation states and compounds.",
+          "definition": "The inert-pair effect is the tendency of the outer ns² electron pair in some heavier p-block elements to be less available for bonding, making oxidation states two units below the group maximum relatively more stable in many compounds.",
           "sign_convention": null,
-          "across_period": "Becomes increasingly significant moving from Group 13 (Tl+) → Group 14 (Pb2+) → Group 15 (Bi3+).",
-          "down_group": "Increases sharply down Groups 13, 14, and 15 (e.g., Tl+ > Tl3+, Pb2+ > Pb4+, Bi3+ > Bi5+).",
+          "across_period": "There is no simple across-period numerical trend; the effect is discussed mainly by comparing heavier elements within selected p-block groups.",
+          "down_group": "It often becomes more pronounced down Groups 13–16, but the preferred oxidation state depends on the element, ligands and thermodynamic conditions.",
           "primary_drivers": [
             "Poor shielding by intervening d10 and f14 subshells",
             "Relativistic contraction and stabilization of 6s orbitals",
             "Declining M–X bond enthalpy down the group failing to compensate for s→p promotion energy"
           ],
           "notable_exceptions": [
-            "TlI3 is actually Tl+(I3-) (thallium(I) triiodide), not a Tl(III) compound!"
+            "The lower oxidation state is often favoured for heavier p-block elements, but the outcome depends on the compound and reaction conditions."
           ],
-          "olympiad_and_jee_notes": "Classic JEE redox trap: PbO2, NaBiO3, and Tl(III) salts are very strong oxidizing agents (easily reduced to +2, +3, +1), whereas Sn2+ is a strong reducing agent (easily oxidized to +4).",
+          "olympiad_and_jee_notes": "NCERT: The inert-pair effect is the tendency of the outer ns² pair in heavier p-block elements to participate less in bonding. | JEE Main: It helps explain the increasing stability of lower oxidation states down several p-block groups. | JEE Advanced: It is not a single-cause rule; orbital energies, relativistic effects, bonding and thermodynamics all contribute. | INChO: Compare stability of oxidation states using actual compounds and reactions. | IChO: The cited IChO syllabus explicitly lists preferred Sn(II), Pb(II) and Bi(III) oxidation states at Level 2.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "J.D. Lee — Concise Inorganic Chemistry (Inert Pair Effect)"
-          }
+            "authority": "University-level inorganic chemistry textbook; IChO official archive",
+            "reference_term_or_section": "Housecroft and Sharpe, Inorganic Chemistry, 5th edition | International Chemistry Olympiad — Syllabus in the 34th IChO preparatory material",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "housecroft-inorganic",
+            "icho-syllabus-archive"
+          ]
         },
         {
           "id": "diagonal_relationships",
@@ -573,23 +695,27 @@
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Charge/size ratio φ = q / r ≈ constant diagonally",
-          "definition": "The striking similarity in chemical and physical properties between certain Period 2 elements and the Period 3 elements positioned diagonally down and to the right (Li–Mg, Be–Al, B–Si).",
+          "formula_or_equation": "No universal formula; compare size, charge density, electronegativity and specific chemical behaviour.",
+          "definition": "A diagonal relationship is a resemblance between certain second-period elements and the element diagonally below them in the next group, especially Li/Mg, Be/Al and B/Si. Similar size, charge density and electronegativity contribute.",
           "sign_convention": null,
-          "across_period": "Moving right increases Z_eff, electronegativity, and charge/radius ratio.",
-          "down_group": "Moving down decreases Z_eff/charge density and electronegativity; the diagonal step cancels both opposing shifts.",
+          "across_period": "This is a comparison between selected diagonal pairs, not a continuous across-period trend.",
+          "down_group": "The resemblance generally weakens for heavier elements and is not a rule that diagonal elements have identical chemistry.",
           "primary_drivers": [
             "Similar polarizing power (charge-to-radius ratio)",
             "Similar Pauling electronegativity (Li 0.98 ≈ Mg 1.31; Be 1.57 ≈ Al 1.61; B 2.04 ≈ Si 1.90)"
           ],
           "notable_exceptions": [
-            "F–S and O–Cl do not display strong diagonal relationships because covalent multiple bonding and valence-shell expansion dominate."
+            "Li/Mg, Be/Al and B/Si show selected similarities; no diagonal pair is identical in all chemical behaviour."
           ],
-          "olympiad_and_jee_notes": "High-yield pairs: Li & Mg both form normal oxides/nitrides and thermally unstable carbonates; Be & Al both form amphoteric oxides/hydroxides and bridged covalent chlorides (BeCl2, Al2Cl6); B & Si are both acidic-oxide metalloids forming covalent hydrides/halides.",
+          "olympiad_and_jee_notes": "NCERT: Some second-period elements resemble the diagonally lower-right element (Li/Mg, Be/Al, B/Si) because of comparable charge density and electronegativity. | JEE Main: Learn the standard pairs and their representative similarities. | JEE Advanced: The relationship is selective, not identity; compare specific compounds and properties. | INChO: Explain similarities using size, charge density, polarizing power and bonding. | IChO: Use only the particular chemical similarities supported by the problem's data.",
           "source_verification": {
             "authority": "NCERT",
-            "reference_term_or_section": "Class 11 Chemistry, Unit 3 & Unit 10 — Anomalous Properties of Second Period Elements"
-          }
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity"
+          ]
         }
       ]
     },
@@ -601,95 +727,113 @@
           "name": "Polarizing Power & Polarizability (Fajans' Rules)",
           "symbol": "φ = q/r",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Ionic potential φ = z+ / r+ (charge-to-radius ratio)",
-          "definition": "Fajans' rules predict covalent character in nominally ionic bonds: small, highly charged cations (especially with pseudo-noble-gas d10 configuration) strongly polarize large, highly charged anions.",
+          "formula_or_equation": "Qualitative guide: greater cation charge density and greater anion polarizability generally increase polarization and covalent character.",
+          "definition": "Polarizing power is the ability of a cation to distort an anion's electron cloud. Polarizability is how readily the anion's electron cloud is distorted. Fajans' rules use these ideas to estimate covalent character in compounds often described as ionic.",
           "sign_convention": "Positive scalar ionic potential.",
-          "across_period": "Cation polarizing power increases left to right (Na+ < Mg2+ < Al3+ < Si4+), driving chlorides from ionic (NaCl) to covalent (AlCl3, SiCl4).",
-          "down_group": "Cation polarizing power decreases down a group, while anion polarizability increases down a group (F- < Cl- < Br- < I-).",
+          "across_period": "For a fixed anion and comparable bonding environment, cation polarizing power tends to increase as cation charge density increases. This is a comparison rule, not a universal element trend.",
+          "down_group": "For a fixed charge, cation polarizing power often decreases as cation size increases; anion polarizability generally rises with anion size.",
           "primary_drivers": [
             "Cation charge and radius",
             "Anion charge and radius",
             "Pseudo-noble-gas (18e-, e.g., Ag+, Cu+, Zn2+) vs. noble-gas (8e-) configuration"
           ],
           "notable_exceptions": [
-            "AgCl, AgBr, AgI are far more covalent (and water-insoluble) than NaCl/NaI despite Ag+ (115 pm) being larger than Na+ (102 pm), due to poor shielding by Ag+'s 4d10 shell."
+            "Fajans' rules are qualitative and do not replace structural or thermodynamic evidence."
           ],
-          "olympiad_and_jee_notes": "Increased covalent character via Fajans' rules causes: lower melting points (AlCl3 < MgCl2 < NaCl), lower aqueous solubility (AgI < AgBr < AgCl < AgF), and deeper colors (AgCl white → AgBr pale yellow → AgI yellow).",
+          "olympiad_and_jee_notes": "NCERT: A small, highly charged cation polarizes an anion more strongly; a large, easily distorted anion is more polarizable. | JEE Main: Greater polarization generally increases covalent character in an ionic compound. | JEE Advanced: Apply Fajans' rules comparatively and treat them as qualitative; crystal structure and lattice effects also matter. | INChO: Explain deviations from a purely ionic model. | IChO: Use polarizability and bonding arguments when relevant to the supplied compounds.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "J.D. Lee — Concise Inorganic Chemistry (Fajans' Rules)"
-          }
+            "authority": "University-level inorganic chemistry textbook",
+            "reference_term_or_section": "Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition | Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "huheey-inorganic",
+            "housecroft-inorganic"
+          ]
         },
         {
           "id": "ionic_vs_covalent_bond_character",
           "name": "Ionic vs. Covalent Bond Character",
           "symbol": "Δχ",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "% Ionic Character ≈ 16*|Δχ| + 3.5*(Δχ)^2 (Hannay–Smith equation)",
-          "definition": "The continuous spectrum of electron sharing versus transfer in a chemical bond, quantified empirically by the Pauling electronegativity difference (Δχ) or dipole moment ratio (μ_obs / μ_ionic).",
+          "formula_or_equation": "Electronegativity difference is a qualitative indicator of bond polarity; it does not by itself give an exact universal percentage ionic character.",
+          "definition": "Ionic and covalent bonding are limiting descriptions of electron distribution. Ionic bonding emphasizes electrostatic attraction between ions; covalent bonding emphasizes shared electron density. Real bonds can have both ionic and covalent character.",
           "sign_convention": "Non-negative percentage (0% for homonuclear diatomic molecules to ~90% for CsF).",
-          "across_period": "Bonds between a given metal and non-metals become progressively more ionic going right (Na–C < Na–N < Na–O < Na–F).",
-          "down_group": "Bonds between a fixed halogen and alkali metals become more ionic down Group 1 (LiF < NaF < KF < RbF < CsF).",
+          "across_period": "For a fixed partner and comparable compounds, changing electronegativity difference can alter bond polarity, but there is no universal across-period sequence of ionic character.",
+          "down_group": "Bond character down a group depends on the partner, structure and polarization; avoid ranking salts by a single unqualified rule.",
           "primary_drivers": [
             "Electronegativity difference (Δχ)",
             "Fajans' polarization",
             "Orbital overlap symmetry"
           ],
           "notable_exceptions": [
-            "HF has Δχ ≈ 1.78 yet is a polar covalent molecular compound (not an ionic solid) in standard state."
+            "Ionic and covalent character form a continuum; electronegativity difference alone is not a complete description."
           ],
-          "olympiad_and_jee_notes": "Use the Hannay–Smith formula for exact JEE numerical questions; remember the classic rule of thumb Δχ ≈ 1.7 corresponds to ~50% ionic character.",
+          "olympiad_and_jee_notes": "NCERT: Ionic and covalent bonding are limiting descriptions; many bonds have mixed character. | JEE Main: Greater electronegativity difference often increases ionic character, but it is not an exact universal percentage rule. | JEE Advanced: Include polarization, lattice stabilization and molecular environment. | INChO: Use electronegativity and Fajans' rules together, not as competing absolute tests. | IChO: Interpret bond character from structure, properties or data rather than a rigid binary classification.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Huheey, Keiter & Keiter — Inorganic Chemistry (Bond Polarity and Percentage Ionic Character)"
-          }
+            "authority": "University-level inorganic chemistry textbook",
+            "reference_term_or_section": "Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "huheey-inorganic"
+          ]
         },
         {
           "id": "pi_bonding_tendency",
           "name": "Pi-Bonding Tendency (pπ–pπ vs pπ–dπ)",
           "symbol": "pπ–pπ / pπ–dπ",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
           "formula_or_equation": null,
-          "definition": "The propensity of atoms to form side-on π bonds. Period 2 elements (C, N, O) form strong pπ–pπ bonds due to compact 2p orbitals, whereas Period 3+ elements (Si, P, S) favor single bonds or hypervalent pπ–dπ/negative hyperconjugation interactions.",
+          "definition": "π bonding arises from sideways overlap of orbitals with suitable symmetry. Efficient pπ–pπ overlap is common for second-period elements because their compact 2p orbitals overlap effectively.",
           "sign_convention": null,
-          "across_period": "Strong pπ–pπ bonding in C, N, O peaks at N2 (triple bond, 945 kJ mol^-1) and O2.",
-          "down_group": "pπ–pπ bond strength collapses abruptly from Period 2 to Period 3 (CO2 is a monomeric gas; SiO2 is a 3D covalent network solid; N2 is a gas; P4 is tetrahedral single-bonded solid).",
+          "across_period": "Multiple-bond stability depends on orbital size, energy matching, geometry and competing reactions; there is no universal monotonic across-period scale.",
+          "down_group": "For many heavier main-group elements, effective π overlap with larger diffuse orbitals is weaker than for second-period congeners, but bonding must be analysed for the actual molecule.",
           "primary_drivers": [
             "2p orbital compactness and optimal σ distance",
             "3p/4p diffuse overlap",
             "Energy mismatch of 3d orbitals"
           ],
           "notable_exceptions": [
-            "N(SiH3)3 (trisilylamine) is planar and weakly basic compared to pyramidal N(CH3)3 due to lone-pair delocalization from N(2p) into Si–H σ* (classically taught as pπ–dπ in NCERT/JEE)."
+            "Avoid treating dπ–pπ bonding as the default explanation for heavier p-block multiple bonding."
           ],
-          "olympiad_and_jee_notes": "For NCERT/JEE exams, cite 'pπ–dπ back-bonding' for trisilylamine planarity and BF3/PF3 trends. For INChO/IChO, know that modern bonding theory attributes hypervalent p-block interactions primarily to n→σ* negative hyperconjugation and 3c–4e bonds.",
+          "olympiad_and_jee_notes": "NCERT: Multiple bonding is generally more effective for second-period elements because compact 2p orbitals overlap efficiently. | JEE Main: pπ–pπ overlap is important for C, N and O compounds. | JEE Advanced: Avoid the obsolete blanket claim that heavier p-block compounds require dπ–pπ bonding; modern bonding descriptions often use delocalized molecular orbitals and hypervalent models without significant d-orbital participation. | INChO: Compare actual bond lengths, strengths and molecular orbitals where relevant. | IChO: Use the bonding model specified or justified by the problem; do not invoke vacant d orbitals as a default explanation.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Housecroft & Sharpe — Inorganic Chemistry (Multiple Bonding in p-Block Elements)"
-          }
+            "authority": "University-level inorganic chemistry textbook",
+            "reference_term_or_section": "Housecroft and Sharpe, Inorganic Chemistry, 5th edition | Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "housecroft-inorganic",
+            "huheey-inorganic"
+          ]
         },
         {
           "id": "crystal_field_splitting_energy",
           "name": "Crystal Field Splitting Energy",
           "symbol": "Δ_o / Δ_t",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Δ_t ≈ (4/9) * Δ_o; CFSE = (-0.4 n_{t2g} + 0.6 n_{eg})Δ_o + n_pP",
-          "definition": "The energy separation between the split d-orbital sets (e_g and t_2g in octahedral, t_2 and e in tetrahedral fields) produced by electrostatic repulsion from surrounding ligands.",
+          "formula_or_equation": "For an idealized tetrahedral field, Δ_t is approximately (4/9)Δ_o for a comparable metal–ligand set; actual values depend on complex and geometry.",
+          "definition": "Crystal-field splitting energy, Δ, is the energy separation between sets of d orbitals produced by the electrostatic field of surrounding ligands. Its magnitude depends on metal, oxidation state, ligand, geometry and bonding.",
           "sign_convention": "Positive energy gap (in cm^-1 or kJ mol^-1); CFSE itself is negative (stabilizing).",
-          "across_period": "For a fixed metal charge and ligand, Δ_o varies modestly across 3d; higher oxidation states (M3+ > M2+) increase Δ_o by ~50%.",
-          "down_group": "Increases dramatically down a d-group: Δ_o(3d) < Δ_o(4d) < Δ_o(5d) (roughly 30–50% jump per period), making nearly all 4d and 5d octahedral complexes low-spin.",
+          "across_period": "There is no universal across-period trend: changes in metal charge, orbital extent, ligand and geometry can compete.",
+          "down_group": "For comparable complexes and ligands, 4d and 5d metals often have larger splittings than 3d metals, but the comparison is complex- and geometry-dependent.",
           "primary_drivers": [
             "Ligand field strength (spectrochemical series)",
             "Metal oxidation state",
@@ -697,91 +841,115 @@
             "Geometry (square planar > octahedral > tetrahedral)"
           ],
           "notable_exceptions": [
-            "[Co(H2O)6]3+ is low-spin diamagnetic (d6), whereas [CoF6]3- is high-spin paramagnetic due to weak-field F-."
+            "Tetrahedral and octahedral splitting have different orbital ordering; compare only complexes with specified geometry and ligands."
           ],
-          "olympiad_and_jee_notes": "Spectrochemical series anchor: I- < Br- < SCN- < Cl- < S2- < F- < OH- < C2O4^2- < H2O < NCS- < EDTA4- < NH3 < en < bipy < NO2- < CN- ≈ CO.",
+          "olympiad_and_jee_notes": "NCERT: Crystal-field splitting is the energy separation of d orbitals caused by the ligand environment. | JEE Main: In octahedral fields, t₂g lies below e_g; Δ depends on ligand and metal ion. | JEE Advanced: Δ also depends on oxidation state, geometry, metal row and bonding covalency; there is no universal monotonic periodic trend. | INChO: Use ligand-field strength and electron configuration to predict spin state and magnetism. | IChO: Apply the stated geometry and ligand set; use spectrochemical or numerical data when supplied.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "crystal field splitting"
-          }
+            "authority": "University-level inorganic chemistry textbook",
+            "reference_term_or_section": "Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "housecroft-inorganic"
+          ]
         },
         {
           "id": "hard_soft_acids_bases_hsab",
           "name": "Hard and Soft Acids and Bases (HSAB / Pearson Hardness)",
           "symbol": "η",
           "exam_tags": [
+            "NCERT",
+            "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "η = (IE1 - EA) / 2 (absolute chemical hardness in eV)",
-          "definition": "Pearson's HSAB principle states that hard acids (small, high charge, low polarizability) prefer binding to hard bases (F-, O2-, OH-, NH3), whereas soft acids (large, low charge, high polarizability, e.g., Ag+, Hg2+, Pt2+) prefer soft bases (I-, S2-, CN-, PR3, CO).",
+          "formula_or_equation": "Qualitative principle: hard–hard and soft–soft combinations are often relatively favoured.",
+          "definition": "The hard–soft acid–base (HSAB) principle classifies Lewis acids and bases by properties such as size, charge density and polarizability. Hard acids tend to prefer hard bases, while soft acids tend to prefer soft bases.",
           "sign_convention": "Positive energy quantity in eV (for molecules/ions).",
-          "across_period": "Hardness generally increases across a period for neutral main-group atoms (C < N < O < F) and with increasing cation charge (Fe2+ borderline < Fe3+ hard).",
-          "down_group": "Hardness decreases sharply down a group as polarizability rises (F- very hard > Cl- > Br- > I- soft; Cu+ soft < Ag+ < Au+ very soft).",
+          "across_period": "Hardness depends on size, charge density and polarizability; selected main-group sequences can be compared, but there is no universal across-period trend for all acids and bases.",
+          "down_group": "For a given charge and family, polarizability often increases down a group and softness may increase; compare the actual acid/base species.",
           "primary_drivers": [
             "Polarizability",
             "Charge-to-radius ratio",
             "HOMO–LUMO energy gap"
           ],
           "notable_exceptions": [
-            "H+ is the archetypal hard acid despite its tiny size, while H- (hydride) is a soft base due to high polarizability."
+            "HSAB preferences can be modified by solvent, competing ligands, oxidation state and entropy."
           ],
-          "olympiad_and_jee_notes": "HSAB explains qualitative salt analysis groups instantaneously: soft/borderline metals (Ag+, Pb2+, Hg2+, Cu2+, Bi3+) precipitate as sulfides (soft S2-), while hard metals (Al3+, Fe3+, Cr3+) precipitate as hydroxides (hard OH-).",
+          "olympiad_and_jee_notes": "NCERT: HSAB classifies hard and soft Lewis acids and bases by charge density and polarizability. | JEE Main: Hard acids prefer hard bases and soft acids prefer soft bases as a useful qualitative pattern. | JEE Advanced: HSAB is a thermodynamic preference principle, not an absolute rule; solvent, oxidation state and competing equilibria matter. | INChO: Explain relative stability of complexes and salts with HSAB arguments. | IChO: Use HSAB only alongside actual equilibrium or structural evidence when available.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Pearson (1963) J. Am. Chem. Soc. 85, 3533; Miessler, Fischer & Tarr — Inorganic Chemistry"
-          }
+            "authority": "Primary research paper; University-level inorganic chemistry textbook",
+            "reference_term_or_section": "R. G. Pearson, Hard and Soft Acids and Bases, Journal of the American Chemical Society 85 (1963), 3533–3539 | Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "pearson-1963",
+            "huheey-inorganic"
+          ]
         },
         {
           "id": "coordination_number_steric_limits",
           "name": "Coordination Number & Steric Saturation Limits",
           "symbol": "CN",
           "exam_tags": [
+            "NCERT",
+            "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Radius ratio limit for octahedral (CN=6): r+/r- >= 0.414; cubic (CN=8): >= 0.732",
-          "definition": "The maximum number of ligand donor atoms that can bind simultaneously to a central atom, constrained by both available valence orbitals and steric crowding around the central atom.",
+          "formula_or_equation": "Coordination number = number of directly coordinated donor atoms around the central centre.",
+          "definition": "Coordination number is the number of ligand donor atoms directly attached to a central atom or ion. It is a structural count and is not necessarily equal to the number of ligands.",
           "sign_convention": "Positive integer.",
-          "across_period": "In Period 2, maximum CN is strictly 4 (e.g., BF4-, CF4, NH4+) due to small size and octet constraint.",
-          "down_group": "Increases down a group as central atom radius grows: Period 3 reaches CN=6 (SiF6^2-, SF6, PCl6-), while Period 5–6/f-block reach CN=7–12 (IF7, XeF8^2-, [Ce(NO3)6]^2-).",
+          "across_period": "No general across-period trend exists. The coordination number depends on the metal, oxidation state, ligand size, geometry and conditions.",
+          "down_group": "Larger metal centres can sometimes accommodate higher coordination numbers, but ligand geometry and electronic factors prevent a universal down-group rule.",
           "primary_drivers": [
             "Central atom radius relative to ligand size (radius ratio)",
             "Valence orbital availability",
             "Ligand steric bulk (cone angle)"
           ],
           "notable_exceptions": [
-            "F- allows higher CN than Cl- or Br- (e.g., SF6 exists, whereas SCl6 does not; AlF6^3- vs. AlCl4-)."
+            "Coordination number counts donor atoms, not ligand molecules; polydentate ligands must be counted accordingly."
           ],
-          "olympiad_and_jee_notes": "For INChO/IChO, steric saturation explains why hydrolysis of CCl4 is impossible (no empty accessible orbital / steric shielding), why [SiF6]2- exists while [CF6]2- does not, and why lanthanoids commonly adopt CN=8–9.",
+          "olympiad_and_jee_notes": "NCERT: Coordination number is the number of donor atoms directly bonded to a central atom or ion. | JEE Main: Common values include 2, 4 and 6, but geometry and composition determine the actual value. | JEE Advanced: Coordination number depends on metal size, oxidation state, ligand size, electronic configuration and crystal/solution conditions; no universal group trend exists. | INChO: Determine coordination number from the structure, not from a memorized element rule. | IChO: Use the provided structure or ligand stoichiometry; higher coordination numbers can occur for larger centres and suitable ligands.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "coordination number"
-          }
+            "authority": "University-level inorganic chemistry textbook; Primary crystallographic reference",
+            "reference_term_or_section": "Housecroft and Sharpe, Inorganic Chemistry, 5th edition | R. D. Shannon, Revised Effective Ionic Radii, Acta Crystallographica A 32 (1976), 751–767",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "housecroft-inorganic",
+            "shannon-1976"
+          ]
         },
         {
           "id": "metal_metal_multiple_bonding",
           "name": "Metal-Metal Multiple Bonding Tendency",
           "symbol": "M–M",
           "exam_tags": [
+            "NCERT",
+            "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Bond order up to 4 (σ + 2π + δ, e.g., [Re2Cl8]^2-) or 5 (ArCrCrAr)",
-          "definition": "The ability of transition metals to form direct M–M single, double, triple, quadruple, and quintuple bonds via overlap of valence d orbitals (σ: d_z2, π: d_xz/d_yz, δ: d_xy).",
+          "formula_or_equation": "For a simple localized two-centre description, bond order is estimated from (bonding electrons − antibonding electrons)/2; metal clusters may require molecular-orbital treatment.",
+          "definition": "Metal–metal multiple bonding occurs when two metal centres share more than one bonding interaction, commonly described using σ, π and sometimes δ components formed from suitable metal orbitals.",
           "sign_convention": null,
-          "across_period": "Peaks in Groups 6–7 (Cr, Mo, W, Tc, Re) where d4–d5 counts maximize bonding vs. antibonding occupancy.",
-          "down_group": "Increases strongly down a group: 3d < 4d < 5d (e.g., Re, W, Mo readily form quadruple bonds with eclipsed D4h geometry, while Cr2+ dimers are much weaker).",
+          "across_period": "No universal across-period trend exists. Metal–metal bond order depends on d-electron count, orbital overlap, ligands and molecular geometry.",
+          "down_group": "Heavier transition metals can form strong metal–metal bonds because their d orbitals are more radially extended, but the trend is strongly structure-dependent.",
           "primary_drivers": [
             "Radial expansion of 4d/5d orbitals",
             "Number of valence d electrons (d4 ideal for quadruple bond)",
             "Ligand steric/electronic support"
           ],
           "notable_exceptions": [
-            "[Re2Cl8]^2- adopts an eclipsed D4h conformation (despite Cl–Cl repulsion) specifically to preserve the δ-bond overlap between d_xy orbitals."
+            "Metal–metal bond order is specific to the complex and its orbital occupancy; do not generalize from one famous example."
           ],
-          "olympiad_and_jee_notes": "Classic Olympiad bond-order counting: [Re2Cl8]^2- has two Re(III) = 2×d4 = 8 d-electrons → σ^2 π^4 δ^2 → bond order = 4 (diamagnetic, eclipsed).",
+          "olympiad_and_jee_notes": "NCERT: Metal–metal multiple bonds are an advanced topic, not a standard NCERT periodic trend. | JEE Main: Usually outside routine periodicity questions. | JEE Advanced: Bond order and stability depend on d-electron count, orbital overlap, ligand environment and geometry; no simple monotonic trend. | INChO: Treat as enrichment. | IChO: Use explicit structural/electronic information supplied in the problem or preparatory material.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Cotton, Murillo & Bochmann — Advanced Inorganic Chemistry (Metal-Metal Multiple Bonds)"
-          }
+            "authority": "Advanced inorganic chemistry textbook",
+            "reference_term_or_section": "Cotton, Murillo and Bochmann, Advanced Inorganic Chemistry, 6th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "cotton-advanced"
+          ]
         }
       ]
     },
@@ -798,38 +966,43 @@
             "Olympiad"
           ],
           "formula_or_equation": "M(s) → M(g), Δ_a H° > 0",
-          "definition": "The standard enthalpy change accompanying the complete conversion of one mole of an element in its standard state into free, isolated gaseous atoms.",
+          "definition": "Standard enthalpy of atomization is the enthalpy change for forming gaseous atoms from an element in its specified standard state. State whether the value is per mole of atoms or per mole of a molecular formula unit.",
           "sign_convention": "Strictly positive (endothermic) under IUPAC convention; units in kJ mol^-1.",
-          "across_period": "In d-block series, peaks near the middle (Cr/V in 3d, Mo in 4d, W in 5d) with maximum unpaired d-electrons for metallic bonding, then drops to a minimum at Zn/Cd/Hg.",
-          "down_group": "Decreases down main metallic groups (Li > Na > K > Rb > Cs), but increases down transition groups (3d < 4d < 5d) due to stronger d-orbital overlap.",
+          "across_period": "Values vary with structure and bonding. Transition-metal atomization enthalpies often reflect cohesive metallic bonding and may peak within a series, but there is no universal across-period curve.",
+          "down_group": "Down-group behaviour is family-dependent; metallic structure, orbital participation and allotropy can change the pattern.",
           "primary_drivers": [
             "Number of unpaired valence electrons",
             "Metallic/covalent network bond strength",
             "Atomic radius and d-orbital radial extent"
           ],
           "notable_exceptions": [
-            "Mn and Tc exhibit anomalous dips in Δ_a H° relative to neighbors due to stable half-filled d5 configurations weakening metallic bonding.",
-            "Zn, Cd, and Hg have the lowest Δ_a H° in their d-series (Zn = 126 kJ mol^-1) because of filled d10 s2 shells."
+            "Values depend on the standard state and on whether the quantity is reported per mole of atoms or per mole of formula units."
           ],
-          "olympiad_and_jee_notes": "Δ_a H° is directly correlated with melting point and hardness in metals; notice 3d < 4d < 5d explains why W has a higher Δ_a H° (849 kJ mol^-1) than Cr (397 kJ mol^-1).",
+          "olympiad_and_jee_notes": "NCERT: Enthalpy of atomization is the enthalpy change to form gaseous atoms from an element in its standard state, per mole of atoms as specified. | JEE Main: Transition-metal values often reflect metallic bonding and available valence electrons. | JEE Advanced: Do not infer melting point or hardness from atomization enthalpy alone; crystal structure and entropy also matter. | INChO: Use tabulated values and electron configuration to explain broad d-block patterns. | IChO: Bonding and thermochemical calculations may use atomization data when supplied.",
           "source_verification": {
-            "authority": "NCERT",
-            "reference_term_or_section": "Class 12 Chemistry, Unit 8 — Enthalpies of Atomisation"
-          }
+            "authority": "NCERT; University-level physical chemistry textbook",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | Atkins and de Paula, Physical Chemistry",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "atkins-physical"
+          ]
         },
         {
           "id": "lattice_enthalpy",
           "name": "Lattice Enthalpy",
           "symbol": "Δ_lattice H°",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "|U| ∝ (|z+ * z-|) / (r+ + r-) (Born–Landé / Kapustinskii relation)",
-          "definition": "The enthalpy change when one mole of an ionic crystalline solid is completely separated into its constituent gaseous ions (dissociation convention) or formed from gaseous ions (formation convention).",
-          "sign_convention": "IUPAC dissociation convention: MX(s) → M+(g) + X-(g), strictly positive (endothermic). Always verify sign convention in Born–Haber cycles (formation convention is negative).",
-          "across_period": "Increases sharply with ionic charge (NaCl < MgO < AlN) and decreasing ionic radius.",
-          "down_group": "Decreases down a group for a given counterion (LiF > NaF > KF > RbF > CsF; BeO > MgO > CaO > SrO > BaO).",
+          "formula_or_equation": "For a given structural family, |U| is approximately proportional to |z₊z₋|/(r₊ + r₋); Born–Landé and Kapustinskii equations are models.",
+          "definition": "Lattice enthalpy refers to the enthalpy change for forming one mole of an ionic crystal from gaseous ions (formation convention) or separating the crystal into gaseous ions (dissociation convention). The two values have opposite signs.",
+          "sign_convention": "State the convention: lattice formation is exothermic (negative ΔH); lattice dissociation is endothermic (positive ΔH). Textbooks may use either sign or report only the magnitude.",
+          "across_period": "For ionic solids with comparable structures, larger ionic charges and smaller interionic distances generally increase the magnitude of lattice enthalpy. Do not compare compounds with different structures as if this were an exact sequence.",
+          "down_group": "For salts with the same charge pattern and comparable crystal structures, increasing ionic radius generally lowers the magnitude of lattice enthalpy.",
           "primary_drivers": [
             "Product of ionic charges (|z+ z-|)",
             "Sum of internuclear radii (r+ + r-)",
@@ -837,94 +1010,115 @@
             "Covalent contribution"
           ],
           "notable_exceptions": [
-            "AgF, AgCl, AgBr have higher experimental lattice enthalpies than pure ionic Born–Landé predictions due to significant covalent bonding."
+            "Formation and dissociation conventions have opposite signs; many tables report only the magnitude."
           ],
-          "olympiad_and_jee_notes": "Charge dominates size: MgO (z+z- = 4, ~3800 kJ mol^-1) has ~5× the lattice enthalpy of NaF (z+z- = 1, ~910 kJ mol^-1) despite almost identical internuclear distances.",
+          "olympiad_and_jee_notes": "NCERT: Lattice enthalpy describes formation of an ionic solid from gaseous ions or the reverse separation process; state the convention and sign. | JEE Main: Magnitude generally increases with larger ionic charges and smaller interionic distances. | JEE Advanced: Born–Landé/Kapustinskii relations are models; polarization and crystal structure can cause deviations. | INChO: Use Born–Haber cycles and compare charge/radius effects. | IChO: The cited IChO syllabus explicitly includes Born–Haber cycles and approximate lattice-energy calculations at advanced level.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "lattice energy / lattice enthalpy"
-          }
+            "authority": "IChO official archive; University-level physical chemistry textbook",
+            "reference_term_or_section": "International Chemistry Olympiad — Syllabus in the 34th IChO preparatory material | Atkins and de Paula, Physical Chemistry",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "icho-syllabus-archive",
+            "atkins-physical"
+          ]
         },
         {
           "id": "hydration_enthalpy",
           "name": "Hydration Enthalpy",
           "symbol": "Δ_hyd H°",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "M^z+(g) + aq → M^z+(aq); Δ_hyd H° ∝ -z^2 / (r + r_H2O)",
-          "definition": "The enthalpy change when one mole of isolated gaseous ions dissolves in an infinitely large volume of water to form hydrated aqueous ions.",
+          "formula_or_equation": "Qualitative Born-model dependence: hydration magnitude increases with charge density; the point-ion model is approximate.",
+          "definition": "Hydration enthalpy is the enthalpy change when gaseous ions become hydrated by water to form aqueous ions under specified standard-state conventions. It is usually exothermic.",
           "sign_convention": "Strictly negative (exothermic) under IUPAC convention; units in kJ mol^-1.",
-          "across_period": "Becomes much more negative across a period with increasing charge and shrinking radius (Na+ -405 < Mg2+ -1920 < Al3+ -4660 kJ mol^-1).",
-          "down_group": "Becomes less negative down a group as ionic radius increases (Li+ > Na+ > K+ > Rb+ > Cs+ and F- > Cl- > Br- > I- in exothermic magnitude).",
+          "across_period": "For comparable ions, greater charge density generally makes hydration more exothermic. Across a period, charge and radius can both change, so compare specified ions rather than assuming a simple sequence.",
+          "down_group": "For ions of the same charge, hydration generally becomes less exothermic as ionic radius increases down a group.",
           "primary_drivers": [
             "Charge squared (z^2)",
             "Effective ionic radius (r)",
             "Ion-dipole electrostatic interaction"
           ],
           "notable_exceptions": [
-            "Li+ has the most negative Δ_hyd H° among alkali cations (-520 kJ mol^-1), even making LiF sparingly soluble only because its lattice enthalpy is even larger."
+            "Single-ion hydration enthalpies rely on an extrathermodynamic convention; comparisons must use a consistent data set."
           ],
-          "olympiad_and_jee_notes": "Hydration enthalpy depends on z^2 (Born equation), so Al3+ releases roughly 11× more heat on hydration than Na+ of similar radius.",
+          "olympiad_and_jee_notes": "NCERT: Hydration enthalpy is the enthalpy change when gaseous ions become hydrated in water; it is usually exothermic. | JEE Main: Its magnitude generally increases with ionic charge and decreases with ionic size for comparable ions. | JEE Advanced: The Born model is an approximation; hydration involves solvent structure and specific interactions. | INChO: Use hydration enthalpy in dissolution and electrode-potential cycles. | IChO: The cited IChO syllabus includes heats of solution and solvation; use the thermodynamic cycle and sign convention supplied.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "hydration enthalpy"
-          }
+            "authority": "University-level physical chemistry textbook",
+            "reference_term_or_section": "Atkins and de Paula, Physical Chemistry",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "atkins-physical"
+          ]
         },
         {
           "id": "hydrated_ionic_radius_mobility",
           "name": "Hydrated Ionic Radius & Aqueous Ionic Mobility",
           "symbol": "r_hyd / u_i",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "u_i = |z_i|e / (6πηr_hyd) (Stokes–Einstein drift relation)",
-          "definition": "The effective radius of an ion together with its tightly bound primary/secondary hydration shell in water, which inversely governs its aqueous drift velocity (ionic mobility) and limiting molar conductivity (λ°).",
+          "formula_or_equation": "In a simple continuum approximation, mobility is inversely related to hydrodynamic radius and solvent viscosity; this is not an exact molecular-scale law for small ions.",
+          "definition": "Hydrated ionic size describes an ion together with its associated solvent environment. Ionic mobility is the drift speed per unit electric field; it depends on solvation, charge, solvent viscosity and ion–solvent interactions.",
           "sign_convention": "Positive length (r_hyd) and positive mobility (m^2 V^-1 s^-1).",
-          "across_period": "Higher-charge, smaller bare cations attract thicker hydration shells, giving larger r_hyd and lower mobility (Na+ > Mg2+ > Al3+ in mobility).",
-          "down_group": "Reverses the bare-ion trend! For alkali metals: r_hyd order is Li+ > Na+ > K+ > Rb+ > Cs+, so aqueous ionic mobility and conductivity follow Cs+ > Rb+ > K+ > Na+ > Li+.",
+          "across_period": "Hydration and mobility depend on charge density, hydration structure and solvent interactions; no universal across-period mobility order applies.",
+          "down_group": "For alkali-metal cations in water, smaller bare ions are often more strongly hydrated and can have lower mobility, but this is solvent- and condition-dependent.",
           "primary_drivers": [
             "Bare ionic charge density (z/r)",
             "Primary hydration shell tightness",
             "Solvent viscosity (η)"
           ],
           "notable_exceptions": [
-            "H+ (λ° = 349.6 S cm^2 mol^-1) and OH- (198 S cm^2 mol^-1) have anomalously huge aqueous mobilities due to Grotthuss proton-hopping mechanism, bypassing Stokes drag."
+            "H⁺ and OH⁻ are unusually mobile in water because charge transport includes proton transfer through the hydrogen-bond network."
           ],
-          "olympiad_and_jee_notes": "Top JEE conceptual trap: bare size Li+ < Cs+, hydrated size Li+(aq) > Cs+(aq), aqueous mobility/conductivity Li+(aq) < Cs+(aq).",
+          "olympiad_and_jee_notes": "NCERT: Hydrated ions move with solvent molecules; mobility depends on effective hydrated size and ion–water interactions. | JEE Main: Small, highly charged ions are often strongly hydrated and can move more slowly than their bare size suggests. | JEE Advanced: Stokes' law is a continuum approximation and is not a literal molecular model for small ions; H⁺ and OH⁻ show structural-diffusion mechanisms. | INChO: Distinguish bare ionic radius from hydrated behaviour. | IChO: Use measured conductivity/mobility data and stated conditions rather than a universal size-only order.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Atkins' Physical Chemistry (Ionic Conductivities and Hydration)"
-          }
+            "authority": "University-level physical chemistry textbook",
+            "reference_term_or_section": "Atkins and de Paula, Physical Chemistry",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "atkins-physical"
+          ]
         },
         {
           "id": "solubility_of_ionic_salts",
           "name": "Solubility of Ionic Salts (Lattice vs. Hydration Balance)",
           "symbol": "Δ_sol H°",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Δ_sol H° = Δ_lattice H° + Σ Δ_hyd H°",
-          "definition": "The thermodynamic feasibility of dissolving an ionic solid in water, governed by the balance between endothermic lattice breakup (Δ_lattice H°) and exothermic ion hydration (Δ_hyd H°), together with solution entropy (TΔ_sol S°).",
+          "formula_or_equation": "ΔG°_sol = ΔH°_sol − TΔS°_sol; ΔH°_sol includes lattice separation and solvation contributions under a consistent sign convention.",
+          "definition": "The solubility of an ionic solid in a solvent is governed by the free-energy change for dissolution and the resulting solution equilibrium. Lattice separation, ion solvation, entropy, temperature and common ions can all matter.",
           "sign_convention": "Exothermic dissolution has Δ_sol H° < 0; endothermic dissolution has Δ_sol H° > 0 (still possible if TΔ_sol S° > Δ_sol H°).",
-          "across_period": "Increasing charge strongly increases both terms, typically reducing solubility for polyvalent oxides/phosphates.",
-          "down_group": "Small-small or large-large pairs give maximum lattice energy (low solubility); mismatched sizes maximize solubility. Thus for SO4^2- (large): BeSO4 > MgSO4 > CaSO4 > SrSO4 > BaSO4; for OH-/F- (small): Be(OH)2 < Mg(OH)2 < Ca(OH)2 < Sr(OH)2 < Ba(OH)2.",
+          "across_period": "No universal across-period trend exists. The identity of both ions, lattice structure, solvent and temperature determine solubility.",
+          "down_group": "Within a defined salt family, solubility may rise or fall down a group depending on the relative changes in lattice and hydration/solvation contributions.",
           "primary_drivers": [
             "Relative size mismatch (r+ vs. r-)",
             "Δ_lattice H° vs. Δ_hyd H° scaling",
             "Entropy of hydration (Δ_sol S°)"
           ],
           "notable_exceptions": [
-            "BeSO4 and MgSO4 are highly soluble in water because the tiny Be2+/Mg2+ cations have extreme hydration enthalpy that overwhelms their lattice enthalpy."
+            "Solubility depends on the full dissolution free energy and equilibrium, not one enthalpy term."
           ],
-          "olympiad_and_jee_notes": "Classic JEE rule: If anion is large (SO4^2-, CO3^2-, CrO4^2-), Δ_lattice H° changes little down Group 2 while |Δ_hyd H°| drops steeply → solubility decreases down group. If anion is small (OH-, F-), Δ_lattice H° drops faster → solubility increases down group.",
+          "olympiad_and_jee_notes": "NCERT: Dissolution depends on the free-energy change, not lattice enthalpy or hydration enthalpy alone. | JEE Main: Compare lattice separation, hydration and entropy contributions qualitatively. | JEE Advanced: ΔG°_sol = ΔH°_sol − TΔS°_sol; solubility also depends on equilibria, common ions and temperature. | INChO: Use thermodynamic cycles and Ksp where appropriate. | IChO: The cited IChO syllabus includes heats of solution and solvation; combine these with equilibrium data when solving.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "J.D. Lee — Concise Inorganic Chemistry (Solubility of s-Block Salts)"
-          }
+            "authority": "University-level physical chemistry textbook; IChO official archive",
+            "reference_term_or_section": "Atkins and de Paula, Physical Chemistry | International Chemistry Olympiad — Syllabus in the 34th IChO preparatory material",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "atkins-physical",
+            "icho-syllabus-archive"
+          ]
         },
         {
           "id": "standard_reduction_potential",
@@ -935,25 +1129,29 @@
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Δ_r G° = -n F E°; M^n+(aq) + n e- → M(s)",
-          "definition": "The equilibrium electrode potential (measured against the standard hydrogen electrode, SHE, at 298.15 K, 1 bar, 1 mol dm^-3) for a reduction half-reaction. For metals, it depends on the Hess-law sum: Δ_a H° + ΣΔ_i H + Δ_hyd H°.",
-          "sign_convention": "IUPAC convention: more positive E° = stronger oxidizing agent (easier reduction); more negative E° = stronger reducing agent (easier oxidation).",
-          "across_period": "In the 3d series (M2+/M), E° becomes less negative moving from Ti (-1.63 V) to Cu (+0.34 V) due to rising Δ_i H1 + Δ_i H2.",
-          "down_group": "Varies non-monotonically in alkali metals because hydration enthalpy offsets ionization enthalpy (Li is most negative: -3.04 V).",
+          "formula_or_equation": "Δ_rG° = −nFE°cell for a balanced cell reaction; tabulated standard reduction potentials are written as reduction half-reactions.",
+          "definition": "The standard reduction potential, E°, is the potential of a specified reduction half-cell relative to the standard hydrogen electrode under standard conditions. It belongs to a redox couple and specified conditions, not to an element in isolation.",
+          "sign_convention": "Standard reduction potentials are tabulated for reduction half-reactions relative to the standard hydrogen electrode. Reversing a half-reaction reverses the sign of E°; multiplying the equation does not multiply E°.",
+          "across_period": "There is no universal across-period trend. E° depends on the particular oxidation states, solvent, solvation, bonding and reaction stoichiometry.",
+          "down_group": "There is no universal down-group trend. Compare the specified redox couples and conditions.",
           "primary_drivers": [
             "Enthalpy of atomization (Δ_a H°)",
             "Sum of ionization enthalpies (ΣΔ_i H)",
             "Hydration enthalpy (Δ_hyd H°)"
           ],
           "notable_exceptions": [
-            "Cu2+/Cu is the ONLY 3d M2+/M couple with a positive E° (+0.34 V) because high Δ_a H° + IE1 + IE2 is not compensated by Δ_hyd H°.",
-            "Mn2+ (-1.18 V), Ni2+ (-0.25 V), and Zn2+ (-0.76 V) are more negative than expected from smooth 3d trends due to stable d5/d10 configurations or high Ni hydration enthalpy."
+            "A potential comparison is meaningful only when half-reactions, standard states and solvent conditions are specified."
           ],
-          "olympiad_and_jee_notes": "For 3d M3+/M2+ couples: Mn3+/Mn2+ (+1.57 V) and Co3+/Co2+ (+1.97 V) are strongly positive (strong oxidants), while Cr3+/Cr2+ (-0.41 V) is negative (Cr2+ is a strong reductant reaching half-filled t_2g^3).",
+          "olympiad_and_jee_notes": "NCERT: Standard reduction potential is an electrode potential for a specified reduction half-reaction relative to the standard hydrogen electrode under standard conditions. | JEE Main: More positive E° means the reduction is more favourable relative to the reference under those conditions. | JEE Advanced: E° is a property of a specified redox couple and conditions, not an intrinsic periodic trend of an element; ΔG° = −nFE°. | INChO: Use thermochemical cycles and compare actual half-reactions. | IChO: Standard electrode potential and ΔG–EMF relation are explicit topics in the cited IChO syllabus.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "standard electrode potential (E°)"
-          }
+            "authority": "IChO official archive; University-level physical chemistry textbook",
+            "reference_term_or_section": "International Chemistry Olympiad — Syllabus in the 34th IChO preparatory material | Atkins and de Paula, Physical Chemistry",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "icho-syllabus-archive",
+            "atkins-physical"
+          ]
         }
       ]
     },
@@ -972,21 +1170,28 @@
           "formula_or_equation": null,
           "definition": "Metallic character is the degree to which an element exhibits low ionization energy, electron loss, electropositivity, electrical conductivity, and basic oxides. Non-metallic character is the opposite tendency (electron gain, acidic oxides).",
           "sign_convention": null,
-          "across_period": "Metallic character decreases and non-metallic character increases from left to right (e.g., Period 3: Na, Mg, Al metals → Si metalloid → P, S, Cl non-metals).",
-          "down_group": "Metallic character increases and non-metallic character decreases down a group (e.g., Group 14: C non-metal → Si, Ge metalloids → Sn, Pb metals).",
+          "across_period": "Metallic character generally decreases and non-metallic character increases from left to right across a period; metalloids form a gradual boundary.",
+          "down_group": "Metallic character generally increases down a metallic group as valence electrons are held less strongly; the classification remains qualitative.",
           "primary_drivers": [
             "Ionization enthalpy (Δ_i H)",
             "Electronegativity (χ)",
             "Band gap between valence and conduction bands"
           ],
           "notable_exceptions": [
-            "Sn exists in both metallic (white β-Sn) and non-metallic/semiconducting (grey α-Sn) allotropes; transition point 286.4 K ('tin pest')."
+            "The metal/non-metal boundary is gradual; metalloids and allotropes complicate binary labels."
           ],
-          "olympiad_and_jee_notes": "Diagonally running across p-block, the metalloid staircase (B, Si, Ge, As, Sb, Te) cleanly divides metals (lower left) from non-metals (upper right).",
+          "olympiad_and_jee_notes": "NCERT: Metallic character is the tendency to form cations and show metallic properties; it generally decreases across a period and increases down a group. | JEE Main: Use oxide character, ionization enthalpy and bonding as supporting evidence. | JEE Advanced: Metalloids and allotropes make the boundary gradual, not absolute. | INChO: Connect metallic character with actual reactions and oxidation behaviour. | IChO: Metal character is listed as a main-group physical trend in the cited IChO syllabus.",
           "source_verification": {
-            "authority": "NCERT",
-            "reference_term_or_section": "Class 11 Chemistry, Unit 3 — Periodic Trends in Chemical Properties"
-          }
+            "authority": "NCERT; HBCSE / TIFR; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | HBCSE — Science Olympiad syllabus | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "hbsc-incho",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         },
         {
           "id": "chemical_reactivity",
@@ -998,23 +1203,31 @@
             "Olympiad"
           ],
           "formula_or_equation": null,
-          "definition": "The kinetic and thermodynamic ease with which an element undergoes chemical transformation (oxidation for metals; reduction for non-metals).",
+          "definition": "Chemical reactivity describes how readily a specified substance undergoes a specified chemical reaction. It is reaction-dependent and can reflect both thermodynamic driving force and reaction kinetics.",
           "sign_convention": null,
-          "across_period": "U-shaped curve: highest at extreme left (Group 1 metals) and extreme right (Group 17 halogens), lowest at the middle (Group 14 covalent network solids / noble gases at Group 18).",
-          "down_group": "Increases down metallic groups (Li < Na < K < Rb < Cs with water), and decreases down non-metallic groups (F2 > Cl2 > Br2 > I2).",
+          "across_period": "There is no universal U-shaped reactivity curve. The trend depends on the reaction partner; metallic oxidation and non-metal reduction can show different patterns.",
+          "down_group": "Some well-defined families show characteristic trends (for example, alkali-metal reaction rates with water generally rise down the group, while halogen oxidizing power generally falls), but these are not interchangeable measures.",
           "primary_drivers": [
             "Δ_i H and Δ_a H° (metals)",
             "Bond dissociation enthalpy and Δ_eg H (non-metals)",
             "Kinetic barriers / passivation"
           ],
           "notable_exceptions": [
-            "Although Cs reacts explosively with water (fastest kinetics), Li has the most negative ΔG° / E° in aqueous solution."
+            "A ranking is meaningful only after specifying the reaction, medium and whether kinetics or thermodynamics is compared."
           ],
-          "olympiad_and_jee_notes": "Always separate thermodynamic reactivity (E°, ΔG°) from kinetic reactivity (melting point/activation energy, e.g., Li reacts smoothly while K/Cs ignite).",
+          "olympiad_and_jee_notes": "NCERT: Reactivity is the tendency to undergo a specified chemical reaction; it depends on the reaction partner and conditions. | JEE Main: For alkali metals, reactivity with water generally increases down the group; for halogens, oxidizing power generally decreases down the group. | JEE Advanced: Do not use one universal U-shaped periodic curve; compare a defined reaction, kinetics and thermodynamics separately. | INChO: Distinguish reaction rate from thermodynamic favourability. | IChO: Use the actual reaction and conditions; the cited syllabus explicitly notes decreasing halogen oxidizing power F₂ to I₂.",
           "source_verification": {
-            "authority": "NCERT",
-            "reference_term_or_section": "Class 11 Chemistry, Unit 3 — Chemical Reactivity"
-          }
+            "authority": "NCERT; HBCSE / TIFR; IChO official archive; NTA; JEE Advanced organising institute",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | HBCSE — Science Olympiad syllabus | International Chemistry Olympiad — Syllabus in the 34th IChO preparatory material | National Testing Agency — JEE (Main) 2026 Chemistry Syllabus | JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "hbsc-incho",
+            "icho-syllabus-archive",
+            "jee-main-2026",
+            "jee-advanced-2026"
+          ]
         },
         {
           "id": "acid_base_nature_of_oxides",
@@ -1025,130 +1238,158 @@
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Higher oxidation state / higher χ → more acidic oxide",
+          "formula_or_equation": "Qualitative guide only: for many elements, higher oxidation state increases oxide acidity; test the actual oxide by its reactions.",
           "definition": "Classification of binary element oxides as basic (react with acids), acidic (react with bases), amphoteric (react with both), or neutral (react with neither).",
           "sign_convention": null,
-          "across_period": "Shifts smoothly from strongly basic (Na2O) → basic (MgO) → amphoteric (Al2O3) → weakly acidic (SiO2) → acidic (P4O10, SO3) → strongly acidic (Cl2O7).",
-          "down_group": "For a fixed oxidation state, basicity increases (acidic strength decreases) down a group (B2O3 acidic → Al2O3, Ga2O3 amphoteric → In2O3, Tl2O3 basic; N2O5 > P4O10 > As4O10).",
+          "across_period": "Across many representative-element periods, oxides tend to change from basic through amphoteric to acidic as metallic character decreases. Treat this as a broad pattern and identify the actual oxide.",
+          "down_group": "Down-group oxide character depends on oxidation state and bonding. Compare a specified series of oxides rather than applying one universal direction.",
           "primary_drivers": [
             "Electronegativity difference (Δχ)",
             "Oxidation state of the element (e.g., CrO basic, Cr2O3 amphoteric, CrO3 acidic)",
             "Charge-to-radius ratio"
           ],
           "notable_exceptions": [
-            "Neutral oxides to memorize: CO, NO, N2O (and H2O). Amphoteric oxides: BeO, Al2O3, Ga2O3, ZnO, SnO, SnO2, PbO, PbO2, Cr2O3, V2O5, As2O3, Sb2O3."
+            "The same element may form basic, amphoteric or acidic oxides at different oxidation states."
           ],
-          "olympiad_and_jee_notes": "For transition metals with multiple oxidation states: lowest OS = basic (MnO, CrO, V2O3), intermediate = amphoteric (MnO2, Cr2O3, V2O5), highest = acidic (Mn2O7, CrO3).",
+          "olympiad_and_jee_notes": "NCERT: Oxides may be basic, acidic, amphoteric or neutral; across a period, oxide character often shifts from basic to acidic. | JEE Main: For Period 3, use Na₂O, MgO, Al₂O₃, SiO₂ and non-metal oxides as representative examples. | JEE Advanced: Oxidation state, structure and reaction conditions matter; higher oxidation state often increases acidity for oxides of the same element. | INChO: Support classifications with reactions with acids, bases or water. | IChO: Use actual oxide formulae and oxidation states; do not generalize a single trend across all blocks.",
           "source_verification": {
-            "authority": "NCERT",
-            "reference_term_or_section": "Class 11 Chemistry, Unit 3 — Periodic Trends in Oxides"
-          }
+            "authority": "NCERT; University-level inorganic chemistry textbook",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "housecroft-inorganic"
+          ]
         },
         {
           "id": "hydride_halide_nature_thermal_stability",
           "name": "Hydride & Halide Nature / Thermal Stability",
           "symbol": "EH_n / EX_n",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
           "formula_or_equation": null,
-          "definition": "Variation in bond character (ionic vs. covalent), geometry, and thermal decomposition resistance of binary hydrides and halides across groups and periods.",
+          "definition": "This topic compares bonding, structure and thermal stability of binary hydrides and halides. These are distinct properties: bond dissociation, decomposition temperature, boiling point and hydrolysis resistance must not be treated as synonyms.",
           "sign_convention": null,
-          "across_period": "Hydrides shift from ionic/saline (NaH, MgH2) → polymeric/covalent (AlH3, SiH4) → molecular polar covalent (PH3, H2S, HCl). Halides shift from ionic to covalent with increasing oxidation state.",
-          "down_group": "Thermal stability of Group 15–17 covalent hydrides strictly decreases down the group (NH3 > PH3 > AsH3 > SbH3 > BiH3; HF > HCl > HBr > HI) due to weaker E–H bond enthalpy.",
+          "across_period": "Bonding changes with element electronegativity, size and oxidation state; there is no single across-period trend that applies to every hydride and halide.",
+          "down_group": "For many covalent hydride series, E–H bond strength and thermal stability decrease down the group; boiling points can show a different order because of intermolecular forces.",
           "primary_drivers": [
             "E–H or E–X bond dissociation enthalpy",
             "Electronegativity difference (Δχ)",
             "Fajans' rules (for halides)"
           ],
           "notable_exceptions": [
-            "In boiling points of Group 15–17 hydrides, Period 2 hydrides jump anomalously due to H-bonding: HF > HI > HBr > HCl; H2O > TeH2 > SeH2 > H2S; NH3 > SbH3 > AsH3 > PH3."
+            "Hydrogen bonding can change boiling-point order without changing the intrinsic E–H bond strength in the same way."
           ],
-          "olympiad_and_jee_notes": "As thermal stability decreases down Group 15–17 hydrides, reducing character increases in the exact opposite order (BiH3 > SbH3 > AsH3 > PH3 > NH3; HI > HBr > HCl > HF).",
+          "olympiad_and_jee_notes": "NCERT: Hydride bond strength and thermal stability generally decrease down Groups 15–17 as E–H bonds weaken; boiling points are a separate property affected by intermolecular forces. | JEE Main: Distinguish thermal stability, acidity and boiling point; hydrogen bonding creates anomalies for NH₃, H₂O and HF. | JEE Advanced: Compare bond dissociation, polarity, structure and reaction pathway; do not infer boiling point from bond strength. | INChO: Use actual decomposition/reaction data where available. | IChO: Hydride acidity and halogen chemistry are listed in the cited IChO syllabus; apply the particular group trend only to the stated series.",
           "source_verification": {
-            "authority": "NCERT",
-            "reference_term_or_section": "Class 12 Chemistry, Unit 7 — The p-Block Elements (Hydrides and Halides)"
-          }
+            "authority": "NCERT; University-level inorganic chemistry textbook",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "housecroft-inorganic"
+          ]
         },
         {
           "id": "oxyacid_binary_hydride_acid_strength",
           "name": "Oxyacid & Binary Hydride Acid Strength",
           "symbol": "pK_a",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "Pauling's rule for EO_m(OH)_n: pK_a ≈ 8 - 5*m",
-          "definition": "The Brønsted–Lowry proton-donating strength of binary hydrides (HX, H2E) and oxyacids (EO_m(OH)n), governed by bond weakness, conjugate-base stability, and inductive withdrawal by terminal oxo (=O) groups.",
+          "formula_or_equation": "No universal equation predicts the acidity of all binary hydrides and oxyacids.",
+          "definition": "Acid strength is the extent to which an acid transfers a proton to a specified solvent or base. For binary hydrides it depends strongly on E–H bond strength and conjugate-base stability; for oxyacids it also depends on oxidation state, structure and inductive effects.",
           "sign_convention": "Lower pK_a (more negative) = stronger acid; larger K_a = stronger acid.",
-          "across_period": "Binary hydride acidity increases across a period (CH4 < NH3 < H2O < HF) as electronegativity stabilizes the conjugate base. Oxyacid strength increases with oxidation state / number of terminal =O atoms (HClO < HClO2 < HClO3 < HClO4).",
-          "down_group": "Binary hydride acidity increases sharply down a group (HF < HCl < HBr < HI; H2O < H2S < H2Se < H2Te) because declining E–H bond strength dominates. Oxyacid strength for same formula decreases down a group (HClO3 > HBrO3 > HIO3).",
+          "across_period": "For binary hydrides across a period, acidity may increase with electronegativity for comparable structures, but this is not a universal law for all hydrides.",
+          "down_group": "For hydrogen halides in aqueous solution, acid strength increases down the group because H–X bond strength decreases; other hydride families require separate analysis.",
           "primary_drivers": [
             "Number of terminal =O atoms (m in Pauling's rule)",
             "E–H bond enthalpy (down group)",
             "Electronegativity of central atom (across period)"
           ],
           "notable_exceptions": [
-            "Phosphorus oxyacids: H3PO2 (pK_a ≈ 1.2) ≈ H3PO3 (1.5) > H3PO4 (2.1) because all three have exactly m=1 terminal P=O group, and non-ionizable P–H bonds do not add inductive electron density."
+            "The acidity of oxyacids depends on structure and solvent; empirical rules are not exact pKa formulae."
           ],
-          "olympiad_and_jee_notes": "Basicity trap for phosphorus oxyacids: H3PO2 is monobasic (2 P–H), H3PO3 is dibasic (1 P–H), and H3PO4 is tribasic (0 P–H). Never judge acidity of H3PO2 vs. H3PO4 by counting total H atoms!",
+          "olympiad_and_jee_notes": "NCERT: Binary hydride acidity depends on E–H bond strength and conjugate-base stability; down a group, bond weakening often dominates. | JEE Main: For hydrogen halides, acidity in water increases HF < HCl < HBr < HI. | JEE Advanced: Oxyacid strength depends on oxidation state, inductive effects, structure and solvent; simple empirical rules are approximate and not universal. | INChO: Compare conjugate-base stabilization and solvent effects. | IChO: Acid–base properties of selected hydrides and hydrogen halides are included in the cited IChO syllabus.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Housecroft & Sharpe — Inorganic Chemistry (Pauling's Rules for Oxoacids)"
-          }
+            "authority": "NCERT; University-level inorganic chemistry textbook",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "housecroft-inorganic"
+          ]
         },
         {
           "id": "thermal_stability_oxoanions",
           "name": "Thermal Stability of Oxoanions (Carbonates, Nitrates, Sulfates)",
           "symbol": null,
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "MCO3(s) → MO(s) + CO2(g) (favored by high cation φ = z/r)",
-          "definition": "The resistance of ionic carbonates, nitrates, sulfates, and hydroxides to thermal decomposition into metal oxide and acidic gas.",
+          "formula_or_equation": "No universal formula; write and analyse the specific thermal decomposition reaction.",
+          "definition": "Thermal stability here refers to the resistance of a specified salt to decomposition on heating. The decomposition products and temperature depend on both the cation and the anion.",
           "sign_convention": null,
-          "across_period": "Decreases sharply with increasing cation charge (e.g., Na2CO3 stable > MgCO3 > Al2(CO3)3 does not exist at room temp).",
-          "down_group": "Increases down Groups 1 and 2 (BeCO3 < MgCO3 < CaCO3 < SrCO3 < BaCO3; Li2CO3 < Na2CO3 < K2CO3 < Rb2CO3 < Cs2CO3) because larger cations polarize the oxoanion less and stabilize it better.",
+          "across_period": "No general across-period rule applies across different oxoanions. Compare one anion family and specified cations.",
+          "down_group": "For Group 2 carbonates, thermal stability generally increases down the group as cation polarizing power decreases; other anion families require separate treatment.",
           "primary_drivers": [
             "Cation polarizing power (Fajans' rules)",
             "Relative lattice energy stabilization of M2+O2- vs. M2+CO3^2-"
           ],
           "notable_exceptions": [
-            "Group 1 nitrates (except LiNO3) decompose to nitrite + O2 (2 NaNO3 → 2 NaNO2 + O2), whereas LiNO3 and all Group 2 nitrates decompose to oxide + NO2 + O2."
+            "Carbonates, nitrates and sulfates must be treated as separate anion families."
           ],
-          "olympiad_and_jee_notes": "Only Li2CO3 decomposes readily on Bunsen heating among alkali carbonates (diagonal relationship with MgCO3). Decomposition temperatures scale directly with decreasing φ = z+/r+.",
+          "olympiad_and_jee_notes": "NCERT: Thermal decomposition depends on cation polarization, anion structure and the gaseous products formed. | JEE Main: For Group 2 carbonates, thermal stability generally increases down the group as cation polarizing power decreases. | JEE Advanced: Do not combine carbonates, nitrates and sulfates into one universal trend; establish the decomposition reaction and compare the relevant cation–anion interactions. | INChO: Balance decomposition equations and interpret trends from charge density. | IChO: Use supplied decomposition data or preparatory material; the trend is compound-family specific.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "J.D. Lee — Concise Inorganic Chemistry (Thermal Stability of Oxosalts)"
-          }
+            "authority": "University-level inorganic chemistry textbook",
+            "reference_term_or_section": "Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "housecroft-inorganic"
+          ]
         },
         {
           "id": "hydrolysis_tendency_cations_halides",
           "name": "Hydrolysis Tendency of Cations & Halides",
           "symbol": "pK_a",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
           "formula_or_equation": "[M(H2O)x]^z+ + H2O ⇌ [M(H2O){x-1}(OH)]^(z-1)+ + H3O+",
-          "definition": "The tendency of hydrated cations or covalent halides to react with water, cleaving O–H bonds (for cations) or substituting halide ligands via nucleophilic attack by H2O (for covalent halides).",
+          "definition": "Hydrolysis is a reaction with water. Highly charged metal cations can acidify water through polarization of coordinated water molecules; covalent halides undergo substrate-specific reactions with water.",
           "sign_convention": "Higher acid dissociation constant (lower pK_a) of aqua ion = stronger cation hydrolysis.",
-          "across_period": "Increases strongly from left to right (Na+ negligible < Mg2+ weak < Al3+ strong acidic solution; SiCl4, PCl5, SCl4 hydrolyze violently).",
-          "down_group": "Decreases down metallic groups as ionic radius increases and charge density falls.",
+          "across_period": "For comparable hydrated cations, increasing charge density often increases acidity of the aqua ion. Covalent-halide hydrolysis depends on the element, structure and mechanism, not a single across-period scale.",
+          "down_group": "For comparable cations of the same charge, increasing ionic size often reduces charge density and aqua-ion acidity; this is a qualitative comparison, not a rule for covalent halides.",
           "primary_drivers": [
             "Cation charge-to-radius ratio (z/r)",
             "Availability of accessible low-lying empty orbitals / lack of steric crowding (halides)"
           ],
           "notable_exceptions": [
-            "CCl4 and SF6 resist hydrolysis completely at 298 K (kinetic inertness due to lack of accessible empty orbital on C and steric shielding by 6 F atoms on S), whereas SiCl4 and SF4 hydrolyze explosively."
+            "Aqua-ion acidity and covalent-halide hydrolysis have different mechanisms and must be treated separately."
           ],
-          "olympiad_and_jee_notes": "NCl3 hydrolyzes to NH3 + HOCl (lone pair attack by H2O on Cl), whereas PCl3 hydrolyzes to H3PO3 + HCl (attack on P). This classic JEE mechanism contrast is tested repeatedly.",
+          "olympiad_and_jee_notes": "NCERT: Hydrolysis of highly charged hydrated cations can release H⁺, making solutions acidic; covalent halides may react with water by different mechanisms. | JEE Main: Compare charge density for aqua-ion acidity and know common covalent-halide reactions. | JEE Advanced: Do not explain all hydrolysis through vacant d orbitals; mechanisms depend on substrate, orbital interactions, kinetics and products. | INChO: Write balanced hydrolysis equations and identify the species responsible for acidity. | IChO: Use the actual compound and conditions; distinguish aqua-ion hydrolysis from covalent-halide hydrolysis.",
           "source_verification": {
-            "authority": "Standard Reference",
-            "reference_term_or_section": "Housecroft & Sharpe — Inorganic Chemistry (Hydrolysis of Halides and Aqua Ions)"
-          }
+            "authority": "University-level inorganic chemistry textbook",
+            "reference_term_or_section": "Housecroft and Sharpe, Inorganic Chemistry, 5th edition | Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "housecroft-inorganic",
+            "huheey-inorganic"
+          ]
         }
       ]
     },
@@ -1160,87 +1401,239 @@
           "name": "Homonuclear Single-Bond Dissociation Enthalpy",
           "symbol": "D(X–X)",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "X–X(g) → 2 X(g), D(X–X) > 0",
-          "definition": "The standard enthalpy change required to homolytically cleave one mole of single covalent bonds between two identical atoms in the gas phase.",
+          "formula_or_equation": "A–A(g) → 2 A(g), with D(A–A) > 0 for homolytic cleavage.",
+          "definition": "Bond dissociation enthalpy is the enthalpy change for homolytically breaking a specified bond in the gas phase. A value for one particular bond in a molecule differs from an average bond enthalpy for a bond type.",
           "sign_convention": "Strictly positive (endothermic) under IUPAC convention; units in kJ mol^-1.",
-          "across_period": "Peaks strongly at C–C (348 kJ mol^-1), then drops sharply across N–N (163), O–O (146), and F–F (159) due to lone-pair–lone-pair repulsion.",
-          "down_group": "In Group 14, decreases steadily (C–C > Si–Si > Ge–Ge > Sn–Sn). In Groups 15–17, Period 3 exceeds Period 2 before declining down the group.",
+          "across_period": "Bond strengths depend on orbital overlap, bond order, atomic size and lone-pair repulsion; there is no universal across-period trend.",
+          "down_group": "Down-group changes depend on the group and bond type. Larger orbitals can overlap less effectively, but lone-pair repulsion and molecular structure can create exceptions.",
           "primary_drivers": [
             "Bond length and orbital overlap",
             "Lone-pair–lone-pair interelectronic repulsion in small Period 2 atoms"
           ],
           "notable_exceptions": [
-            "Group 17 order: Cl–Cl (243) > Br–Br (193) > F–F (159) > I–I (151 kJ mol^-1).",
-            "Group 16: S–S (266) > O–O (146 kJ mol^-1).",
-            "Group 15: P–P (209) > N–N (163 kJ mol^-1)."
+            "Specific bond dissociation enthalpies differ from average bond enthalpies."
           ],
-          "olympiad_and_jee_notes": "Never forget the halogen bond-energy order Cl2 > Br2 > F2 > I2! Low F–F bond energy combined with high hydration energy of F- makes F2 the strongest oxidizing agent despite Cl having higher EA.",
+          "olympiad_and_jee_notes": "NCERT: Bond dissociation enthalpy is the enthalpy required for homolytic bond cleavage in the gas phase; average bond enthalpies and individual bond dissociation enthalpies are not identical. | JEE Main: Compare bond strengths using orbital overlap and lone-pair repulsion where appropriate. | JEE Advanced: Values depend on molecular environment and whether the quantity is an average or a specific bond dissociation enthalpy. | INChO: Use experimental values and explain anomalies structurally. | IChO: Bond energies are included in the cited IChO syllabus; use the definition and units carefully.",
           "source_verification": {
-            "authority": "NIST",
-            "reference_term_or_section": "NIST Chemistry WebBook — Standard Bond Dissociation Energies"
-          }
+            "authority": "IChO official archive; University-level physical chemistry textbook",
+            "reference_term_or_section": "International Chemistry Olympiad — Syllabus in the 34th IChO preparatory material | Atkins and de Paula, Physical Chemistry",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "icho-syllabus-archive",
+            "atkins-physical"
+          ]
         },
         {
           "id": "catenation_allotropy",
           "name": "Catenation & Allotropy",
           "symbol": null,
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
           "formula_or_equation": null,
-          "definition": "Catenation is the ability of an element to form stable chains or rings by self-linking covalent single bonds. Allotropy is the existence of an element in two or more structurally distinct forms in the same physical state.",
+          "definition": "Catenation is the formation of covalent bonds between atoms of the same element to make chains, rings or networks. Allotropy is the existence of different structural forms of the same element in the same physical state.",
           "sign_convention": null,
-          "across_period": "Catenation peaks abruptly at carbon in Period 2 (C >> N > O > F) and sulfur in Period 3 (S > P > Si).",
-          "down_group": "In Group 14, catenation decreases dramatically down the group: C >> Si > Ge ≈ Sn >> Pb (no catenation). In Group 16, S (S8 rings, chains) vastly exceeds O.",
+          "across_period": "Catenation depends on element–element bond strength and competing bonding pathways. Carbon is exceptional among Period 2 elements because C–C bonds are strong and versatile.",
+          "down_group": "In Group 14, catenation generally decreases down the group as E–E bonding becomes less favourable; the exact extent depends on structure and conditions.",
           "primary_drivers": [
             "High homonuclear X–X bond dissociation enthalpy",
             "Lack of lone-pair repulsion (C has none)",
             "Multiple bonding capability (C, N, O)"
           ],
           "notable_exceptions": [
-            "Sulfur exhibits the largest number of solid allotropes among elements (>20 forms), with rhombic (α-S8) stable below 368.5 K and monoclinic (β-S8) above."
+            "Allotrope stability depends on temperature, pressure and structure."
           ],
-          "olympiad_and_jee_notes": "Catenation explains why C forms millions of organic compounds while Si forms only short silanes (Si_n H{2n+2} up to n ≈ 8) that are unstable in air/water.",
+          "olympiad_and_jee_notes": "NCERT: Catenation is self-linking of atoms; allotropy is the existence of different structural forms of the same element in the same physical state. | JEE Main: Carbon shows exceptional catenation because C–C bonds are strong and carbon forms stable multiple bonds. | JEE Advanced: Compare bond strength, atomic size, orbital overlap and competing oxidation/hydrolysis pathways. | INChO: Explain why catenation differs between groups and allotropes. | IChO: Use structure and bonding data; avoid unsupported claims about a fixed number of allotropes.",
           "source_verification": {
-            "authority": "IUPAC Gold Book",
-            "reference_term_or_section": "allotropy / catenation"
-          }
+            "authority": "NCERT; University-level inorganic chemistry textbook",
+            "reference_term_or_section": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties | Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "ncert-periodicity",
+            "housecroft-inorganic"
+          ]
         },
         {
           "id": "melting_point_boiling_point_density",
           "name": "Melting Point, Boiling Point & Density",
           "symbol": "T_m, T_b, ρ",
           "exam_tags": [
+            "NCERT",
             "JEE",
             "Olympiad"
           ],
-          "formula_or_equation": "ρ = (Z * M) / (N_A * a^3) (cubic crystal lattice density)",
-          "definition": "Bulk macroscopic phase-transition temperatures (T_m, T_b at 101.325 kPa) and mass per unit volume (ρ), determined by crystal packing, interatomic/intermolecular bonding strength, and atomic mass.",
+          "formula_or_equation": "Density: ρ = m/V. For a cubic unit cell only: ρ = ZM/(N_A a³).",
+          "definition": "Melting point and boiling point are phase-transition temperatures at a specified pressure; density is mass per unit volume at a specified temperature and phase. These properties have different controlling factors and no shared universal periodic trend.",
           "sign_convention": "Temperatures in K (positive); density in g cm^-3 (or kg m^-3).",
-          "across_period": "T_m and T_b rise sharply across metallic/network solids (Groups 1–14, peaking at C/W), then collapse at molecular non-metals (Groups 15–18). Density generally peaks near the center/late d-block (Os = 22.59 g cm^-3, Ir = 22.56 g cm^-3).",
-          "down_group": "Metallic T_m/T_b decrease down Groups 1–2 (Li > Cs), but increase down Groups 17–18 (F2 < Cl2 < Br2 < I2; He < Xe) due to rising London dispersion forces. Density generally increases down a group (exceptions: K < Na, Ca < Mg).",
+          "across_period": "Melting and boiling points vary irregularly with structure and bonding; density must be evaluated from both molar mass and volume.",
+          "down_group": "Trends are family-specific. Molecular size can raise dispersion forces in some molecular groups, while metallic and network solids behave differently.",
           "primary_drivers": [
             "Bond type (covalent network > metallic > H-bond > dipole > London dispersion)",
             "Unpaired d-electrons (transition metals)",
             "Atomic mass vs. molar volume"
           ],
           "notable_exceptions": [
-            "Density dip: K (0.86 g cm^-3) is less dense than Na (0.97 g cm^-3) because atomic volume increases faster than mass.",
-            "Low melting metals: Hg (234 K), Cs (301.7 K), Ga (302.9 K).",
-            "Mn, Tc, Zn, Cd, Hg have anomalously low T_m/T_b in d-block; Eu and Yb in f-block.",
-            "C (3915 K) and As (887 K) sublime at 1 atm without a liquid phase, whereas I2 has a true liquid phase (386.85–457.4 K)."
+            "Density needs temperature and phase; phase-transition temperatures need pressure."
           ],
-          "olympiad_and_jee_notes": "Periodic density trap: Li < K < Na < Rb < Cs (Li = 0.53 g cm^-3 is the least dense solid metal). In d-block, 3d < 4d << 5d in density because lanthanoid contraction doubles mass while leaving volume nearly constant.",
+          "olympiad_and_jee_notes": "NCERT: Melting point, boiling point and density are distinct bulk properties and do not share one periodic trend. | JEE Main: Compare a specified family and physical state; identify structure and bonding first. | JEE Advanced: Phase, allotropy, crystal packing, pressure and temperature matter; density is mass divided by volume, not a simple atomic-mass ranking. | INChO: Interpret measured data and phase diagrams rather than extrapolating a universal trend. | IChO: Melting and boiling points are listed as main-group physical properties in the cited IChO syllabus.",
           "source_verification": {
-            "authority": "NIST",
-            "reference_term_or_section": "CRC Handbook of Chemistry and Physics / NIST Chemistry WebBook — Physical Constants of Elements"
-          }
+            "authority": "Reference handbook; IChO official archive",
+            "reference_term_or_section": "CRC Handbook of Chemistry and Physics | International Chemistry Olympiad — Syllabus in the 34th IChO preparatory material",
+            "verification_scope": "Definitions and qualitative framework linked to the listed references. Quantitative values must be checked against the exact species, phase, temperature, pressure, coordination and sign convention."
+          },
+          "source_ids": [
+            "crc-handbook",
+            "icho-syllabus-archive"
+          ]
         }
       ]
+    }
+  ],
+  "source_catalog": [
+    {
+      "id": "ncert-periodicity",
+      "title": "NCERT Chemistry, Class XI — Classification of Elements and Periodicity in Properties",
+      "url": "https://ncert.nic.in/textbook.php?kech1=3-7",
+      "authority": "NCERT",
+      "supports": "Core definitions and qualitative trends for atomic/ionic radii, ionization enthalpy, electron-gain enthalpy, electronegativity, valence, metallic character and oxide nature."
+    },
+    {
+      "id": "iupac-ionization",
+      "title": "IUPAC Gold Book — Ionization energy (I03199)",
+      "url": "https://goldbook.iupac.org/terms/view/I03199",
+      "authority": "IUPAC",
+      "supports": "Definition of ionization energy and successive ionization."
+    },
+    {
+      "id": "iupac-electronegativity",
+      "title": "IUPAC Gold Book — Electronegativity (E01990)",
+      "url": "https://goldbook.iupac.org/terms/view/E01990",
+      "authority": "IUPAC",
+      "supports": "Pauling and Mulliken electronegativity definitions and the fact that multiple scales exist."
+    },
+    {
+      "id": "iupac-oxidation-state",
+      "title": "IUPAC Gold Book — Oxidation state (O04365)",
+      "url": "https://goldbook.iupac.org/terms/view/O04365",
+      "authority": "IUPAC",
+      "supports": "Bond-electron assignment definition of oxidation state."
+    },
+    {
+      "id": "nist-ion-thermochemistry",
+      "title": "NIST Chemistry WebBook, SRD 69 — Gas-phase ion thermochemistry",
+      "url": "https://webbook.nist.gov/chemistry/ion/",
+      "authority": "NIST",
+      "supports": "Experimental ionization energies and electron affinities with original literature references and best-value guidance."
+    },
+    {
+      "id": "rsc-atomic-data",
+      "title": "Royal Society of Chemistry — Atomic data glossary",
+      "url": "https://periodic-table.rsc.org/Help/AtomicData",
+      "authority": "Royal Society of Chemistry",
+      "supports": "Operational definitions of covalent and non-bonded atomic radii, electron affinity, electronegativity and ionization energy."
+    },
+    {
+      "id": "hbsc-incho",
+      "title": "HBCSE — Science Olympiad syllabus",
+      "url": "https://olympiads.hbcse.tifr.res.in/syllabus/",
+      "authority": "HBCSE / TIFR",
+      "supports": "INChO senior-secondary scope, periodic classification, and the warning that problems are non-conventional and high difficulty."
+    },
+    {
+      "id": "icho-syllabus-archive",
+      "title": "International Chemistry Olympiad — Syllabus in the 34th IChO preparatory material",
+      "url": "https://icho.csj.jp/34/IChO34rep/IChO34Reoprt/syllabusE.pdf",
+      "authority": "IChO official archive",
+      "supports": "Historical topic levels for main-group trends, ionization, electron affinity, atomic/ionic size, oxidation number, physical properties, magnetism, lattice energy and electrode potential. Not a current-edition syllabus."
+    },
+    {
+      "id": "slater-1930",
+      "title": "J. C. Slater, Atomic Shielding Constants, Physical Review 36 (1930), 57–64",
+      "authority": "Primary research paper",
+      "supports": "The approximate screening rules used to estimate effective nuclear charge."
+    },
+    {
+      "id": "shannon-1976",
+      "title": "R. D. Shannon, Revised Effective Ionic Radii, Acta Crystallographica A 32 (1976), 751–767",
+      "authority": "Primary crystallographic reference",
+      "supports": "Coordination- and oxidation-state-dependent effective ionic radii."
+    },
+    {
+      "id": "housecroft-inorganic",
+      "title": "Housecroft and Sharpe, Inorganic Chemistry, 5th edition",
+      "authority": "University-level inorganic chemistry textbook",
+      "supports": "Periodic trends, bonding, coordination chemistry, d-block and f-block chemistry."
+    },
+    {
+      "id": "huheey-inorganic",
+      "title": "Huheey, Keiter and Keiter, Inorganic Chemistry: Principles of Structure and Reactivity, 4th edition",
+      "authority": "University-level inorganic chemistry textbook",
+      "supports": "Shielding, effective nuclear charge, bonding, polarization and structure–reactivity relationships."
+    },
+    {
+      "id": "pyykko-1988",
+      "title": "P. Pyykkö, Relativistic Effects in Structural Chemistry, Chemical Reviews 88 (1988), 563–594",
+      "authority": "Peer-reviewed review article",
+      "supports": "Relativistic effects in heavy-element orbital energies, structure and bonding."
+    },
+    {
+      "id": "pearson-1963",
+      "title": "R. G. Pearson, Hard and Soft Acids and Bases, Journal of the American Chemical Society 85 (1963), 3533–3539",
+      "authority": "Primary research paper",
+      "supports": "The HSAB concept and qualitative hard/soft preferences."
+    },
+    {
+      "id": "cotton-advanced",
+      "title": "Cotton, Murillo and Bochmann, Advanced Inorganic Chemistry, 6th edition",
+      "authority": "Advanced inorganic chemistry textbook",
+      "supports": "Metal–metal bonding, multiple bonds and advanced coordination chemistry."
+    },
+    {
+      "id": "atkins-physical",
+      "title": "Atkins and de Paula, Physical Chemistry",
+      "authority": "University-level physical chemistry textbook",
+      "supports": "Thermodynamics, solvation, ionic mobility, electrode potentials and phase equilibria."
+    },
+    {
+      "id": "crc-handbook",
+      "title": "CRC Handbook of Chemistry and Physics",
+      "authority": "Reference handbook",
+      "supports": "Evaluated physical-property data; each value must retain its stated temperature, pressure and phase."
+    },
+    {
+      "id": "allen-1989",
+      "title": "L. C. Allen, Electronegativity Is the Average One-Electron Energy of the Valence-Shell Electrons in Ground-State Free Atoms, Journal of the American Chemical Society 111 (1989)",
+      "authority": "Primary research paper",
+      "supports": "Allen spectroscopic electronegativity scale."
+    },
+    {
+      "id": "ncert-chemistry-syllabus",
+      "title": "NCERT Chemistry (Classes XI–XII) — Official Chemistry Syllabus",
+      "url": "https://ncert.nic.in/pdf/syllabus/desm_s_Chemistry.pdf",
+      "authority": "NCERT",
+      "supports": "Official senior-secondary scope for periodic properties and related chemistry."
+    },
+    {
+      "id": "jee-main-2026",
+      "title": "National Testing Agency — JEE (Main) 2026 Chemistry Syllabus",
+      "url": "https://nta.gov.in/cms/uploads/jee_Syllabus_2025_a16557f3cd.pdf",
+      "authority": "NTA",
+      "supports": "Official 2026 JEE Main periodicity scope: atomic and ionic radii, ionization enthalpy, electron-gain enthalpy, valence, oxidation states and chemical reactivity. Electronegativity is not separately listed in this unit."
+    },
+    {
+      "id": "jee-advanced-2026",
+      "title": "JEE (Advanced) 2026 Information Brochure — Annexure I, Chemistry Syllabus",
+      "url": "https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf",
+      "authority": "JEE Advanced organising institute",
+      "supports": "Official 2026 JEE Advanced periodicity scope, including atomic/ionic radii, ionization enthalpy, electron-gain enthalpy, valence, oxidation states, electronegativity and chemical reactivity."
     }
   ]
 }
