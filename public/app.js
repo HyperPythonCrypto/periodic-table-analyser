@@ -98,7 +98,7 @@ function valenceElectronCount(e,d){
 }
 function fullConfigurationMarkup(config){
  const expanded=expandConfiguration(config);
- const parts=[...expanded.matchAll(/(\\d+)([spdf])(\\d+)/g)].map(m=>m[1]+m[2]+"<sup>"+m[3]+"</sup>");
+ const parts=[...expanded.matchAll(/(\d+)([spdf])(\d+)/g)].map(m=>m[1]+m[2]+"<sup>"+m[3]+"</sup>");
  if(!parts.length)return "";
  return '<div class="full-config-expanded"><span>Full configuration</span><code>'+parts.join(" ")+'</code></div>';
 }
