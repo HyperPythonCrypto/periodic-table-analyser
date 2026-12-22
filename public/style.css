@@ -1314,3 +1314,42 @@ body.menu-open{overflow:hidden!important}
 .element-tile.heatmap-unmeasured{background-color:#17191f!important;background-image:repeating-linear-gradient(135deg,#858b9818 0 3px,transparent 3px 7px)!important;border:1px dashed #687080!important}.element-tile.heatmap-unmeasured .metric{color:#9aa1ad}.sublimation-badge,.trouton-badge{position:absolute;right:2px;top:2px;z-index:2;padding:1px 3px;border-radius:3px;background:#6d2630;color:#ffe1e5;font-size:clamp(4px,.42vw,6px);font-weight:900;line-height:1.2}.trouton-badge{right:auto;left:2px;background:#6b4b13;color:#ffe5a6}.element-tile.trouton-deviation{box-shadow:inset 0 0 0 1px #f4c45c}.heatmap-unit{margin-top:3px;color:#d5d9e1;font-weight:700;text-align:center}.trouton-reference{margin-top:5px;color:#f5d58c;font-size:9px;line-height:1.4}.temperature-presets{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}.temperature-presets button{padding:4px 5px;border:1px solid #353b49;border-radius:5px;background:#ffffff08;color:#cbd3e0;font-size:8px;font-weight:800}.temperature-presets button.active{border-color:#00a8ff;background:#00a8ff20;color:#fff}.temperature-preset-caption{margin-top:4px;color:#8993a5;font-size:8px;text-align:center}.exam-quick-filters{margin:10px 0 14px;padding:12px;border:1px solid #343a48;border-radius:9px;background:#090a0e}.exam-quick-heading{margin-bottom:8px;color:#f1d27b;font-size:10px;font-weight:900;letter-spacing:.08em}.exam-quick-chips{display:flex;flex-wrap:wrap;gap:6px}.exam-quick-chips button{padding:6px 9px;border:1px solid #3b4352;border-radius:7px;background:#ffffff08;color:#d5dbe5;font-size:10px;font-weight:700}.exam-quick-chips button.active{border-color:#f2c45a;background:#f2c45a1c;color:#ffe5a6}.exam-quick-chips small{margin-left:4px;color:#aab3c2}.exam-quick-hint{margin:8px 0 0;color:#8f99aa;font-size:10px}.thermo-data-card{border-color:#b18a3c66}.thermo-exam-note{margin:10px 0 0;color:#c6ccd7;font-size:11px;line-height:1.6}.tool-menu-button.thermo{color:#f1c45a}
 
 .element-tile.phase-unknown{background-image:repeating-linear-gradient(135deg,#8b919d12 0 3px,transparent 3px 7px)}.phase-legend .unknown{background:#242832;border:1px dashed #8b919d}
+
+
+/* Heatmap legend alignment and readable sublimation marker */
+.heatmap-gradient{position:relative!important}
+.heatmap-gradient .heatmap-unit{
+  position:absolute!important;
+  top:50%!important;
+  left:50%!important;
+  transform:translate(-50%,-50%)!important;
+  margin:0!important;
+  padding:2px 7px!important;
+  border:1px solid rgba(255,255,255,.22)!important;
+  border-radius:4px!important;
+  background:rgba(5,9,15,.78)!important;
+  color:#f4f7fc!important;
+  font-size:10px!important;
+  font-weight:800!important;
+  line-height:1.2!important;
+  white-space:nowrap!important;
+  text-shadow:0 1px 2px #000!important;
+  pointer-events:none!important;
+}
+.element-tile .sublimation-badge{
+  top:3px!important;
+  right:3px!important;
+  left:auto!important;
+  z-index:4!important;
+  padding:2px 4px!important;
+  border:1px solid rgba(255,220,225,.45)!important;
+  border-radius:4px!important;
+  background:#8e2635!important;
+  color:#fff!important;
+  font-size:clamp(7px,.62vw,9px)!important;
+  font-weight:900!important;
+  line-height:1.15!important;
+  letter-spacing:-.02em!important;
+  white-space:nowrap!important;
+  text-shadow:0 1px 2px #31000a!important;
+}
