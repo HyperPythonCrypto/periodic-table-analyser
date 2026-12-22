@@ -74,7 +74,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
-<link rel="stylesheet" href="/style.css?v=20261222-temperature-units-1">
+<link rel="stylesheet" href="/style.css?v=20261222-jee-thermo-1">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261221-1">
 <style>
 .seo-reference{position:relative;z-index:0;width:min(1100px,calc(100% - 32px));margin:28px auto 48px;color:#c8cbd2;font:400 14px/1.7 Inter,system-ui,sans-serif}
@@ -151,6 +151,7 @@
   <button id="compare-open" class="tool-menu-button compare" type="button">Compare</button>
   <button id="trends-open" class="tool-menu-button trends" type="button">Trends</button>
   <button id="oxide-nature-open" class="tool-menu-button oxides" type="button">Oxide Nature</button>
+  <button id="phase-thermo-open" class="tool-menu-button thermo" type="button">Thermodynamics</button>
  </div>
 </nav>
 <button id="tool-menu-toggle" class="tool-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" title="Open menu">☰</button>
@@ -173,7 +174,7 @@
 </section>
 
 <section id="compare-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Compare elements"><div class="modal-card compare-card"><header class="modal-header"><h2>Compare Elements</h2><button data-close="compare-modal" class="close-button">×</button></header><p class="modal-hint" id="compare-hint">Select two elements from the periodic table.</p><div id="compare-content"></div><button id="compare-reset" class="secondary-button">Choose another pair</button></div></section>
-<section id="trends-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Periodic trends"><div class="modal-card trends-card"><header class="modal-header"><h2>Periodic Trends · JEE / NCERT</h2><button data-close="trends-modal" class="close-button">×</button></header><nav id="trend-filters" class="trend-filters"></nav><div id="trend-content" class="trend-content"></div></div></section>
+<section id="trends-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Periodic trends"><div class="modal-card trends-card"><header class="modal-header"><h2>Periodic Trends · JEE / NCERT</h2><button data-close="trends-modal" class="close-button">×</button></header><nav id="trend-filters" class="trend-filters"></nav><section id="exam-quick-filters" class="exam-quick-filters"></section><div id="trend-content" class="trend-content"></div></div></section>
 <section id="definitions-modal" class="definitions-modal hidden" role="dialog" aria-modal="true" aria-labelledby="definitions-title"><div class="definitions-backdrop"></div><div class="definitions-dialog"><header class="definitions-header"><div><span class="eyebrow">CHEMISTRY REFERENCE</span><h2 id="definitions-title">Periodic Trends Definitions <small>· CBSE / JEE Advanced</small></h2></div><button id="definitions-close" class="close-button" aria-label="Close definitions">×</button></header><nav id="trend-definition-tabs" class="definitions-tabs" aria-label="Trend definition topics"></nav><div id="trend-definition-content" class="definitions-content"></div></div></section>
 <section id="oxide-nature-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Oxide nature of elements">
  <div class="modal-card oxide-modal-card">
@@ -185,5 +186,5 @@
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<script defer src="/app.js?v=20261222-temperature-units-1"></script>
+<script defer src="/app.js?v=20261222-jee-thermo-1"></script>
 </body></html>
