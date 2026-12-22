@@ -255,12 +255,12 @@ function renderInspector(e,tile){
  ].filter(Boolean).join('');
  $("#inspector").innerHTML=
   '<header class="inspector-head"><div class="inspector-title">'+esc(e.symbol)+' · '+esc(e.name)+'<small>ATOMIC NUMBER '+e.atomic_number+' · PERIOD '+e.period+' · GROUP '+(e.group??'—')+' · '+e.block.toUpperCase()+' BLOCK</small></div><button class="close-button" id="inspector-close" aria-label="Close element card">×</button></header>'+
-  '<section class="data-card"><h3>IDENTIFICATION &amp; ATOMIC PROPERTIES</h3><div class="property-grid">'+atomicRows+'</div></section>'+
+  '<section class="data-card"><h3>IDENTIFICATION &amp; ATOMIC PROPERTIES</h3><div class="property-grid">'+atomicRows+'</div><p class="electron-config-footnote">Electron affinity is shown as positive energy released; electron-gain enthalpy is shown with its thermodynamic sign (negative for exothermic electron addition).</p></section>'+
   '<section class="data-card configuration-card"><h3>ELECTRONIC CONFIGURATION</h3>'+config+orbital+'</section>'+
   '<section class="data-card thermo-data-card"><h3>PHASE &amp; THERMODYNAMIC DATA</h3><div class="property-grid">'+phaseRows+'</div>'+
   (highlights?'<div class="thermo-highlights"><h4>JEE / OLYMPIAD FLAGS</h4><div class="thermo-highlight-list">'+highlights+'</div></div>':'')+
   (examNote?'<p class="thermo-exam-note"><b>Exam note:</b> '+esc(examNote)+'</p>':'')+'</section>'+
-  (radii?'<section class="data-card"><h3>COVALENT / METALLIC / IONIC RADII</h3><div class="property-grid">'+radii+'</div>'+additionalRadiiMarkup+'</section>':'')+
+  ((radii||additionalRadii)?'<section class="data-card"><h3>COVALENT / METALLIC / IONIC RADII</h3>'+(radii?'<div class="property-grid">'+radii+'</div>':'')+additionalRadiiMarkup+'</section>':'')+
   oxideSection+ionicSection+
   '<div class="action-row"><button class="deep" id="element-must-knows">✦ Element Must-Knows</button></div><div id="ai-output"></div><div id="chat-output"></div>';
  const card=$("#inspector");card.classList.add("open");positionInspector(e,tile);card.onpointerleave=()=>{if(!state.selected)hidePreview()};$("#inspector-close").onclick=()=>closeInspector();$("#element-must-knows").onclick=elementMustKnows;
