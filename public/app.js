@@ -329,21 +329,15 @@ async function sendChat(ev){
 }
 function updateMode(direction=1){if(state.compareMode)return;const i=MODE_CYCLE.findIndex(m=>m.id===state.propertyMode),next=MODE_CYCLE[(i+direction+MODE_CYCLE.length)%MODE_CYCLE.length];state.propertyMode=next.id;state.filter=next.kind==="filter"?next.filter:"all";if(next.kind==="temperature")$("#temperature-wrap")?.classList.remove("hidden");else $("#temperature-wrap")?.classList.add("hidden");renderTiles();renderHeatmapLegend()}
 function temperatureToSlider(T){
- T=Math.max(0,Math.min(6000,Number(T)||0));
- if(T<=500)return T/500*550;
- if(T<=2000)return 550+(T-500)/1500*250;
- return 800+(T-2000)/4000*200;
+ return Math.max(0,Math.min(6000,Number(T)||0));
 }
 function sliderToTemperature(position){
- const p=Math.max(0,Math.min(1000,Number(position)||0));
- if(p<=550)return p/550*500;
- if(p<=800)return 500+(p-550)/250*1500;
- return 2000+(p-800)/200*4000;
+ return Math.max(0,Math.min(6000,Number(position)||0));
 }
 function renderHeatmapLegend(){
  const box=$("#heatmap-legend"),m=activeMode();
  let body='<div class="heatmap-heading"><button type="button" class="heatmap-nav-arrow" id="heatmap-back" aria-label="Previous heatmap: '+esc(MODE_CYCLE[(MODE_CYCLE.findIndex(x=>x.id===m.id)-1+MODE_CYCLE.length)%MODE_CYCLE.length].title)+'" title="Previous heatmap">‹</button><div class="heatmap-title" aria-live="polite">'+esc(m.title)+'</div><button type="button" class="heatmap-nav-arrow" id="heatmap-cycle" aria-label="Next heatmap: '+esc(MODE_CYCLE[(MODE_CYCLE.findIndex(x=>x.id===m.id)+1)%MODE_CYCLE.length].title)+'" title="Next heatmap">›</button></div>';
- if(m.kind==="temperature"){body+='<div class="phase-legend"><span><i class="solid"></i>Solid</span><span><i class="liquid"></i>Liquid</span><span><i class="gas"></i>Gas</span><span><i class="unknown"></i>Unknown</span></div><label class="heatmap-temperature"><span id="temperature-label">'+fmt(state.temperature,2)+' K</span><input id="temperature" type="range" min="0" max="1000" value="'+temperatureToSlider(state.temperature)+'" step="1" aria-label="Temperature"></label>';}
+ if(m.kind==="temperature"){body+='<div class="phase-legend"><span><i class="solid"></i>Solid</span><span><i class="liquid"></i>Liquid</span><span><i class="gas"></i>Gas</span><span><i class="unknown"></i>Unknown</span></div><label class="heatmap-temperature"><span id="temperature-label">'+fmt(state.temperature,2)+' K</span><input id="temperature" type="range" min="0" max="6000" value="'+temperatureToSlider(state.temperature)+'" step="1" aria-label="Temperature"></label>';}
  else if(m.kind==="metric"){const vals=state.elements.map(metric).filter(valid),min=vals.length?Math.min(...vals):null,max=vals.length?Math.max(...vals):null,value=v=>v==null?"N/A":metricDisplay(v,m);body+='<div class="heatmap-gradient"><span class="heatmap-unit">'+esc(m.unit||"")+'</span></div><div class="heatmap-range"><span>Min<br><b>'+value(min)+'</b></span><span>Max<br><b>'+value(max)+'</b></span></div><div class="heatmap-filter-count">'+(m.id==="entropy-vaporization"?"Values outside 85–88 J mol⁻¹ K⁻¹ are flagged as Trouton-rule deviations.":"")+'</div>';if(m.id==="melting-point"||m.id==="boiling-point")body+='<div class="temperature-unit-controls" role="group" aria-label="Temperature unit">'+["K","°C","°F","°R"].map(u=>'<button type="button" data-temperature-unit="'+u+'" class="'+(state.temperatureUnit===u?"active":"")+'" aria-pressed="'+(state.temperatureUnit===u?"true":"false")+'">'+u+'</button>').join("")+'</div>';if(m.id==="aqueous-ionic-mobility")body+='<div class="heatmap-filter-count">Aqueous limiting mobility at 25 °C and infinite dilution; this is the hydrated-ion mobility dataset.</div>';if(m.id==="lattice-enthalpy")body+='<div class="heatmap-filter-count">Positive dissociation enthalpy of the listed reference compound. Values are compound-specific, not intrinsic elemental properties.</div>';if(m.id==="entropy-vaporization")body+='<div class="trouton-reference">Trouton’s Rule reference band: 85–88 J mol⁻¹ K⁻¹.</div>';}
  else {const count=state.elements.filter(e=>isFiltered(e)).length;body+='<div class="heatmap-filter-count">'+count+' / 118 elements highlighted</div>';}
  if(m.id==="atomic-radius"){body+='<div class="radius-type-controls" role="group" aria-label="Atomic radius type">'+RADIUS_TYPES.map(item=>'<button type="button" data-radius-type="'+item[0]+'" class="'+(state.radiusType===item[0]?"active":"")+'" aria-pressed="'+(state.radiusType===item[0]?"true":"false")+'">'+item[1]+'</button>').join("")+'</div>';}
