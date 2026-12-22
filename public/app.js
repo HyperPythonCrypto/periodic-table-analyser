@@ -174,7 +174,74 @@ function thermodynamicExamHighlights(e){
  if((trouton.associated_or_polymeric_liquids_higher_dSvap||[]).includes(sym))items.push("High ΔSvap: Trouton’s rule deviation");
  return items;
 }
-function renderInspector(e,tile){const exception=!!e.has_aufbau_exception,configs=exception?'<div class="config-grid"><div class="config-card"><label>EXPECTED AUFBAU</label><code>'+configPretty(e.expected_electronic_configuration)+'</code></div><div class="config-card actual"><label>GROUND-STATE ASSIGNMENT</label><code>'+configPretty(e.actual_electronic_configuration)+'</code></div></div>':'<div class="config-grid"><div class="config-card"><label>GROUND STATE CONFIGURATION</label><code>'+configPretty(e.actual_electronic_configuration)+'</code></div></div>';const predicted=String(e.configuration_source_note||"").toLowerCase().includes("theoretical")||e.physical_data_confidence==="predicted_or_unmeasured";const badge=exception?'<span class="status-badge exception">CONFIGURATION EXCEPTION</span>':predicted?'<span class="status-badge">PREDICTED CONFIGURATION</span>':'<span class="status-badge">STANDARD GROUND-STATE ASSIGNMENT</span>';const oxide=state.oxideNature?.[String(e.atomic_number)];const oxideRows=(oxide?.oxides||[]).map(o=>property(o.formula+' · OS '+(o.os||'—'),o.nature||'—')).join('');const oxideSection='<section class="data-card oxide-inspector"><h3>OXIDE NATURE · '+esc(oxide?.summary||'Unknown')+'</h3><div class="property-grid">'+(oxideRows||property('Known oxides','No stable oxide listed / insufficient data'))+'</div>'+(oxide?.note?'<p class="oxide-inspector-note">'+esc(oxide.note)+'</p>':'')+'</section>';const radii=RADIUS_TYPES.map(([key,label])=>property(label,radiusValue(e,key))).join('');const ip=e.ionic_properties||{};const ionicSection='<section class="data-card oxide-inspector"><h3>IONIC PROPERTIES · 25 °C</h3><div class="property-grid">'+property("Reference ion",ip.ion||"—")+property("Aqueous limiting mobility",ip.mobility_1e4==null?"—":fmt(ip.mobility_1e4,2)+" × 10⁻⁴ cm² V⁻¹ s⁻¹")+property("Limiting ionic conductivity",ip.conductivity_S_cm2_mol==null?"—":fmt(ip.conductivity_S_cm2_mol,1)+" S cm² mol⁻¹")+property("Lattice dissociation enthalpy",ip.lattice_kJ_mol==null?"—":fmt(ip.lattice_kJ_mol,0)+" kJ mol⁻¹")+property("Reference compound",ip.lattice_ref||"—")+'</div><p class="oxide-inspector-note">Mobility is the aqueous limiting-ion value derived from limiting ionic conductivity at infinite dilution. Lattice enthalpy is specific to the reference compound shown; blank values mean unavailable.</p></section>';$("#inspector").innerHTML='<header class="inspector-head"><div class="inspector-title">'+esc(e.symbol)+' · '+esc(e.name)+'<small>ATOMIC NUMBER '+e.atomic_number+' · PERIOD '+e.period+' · GROUP '+(e.group??"—")+' · '+e.block.toUpperCase()+' BLOCK</small></div><button class="close-button" id="inspector-close" aria-label="Close element card">×</button></header>'+badge+configs+fullConfigurationMarkup(e.actual_electronic_configuration)+electronIntelligenceMarkup(e)+trendDeviationMarkup(e)+'<section class="data-card"><h3>ATOMIC &amp; PHYSICAL PROPERTIES</h3><div class="property-grid">'+property("Element category",category(e).name)+property("Electron shells",electronShellDistribution(e.actual_electronic_configuration))+property("Atomic weight",fmt(e.standard_atomic_weight,5)+" u")+property("IE₁",fmt(e.first_ionization_energy_kj_mol,2)+" kJ mol⁻¹")+property("IE₂",fmt(e.second_ionization_energy_kj_mol,2)+" kJ mol⁻¹")+property("Electron affinity",fmt(e.electron_affinity_kj_mol,2)+" kJ mol⁻¹")+property("Electronegativity",fmt(e.electronegativity_pauling,2))+property("Oxidation states",(e.oxidation_states||[]).join(", ")||"—")+property("State at 298 K",e.standard_state_298k||"—")+property("Melting point",fmt(state.phaseData?.melting_points?.[e.symbol],2)+" K")+property("Boiling point",fmt(state.phaseData?.boiling_points?.[e.symbol],2)+" K")+'</div></section><section class="data-card thermo-data-card"><h3>PHASE &amp; THERMODYNAMIC DATA</h3><p class="thermo-exam-note">Reference pressure: 1 atm (101.325 kPa), except triple-point pressure, which is element-specific.</p><div class="property-grid">'+property("State at "+fmt(state.temperature,2)+" K",phase(e).toUpperCase())+property("Melting point",fmt(state.phaseData?.melting_points?.[e.symbol],2)+" K")+property("Boiling point",fmt(state.phaseData?.boiling_points?.[e.symbol],2)+" K")+property("Sublimation point",fmt(state.phaseData?.sublimation_points_1atm?.[e.symbol],2)+" K")+property("Triple point temperature",fmt(state.phaseData?.triple_points?.[e.symbol]?.T_K,4)+" K")+property("Triple point pressure",fmt(state.phaseData?.triple_points?.[e.symbol]?.P_kPa,4)+" kPa")+property("Enthalpy of fusion · ΔHfus",fmt(state.phaseData?.enthalpy_fusion_kj_mol?.[e.symbol],2)+" kJ mol⁻¹")+property("Enthalpy of vaporization · ΔHvap",fmt(state.phaseData?.enthalpy_vaporization_kj_mol?.[e.symbol],2)+" kJ mol⁻¹")+property("Entropy of fusion · ΔSfus",fmt(state.phaseData?.entropy_fusion_j_mol_k?.[e.symbol],2)+" J mol⁻¹ K⁻¹")+property("Entropy of vaporization · ΔSvap",fmt(state.phaseData?.entropy_vaporization_j_mol_k?.[e.symbol],2)+" J mol⁻¹ K⁻¹")+'</div><div class="thermo-highlights"><h4>JEE / OLYMPIAD FLAGS</h4><div class="thermo-highlight-list">'+(thermodynamicExamHighlights(e).map(x=>'<span class="thermo-highlight">'+esc(x)+'</span>').join("")||'<span class="thermo-highlight muted">No special high-yield flag</span>')+'</div></div><p class="thermo-exam-note"><b>Element note:</b> '+esc(state.phaseData?.exam_notes?.[e.symbol]||"No curated exam note available.")+'</p><p class="thermo-source-note">Data basis: '+esc(state.phaseData?.metadata?.source||"Reference compilation")+'. Enthalpy in kJ mol⁻¹; entropy in J mol⁻¹ K⁻¹.</p></section><section class="data-card"><h3>ATOMIC / COVALENT RADII</h3><div class="property-grid">'+radii+'</div></section>'+oxideSection+ionicSection+'<section class="analysis-card"><h3>CONFIGURATION ANALYSIS</h3><p>'+esc(e.configuration_analysis||e.summary_note||"No additional analysis is available.")+'</p><div class="source-note">'+esc(e.configuration_source_note||"")+'</div></section><div class="action-row"><button class="deep" id="element-must-knows">✦ Element Must-Knows</button></div><div id="ai-output"></div><div id="chat-output"></div>';const card=$("#inspector");card.classList.add("open");positionInspector(e,tile);card.onpointerleave=()=>{if(!state.selected)hidePreview()};$("#inspector-close").onclick=()=>closeInspector();$("#element-must-knows").onclick=elementMustKnows}
+function cardProperty(label,value){if(value==null||value===""||value==="—"||String(value).toLowerCase()==="unknown"||String(value).toLowerCase()==="n/a")return "";return property(label,value)}
+function configurationAnomalyMarkup(e){
+ const matches=[];
+ for(const cat of state.trends?.categories||[])for(const anomaly of cat.anomalies||[])if((anomaly.elements||[]).includes(e.symbol))matches.push(anomaly);
+ let note="";
+ if(e.has_aufbau_exception)note="Aufbau exception: the accepted ground-state configuration differs from the simple Aufbau prediction.";
+ else if(matches.length)note=String(matches[0].explanation||matches[0].title||"").split(/(?<=[.!?])\\s/)[0];
+ if(!note)return "";
+ return '<p class="electron-config-footnote"><b>Anomaly / trend:</b> '+esc(note)+'</p>';
+}
+function renderInspector(e,tile){
+ const exception=!!e.has_aufbau_exception;
+ const config=exception
+  ?'<div class="config-grid"><div class="config-card"><label>EXPECTED AUFBAU</label><code>'+configPretty(e.expected_electronic_configuration)+'</code></div><div class="config-card actual"><label>GROUND-STATE CONFIGURATION</label><code>'+configPretty(e.actual_electronic_configuration)+'</code></div></div>'
+  :'<div class="config-grid"><div class="config-card actual"><label>GROUND-STATE CONFIGURATION</label><code>'+configPretty(e.actual_electronic_configuration)+'</code></div></div>';
+ const orbital=orbitalDiagram(e)+configurationAnomalyMarkup(e);
+ const oxide=state.oxideNature?.[String(e.atomic_number)];
+ const oxideRows=(oxide?.oxides||[]).map(o=>'<div class="property"><span>'+esc(o.formula+' · OS '+(o.os||'—'))+'</span><b>'+esc(o.nature||'—')+'</b></div>').join('');
+ const oxideSection='<section class="data-card oxide-inspector"><h3>OXIDE NATURE · '+esc(oxide?.summary||'Unknown')+'</h3><div class="property-grid">'+(oxideRows||cardProperty('Known oxides','No stable oxide listed / insufficient data'))+'</div>'+(oxide?.note?'<p class="oxide-inspector-note">'+esc(oxide.note)+'</p>':'')+'</section>';
+ const radius=e.atomic_radii||{};
+ const ionicRadius=e.common_ionic_radius_pm??e.ionic_radius_pm??(e.ionic_radii?.[e.ionic_properties?.ion]??null);
+ const radii=[
+  cardProperty('Covalent single-bond radius',radiusValue(e,'covalent_single')),
+  cardProperty('Metallic radius',radiusValue(e,'metallic')),
+  cardProperty('Common ionic radius',ionicRadius==null?'':fmt(ionicRadius,1)+' pm')
+ ].filter(Boolean).join('');
+ const ip=e.ionic_properties||{};
+ const ionicSection='<section class="data-card oxide-inspector"><h3>IONIC PROPERTIES · 25 °C</h3><div class="property-grid">'+
+  cardProperty('Reference ion',ip.ion)+
+  cardProperty('Lattice dissociation enthalpy',ip.lattice_kJ_mol==null?'':fmt(ip.lattice_kJ_mol,0)+' kJ mol⁻¹')+
+  '</div></section>';
+ const temperature=fmt(state.temperature,2);
+ const phaseState=phase(e);
+ const phaseRows=[
+  cardProperty('State at '+temperature+' K',phaseState&&phaseState!=='unknown'?String(phaseState).toUpperCase():''),
+  cardProperty('Melting point',state.phaseData?.melting_points?.[e.symbol]==null?'':fmt(state.phaseData.melting_points[e.symbol],2)+' K'),
+  cardProperty('Boiling point',state.phaseData?.boiling_points?.[e.symbol]==null?'':fmt(state.phaseData.boiling_points[e.symbol],2)+' K'),
+  cardProperty('Sublimation point',state.phaseData?.sublimation_points_1atm?.[e.symbol]==null?'':fmt(state.phaseData.sublimation_points_1atm[e.symbol],2)+' K'),
+  cardProperty('Triple-point temperature',state.phaseData?.triple_points?.[e.symbol]?.T_K==null?'':fmt(state.phaseData.triple_points[e.symbol].T_K,4)+' K'),
+  cardProperty('Triple-point pressure',state.phaseData?.triple_points?.[e.symbol]?.P_kPa==null?'':fmt(state.phaseData.triple_points[e.symbol].P_kPa,4)+' kPa'),
+  cardProperty('Enthalpy of fusion · ΔHfus',state.phaseData?.enthalpy_fusion_kj_mol?.[e.symbol]==null?'':fmt(state.phaseData.enthalpy_fusion_kj_mol[e.symbol],2)+' kJ mol⁻¹'),
+  cardProperty('Enthalpy of vaporization · ΔHvap',state.phaseData?.enthalpy_vaporization_kj_mol?.[e.symbol]==null?'':fmt(state.phaseData.enthalpy_vaporization_kj_mol[e.symbol],2)+' kJ mol⁻¹'),
+  cardProperty('Entropy of fusion · ΔSfus',state.phaseData?.entropy_fusion_j_mol_k?.[e.symbol]==null?'':fmt(state.phaseData.entropy_fusion_j_mol_k[e.symbol],2)+' J mol⁻¹ K⁻¹'),
+  cardProperty('Entropy of vaporization · ΔSvap',state.phaseData?.entropy_vaporization_j_mol_k?.[e.symbol]==null?'':fmt(state.phaseData.entropy_vaporization_j_mol_k[e.symbol],2)+' J mol⁻¹ K⁻¹')
+ ].filter(Boolean).join('');
+ const highlights=thermodynamicExamHighlights(e).map(x=>'<span class="thermo-highlight">'+esc(x)+'</span>').join('');
+ const examNote=state.phaseData?.exam_notes?.[e.symbol];
+ const atomicRows=[
+  cardProperty('Category',category(e).name),
+  cardProperty('Atomic weight',e.standard_atomic_weight==null?'':fmt(e.standard_atomic_weight,5)+' u'),
+  cardProperty('IE₁',e.first_ionization_energy_kj_mol==null?'':fmt(e.first_ionization_energy_kj_mol,2)+' kJ mol⁻¹'),
+  cardProperty('IE₂',e.second_ionization_energy_kj_mol==null?'':fmt(e.second_ionization_energy_kj_mol,2)+' kJ mol⁻¹'),
+  cardProperty('Electron affinity',e.electron_affinity_kj_mol==null?'':fmt(e.electron_affinity_kj_mol,2)+' kJ mol⁻¹'),
+  cardProperty('Electronegativity (Pauling)',e.electronegativity_pauling==null?'':fmt(e.electronegativity_pauling,2)),
+  cardProperty('Oxidation states',(e.oxidation_states||[]).join(', '))
+ ].filter(Boolean).join('');
+ $("#inspector").innerHTML=
+  '<header class="inspector-head"><div class="inspector-title">'+esc(e.symbol)+' · '+esc(e.name)+'<small>ATOMIC NUMBER '+e.atomic_number+' · PERIOD '+e.period+' · GROUP '+(e.group??'—')+' · '+e.block.toUpperCase()+' BLOCK</small></div><button class="close-button" id="inspector-close" aria-label="Close element card">×</button></header>'+
+  '<section class="data-card"><h3>IDENTIFICATION &amp; ATOMIC PROPERTIES</h3><div class="property-grid">'+atomicRows+'</div></section>'+
+  '<section class="data-card configuration-card"><h3>ELECTRONIC CONFIGURATION</h3>'+config+orbital+'</section>'+
+  '<section class="data-card thermo-data-card"><h3>PHASE &amp; THERMODYNAMIC DATA</h3><div class="property-grid">'+phaseRows+'</div>'+
+  (highlights?'<div class="thermo-highlights"><h4>JEE / OLYMPIAD FLAGS</h4><div class="thermo-highlight-list">'+highlights+'</div></div>':'')+
+  (examNote?'<p class="thermo-exam-note"><b>Exam note:</b> '+esc(examNote)+'</p>':'')+'</section>'+
+  '<section class="data-card"><h3>COVALENT / METALLIC / IONIC RADII</h3><div class="property-grid">'+(radii||'<span class="deviation-muted">No measured radius values available.</span>')+'</div></section>'+
+  oxideSection+ionicSection+
+  '<div class="action-row"><button class="deep" id="element-must-knows">✦ Element Must-Knows</button></div><div id="ai-output"></div><div id="chat-output"></div>';
+ const card=$("#inspector");card.classList.add("open");positionInspector(e,tile);card.onpointerleave=()=>{if(!state.selected)hidePreview()};$("#inspector-close").onclick=()=>closeInspector();$("#element-must-knows").onclick=elementMustKnows;
+}
 function closeInspector(){const card=$("#inspector");if(!card)return;state.selected=null;state.preview=null;card.classList.remove("open");renderTiles();}
 function restoreElementCard(){const e=state.selected||state.preview;if(e)renderInspector(e,document.querySelector('.element-tile[data-z="'+e.atomic_number+'"]'))}
 function setCompareMode(active){state.compareMode=active;document.body.classList.toggle("compare-mode",active);if(active){state.selected=null;state.preview=null;$("#inspector")?.classList.remove("open");if($("#search-dock").classList.contains("expanded"))closeSearch();document.querySelectorAll(".modal:not(.hidden),.definitions-modal:not(.hidden)").forEach(m=>m.classList.add("hidden"));}else{$("#compare-banner").classList.add("hidden");}renderTiles()}
