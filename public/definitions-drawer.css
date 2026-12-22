@@ -34,3 +34,25 @@
 .definitions-drawer sub{bottom:-.28em}
 .definitions-drawer sup{top:-.48em}
 @media(max-width:640px){.definitions-trend-link{font-size:11px}.definitions-definition{font-size:14px}.definitions-direction-grid p,.definitions-exam-note p{font-size:12px}.definitions-formula-card>div:first-child{font-size:13px}}
+
+/* Consistent scientific typography: readable prose, compact labels, math only for equations. */
+.definitions-drawer{font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:14px;font-kerning:normal;font-synthesis:none;text-rendering:optimizeLegibility}
+.definitions-drawer button,.definitions-drawer input{font-family:inherit}
+.definitions-rail,.definitions-inspector,.definitions-inspector__scroll{min-width:0}
+.definitions-kicker,.definitions-inspector__eyebrow,.definitions-section h3,.definitions-verification small,.definitions-direction-grid b,.definitions-exam-note b{font-family:"IBM Plex Mono",ui-monospace,monospace;letter-spacing:.055em}
+.definitions-definition,.definitions-direction-grid p,.definitions-section li,.definitions-exam-note p,.definitions-sign-warning p{font-size:14px;line-height:1.75;letter-spacing:0;overflow-wrap:anywhere;word-break:normal}
+.definitions-definition{font-size:16px;line-height:1.75}
+.definitions-direction-grid p,.definitions-exam-note p{font-size:14px}
+.definitions-section li{font-size:13.5px;line-height:1.72}
+.definitions-driver-chip{font-size:12px;line-height:1.45}
+.definitions-formula-card{font-family:"IBM Plex Sans",system-ui,sans-serif}
+.definitions-formula-card>div:first-child{font:500 15px/1.75 "IBM Plex Sans",system-ui,sans-serif;overflow-wrap:anywhere}
+.definitions-formula-card .definitions-math{font-size:1.12em;line-height:1.65;white-space:normal}
+.definitions-formula-card .katex{font-size:1.08em}
+.definitions-formula-qualifier{display:block;margin-top:6px;color:#c4ceda;font:400 13px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+.definitions-drawer sub,.definitions-drawer sup{font-size:.72em;line-height:0;position:relative;vertical-align:baseline}
+.definitions-drawer sub{bottom:-.28em}
+.definitions-drawer sup{top:-.48em}
+.definitions-sign-warning strong{font-size:12px;letter-spacing:.01em}
+.definitions-sign-warning p{margin:5px 0 0;color:#cbd5e1;font-size:13px;line-height:1.65}
+@media(max-width:640px){.definitions-definition{font-size:14px}.definitions-direction-grid p,.definitions-exam-note p{font-size:12.5px}.definitions-section li{font-size:12.5px}.definitions-formula-card>div:first-child{font-size:13px}}
