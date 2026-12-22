@@ -224,7 +224,9 @@ function renderInspector(e,tile){
  const additionalRadiiMarkup=additionalRadii?'<details class="additional-radii"><summary>Additional radius conventions</summary><div class="property-grid">'+additionalRadii+'</div></details>':"";
  const ip=e.ionic_properties||{};
  const ionicRows=[cardProperty('Reference ion',ip.ion),cardProperty('Reference compound',ip.lattice_ref),cardProperty('Lattice dissociation enthalpy',ip.lattice_kJ_mol==null?'':fmt(ip.lattice_kJ_mol,0)+' kJ mol⁻¹')].filter(Boolean).join('');
- const ionicSection=ionicRows?'<section class="data-card oxide-inspector"><h3>IONIC PROPERTIES · 25 °C</h3><div class="property-grid">'+ionicRows+'</div></section>':'';
+ const electrochemRows=[cardProperty('Limiting ionic mobility',ip.mobility_1e4==null?'':fmt(ip.mobility_1e4,2)+' × 10⁻⁴ cm² V⁻¹ s⁻¹'),cardProperty('Limiting molar ionic conductivity',ip.conductivity_S_cm2_mol==null?'':fmt(ip.conductivity_S_cm2_mol,2)+' S cm² mol⁻¹')].filter(Boolean).join('');
+ const electrochemMarkup=electrochemRows?'<details class="additional-radii electrochem-details"><summary>Electrochemistry data</summary><div class="property-grid">'+electrochemRows+'</div></details>':'';
+ const ionicSection=ionicRows?'<section class="data-card oxide-inspector"><h3>IONIC PROPERTIES · 25 °C</h3><div class="property-grid">'+ionicRows+'</div>'+electrochemMarkup+'</section>':(electrochemMarkup?'<section class="data-card oxide-inspector"><h3>ELECTROCHEMISTRY · 25 °C</h3>'+electrochemMarkup+'</section>':'');
  const temperature=fmt(state.temperature,2);
  const phaseState=phase(e);
  const phaseRows=[
