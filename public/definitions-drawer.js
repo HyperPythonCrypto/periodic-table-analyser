@@ -43,5 +43,5 @@ window.addEventListener("analyser:definitions-open",open);
 window.addEventListener("analyser:highlight-element",e=>{$$(".element-tile").forEach(tile=>tile.classList.toggle("analyser-definition-highlight",!!e.detail?.symbol&&$(".symbol",tile)?.textContent===e.detail.symbol))});
 }
 window.PeriodicDefinitions=Object.freeze({open,close,toggle:()=>state.open?close():open(),select,getData:()=>state.items,getState:()=>({open:state.open,active:state.active,tier:state.tier,query:state.query})});
-bind();load().then(()=>{if(location.pathname.replace(/\/$/,"")==="/definitions")open()});
+bind();$("#definitions-open")?.addEventListener("click",open);load().then(()=>{if(location.pathname.replace(/\/$/,"")==="/definitions")open()});
 })();
