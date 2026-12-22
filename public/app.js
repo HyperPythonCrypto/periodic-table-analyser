@@ -347,6 +347,15 @@ function renderTrendDefinitions(){const cats=[...(state.trends?.categories||[]),
 function installButtonMotion(){if(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches)return;const gs=window.gsap;if(!gs)return;const animate=(button,vars)=>{gs.killTweensOf(button);gs.to(button,{duration:.2,ease:"power3.out",...vars,overwrite:true});};document.addEventListener("pointerover",e=>{if(e.pointerType!=="mouse")return;const b=e.target.closest("button");if(b&&!b.disabled)animate(b,{y:-2,scale:1.035});});document.addEventListener("pointerout",e=>{if(e.pointerType!=="mouse")return;const b=e.target.closest("button");if(b&&!b.contains(e.relatedTarget))animate(b,{y:0,scale:1});});document.addEventListener("pointerdown",e=>{const b=e.target.closest("button");if(b&&!b.disabled)animate(b,{y:0,scale:.96,duration:.1,ease:"power2.out"});});document.addEventListener("pointerup",e=>{const b=e.target.closest("button");if(b&&!b.disabled)animate(b,{y:e.pointerType==="mouse"?-2:0,scale:e.pointerType==="mouse"?1.035:1});});document.addEventListener("pointercancel",e=>{const b=e.target.closest("button");if(b)animate(b,{y:0,scale:1});});document.addEventListener("focusin",e=>{const b=e.target.closest("button");if(b&&!b.disabled)animate(b,{y:-1,scale:1.02});});document.addEventListener("focusout",e=>{const b=e.target.closest("button");if(b)animate(b,{y:0,scale:1});});}
 function bind(){
  restoreRoute();
+ document.addEventListener("pta:temperature-change",event=>{
+  if(state.propertyMode!=="temperature")return;
+  const value=Number(event.detail?.temperatureK);
+  if(!Number.isFinite(value))return;
+  state.temperature=Math.max(0,Math.min(6000,value));
+  updateTemperatureTiles();
+  const label=$("#temperature-label");
+  if(label)label.textContent=fmt(state.temperature,2)+" K";
+ });
  const menu=$("#tool-menu"),menuToggle=$("#tool-menu-toggle");
  menuToggle.onclick=()=>{if(state.compareMode)return;const open=menu.classList.toggle("collapsed")===false;menu.setAttribute("aria-hidden",String(!open));menuToggle.setAttribute("aria-expanded",String(open));menuToggle.setAttribute("aria-label",open?"Close menu":"Open menu");menuToggle.title=open?"Close menu":"Open menu";menuToggle.textContent=open?"×":"☰";document.body.classList.toggle("menu-open",open);};
   $("#menu-back-button").onclick=()=>{menu.classList.add("collapsed");menu.setAttribute("aria-hidden","true");menuToggle.setAttribute("aria-expanded","false");menuToggle.setAttribute("aria-label","Open menu");menuToggle.title="Open menu";menuToggle.textContent="☰";document.body.classList.remove("menu-open");};
