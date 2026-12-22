@@ -56,3 +56,16 @@
 .definitions-sign-warning strong{font-size:12px;letter-spacing:.01em}
 .definitions-sign-warning p{margin:5px 0 0;color:#cbd5e1;font-size:13px;line-height:1.65}
 @media(max-width:640px){.definitions-definition{font-size:14px}.definitions-direction-grid p,.definitions-exam-note p{font-size:12.5px}.definitions-section li{font-size:12.5px}.definitions-formula-card>div:first-child{font-size:13px}}
+
+
+/* Justified alignment for previously left-aligned explanatory content. */
+.definitions-definition,
+.definitions-direction-grid p,
+.definitions-section li,
+.definitions-exam-note p,
+.definitions-sign-warning p,
+.definitions-formula-qualifier {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+}
