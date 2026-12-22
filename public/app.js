@@ -192,7 +192,7 @@ function renderInspector(e,tile){
  const orbital=orbitalDiagram(e)+configurationAnomalyMarkup(e);
  const oxide=state.oxideNature?.[String(e.atomic_number)];
  const oxideRows=(oxide?.oxides||[]).map(o=>'<div class="property"><span>'+esc(o.formula+' · OS '+(o.os||'—'))+'</span><b>'+esc(o.nature||'—')+'</b></div>').join('');
- const oxideSection='<section class="data-card oxide-inspector"><h3>OXIDE NATURE · '+esc(oxide?.summary||'Unknown')+'</h3><div class="property-grid">'+(oxideRows||cardProperty('Known oxides','No stable oxide listed / insufficient data'))+'</div>'+(oxide?.note?'<p class="oxide-inspector-note">'+esc(oxide.note)+'</p>':'')+'</section>';
+ const oxideSection=oxide&&(oxide.oxides?.length||oxide.note|| (oxide.summary&&oxide.summary!=='Unknown'))?'<section class="data-card oxide-inspector"><h3>OXIDE NATURE · '+esc(oxide.summary||'')+'</h3><div class="property-grid">'+oxideRows+'</div>'+(oxide.note?'<p class="oxide-inspector-note">'+esc(oxide.note)+'</p>':'')+'</section>':'';
  const radius=e.atomic_radii||{};
  const ionicRadius=e.common_ionic_radius_pm??e.ionic_radius_pm??(e.ionic_radii?.[e.ionic_properties?.ion]??null);
  const radii=[
@@ -201,10 +201,8 @@ function renderInspector(e,tile){
   cardProperty('Common ionic radius',ionicRadius==null?'':fmt(ionicRadius,1)+' pm')
  ].filter(Boolean).join('');
  const ip=e.ionic_properties||{};
- const ionicSection='<section class="data-card oxide-inspector"><h3>IONIC PROPERTIES · 25 °C</h3><div class="property-grid">'+
-  cardProperty('Reference ion',ip.ion)+
-  cardProperty('Lattice dissociation enthalpy',ip.lattice_kJ_mol==null?'':fmt(ip.lattice_kJ_mol,0)+' kJ mol⁻¹')+
-  '</div></section>';
+ const ionicRows=[cardProperty('Reference ion',ip.ion),cardProperty('Lattice dissociation enthalpy',ip.lattice_kJ_mol==null?'':fmt(ip.lattice_kJ_mol,0)+' kJ mol⁻¹')].filter(Boolean).join('');
+ const ionicSection=ionicRows?'<section class="data-card oxide-inspector"><h3>IONIC PROPERTIES · 25 °C</h3><div class="property-grid">'+ionicRows+'</div></section>':'';
  const temperature=fmt(state.temperature,2);
  const phaseState=phase(e);
  const phaseRows=[
@@ -237,7 +235,7 @@ function renderInspector(e,tile){
   '<section class="data-card thermo-data-card"><h3>PHASE &amp; THERMODYNAMIC DATA</h3><div class="property-grid">'+phaseRows+'</div>'+
   (highlights?'<div class="thermo-highlights"><h4>JEE / OLYMPIAD FLAGS</h4><div class="thermo-highlight-list">'+highlights+'</div></div>':'')+
   (examNote?'<p class="thermo-exam-note"><b>Exam note:</b> '+esc(examNote)+'</p>':'')+'</section>'+
-  '<section class="data-card"><h3>COVALENT / METALLIC / IONIC RADII</h3><div class="property-grid">'+(radii||'<span class="deviation-muted">No measured radius values available.</span>')+'</div></section>'+
+  (radii?'<section class="data-card"><h3>COVALENT / METALLIC / IONIC RADII</h3><div class="property-grid">'+radii+'</div></section>':'')+
   oxideSection+ionicSection+
   '<div class="action-row"><button class="deep" id="element-must-knows">✦ Element Must-Knows</button></div><div id="ai-output"></div><div id="chat-output"></div>';
  const card=$("#inspector");card.classList.add("open");positionInspector(e,tile);card.onpointerleave=()=>{if(!state.selected)hidePreview()};$("#inspector-close").onclick=()=>closeInspector();$("#element-must-knows").onclick=elementMustKnows;
