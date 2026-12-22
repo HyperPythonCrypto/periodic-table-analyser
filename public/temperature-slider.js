@@ -47,7 +47,7 @@
       </div>
       <input id="pta-temperature-range" type="range" min="0" max="6000" step="1" value="298" aria-label="Temperature in kelvin" />
       <div class="pta-temp-scale"><span>0 K</span><span>6000 K</span></div>
-      <div class="pta-temp-hint">Hover and scroll to adjust · drag to set a value</div>
+      <div class="pta-temp-hint">Move the cursor across the slider to set the temperature</div>
     `;
     host.appendChild(panel);
 
@@ -65,14 +65,13 @@
 
     range.addEventListener("input", () => publish(range.value));
 
-    // Scrolling anywhere over the temperature control adjusts the value;
-    // the user does not need to place the pointer precisely on the track.
-    panel.addEventListener("wheel", event => {
-      event.preventDefault();
-      if (event.deltaY === 0) return;
-      const direction = event.deltaY < 0 ? 1 : -1;
-      publish(Number(range.value) + direction);
-    }, { passive: false });
+    // Track the cursor's horizontal position without requiring a click or drag.
+    range.addEventListener("pointermove", event => {
+      const rect = range.getBoundingClientRect();
+      if (rect.width <= 0) return;
+      const fraction = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
+      publish(Math.round(MIN + fraction * (MAX - MIN)));
+    });
   }
 
   function start() {
