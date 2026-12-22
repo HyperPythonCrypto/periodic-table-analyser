@@ -198,7 +198,7 @@ function electronStructureSummaryMarkup(e){
   cardProperty("Unpaired electrons",String(d.unpaired)),
   cardProperty("Magnetic behaviour",magnetic)
  ].filter(Boolean).join("");
- return rows?'<div class="electron-structure-summary"><div class="property-grid">'+rows+'</div><p class="electron-config-footnote">*For d-block elements this working count includes ns and (n−1)d electrons; for f-block elements it also includes the differentiating f subshell. Magnetic behaviour is for the isolated neutral ground-state atom.</p></div>':"";
+ return rows?'<div class="electron-structure-summary"><div class="property-grid">'+rows+'</div><p class="electron-config-footnote">*For d-block elements this working count includes ns and (n−1)d electrons; for f-block elements it also includes the differentiating f subshell. This count is not the same as chemical valency. Magnetic behaviour is for the isolated neutral ground-state atom.</p></div>':"";
 }
 function renderInspector(e,tile){
  const exception=!!e.has_aufbau_exception;
