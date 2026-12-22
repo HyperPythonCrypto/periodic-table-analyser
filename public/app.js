@@ -97,9 +97,10 @@ function valenceElectronCount(e,d){
  return d.shells[n]||0;
 }
 function fullConfigurationMarkup(config){
- const d=electronConfigurationData(config);
- const text=d.orbitals.map(o=>o.n+o.l+"<sup>"+o.count+"</sup>").join(" ");
- return '<section class="full-config-card"><h3>COMPLETE GROUND-STATE CONFIGURATION</h3><div class="full-config-lines"><div class="full-config-line">'+(text||"Configuration unavailable")+'</div></div><p class="full-config-note">Noble-gas core expanded. Subshells are displayed in the conventional Aufbau filling sequence; this is a notation order, not a measured orbital-energy scale.</p></section>';
+ const expanded=expandConfiguration(config);
+ const parts=[...expanded.matchAll(/(\\d+)([spdf])(\\d+)/g)].map(m=>m[1]+m[2]+"<sup>"+m[3]+"</sup>");
+ if(!parts.length)return "";
+ return '<div class="full-config-expanded"><span>Full configuration</span><code>'+parts.join(" ")+'</code></div>';
 }
 function positionInspector(e,tile){const card=$("#inspector"),r=tile?.getBoundingClientRect();if(!card||!r)return;const rightSide=r.left+r.width/2>window.innerWidth/2;const width=Math.min(370,window.innerWidth-28);const height=Math.min(card.scrollHeight||520,window.innerHeight-28);const top=Math.max(14,Math.min(window.innerHeight-height-14,r.top+r.height/2-height/2));card.style.setProperty("top",top+"px","important");card.style.setProperty("left",rightSide?"14px":"auto","important");card.style.setProperty("right",rightSide?"auto":"14px","important");card.style.setProperty("width",width+"px","important");card.dataset.side=rightSide?"left":"right"}
 function renderPreview(e,tile){if(!e||state.selected||state.compareMode)return;state.preview=e;renderInspector(e,tile)}
@@ -178,18 +179,33 @@ function cardProperty(label,value){if(value==null||value===""||value==="—"||St
 function configurationAnomalyMarkup(e){
  const matches=[];
  for(const cat of state.trends?.categories||[])for(const anomaly of cat.anomalies||[])if((anomaly.elements||[]).includes(e.symbol))matches.push(anomaly);
- let note="";
- if(e.has_aufbau_exception)note="Aufbau exception: the accepted ground-state configuration differs from the simple Aufbau prediction.";
- else if(matches.length)note=String(matches[0].explanation||matches[0].title||"").split(/[.!?]/)[0];
- if(!note)return "";
- return '<p class="electron-config-footnote"><b>Anomaly / trend:</b> '+esc(note)+'</p>';
+ const notes=[];
+ if(e.has_aufbau_exception)notes.push("Aufbau exception: the accepted ground-state configuration differs from the simple Aufbau prediction.");
+ for(const anomaly of matches.slice(0,2)){
+  const note=String(anomaly.explanation||anomaly.title||"").split(/[.!?]/)[0];
+  if(note&&!notes.includes(note))notes.push(note);
+ }
+ return notes.length?'<p class="electron-config-footnote"><b>Configuration / trend note:</b> '+esc(notes.join(" "))+'</p>':"";
+}
+function electronStructureSummaryMarkup(e){
+ const d=electronConfigurationData(e.actual_electronic_configuration);
+ if(!d.valid)return "";
+ const valence=valenceElectronCount(e,d);
+ const magnetic=d.unpaired?"Paramagnetic":"Diamagnetic";
+ const rows=[
+  cardProperty("Shell-wise distribution",electronShellDistribution(e.actual_electronic_configuration)),
+  cardProperty("Valence-electron count*",String(valence)),
+  cardProperty("Unpaired electrons",String(d.unpaired)),
+  cardProperty("Magnetic behaviour",magnetic)
+ ].filter(Boolean).join("");
+ return rows?'<div class="electron-structure-summary"><div class="property-grid">'+rows+'</div><p class="electron-config-footnote">*For d-block elements this working count includes ns and (n−1)d electrons; for f-block elements it also includes the differentiating f subshell. Magnetic behaviour is for the isolated neutral ground-state atom.</p></div>':"";
 }
 function renderInspector(e,tile){
  const exception=!!e.has_aufbau_exception;
  const config=exception
   ?'<div class="config-grid"><div class="config-card"><label>EXPECTED AUFBAU</label><code>'+configPretty(e.expected_electronic_configuration)+'</code></div><div class="config-card actual"><label>GROUND-STATE CONFIGURATION</label><code>'+configPretty(e.actual_electronic_configuration)+'</code></div></div>'
   :'<div class="config-grid"><div class="config-card actual"><label>GROUND-STATE CONFIGURATION</label><code>'+configPretty(e.actual_electronic_configuration)+'</code></div></div>';
- const orbital=orbitalDiagram(e)+configurationAnomalyMarkup(e);
+ const orbital=fullConfigurationMarkup(e.actual_electronic_configuration)+orbitalDiagram(e)+electronStructureSummaryMarkup(e)+configurationAnomalyMarkup(e);
  const oxide=state.oxideNature?.[String(e.atomic_number)];
  const oxideRows=(oxide?.oxides||[]).map(o=>'<div class="property"><span>'+esc(o.formula+' · OS '+(o.os||'—'))+'</span><b>'+esc(o.nature||'—')+'</b></div>').join('');
  const oxideSection=oxide&&(oxide.oxides?.length||oxide.note|| (oxide.summary&&oxide.summary!=='Unknown'))?'<section class="data-card oxide-inspector"><h3>OXIDE NATURE · '+esc(oxide.summary||'')+'</h3><div class="property-grid">'+oxideRows+'</div>'+(oxide.note?'<p class="oxide-inspector-note">'+esc(oxide.note)+'</p>':'')+'</section>':'';
@@ -200,8 +216,14 @@ function renderInspector(e,tile){
   cardProperty('Metallic radius',radiusValue(e,'metallic')),
   cardProperty('Common ionic radius',ionicRadius==null?'':fmt(ionicRadius,1)+' pm')
  ].filter(Boolean).join('');
+ const additionalRadii=[
+  cardProperty('Calculated radius',radiusValue(e,'calculated')),
+  cardProperty('Covalent triple-bond radius',radiusValue(e,'covalent_triple')),
+  cardProperty('van der Waals radius',radiusValue(e,'van_der_waals'))
+ ].filter(Boolean).join('');
+ const additionalRadiiMarkup=additionalRadii?'<details class="additional-radii"><summary>Additional radius conventions</summary><div class="property-grid">'+additionalRadii+'</div></details>':"";
  const ip=e.ionic_properties||{};
- const ionicRows=[cardProperty('Reference ion',ip.ion),cardProperty('Lattice dissociation enthalpy',ip.lattice_kJ_mol==null?'':fmt(ip.lattice_kJ_mol,0)+' kJ mol⁻¹')].filter(Boolean).join('');
+ const ionicRows=[cardProperty('Reference ion',ip.ion),cardProperty('Reference compound',ip.lattice_ref),cardProperty('Lattice dissociation enthalpy',ip.lattice_kJ_mol==null?'':fmt(ip.lattice_kJ_mol,0)+' kJ mol⁻¹')].filter(Boolean).join('');
  const ionicSection=ionicRows?'<section class="data-card oxide-inspector"><h3>IONIC PROPERTIES · 25 °C</h3><div class="property-grid">'+ionicRows+'</div></section>':'';
  const temperature=fmt(state.temperature,2);
  const phaseState=phase(e);
@@ -224,9 +246,12 @@ function renderInspector(e,tile){
   cardProperty('Atomic weight',e.standard_atomic_weight==null?'':fmt(e.standard_atomic_weight,5)+' u'),
   cardProperty('IE₁',e.first_ionization_energy_kj_mol==null?'':fmt(e.first_ionization_energy_kj_mol,2)+' kJ mol⁻¹'),
   cardProperty('IE₂',e.second_ionization_energy_kj_mol==null?'':fmt(e.second_ionization_energy_kj_mol,2)+' kJ mol⁻¹'),
-  cardProperty('Electron affinity',e.electron_affinity_kj_mol==null?'':fmt(e.electron_affinity_kj_mol,2)+' kJ mol⁻¹'),
+  cardProperty('IE₃',e.third_ionization_energy_kj_mol!=null?fmt(e.third_ionization_energy_kj_mol,2)+' kJ mol⁻¹':(e.ionization_energies?.[2]!=null?fmt(e.ionization_energies[2],2)+' kJ mol⁻¹':'')),
+  cardProperty('Electron-gain enthalpy · ΔegH',e.electron_gain_enthalpy_kj_mol==null?'':fmt(e.electron_gain_enthalpy_kj_mol,2)+' kJ mol⁻¹'),
+  cardProperty('Electron affinity · energy released',e.electron_affinity_kj_mol==null?'':fmt(e.electron_affinity_kj_mol,2)+' kJ mol⁻¹'),
   cardProperty('Electronegativity (Pauling)',e.electronegativity_pauling==null?'':fmt(e.electronegativity_pauling,2)),
-  cardProperty('Oxidation states',(e.oxidation_states||[]).join(', '))
+  cardProperty('Observed oxidation states',(e.oxidation_states||[]).join(', ')),
+  cardProperty('Common oxidation states',(e.common_oxidation_states||[]).join(', '))
  ].filter(Boolean).join('');
  $("#inspector").innerHTML=
   '<header class="inspector-head"><div class="inspector-title">'+esc(e.symbol)+' · '+esc(e.name)+'<small>ATOMIC NUMBER '+e.atomic_number+' · PERIOD '+e.period+' · GROUP '+(e.group??'—')+' · '+e.block.toUpperCase()+' BLOCK</small></div><button class="close-button" id="inspector-close" aria-label="Close element card">×</button></header>'+
@@ -235,7 +260,7 @@ function renderInspector(e,tile){
   '<section class="data-card thermo-data-card"><h3>PHASE &amp; THERMODYNAMIC DATA</h3><div class="property-grid">'+phaseRows+'</div>'+
   (highlights?'<div class="thermo-highlights"><h4>JEE / OLYMPIAD FLAGS</h4><div class="thermo-highlight-list">'+highlights+'</div></div>':'')+
   (examNote?'<p class="thermo-exam-note"><b>Exam note:</b> '+esc(examNote)+'</p>':'')+'</section>'+
-  (radii?'<section class="data-card"><h3>COVALENT / METALLIC / IONIC RADII</h3><div class="property-grid">'+radii+'</div></section>':'')+
+  (radii?'<section class="data-card"><h3>COVALENT / METALLIC / IONIC RADII</h3><div class="property-grid">'+radii+'</div>'+additionalRadiiMarkup+'</section>':'')+
   oxideSection+ionicSection+
   '<div class="action-row"><button class="deep" id="element-must-knows">✦ Element Must-Knows</button></div><div id="ai-output"></div><div id="chat-output"></div>';
  const card=$("#inspector");card.classList.add("open");positionInspector(e,tile);card.onpointerleave=()=>{if(!state.selected)hidePreview()};$("#inspector-close").onclick=()=>closeInspector();$("#element-must-knows").onclick=elementMustKnows;
