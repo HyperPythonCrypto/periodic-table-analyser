@@ -1,7 +1,7 @@
 /* Definitions Drawer UI controller — loaded by index.html after GSAP. */
 (()=>{"use strict";
 const $=s=>document.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],root=$("#definitions-drawer");if(!root)return;
-const tagColors={NCERT:"#55d6a5",JEE:"#f0bd61",Olympiad:"#b59aff"};
+const tagColors={NCERT:"#55d6a5","JEE Main":"#f0bd61","JEE Advanced":"#b59aff"};
 const heatmaps={atomic_radius:"atomic-radius",ionization_enthalpy:"ionization-enthalpy",electron_gain_enthalpy:"electron-gain-enthalpy",pauling_electronegativity:"electronegativity",acid_base_nature_of_oxides:"oxide-nature",melting_point_boiling_point_density:"melting-point"};
 const demo={metadata:{total_trends:4},categories:[
 {category:"Core Structural & Size Trends",trends:[
@@ -43,7 +43,7 @@ const details=item.definition.detailed&&item.definition.detailed!==item.definiti
 ?item.definition.primary+" "+item.definition.detailed:item.definition.primary;
 return {category:label,trend:{
 id:item.id,name:item.term,symbol:variables[0]?.symbol||"",
-exam_tags:["NCERT","JEE"],
+exam_tags:(d.metadata.curriculum||[]).map(tag=>tag==="CBSE"?"NCERT":tag),
 definition:details,
 formula_or_equation:formula,
 sign_convention:item.sign_convention||"",
@@ -76,7 +76,7 @@ function bindChips(){$$(".definitions-el-chip",el.exceptions).forEach(b=>{const 
 function setAccordion(open,immediate=false){state.accordion=!!open;el.exceptionsToggle.setAttribute("aria-expanded",String(open));const g=gs();if(immediate||!g){el.exceptionsPanel.hidden=!open;el.exceptionsPanel.style.height=open?"auto":"0px";el.exceptionsPanel.style.opacity=open?"1":"0";return}el.exceptionsPanel.hidden=false;g.killTweensOf(el.exceptionsPanel);if(open)g.fromTo(el.exceptionsPanel,{height:0,opacity:0},{height:"auto",opacity:1,duration:.3,ease:"power2.out",onComplete:()=>el.exceptionsPanel.style.height="auto"});else g.to(el.exceptionsPanel,{height:0,opacity:0,duration:.22,ease:"power2.in",onComplete:()=>el.exceptionsPanel.hidden=true})}
 function select(id){if(id===state.active||!state.items.some(x=>x.trend.id===id))return;state.active=id;renderIndex();renderTrend();el.scroll.scrollTop=0;const g=gs();if(g)g.fromTo("#definitions-inspector__scroll .definitions-section",{y:6,opacity:0},{y:0,opacity:1,duration:.22,stagger:.035,ease:"power2.out",clearProps:"transform"})}
 function step(n){const list=visible(),i=list.findIndex(x=>x.trend.id===state.active);if(list[i+n])select(list[i+n].trend.id)}
-function filterTier(t){state.tier=t;$$("[data-tier]",root).forEach(b=>{const on=b.dataset.tier===t;b.classList.toggle("is-active",on);b.setAttribute("aria-pressed",String(on))});if(!visible().some(x=>x.trend.id===state.active))state.active=visible()[0]?.trend.id;renderIndex();renderTrend();status();if(t==="NCERT")setAccordion(false);if(t==="JEE"||t==="Olympiad")setAccordion(true)}
+function filterTier(t){state.tier=t;$$("[data-tier]",root).forEach(b=>{const on=b.dataset.tier===t;b.classList.toggle("is-active",on);b.setAttribute("aria-pressed",String(on))});if(!visible().some(x=>x.trend.id===state.active))state.active=visible()[0]?.trend.id;renderIndex();renderTrend();status();if(t==="NCERT")setAccordion(false);if(t==="JEE Main"||t==="JEE Advanced")setAccordion(true)}
 function search(q){state.query=q.trim().toLowerCase();if(!visible().some(x=>x.trend.id===state.active))state.active=visible()[0]?.trend.id;renderIndex();renderTrend();status()}
 function toast(s){el.toast.textContent=s;const g=gs();if(g)g.fromTo(el.toast,{autoAlpha:0,y:7},{autoAlpha:1,y:0,duration:.2});else el.toast.style.opacity=1;setTimeout(()=>{if(g)g.to(el.toast,{autoAlpha:0,y:7,duration:.2});else el.toast.style.opacity=0},1400)}
 function copy(){const t=current()?.trend;if(!t)return;const text=[t.name,t.symbol?"Symbol: "+t.symbol:"","",t.definition,t.formula_or_equation?"Formula: "+t.formula_or_equation:"",t.sign_convention?"Sign convention: "+t.sign_convention:"","Across period: "+t.across_period,"Down group: "+t.down_group,"Primary drivers: "+(t.primary_drivers||[]).join("; "),"Exceptions: "+(t.notable_exceptions||[]).join("; "),t.olympiad_and_jee_notes||"",t.source_verification?.authority+" — "+t.source_verification?.reference_term_or_section].filter(Boolean).join("\n");const done=()=>{el.copy.textContent="✓ Copied";const g=gs();if(g)g.fromTo(el.copy,{scale:.96},{scale:1,duration:.25,ease:"back.out(2)"});toast("Definition copied");setTimeout(()=>el.copy.textContent="Copy Definition",1300)};if(navigator.clipboard?.writeText)navigator.clipboard.writeText(text).then(done).catch(()=>toast("Clipboard access unavailable"));else{const box=document.createElement("textarea");box.value=text;document.body.append(box);box.select();if(document.execCommand("copy"))done();else toast("Copy failed");box.remove()}}
