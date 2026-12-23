@@ -42,7 +42,6 @@ const details=item.definition.detailed&&item.definition.detailed!==item.definiti
 ?item.definition.primary+" "+item.definition.detailed:item.definition.primary;
 return {category:label,trend:{
 id:item.id,name:item.term,symbol:variables[0]?.symbol||"",
-.map(tag=>tag==="CBSE"?"NCERT":tag),
 definition:details,
 formula_or_equation:formula,
 sign_convention:item.sign_convention||"",
