@@ -18,11 +18,54 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"
 const gs=()=>window.gsap&&!matchMedia("(prefers-reduced-motion: reduce)").matches?window.gsap:null;
 function scientificText(value){let s=esc(value??"");s=s.replace(/\b([A-Z][a-z]?)(\d+)\b/g,"$1<sub>$2</sub>");s=s.replace(/\b(10)\^?(-\d+)\b/g,"$1<sup>−$2</sup>");s=s.replace(/([A-Za-zχΔμρσΩ]+)_([A-Za-z0-9]+)/g,"$1<sub>$2</sub>");s=s.replace(/([A-Za-z0-9)])\^(-?[A-Za-z0-9]+)/g,"$1<sup>$2</sup>");s=s.replace(/\be-\b/g,"e<sup>−</sup>");s=s.replace(/([A-Za-z0-9])([⁺⁻])/g,"$1<sup>$2</sup>");return s}
 function formulaMarkup(value){const raw=String(value??"").trim();if(!raw)return"";let expression=raw,qualifier="";const note=raw.match(/\s*\((after\s+[^)]*)\)\s*$/i);if(note){expression=raw.slice(0,note.index).trim();qualifier=note[1]}const isEquation=/=/.test(expression)||/^[A-Z][a-z]?(?:\d+)?(?:\([a-z]+\))?\s*(?:\+|→|⇌)/.test(expression)||(/^\[[A-Z]/.test(expression)&&/[→⇌]/.test(expression));if(!isEquation)return scientificText(raw);if(!window.katex)return scientificText(raw);const tex=s=>s.replace(/\bvalence\s+e-\b/gi,"\\text{valence electrons}").replace(/\bassigned\s+e-\b/gi,"\\text{assigned electrons}").replace(/Δ/g,"\\Delta ").replace(/χ/g,"\\chi ").replace(/μ/g,"\\mu ").replace(/σ/g,"\\sigma ").replace(/ρ/g,"\\rho ").replace(/([A-Za-zΔχμσρ]+)_([A-Za-z0-9]+)/g,"{$1}_{$2}").replace(/\^(-?[A-Za-z0-9]+)/g,"^{$1}").replace(/\*/g,"\\times ").replace(/×/g,"\\times ").replace(/≈/g,"\\approx ").replace(/≤/g,"\\le ").replace(/≥/g,"\\ge ").replace(/→/g,"\\to ").replace(/⇌/g,"\\rightleftharpoons ").replace(/([A-Z][a-z]?)(\d+)(?=[A-Z(]|$)/g,"$1_{$2}").replace(/([A-Za-z])([0-9]*)([+-])(?=\(|\s|$)/g,(_,el,n,sign)=>el+(n?"_{"+n+"}":"")+"^{"+sign+"}").replace(/<(?!=)/g,"\\lt ").replace(/>(?!=)/g,"\\gt ");try{let out='<span class="definitions-math">'+katex.renderToString(tex(expression),{throwOnError:false,displayMode:false,strict:"ignore"})+'</span>';if(qualifier)out+='<span class="definitions-formula-qualifier">'+scientificText(qualifier)+'.</span>';return out}catch{return scientificText(raw)}}
-const flat=d=>(d.categories||[]).flatMap(c=>(c.trends||[]).map(t=>({category:c.category,trend:t})));
+const categoryLabels={
+atomic_structure_and_radii:"Atomic Structure & Radii",
+ionization_and_electron_energetics:"Ionization & Electron Energetics",
+bonding_and_contraction_effects:"Bonding, Polarizability & Contraction Effects",
+acid_base_redox_and_physical_trends:"Acid-Base, Redox & Physical Trends",
+hydrides_bond_parameters_and_periodic_laws:"Hydrides, Bond Parameters & Periodic Laws"
+};
+function normalizeDataset(d){
+if(!d||!Array.isArray(d.categories)||!d.metadata)throw Error("Unsupported definitions dataset");
+const entries=d.categories.flatMap(category=>{
+if(!Array.isArray(category.definitions))throw Error("Invalid category: definitions array missing");
+const label=categoryLabels[category.id]||category.name||category.id||"Uncategorised";
+return category.definitions.map(item=>{
+if(!item?.id||!item?.term||!item?.definition?.primary)throw Error("Invalid definition record");
+const refs=Array.isArray(item.references)?item.references:[];
+const ref=refs[0]||{};
+const variables=item.mathematical_expression?.variables||[];
+const formula=item.mathematical_expression?.plain_text||item.mathematical_expression?.latex||"";
+const trend=item.trends||{};
+const explanations=Array.isArray(item.explanation)?item.explanation:[];
+const types=Array.isArray(item.types)?item.types:[];
+const details=item.definition.detailed&&item.definition.detailed!==item.definition.primary
+?item.definition.primary+" "+item.definition.detailed:item.definition.primary;
+return {category:label,trend:{
+id:item.id,name:item.term,symbol:variables[0]?.symbol||"",
+exam_tags:["NCERT","JEE"],
+definition:details,
+formula_or_equation:formula,
+sign_convention:item.sign_convention||"",
+across_period:trend.across_period||"Not specified.",
+down_group:trend.down_group||"Not specified.",
+primary_drivers:[...variables.map(v=>v.meaning||v.symbol),...types.map(v=>v.name)].filter(Boolean).slice(0,8),
+notable_exceptions:[...(item.exceptions||[]),...(item.important_notes||[])],
+olympiad_and_jee_notes:[...explanations,...(item.important_notes||[])].join(" "),
+source_verification:{authority:ref.publisher||ref.source||"Reference listed in dataset",reference_term_or_section:ref.source||ref.url||"See dataset references"},
+classification:item.classification,difficulty:item.difficulty,
+aliases:item.aliases||[],references:refs
+}};
+});
+});
+if(entries.length!==Number(d.metadata.total_definitions||entries.length))throw Error("Definition count does not match metadata");
+if(new Set(entries.map(x=>x.trend.id)).size!==entries.length)throw Error("Duplicate definition IDs");
+return entries;
+}
 const current=()=>state.items.find(x=>x.trend.id===state.active)||state.items[0];
 const visible=()=>state.items.filter(x=>(state.tier==="all"||x.trend.exam_tags.includes(state.tier))&&(!state.query||[x.category,x.trend.name,x.trend.symbol,x.trend.definition,...(x.trend.primary_drivers||[])].join(" ").toLowerCase().includes(state.query)));
 const emit=(name,detail)=>window.dispatchEvent(new CustomEvent(name,{detail}));
-async function load(){try{const res=await fetch("/data/periodic_trends_definitions.json",{cache:"no-cache"});if(!res.ok)throw Error("HTTP "+res.status);const d=await res.json();const list=flat(d);if(d.categories?.length!==8||list.length!==43)throw Error("Expected exactly eight categories and 43 trends");state.items=list;}catch(err){console.warn("Definitions data unavailable; embedded sample set used",err);state.items=flat(demo);root.dataset.dataSource="sample";}state.active=state.items[0]?.trend.id;el.count.textContent=state.items.length;renderIndex();renderTrend();status()}
+async function load(){try{const res=await fetch("/data/periodic_trends_definitions.json",{cache:"no-cache"});if(!res.ok)throw Error("HTTP "+res.status);const d=await res.json();state.items=normalizeDataset(d);root.dataset.dataSource="live";root.dataset.datasetVersion=d.metadata?.version||"unknown";}catch(err){console.error("Definitions dataset could not be loaded; embedded sample set used",err);state.items=normalizeDataset(demo);root.dataset.dataSource="sample";}state.active=state.items[0]?.trend.id;el.count.textContent=state.items.length;el.search.placeholder="Filter "+state.items.length+" definitions…";renderIndex();renderTrend();status()}
 function status(){el.status.textContent=visible().length+" trends · "+new Set(visible().map(x=>x.category)).size+" categories"}
 function renderIndex(){const groups=new Map();visible().forEach(x=>{if(!groups.has(x.category))groups.set(x.category,[]);groups.get(x.category).push(x.trend)});el.index.innerHTML=groups.size?[...groups].map(([cat,ts])=>'<section class="definitions-category"><button type="button" class="definitions-category__toggle" aria-expanded="true">'+esc(cat)+' <span>⌄</span></button><div class="definitions-category__items">'+ts.map(t=>'<button type="button" class="definitions-trend-link" data-trend-id="'+esc(t.id)+'" aria-current="'+(t.id===state.active)+'"><i class="definitions-trend-link__active"></i><span>'+esc(t.name)+'</span><span class="definitions-trend-link__dots">'+t.exam_tags.map(tag=>'<i class="definitions-tier-dot" style="--tier-color:'+tagColors[tag]+'" title="'+esc(tag)+'"></i>').join("")+'</span></button>').join("")+'</div></section>').join(""):'<p>No trends match this filter.</p>';$$(".definitions-category__toggle",el.index).forEach(b=>b.onclick=()=>{const group=b.closest(".definitions-category");const collapsed=group.classList.toggle("is-collapsed");b.setAttribute("aria-expanded",String(!collapsed))});$$("[data-trend-id]",el.index).forEach(b=>b.onclick=()=>select(b.dataset.trendId))}
 function boldStart(s){const text=String(s||"Not provided.");const match=text.match(/^((?:Generally\s+)?(?:increases|decreases|becomes|remains|is|shows|shifts|varies|rises|falls|peaks)[^.;:]*?)(\s+(?:from|as|because|due|while|with|across|down|in|at|for|and|but|although|whereas|which|that|—|–|\(|$))/i);return match?esc(text).replace(match[0],"<strong>"+match[1]+"</strong>"+match[2]):esc(text)}
