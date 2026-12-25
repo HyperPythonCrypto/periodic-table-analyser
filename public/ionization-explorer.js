@@ -1,4 +1,5 @@
 (() => {
+  const DATA_URL = "/data/ionization_energies.json";
   const $ = (s, r=document) => r.querySelector(s);
   const root = document.createElement("section");
   root.id = "ionization-explorer";
