@@ -57,6 +57,7 @@ const MODE_CYCLE=[
  {id:"entropy-vaporization",title:"Entropy of Vaporization",kind:"metric",dataField:"entropy_vaporization_j_mol_k",unit:"J mol⁻¹ K⁻¹",digits:2},
  {id:"first-ionization",title:"1st Ionization Enthalpy",kind:"metric",field:"first_ionization_energy_kj_mol",unit:"kJ mol⁻¹",prefix:"IE₁",digits:0},
  {id:"second-ionization",title:"2nd Ionization Enthalpy",kind:"metric",field:"second_ionization_energy_kj_mol",unit:"kJ mol⁻¹",prefix:"IE₂",digits:0},
+ {id:"third-ionization",title:"3rd Ionization Enthalpy",kind:"metric",field:"third_ionization_energy_kj_mol",unit:"kJ mol⁻¹",prefix:"IE₃",digits:0},
  {id:"atomic-mass",title:"Atomic Mass",kind:"metric",field:"standard_atomic_weight",unit:"u",digits:2},
  {id:"aqueous-ionic-mobility",title:"Aqueous Ionic Mobility",kind:"metric",ionicField:"mobility_1e4",unit:"10⁻⁴ cm² V⁻¹ s⁻¹",digits:2},
  {id:"lattice-enthalpy",title:"Lattice Dissociation Enthalpy",kind:"metric",ionicField:"lattice_kJ_mol",unit:"kJ mol⁻¹",digits:0}
