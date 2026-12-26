@@ -1554,3 +1554,18 @@ body.theme-inverted{filter:invert(1)!important}
   grid-column:auto!important;
   grid-row:auto!important;
 }
+
+
+/* Minimal sun-only theme control: no button chrome in either theme. */
+#theme-invert-toggle{
+  appearance:none!important;-webkit-appearance:none!important;
+  display:grid!important;place-items:center!important;
+  flex:0 0 38px!important;width:38px!important;min-width:38px!important;
+  height:38px!important;min-height:38px!important;padding:0!important;margin:0!important;
+  border:0!important;border-radius:0!important;background:transparent!important;
+  box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  color:var(--text-primary,#eaf4ff)!important;cursor:pointer!important;
+}
+#theme-invert-toggle:hover{border:0!important;background:transparent!important;box-shadow:none!important;color:#ffd45c!important}
+#theme-invert-toggle .theme-sun-icon{display:block;width:22px;height:22px;pointer-events:none}
+#theme-invert-toggle:focus-visible{outline:2px solid currentColor!important;outline-offset:2px!important;border-radius:50%!important}
