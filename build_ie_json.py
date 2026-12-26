@@ -50,14 +50,14 @@ def main():
 
         for line, row in enumerate(reader, start=2):
             z_text = unwrap(row.get("At. num"))
-            if not re.fullmatch(r"\\d+", z_text or ""):
+            if not re.fullmatch(r"\d+", z_text or ""):
                 continue  # Ignore trailing explanatory rows, not element records.
             z = int(z_text)
             if not 1 <= z <= 118:
                 raise ValueError("Atomic number out of range at CSV line %d: %d" % (line, z))
 
             charge_text = unwrap(row.get("Ion Charge"))
-            if not re.fullmatch(r"\\+?\\d+", charge_text or ""):
+            if not re.fullmatch(r"\+?\d+", charge_text or ""):
                 continue
             charge = int(charge_text.lstrip("+"))
             if not 0 <= charge < z:
@@ -97,9 +97,9 @@ def main():
             parsed += 1
 
     payload = {"elements": elements}
-    with open(target, "w", encoding="utf-8", newline="\\n") as handle:
+    with open(target, "w", encoding="utf-8", newline="\n") as handle:
         json.dump(payload, handle, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
-        handle.write("\\n")
+        handle.write("\n")
     print("Wrote %d populated values; retained %d missing source stages; %d elements." %
           (parsed, missing, sum(bool(item["ie"]) for item in elements.values())))
 
