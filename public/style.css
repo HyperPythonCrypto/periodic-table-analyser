@@ -1431,3 +1431,24 @@ body.menu-open{overflow:hidden!important}
 .ionization-stage-control input{box-sizing:border-box;width:48px;height:25px;padding:3px 5px;border:1px solid #42536a;border-radius:5px;outline:none;background:#0b111b;color:#f3f7ff;text-align:center;font:700 12px/1 "IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;appearance:textfield;-moz-appearance:textfield}
 .ionization-stage-control input::-webkit-inner-spin-button,.ionization-stage-control input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 .ionization-stage-control input:focus{border-color:#55baff;box-shadow:0 0 0 2px #55baff25}
+
+
+/* Atomic Trends: comparison-first tabular layout */
+.trend-category{margin:18px 0 24px;min-width:0}
+.trend-category>h2{margin:0 0 7px;padding-left:10px;border-left:3px solid var(--accent,var(--yellow));font-size:18px}
+.trend-definition{margin:7px 0 12px;color:#c5ccda;font-size:13px;line-height:1.6}
+.trend-table-wrap{width:100%;max-width:100%;overflow:auto;border:1px solid #303544;border-radius:9px;background:#090a0e;overscroll-behavior-x:contain}
+.trend-table{width:100%;min-width:900px;border-collapse:separate;border-spacing:0;font-size:12px;line-height:1.55}
+.trend-table th,.trend-table td{padding:11px 12px;border-bottom:1px solid #252b37;border-right:1px solid #202633;text-align:left;vertical-align:top}
+.trend-table thead th{position:sticky;top:0;z-index:2;background:#151a24;color:#dce5f2;font:700 10px/1.4 var(--font-mono);letter-spacing:.045em;text-transform:uppercase}
+.trend-table tbody tr:last-child th,.trend-table tbody tr:last-child td{border-bottom:0}
+.trend-table th:last-child,.trend-table td:last-child{border-right:0}
+.trend-table tbody th{width:17%;min-width:145px;color:#f2f5fa;font-size:12px;font-weight:700}
+.trend-table td{color:#c5ccda}
+.trend-table .trend-table-order{min-width:150px;color:var(--accent,var(--yellow));font:500 11px/1.55 var(--font-mono)}
+.trend-table .trend-table-trap{min-width:190px;color:#f2d58a}
+.trend-table .trend-table-trap b{display:inline-block;margin-bottom:4px;color:#f7c95e;font:700 9px var(--font-mono);letter-spacing:.06em}
+.trend-table .trend-table-elements{min-width:125px}
+.trend-table .element-chip{margin:2px;padding:4px 7px;white-space:nowrap}
+.trend-table-wrap:focus-visible{outline:2px solid #66bfff;outline-offset:3px}
+@media(max-width:700px){.trend-category{margin:14px 0 20px}.trend-category>h2{font-size:16px}.trend-definition{font-size:12px}.trend-table{font-size:11px}.trend-table th,.trend-table td{padding:9px}.trend-table thead th{font-size:9px}}
