@@ -1614,3 +1614,28 @@ body.theme-inverted{filter:invert(1)!important}
   }
   #theme-invert-toggle{display:grid!important;place-items:center!important}
 }
+
+
+/* Use vector command icons so their optical centres do not depend on font glyph metrics. */
+#search-open,
+#tool-menu-toggle,
+#theme-invert-toggle{
+  display:grid!important;
+  place-items:center!important;
+  align-content:center!important;
+  justify-content:center!important;
+  line-height:0!important;
+}
+#search-open .command-icon,
+#tool-menu-toggle .command-icon,
+#theme-invert-toggle .theme-sun-icon{
+  display:block!important;
+  width:24px!important;
+  height:24px!important;
+  flex:none!important;
+  margin:0!important;
+  transform:none!important;
+  vertical-align:middle!important;
+}
+#search-open{font-size:0!important}
+#tool-menu-toggle{font-size:0!important}
