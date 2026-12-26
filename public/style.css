@@ -1452,3 +1452,24 @@ body.menu-open{overflow:hidden!important}
 .trend-table .element-chip{margin:2px;padding:4px 7px;white-space:nowrap}
 .trend-table-wrap:focus-visible{outline:2px solid #66bfff;outline-offset:3px}
 @media(max-width:700px){.trend-category{margin:14px 0 20px}.trend-category>h2{font-size:16px}.trend-definition{font-size:12px}.trend-table{font-size:11px}.trend-table th,.trend-table td{padding:9px}.trend-table thead th{font-size:9px}}
+
+
+/* Full-page literal colour inversion theme. The body filter also inverts
+   canvas, SVG, heatmaps, dialogs and existing hard-coded UI colours. */
+body.theme-inverted{filter:invert(1)!important}
+#theme-invert-toggle{
+ flex:0 0 38px!important;width:38px!important;height:38px!important;
+ display:grid!important;place-items:center!important;padding:0!important;
+ border:1px solid rgba(220,232,255,.18)!important;border-radius:12px!important;
+ color:#eaf4ff!important;
+ background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.035))!important;
+ box-shadow:0 5px 18px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.12)!important;
+ -webkit-backdrop-filter:blur(16px) saturate(155%)!important;
+ backdrop-filter:blur(16px) saturate(155%)!important;
+ font:600 20px/1 var(--font-sans)!important;cursor:pointer!important;
+}
+#theme-invert-toggle:hover{border-color:rgba(120,190,255,.42)!important;background:linear-gradient(145deg,rgba(125,185,255,.2),rgba(255,255,255,.055))!important}
+#theme-invert-toggle:focus-visible{outline:2px solid rgba(120,190,255,.8)!important;outline-offset:3px!important}
+.search-dock:not(.expanded){width:84px!important;height:38px!important;gap:8px!important;display:flex!important;align-items:center!important;justify-content:flex-start!important}
+.search-dock:not(.expanded) #theme-invert-toggle,.search-dock:not(.expanded) #search-open{flex:0 0 38px!important}
+.search-dock.expanded #theme-invert-toggle{flex:0 0 38px!important}
