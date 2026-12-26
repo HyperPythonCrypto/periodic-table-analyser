@@ -483,7 +483,7 @@ function bind(){
    invertButton.setAttribute("aria-pressed",String(enabled));
    invertButton.setAttribute("aria-label",enabled?"Restore original dark colours":"Invert all colours to light theme");
    invertButton.title=enabled?"Restore original dark colours":"Invert all colours to light theme";
-   invertButton.textContent=enabled?"◐":"◑";
+
   }
  };
  let invertedTheme=false;
