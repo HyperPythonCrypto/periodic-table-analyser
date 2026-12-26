@@ -476,6 +476,24 @@ function bind(){
   $("#menu-back-button").onclick=()=>{menu.classList.add("collapsed");menu.setAttribute("aria-hidden","true");menuToggle.setAttribute("aria-expanded","false");menuToggle.setAttribute("aria-label","Open menu");menuToggle.title="Open menu";menuToggle.textContent="☰";document.body.classList.remove("menu-open");};
   menu.addEventListener("click",e=>{if(!e.target.closest(".tool-menu-button"))return;menu.classList.add("collapsed");menu.setAttribute("aria-hidden","true");menuToggle.setAttribute("aria-expanded","false");menuToggle.setAttribute("aria-label","Open menu");menuToggle.title="Open menu";menuToggle.textContent="☰";document.body.classList.remove("menu-open");});
  document.querySelectorAll("#block-selector [data-block-filter]").forEach(button=>button.addEventListener("click",()=>{if(state.compareMode)return;state.blockFilter=button.dataset.blockFilter;document.querySelectorAll("#block-selector [data-block-filter]").forEach(b=>{const active=b.dataset.blockFilter===state.blockFilter;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active))});renderTiles()}));
+ const invertButton=$("#theme-invert-toggle");
+ const applyInvertedTheme=enabled=>{
+  document.body.classList.toggle("theme-inverted",enabled);
+  if(invertButton){
+   invertButton.setAttribute("aria-pressed",String(enabled));
+   invertButton.setAttribute("aria-label",enabled?"Restore original dark colours":"Invert all colours to light theme");
+   invertButton.title=enabled?"Restore original dark colours":"Invert all colours to light theme";
+   invertButton.textContent=enabled?"◐":"◑";
+  }
+ };
+ let invertedTheme=false;
+ try{invertedTheme=localStorage.getItem("pta-inverted-theme")==="1"}catch(_){}
+ applyInvertedTheme(invertedTheme);
+ if(invertButton)invertButton.onclick=()=>{
+  invertedTheme=!document.body.classList.contains("theme-inverted");
+  applyInvertedTheme(invertedTheme);
+  try{localStorage.setItem("pta-inverted-theme",invertedTheme?"1":"0")}catch(_){}
+ };
  $("#search-open").onclick=()=>{if(state.compareMode)return;$("#search-dock").classList.contains("expanded")?closeSearch():openSearch()};
  $("#ask-doubt-launcher").onclick=()=>{if(state.compareMode)return;const e=state.selected||state.preview;if(e){state.selected=e;const tile=document.querySelector('.element-tile[data-z="'+e.atomic_number+'"]');renderInspector(e,tile)}state.chatHistory=[];showChat()};$("#doubt-close").onclick=closeDoubt;$("#doubt-modal").addEventListener("click",e=>{if(e.target.closest("[data-close-doubt]"))closeDoubt()});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#doubt-modal").classList.contains("hidden"))closeDoubt();if(e.key==="Escape"&&!$("#tool-menu").classList.contains("collapsed"))$("#tool-menu-toggle").click()});
  installButtonMotion();
