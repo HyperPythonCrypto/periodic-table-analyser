@@ -73,7 +73,6 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <link rel="stylesheet" href="/style.css?v=20261226-dynamic-ie-stage-1">
 <link rel="stylesheet" href="/definitions-drawer.css?v=20261222-verified-exam-1">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261221-1">
@@ -210,10 +209,22 @@
  </div>
 </section>
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script>
+window.MathJax = {
+  loader: { load: ['[tex]/mhchem'] },
+  tex: {
+    packages: {'[+]': ['mhchem']},
+    inlineMath: [['\\\\(', '\\\\)']],
+    displayMath: [['\\\\[', '\\\\]']],
+    processEscapes: true
+  },
+  options: { enableMenu: false },
+  chtml: { scale: 1, matchFontHeight: true }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
 <script defer src="/app.js?v=20261226-dynamic-ie-stage-1"></script>
-<script defer src="/definitions-drawer.js?v=20261226-json-schema-2"></script>
+<script defer src="/definitions-drawer.js?v=20261226-mathjax4-1"></script>
 <script defer src="/temperature-slider.js?v=20261222-compact-panel-1"></script>
 <script type="module" src="/ionization-explorer.js?v=20261226-ie3"></script>
 </body></html>
