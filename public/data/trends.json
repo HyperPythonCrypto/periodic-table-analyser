@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Periodic Trends — JEE Advanced & NCERT",
     "scope": "Definitions, causes, standard orders, exceptions and exam traps",
-    "note": "Electron-gain enthalpy is negative for exothermic addition; electron affinity is often quoted as the positive energy released. Radius orders depend on the radius convention. Unknown superheavy-element measurements remain null. Successive ionisation exceptions must be analysed from the configuration of X⁺, X²⁺, etc., immediately before each removal. Additional cautions: compare radii only under a consistent radius convention and coordination; transition-metal trends can be irregular; second electron addition to an anion is generally endothermic."
+    "note": "Electron-gain enthalpy is negative for exothermic addition; electron affinity is often quoted as the positive energy released. Radius orders depend on the radius convention. Unknown superheavy-element measurements remain null. Successive ionisation exceptions must be analysed from the configuration of X⁺, X²⁺, etc., immediately before each removal. Additional cautions: compare radii only under a consistent radius convention and coordination; transition-metal trends can be irregular; second electron addition to an anion is generally endothermic. 3d metallic-radius and first-ionisation sequences are irregular; tabulated radii depend on convention. Periodic oxide acidity is a broad trend, not an absolute rule for every oxide."
   },
   "categories": [
     {
@@ -105,9 +105,9 @@
             "Cu",
             "Zn"
           ],
-          "order": "Radii generally contract from Sc towards the middle, then vary only slightly; the exact sequence depends on the radius definition.",
-          "explanation": "Across the 3d series, nuclear charge increases while added electrons enter the (n−1)d subshell. The d electrons provide some shielding, so the contraction is modest. After the middle of the series, competing electron–electron repulsion and subshell filling make the radii change only slightly; the trend is not a perfectly smooth decrease.",
-          "exam_trap": "Do not apply the simple s/p-block radius trend mechanically to transition elements. State whether the data are metallic, covalent or another radius type."
+          "order": "Metallic radii (representative pm): Sc 164 > Ti 147 > V 135 > Cr 129; Mn rises to 137; Fe 126 > Co 125 ≈ Ni 125; Cu 128; Zn 137.",
+          "explanation": "The 3d metallic radii vary much less overall than radii across a main-group period, but they are not constant or strictly monotonic. Representative metallic-radius data show contraction from Sc to Cr, a local increase at Mn, contraction again from Fe to Ni, and increases at Cu and Zn. The changing d-electron population, metallic bonding and structure contribute; values vary somewhat with the radius dataset and crystal convention.",
+          "exam_trap": "Use one consistent metallic-radius dataset. Do not claim a smooth decrease or a perfectly flat middle: Mn, Cu and Zn show visible departures in representative tabulations."
         },
         {
           "title": "Radius decreases with increasing positive charge",
@@ -285,6 +285,34 @@
           "order": "4d and 5d congeners often have comparable or higher ionisation enthalpies than expected from a simple down-group decrease; no universal strict order applies.",
           "explanation": "The usual down-group increase in size and shielding tends to lower ionisation enthalpy. In transition-metal groups, however, d- and f-electron shielding is imperfect, and lanthanide contraction makes many 5d atoms similar in size to their 4d congeners. Subshell energies and relativistic effects further modify the values. Consequently, trends are irregular and must be checked for the particular group and ionisation stage.",
           "exam_trap": "Do not memorise 'ionisation enthalpy always increases down a transition-metal group'. Use the actual group and data; Zr–Hf and Nb–Ta are especially close-size pairs."
+        },
+        {
+          "title": "First ionisation enthalpy: Ca > Ga",
+          "elements": [
+            "Ca",
+            "Ga"
+          ],
+          "order": "IE₁(Ca) ≈ 590 kJ mol⁻¹ > IE₁(Ga) ≈ 579 kJ mol⁻¹",
+          "explanation": "Calcium is [Ar]4s², whereas gallium is [Ar]3d¹⁰4s²4p¹. The electron removed from Ga is a 4p electron, which is higher in energy and less penetrating than Ca's 4s electron. Poor shielding by the filled 3d subshell modifies the effective nuclear attraction, but the 4p electron is still easier to remove. Thus Ga has a slightly lower first ionisation enthalpy than Ca despite its greater nuclear charge.",
+          "exam_trap": "This is a small but real reversal at the start of the 4p block. Do not assume IE₁ must increase from Ca to Ga simply because atomic number increases."
+        },
+        {
+          "title": "Irregular first ionisation enthalpy across the 3d series",
+          "elements": [
+            "Sc",
+            "Ti",
+            "V",
+            "Cr",
+            "Mn",
+            "Fe",
+            "Co",
+            "Ni",
+            "Cu",
+            "Zn"
+          ],
+          "order": "Representative IE₁ (kJ mol⁻¹): Sc 631 < Ti 656; V 650; Cr 653; Mn 717; Fe 762; Co 758; Ni 736; Cu 745; Zn 906.",
+          "explanation": "The first ionisation enthalpy does not rise smoothly across the 3d series. The overall increase reflects rising effective nuclear charge, but the 4s and 3d subshell energies, exchange stabilisation and electron configurations produce local reversals. Mn has a relatively high value associated with its 3d⁵4s² configuration, while Zn is particularly high because its 3d¹⁰4s² arrangement is closed in both the 3d subshell and the 4s valence subshell.",
+          "exam_trap": "Treat these as representative experimental values, not a simple configuration-only ranking. In particular, do not assume every successive element has a higher IE₁."
         }
       ]
     },
@@ -379,6 +407,19 @@
           "order": "X⁻(g) + e⁻ → X²⁻(g) is endothermic (ΔegH₂ > 0)",
           "explanation": "The first electron is added to a neutral atom, but the second is added to an already negatively charged ion. The incoming electron is repelled by the anion, so energy must be supplied. For oxygen, the second electron-gain enthalpy is strongly positive. In ionic solids, lattice enthalpy can compensate for this energetic cost and help stabilise salts containing O²⁻.",
           "exam_trap": "Do not conclude that O²⁻ cannot exist because its second electron-gain step is endothermic. Consider the full Born–Haber cycle and lattice enthalpy."
+        },
+        {
+          "title": "Group 15: P has more negative electron-gain enthalpy than N",
+          "elements": [
+            "N",
+            "P",
+            "As",
+            "Sb",
+            "Bi"
+          ],
+          "order": "ΔegH(P) is more negative than ΔegH(N); nitrogen is unusually unfavourable.",
+          "explanation": "Nitrogen has the compact 2p³ half-filled configuration. An incoming electron must pair in a 2p orbital, causing appreciable repulsion in the small 2p shell. Phosphorus has a larger 3p shell, where the incoming electron experiences less crowding. Electron addition to P is therefore more exothermic (its electron-gain enthalpy is more negative) than electron addition to N.",
+          "exam_trap": "Do not say nitrogen has the more negative value because it is smaller. The compact 2p shell makes electron addition unusually unfavourable."
         }
       ]
     },
@@ -625,6 +666,29 @@
           "order": "Ln(OH)₃ basicity generally decreases La → Lu",
           "explanation": "As Ln³⁺ radius decreases, charge density and polarising power increase, so lanthanoid hydroxides become less basic across the series. Contraction also makes many 4d/5d congeners similar and complicates lanthanoid separation.",
           "exam_trap": "Keep oxidation state and formula consistent when comparing basicity."
+        }
+      ]
+    },
+    {
+      "id": "oxide-nature",
+      "title": "Oxide Nature & Periodic Reactivity",
+      "accent": "green",
+      "definition": "Across a period, oxides generally change from basic through amphoteric to acidic as metallic character decreases and non-metallic character increases. The pattern is qualitative and depends on oxidation state and oxide stoichiometry.",
+      "anomalies": [
+        {
+          "title": "Period 3: basic to amphoteric to acidic oxides",
+          "elements": [
+            "Na",
+            "Mg",
+            "Al",
+            "Si",
+            "P",
+            "S",
+            "Cl"
+          ],
+          "order": "Na₂O (strongly basic) → MgO (basic) → Al₂O₃ (amphoteric) → SiO₂ (acidic) → P₄O₁₀, SO₃, Cl₂O₇ (acidic)",
+          "explanation": "Across Period 3, metallic character decreases and non-metallic character increases. The oxides change from predominantly ionic/basic on the left to covalent/acidic on the right. Al₂O₃ is amphoteric: it reacts with both acids and bases. SiO₂ and the higher non-metal oxides are acidic; for example, Cl₂O₇ forms perchloric acid with water. Neutral oxides such as CO, NO and N₂O are important exceptions to a simplistic 'all non-metal oxides are acidic' rule.",
+          "exam_trap": "Do not classify every oxide solely by the element's position. Oxidation state matters: transition-metal and p-block elements can form oxides of different acid–base character. Also remember neutral oxides CO, NO and N₂O."
         }
       ]
     }
