@@ -1569,3 +1569,48 @@ body.theme-inverted{filter:invert(1)!important}
 #theme-invert-toggle:hover{border:0!important;background:transparent!important;box-shadow:none!important;color:#ffd45c!important}
 #theme-invert-toggle .theme-sun-icon{display:block;width:22px;height:22px;pointer-events:none}
 #theme-invert-toggle:focus-visible{outline:2px solid currentColor!important;outline-offset:2px!important;border-radius:50%!important}
+
+
+/* Mobile command-row alignment: identical top edge and 38px control boxes. */
+@media(max-width:760px){
+  #search-dock:not(.expanded),
+  #ask-doubt-launcher,
+  #tool-menu-toggle{
+    top:8px!important;
+    height:38px!important;
+    min-height:38px!important;
+    max-height:38px!important;
+    box-sizing:border-box!important;
+    margin:0!important;
+    padding:0!important;
+    align-self:flex-start!important;
+  }
+  #search-dock:not(.expanded){
+    display:flex!important;
+    align-items:center!important;
+    gap:8px!important;
+    width:84px!important;
+    min-width:84px!important;
+    max-width:84px!important;
+    padding:0!important;
+  }
+  #search-dock:not(.expanded) > #theme-invert-toggle,
+  #search-dock:not(.expanded) > #search-open,
+  #ask-doubt-launcher,
+  #tool-menu-toggle{
+    width:38px!important;
+    min-width:38px!important;
+    max-width:38px!important;
+    height:38px!important;
+    min-height:38px!important;
+    max-height:38px!important;
+    line-height:38px!important;
+    box-sizing:border-box!important;
+  }
+  #ask-doubt-launcher,
+  #tool-menu-toggle{
+    display:grid!important;
+    place-items:center!important;
+  }
+  #theme-invert-toggle{display:grid!important;place-items:center!important}
+}
