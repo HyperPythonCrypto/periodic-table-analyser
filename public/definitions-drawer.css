@@ -71,3 +71,11 @@
 
 /* Preserve the separate exam-tier notes as readable lines. */
 #definitions-exam-note-text{white-space:pre-line;line-height:1.75;}
+
+
+/* Updated JSON definition content blocks */
+.definitions-detail{margin-top:12px;padding:10px 12px;border:1px solid var(--def-border);border-radius:8px;background:rgba(255,255,255,.025)}
+.definitions-detail summary{cursor:pointer;color:#aebdd0;font-size:11px;font-weight:700;letter-spacing:.04em}
+.definitions-detail p,.definitions-simplified{margin:9px 0 0;color:var(--def-text);line-height:1.7}
+.definitions-simplified{padding:10px 12px;border-left:2px solid #00a8ff;background:rgba(0,168,255,.055)}
+.definitions-item-label{color:#8fb9df;font-size:10px;text-transform:uppercase;letter-spacing:.06em}
