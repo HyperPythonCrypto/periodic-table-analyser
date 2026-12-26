@@ -1473,3 +1473,47 @@ body.theme-inverted{filter:invert(1)!important}
 .search-dock:not(.expanded){width:84px!important;height:38px!important;gap:8px!important;display:flex!important;align-items:center!important;justify-content:flex-start!important}
 .search-dock:not(.expanded) #theme-invert-toggle,.search-dock:not(.expanded) #search-open{flex:0 0 38px!important}
 .search-dock.expanded #theme-invert-toggle{flex:0 0 38px!important}
+
+
+/* Keep the invert control and search control side by side without overlap.
+   These final overrides supersede the legacy single-button grid sizing above. */
+#search-dock:not(.expanded){
+  display:flex!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:8px!important;
+  width:84px!important;
+  min-width:84px!important;
+  max-width:84px!important;
+  height:54px!important;
+  overflow:visible!important;
+  padding:0!important;
+}
+#search-dock:not(.expanded) #theme-invert-toggle,
+#search-dock:not(.expanded) #search-open{
+  flex:0 0 38px!important;
+  width:38px!important;
+  min-width:38px!important;
+  max-width:38px!important;
+  height:38px!important;
+  min-height:38px!important;
+  max-height:38px!important;
+  margin:0!important;
+}
+#search-dock.expanded{
+  display:flex!important;
+  align-items:center!important;
+  gap:8px!important;
+  overflow:visible!important;
+}
+#search-dock.expanded #theme-invert-toggle{
+  flex:0 0 38px!important;
+  width:38px!important;
+  height:38px!important;
+}
+#search-dock.expanded #search-open{
+  flex:0 0 38px!important;
+  width:38px!important;
+  min-width:38px!important;
+  height:38px!important;
+}
