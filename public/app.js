@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s);
-const state={elements:[],trends:null,selected:null,preview:null,filter:"all",blockFilter:"all",propertyMode:"all",temperature:298.15,temperatureUnit:"K",phaseData:null,radiusType:"empirical",compare:[],trendFilter:"all",chatHistory:[]};
+const state={elements:[],trends:null,selected:null,preview:null,filter:"all",blockFilter:"all",propertyMode:"all",temperature:298.15,temperatureUnit:"K",phaseData:null,radiusType:"empirical",ionizationStage:1,compare:[],trendFilter:"all",chatHistory:[]};
 let searchSuggestionIndex=-1;
 let previewTimer=null;
 const PREVIEW_DELAY=350;
@@ -55,16 +55,14 @@ const MODE_CYCLE=[
  {id:"enthalpy-fusion",title:"Enthalpy of Fusion",kind:"metric",dataField:"enthalpy_fusion_kj_mol",unit:"kJ mol⁻¹",digits:2},
  {id:"enthalpy-vaporization",title:"Enthalpy of Vaporization",kind:"metric",dataField:"enthalpy_vaporization_kj_mol",unit:"kJ mol⁻¹",digits:2},
  {id:"entropy-vaporization",title:"Entropy of Vaporization",kind:"metric",dataField:"entropy_vaporization_j_mol_k",unit:"J mol⁻¹ K⁻¹",digits:2},
- {id:"first-ionization",title:"1st Ionization Enthalpy",kind:"metric",field:"first_ionization_energy_kj_mol",unit:"kJ mol⁻¹",prefix:"IE₁",digits:0},
- {id:"second-ionization",title:"2nd Ionization Enthalpy",kind:"metric",field:"second_ionization_energy_kj_mol",unit:"kJ mol⁻¹",prefix:"IE₂",digits:0},
- {id:"third-ionization",title:"3rd Ionization Enthalpy",kind:"metric",field:"third_ionization_energy_kj_mol",unit:"kJ mol⁻¹",prefix:"IE₃",digits:0},
+ {id:"ionization-enthalpy",title:"Ionization Enthalpy",kind:"metric",unit:"kJ mol⁻¹",digits:0},
  {id:"atomic-mass",title:"Atomic Mass",kind:"metric",field:"standard_atomic_weight",unit:"u",digits:2},
  {id:"aqueous-ionic-mobility",title:"Aqueous Ionic Mobility",kind:"metric",ionicField:"mobility_1e4",unit:"10⁻⁴ cm² V⁻¹ s⁻¹",digits:2},
  {id:"lattice-enthalpy",title:"Lattice Dissociation Enthalpy",kind:"metric",ionicField:"lattice_kJ_mol",unit:"kJ mol⁻¹",digits:0}
 ];
-function activeMode(){return MODE_CYCLE.find(m=>m.id===state.propertyMode)||MODE_CYCLE[0]}
+function activeMode(){const mode=MODE_CYCLE.find(m=>m.id===state.propertyMode)||MODE_CYCLE[0];return mode.id==="ionization-enthalpy"?{...mode,title:"Ionization Enthalpy "+state.ionizationStage}:mode}
 const RADIUS_TYPES=[["empirical","Empirical"],["calculated","Calculated"],["van_der_waals","van der Waals"],["covalent_single","Covalent single"],["covalent_triple","Covalent triple"],["metallic","Metallic"]];
-function metric(e){const m=activeMode();if(m.kind!=="metric")return NaN;const raw=m.ionicField?(e.ionic_properties?.[m.ionicField]):m.id==="atomic-radius"?(e.atomic_radii?.[state.radiusType]?.[0]??(state.radiusType==="empirical"?e.atomic_radius_pm:null)):m.dataField?state.phaseData?.[m.dataField]?.[e.symbol]:m.id==="melting-point"?state.phaseData?.melting_points?.[e.symbol]:m.id==="boiling-point"?state.phaseData?.boiling_points?.[e.symbol]:e[m.field];if(raw==null||raw==="")return NaN;return Number(raw)}
+function metric(e){const m=activeMode();if(m.kind!=="metric")return NaN;const raw=m.id==="ionization-enthalpy"?e["ie"+state.ionizationStage]:m.ionicField?(e.ionic_properties?.[m.ionicField]):m.id==="atomic-radius"?(e.atomic_radii?.[state.radiusType]?.[0]??(state.radiusType==="empirical"?e.atomic_radius_pm:null)):m.dataField?state.phaseData?.[m.dataField]?.[e.symbol]:m.id==="melting-point"?state.phaseData?.melting_points?.[e.symbol]:m.id==="boiling-point"?state.phaseData?.boiling_points?.[e.symbol]:e[m.field];if(raw==null||raw==="")return NaN;return Number(raw)}
 function valid(v){return Number.isFinite(v)}
 function convertKelvin(k){switch(state.temperatureUnit){case"°C":return k-273.15;case"°F":return(k-273.15)*9/5+32;case"°R":return k*9/5;default:return k}}function metricDisplay(v,m){if(!valid(v))return"N/A";if(m.id==="melting-point"||m.id==="boiling-point")return fmt(convertKelvin(v),2)+" "+state.temperatureUnit;return fmt(v,m.digits)}
 function heatStyle(e){const m=activeMode();if(m.kind!=="metric")return"";const values=state.elements.map(metric).filter(valid),v=metric(e);if(!valid(v)||!values.length)return"";const min=Math.min(...values),max=Math.max(...values),t=max===min?.5:(v-min)/(max-min);const hue=210-210*t;return"--heat-bg:hsla("+hue+",78%,22%,.92);--heat-border:hsla("+hue+",88%,54%,.9)"}
@@ -430,8 +428,10 @@ function renderHeatmapLegend(){
  if(m.kind==="temperature"){body+='<div class="phase-legend"><span><i class="solid"></i>Solid</span><span><i class="liquid"></i>Liquid</span><span><i class="gas"></i>Gas</span><span><i class="unknown"></i>Unknown</span></div><div class="heatmap-temperature"><span id="temperature-label">'+fmt(state.temperature,2)+' K</span></div>';}
  else if(m.kind==="metric"){const vals=state.elements.map(metric).filter(valid),min=vals.length?Math.min(...vals):null,max=vals.length?Math.max(...vals):null,value=v=>v==null?"N/A":metricDisplay(v,m);body+='<div class="heatmap-gradient"><span class="heatmap-unit">'+esc(m.unit||"")+'</span></div><div class="heatmap-range"><span>Min<br><b>'+value(min)+'</b></span><span>Max<br><b>'+value(max)+'</b></span></div><div class="heatmap-filter-count">'+(m.id==="entropy-vaporization"?"Values outside 85–88 J mol⁻¹ K⁻¹ are flagged as Trouton-rule deviations.":"")+'</div>';if(m.id==="melting-point"||m.id==="boiling-point")body+='<div class="temperature-unit-controls" role="group" aria-label="Temperature unit">'+["K","°C","°F","°R"].map(u=>'<button type="button" data-temperature-unit="'+u+'" class="'+(state.temperatureUnit===u?"active":"")+'" aria-pressed="'+(state.temperatureUnit===u?"true":"false")+'">'+u+'</button>').join("")+'</div>';if(m.id==="aqueous-ionic-mobility")body+='<div class="heatmap-filter-count">Aqueous limiting mobility at 25 °C and infinite dilution; this is the hydrated-ion mobility dataset.</div>';if(m.id==="lattice-enthalpy")body+='<div class="heatmap-filter-count">Positive dissociation enthalpy of the listed reference compound. Values are compound-specific, not intrinsic elemental properties.</div>';if(m.id==="entropy-vaporization")body+='<div class="trouton-reference">Trouton’s Rule reference band: 85–88 J mol⁻¹ K⁻¹.</div>';}
  else {const count=state.elements.filter(e=>isFiltered(e)).length;body+='<div class="heatmap-filter-count">'+count+' / 118 elements highlighted</div>';}
+ if(m.id==="ionization-enthalpy"){body+='<div class="ionization-stage-control"><label for="ionization-stage-input">STAGE</label><input id="ionization-stage-input" type="number" inputmode="numeric" min="1" max="110" step="1" maxlength="3" value="'+state.ionizationStage+'" aria-label="Ionization enthalpy stage, 1 to 110"></div>'}
  if(m.id==="atomic-radius"){body+='<div class="radius-type-controls" role="group" aria-label="Atomic radius type">'+RADIUS_TYPES.map(item=>'<button type="button" data-radius-type="'+item[0]+'" class="'+(state.radiusType===item[0]?"active":"")+'" aria-pressed="'+(state.radiusType===item[0]?"true":"false")+'">'+item[1]+'</button>').join("")+'</div>';}
  box.classList.remove("hidden");box.innerHTML=body;$("#heatmap-cycle").onclick=()=>updateMode(1);$("#heatmap-back").onclick=()=>updateMode(-1);
+ const stageInput=$("#ionization-stage-input");if(stageInput)stageInput.onchange=()=>{const n=Number(stageInput.value);if(!Number.isInteger(n)||n<1||n>110){stageInput.value=state.ionizationStage;return}state.ionizationStage=n;renderTiles();renderHeatmapLegend()};
  box.querySelectorAll("[data-radius-type]").forEach(button=>button.onclick=()=>{if(state.compareMode)return;state.radiusType=button.dataset.radiusType;renderTiles()});
  box.querySelectorAll("[data-temperature-unit]").forEach(button=>button.onclick=()=>{state.temperatureUnit=button.dataset.temperatureUnit;renderTiles();renderHeatmapLegend()});
 }
@@ -516,8 +516,6 @@ function mergeStaticSources(curated,bowserData){
   put("electronegativity_pauling",b.electronegativity_pauling);
   e.atomic_radii=local.atomic_radii||b.atomic_radii||{};
   put("atomic_radius_pm",b.atomic_radii?.empirical?.[0]);
-  put("first_ionization_energy_kj_mol",ions[0]);
-  put("second_ionization_energy_kj_mol",ions[1]);
   const ea=b.electron_affinity==null?null:Number(b.electron_affinity);
   if(e.electron_affinity_kj_mol==null&&ea!==null)e.electron_affinity_kj_mol=ea;
   if(e.electron_gain_enthalpy_kj_mol==null&&ea!==null)e.electron_gain_enthalpy_kj_mol=-ea;
