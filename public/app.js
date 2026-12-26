@@ -508,7 +508,6 @@ function bind(){
  $("#definitions-open").onclick=()=>{setAppRoute("/definitions");window.PeriodicDefinitions?.open()};
  
  $("#oxide-nature-open").onclick=showOxideNature;
- $("#phase-thermo-open").onclick=()=>{state.propertyMode="melting-point";state.filter="all";renderTiles();renderHeatmapLegend()};
  $("#oxide-search").oninput=renderOxideNature;
  document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>{$("#"+b.dataset.close).classList.add("hidden");if(b.dataset.close==="compare-modal"){state.compare=[];setCompareMode(false)}closeAppRoute()});
  ["compare-modal","trends-modal","oxide-nature-modal"].forEach(id=>$("#"+id).onclick=e=>{if(e.target.id===id){$("#"+id).classList.add("hidden");if(id==="compare-modal"){state.compare=[];setCompareMode(false)}closeAppRoute()}});
