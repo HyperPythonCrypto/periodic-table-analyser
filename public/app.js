@@ -548,7 +548,7 @@ async function init(){
  const phaseResponse=await fetch("/data/elements_states.json");
  if(!phaseResponse.ok)throw Error("Unable to load melting, boiling and phase data ("+phaseResponse.status+").");
  state.phaseData=await phaseResponse.json();
- const trendsResponse=await fetch("/data/trends.json");
+ const trendsResponse=await fetch("/data/trends.json?v=20261226-jee-exceptions-1");
  if(!trendsResponse.ok)throw Error("Unable to load periodic-trend data ("+trendsResponse.status+").");
  let enriched=null,sourceMeta=null;
  try{
