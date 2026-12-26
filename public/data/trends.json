@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Periodic Trends — JEE Advanced & NCERT",
     "scope": "Definitions, causes, standard orders, exceptions and exam traps",
-    "note": "Electron-gain enthalpy is negative for exothermic addition; electron affinity is often quoted as the positive energy released. Radius orders depend on the radius convention. Unknown superheavy-element measurements remain null. Successive ionisation exceptions must be analysed from the configuration of X⁺, X²⁺, etc., immediately before each removal."
+    "note": "Electron-gain enthalpy is negative for exothermic addition; electron affinity is often quoted as the positive energy released. Radius orders depend on the radius convention. Unknown superheavy-element measurements remain null. Successive ionisation exceptions must be analysed from the configuration of X⁺, X²⁺, etc., immediately before each removal. Additional cautions: compare radii only under a consistent radius convention and coordination; transition-metal trends can be irregular; second electron addition to an anion is generally endothermic."
   },
   "categories": [
     {
@@ -48,9 +48,9 @@
             "In",
             "Tl"
           ],
-          "order": "B < Al ≲ Ga < In ≈ Tl (convention dependent)",
-          "explanation": "Poor shielding by intervening d and f electrons modifies the smooth down-group increase. Ga is not universally smaller than Al: common empirical/covalent data place it slightly larger or nearly equal; 5d contraction also limits the In-to-Tl increase.",
-          "exam_trap": "The strict order B < Ga < Al < In < Tl is not universal; state the radius convention and use consistent data."
+          "order": "Metallic radii: Al > Ga < In < Tl; covalent radii: B < Al ≈ Ga < In < Tl (representative values)",
+          "explanation": "There is no single convention-independent Group 13 atomic-radius order. In commonly tabulated metallic/empirical data, Ga is smaller than Al because the intervening 3d electrons shield poorly (d-block contraction). In covalent-radius datasets, Al and Ga are very close and Ga may be slightly larger. The increase from In to Tl is also moderated by lanthanide contraction and relativistic effects. Always compare values from the same radius definition and coordination/bonding convention.",
+          "exam_trap": "Never quote one strict Group 13 order without naming the radius convention. In particular, Ga < Al is found in common metallic/empirical radii, whereas covalent-radius tables can give Al ≈ Ga or Ga slightly larger."
         },
         {
           "title": "Isoelectronic ionic series",
@@ -90,6 +90,49 @@
           "order": "N³⁻ > O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺",
           "explanation": "All six ions contain 10 electrons, so they are isoelectronic. Their nuclear charges increase from N (Z = 7) to Al (Z = 13). With the same number of electrons, the species with the greater nuclear charge attracts the electron cloud more strongly and has the smaller radius. Thus N³⁻ is largest and Al³⁺ is smallest.",
           "exam_trap": "First confirm that the species are isoelectronic. Then compare proton number: radius decreases as Z increases. Do not reverse the order by comparing ionic charges alone."
+        },
+        {
+          "title": "Small variation across the 3d transition series",
+          "elements": [
+            "Sc",
+            "Ti",
+            "V",
+            "Cr",
+            "Mn",
+            "Fe",
+            "Co",
+            "Ni",
+            "Cu",
+            "Zn"
+          ],
+          "order": "Radii generally contract from Sc towards the middle, then vary only slightly; the exact sequence depends on the radius definition.",
+          "explanation": "Across the 3d series, nuclear charge increases while added electrons enter the (n−1)d subshell. The d electrons provide some shielding, so the contraction is modest. After the middle of the series, competing electron–electron repulsion and subshell filling make the radii change only slightly; the trend is not a perfectly smooth decrease.",
+          "exam_trap": "Do not apply the simple s/p-block radius trend mechanically to transition elements. State whether the data are metallic, covalent or another radius type."
+        },
+        {
+          "title": "Radius decreases with increasing positive charge",
+          "elements": [
+            "Fe",
+            "Fe²⁺",
+            "Fe³⁺"
+          ],
+          "order": "Fe³⁺ < Fe²⁺ < Fe (for comparable coordination and radius convention)",
+          "explanation": "Removing electrons reduces electron–electron repulsion and often removes the outermost shell or reduces its occupation. The same nuclear charge then attracts fewer electrons more strongly, so the cation is smaller than its atom; a more highly charged cation is generally smaller still.",
+          "exam_trap": "Compare the same element and, for ionic radii, the same coordination number. Do not compare unrelated ions using charge alone."
+        },
+        {
+          "title": "Diagonal relationship",
+          "elements": [
+            "Li",
+            "Mg",
+            "Be",
+            "Al",
+            "B",
+            "Si"
+          ],
+          "order": "Important diagonal pairs: Li ↔ Mg; Be ↔ Al; B ↔ Si",
+          "explanation": "A second-period element and the element diagonally below it in the next group can have similar ionic/atomic size, charge density and electronegativity. These similarities produce related chemical behaviour. Examples include Li and Mg forming nitrides, Be and Al showing amphoteric oxide/hydroxide chemistry and covalent character, and B and Si forming hard, high-melting covalent network solids.",
+          "exam_trap": "Diagonal relationship is a similarity, not identity. Learn characteristic examples and compare the relevant compounds rather than assuming every property is the same."
         }
       ]
     },
@@ -228,6 +271,20 @@
           "order": "IE₃(Mn) > IE₃(Fe)",
           "explanation": "Mn is [Ar]3d⁵4s². After losing two 4s electrons, Mn²⁺ is [Ar]3d⁵; its third ionisation removes an electron from this stable half-filled 3d⁵ subshell. Fe is [Ar]3d⁶4s². Fe²⁺ is [Ar]3d⁶; its third ionisation removes one 3d electron to form Fe³⁺ = [Ar]3d⁵, attaining the stable half-filled arrangement. Thus the third electron is harder to remove from Mn²⁺ than from Fe²⁺.",
           "exam_trap": "IE₃ means removal from X²⁺, not from the neutral atom. Compare Mn²⁺ and Fe²⁺ configurations—not just Mn and Fe."
+        },
+        {
+          "title": "Transition-metal ionisation enthalpies down a group",
+          "elements": [
+            "Ti",
+            "Zr",
+            "Hf",
+            "V",
+            "Nb",
+            "Ta"
+          ],
+          "order": "4d and 5d congeners often have comparable or higher ionisation enthalpies than expected from a simple down-group decrease; no universal strict order applies.",
+          "explanation": "The usual down-group increase in size and shielding tends to lower ionisation enthalpy. In transition-metal groups, however, d- and f-electron shielding is imperfect, and lanthanide contraction makes many 5d atoms similar in size to their 4d congeners. Subshell energies and relativistic effects further modify the values. Consequently, trends are irregular and must be checked for the particular group and ionisation stage.",
+          "exam_trap": "Do not memorise 'ionisation enthalpy always increases down a transition-metal group'. Use the actual group and data; Zr–Hf and Nb–Ta are especially close-size pairs."
         }
       ]
     },
@@ -308,6 +365,20 @@
           "order": "Electron addition to N is particularly unfavourable within Group 15",
           "explanation": "Nitrogen has the compact 1s² 2s² 2p³ configuration, with one electron in each 2p orbital. Adding an electron forces pairing in a 2p orbital, increasing electron–electron repulsion and disturbing the half-filled arrangement. The compact 2p shell also gives strong repulsion to the incoming electron. Consequently, nitrogen has an unusually unfavourable (less negative, and conventionally positive) electron-gain enthalpy compared with the heavier members of Group 15.",
           "exam_trap": "Do not say nitrogen has zero electron-gain enthalpy. Also distinguish the sign of ΔegH from electron affinity, which is often quoted as positive energy released."
+        },
+        {
+          "title": "Second electron-gain enthalpy is endothermic",
+          "elements": [
+            "O",
+            "O⁻",
+            "O²⁻",
+            "S",
+            "S⁻",
+            "S²⁻"
+          ],
+          "order": "X⁻(g) + e⁻ → X²⁻(g) is endothermic (ΔegH₂ > 0)",
+          "explanation": "The first electron is added to a neutral atom, but the second is added to an already negatively charged ion. The incoming electron is repelled by the anion, so energy must be supplied. For oxygen, the second electron-gain enthalpy is strongly positive. In ionic solids, lattice enthalpy can compensate for this energetic cost and help stabilise salts containing O²⁻.",
+          "exam_trap": "Do not conclude that O²⁻ cannot exist because its second electron-gain step is endothermic. Consider the full Born–Haber cycle and lattice enthalpy."
         }
       ]
     },
@@ -364,6 +435,17 @@
           "order": "Electronegativity is an effective bonding concept",
           "explanation": "Hybridisation, oxidation state and bonding partners can alter effective attraction for shared electrons. Pauling values are useful comparative constants, but advanced treatments may use environment-dependent values.",
           "exam_trap": "Do not use electronegativity as a direct substitute for an isolated-atom ionisation energy."
+        },
+        {
+          "title": "Hybridisation affects effective electronegativity",
+          "elements": [
+            "C",
+            "N",
+            "O"
+          ],
+          "order": "For the same element in comparable bonding environments: sp > sp² > sp³ (effective electronegativity)",
+          "explanation": "An orbital with greater s-character holds electron density closer to the nucleus. Therefore, for a given element, an sp-hybridised atom generally attracts bonding electron density more strongly than an sp²- or sp³-hybridised atom. This is an environment-dependent refinement; tabulated Pauling electronegativity values are usually element-level reference values.",
+          "exam_trap": "Do not treat electronegativity as an immutable isolated-atom constant in every advanced bonding question. Check hybridisation and the scale or definition being used."
         }
       ]
     },
