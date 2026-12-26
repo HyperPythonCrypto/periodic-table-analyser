@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Periodic Trends — JEE Advanced & NCERT",
     "scope": "Definitions, causes, standard orders, exceptions and exam traps",
-    "note": "Electron-gain enthalpy is negative for exothermic addition; electron affinity is often quoted as the positive energy released. Radius orders depend on the radius convention. Unknown superheavy-element measurements remain null."
+    "note": "Electron-gain enthalpy is negative for exothermic addition; electron affinity is often quoted as the positive energy released. Radius orders depend on the radius convention. Unknown superheavy-element measurements remain null. Successive ionisation exceptions must be analysed from the configuration of X⁺, X²⁺, etc., immediately before each removal."
   },
   "categories": [
     {
@@ -76,6 +76,20 @@
           "order": "Zr ≈ Hf; Nb ≈ Ta",
           "explanation": "The 4f electrons shield poorly across the lanthanoids, increasing effective nuclear charge and contracting the 5d atoms. This lanthanide contraction makes Hf unexpectedly close in size to Zr and Ta close to Nb.",
           "exam_trap": "This is a key consequence of lanthanide contraction, not identical period placement."
+        },
+        {
+          "title": "Extended isoelectronic ionic series",
+          "elements": [
+            "N³⁻",
+            "O²⁻",
+            "F⁻",
+            "Na⁺",
+            "Mg²⁺",
+            "Al³⁺"
+          ],
+          "order": "N³⁻ > O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺",
+          "explanation": "All six ions contain 10 electrons, so they are isoelectronic. Their nuclear charges increase from N (Z = 7) to Al (Z = 13). With the same number of electrons, the species with the greater nuclear charge attracts the electron cloud more strongly and has the smaller radius. Thus N³⁻ is largest and Al³⁺ is smallest.",
+          "exam_trap": "First confirm that the species are isoelectronic. Then compare proton number: radius decreases as Z increases. Do not reverse the order by comparing ionic charges alone."
         }
       ]
     },
@@ -164,6 +178,56 @@
           "order": "C > Si > Ge > Pb > Sn",
           "explanation": "The general down-group decrease reflects larger size and shielding. Poor d/f shielding and relativistic stabilisation of the 6s² pair make Pb's IE₁ slightly greater than Sn's, reversing the simple monotonic expectation.",
           "exam_trap": "The Pb/Sn reversal is small; do not infer all heavy-element orders from radius alone."
+        },
+        {
+          "title": "Second ionisation enthalpy: B > C",
+          "elements": [
+            "B",
+            "C"
+          ],
+          "order": "IE₂(B) > IE₂(C)",
+          "explanation": "B has configuration 1s² 2s² 2p¹. After losing one electron, B⁺ is 1s² 2s², a filled 2s subshell. Removing the next electron therefore breaks this relatively stable 2s² arrangement. C is 1s² 2s² 2p²; after its first ionisation, C⁺ is 1s² 2s² 2p¹. Its second electron is removed from the higher-energy, less penetrating 2p subshell. Hence IE₂(B) is greater than IE₂(C), even though carbon has the higher nuclear charge.",
+          "exam_trap": "For successive ionisation enthalpies, compare the configurations of the ions immediately before the electron is removed—not just the neutral atoms. This B/C comparison was tested in JEE Advanced 2026."
+        },
+        {
+          "title": "Second ionisation enthalpy: Na ≫ Mg",
+          "elements": [
+            "Na",
+            "Mg"
+          ],
+          "order": "IE₂(Na) ≫ IE₂(Mg)",
+          "explanation": "Na is [Ne]3s¹. After its first ionisation, Na⁺ becomes [Ne], a noble-gas configuration. IE₂ would remove an electron from the stable n = 2 core. Mg is [Ne]3s²; Mg⁺ is [Ne]3s¹, so its second ionisation removes the remaining 3s valence electron and produces Mg²⁺ = [Ne]. Removing a core electron from Na⁺ requires far more energy than removing the second valence electron from Mg⁺.",
+          "exam_trap": "A very large jump occurs when ionisation starts removing an electron from a closed inner shell. Do not confuse IE₂(Na) with IE₂(Mg)."
+        },
+        {
+          "title": "Second ionisation enthalpy: O > F",
+          "elements": [
+            "O",
+            "F"
+          ],
+          "order": "IE₂(O) > IE₂(F)",
+          "explanation": "O is 1s² 2s² 2p⁴; O⁺ is 2p³, a half-filled p subshell. F is 1s² 2s² 2p⁵; F⁺ is 2p⁴, with one paired p orbital. Removing an electron from F⁺ relieves paired-electron repulsion and forms the half-filled 2p³ arrangement. In O⁺, the electron must be removed from the relatively stable half-filled 2p³ subshell. Therefore IE₂(O) is greater than IE₂(F).",
+          "exam_trap": "The first-ionisation trend and the second-ionisation trend need not follow the same order. Write the cation configurations before deciding."
+        },
+        {
+          "title": "Second ionisation enthalpy: Cr > Mn",
+          "elements": [
+            "Cr",
+            "Mn"
+          ],
+          "order": "IE₂(Cr) > IE₂(Mn)",
+          "explanation": "Cr is [Ar]3d⁵4s¹. Its first ionisation removes the 4s electron, giving Cr⁺ = [Ar]3d⁵, a stable half-filled d subshell. The second ionisation must remove a 3d electron from this arrangement. Mn is [Ar]3d⁵4s²; after its first ionisation, Mn⁺ = [Ar]3d⁵4s¹, and the second ionisation removes the remaining 4s electron to give Mn²⁺ = [Ar]3d⁵. Removing a 4s electron from Mn⁺ is easier than removing a 3d electron from Cr⁺.",
+          "exam_trap": "For transition metals, 4s electrons are removed before 3d electrons during ionisation. Determine the cation configuration at each stage."
+        },
+        {
+          "title": "Third ionisation enthalpy: Mn > Fe",
+          "elements": [
+            "Mn",
+            "Fe"
+          ],
+          "order": "IE₃(Mn) > IE₃(Fe)",
+          "explanation": "Mn is [Ar]3d⁵4s². After losing two 4s electrons, Mn²⁺ is [Ar]3d⁵; its third ionisation removes an electron from this stable half-filled 3d⁵ subshell. Fe is [Ar]3d⁶4s². Fe²⁺ is [Ar]3d⁶; its third ionisation removes one 3d electron to form Fe³⁺ = [Ar]3d⁵, attaining the stable half-filled arrangement. Thus the third electron is harder to remove from Mn²⁺ than from Fe²⁺.",
+          "exam_trap": "IE₃ means removal from X²⁺, not from the neutral atom. Compare Mn²⁺ and Fe²⁺ configurations—not just Mn and Fe."
         }
       ]
     },
@@ -231,6 +295,19 @@
           "order": "Closed-shell electron addition is generally endothermic",
           "explanation": "An extra electron in a noble gas must enter a new, higher principal shell beyond the closed valence shell. This is generally energetically unfavourable in the gas phase.",
           "exam_trap": "A blank noble-gas value is not zero."
+        },
+        {
+          "title": "Nitrogen: half-filled subshell exception",
+          "elements": [
+            "N",
+            "P",
+            "As",
+            "Sb",
+            "Bi"
+          ],
+          "order": "Electron addition to N is particularly unfavourable within Group 15",
+          "explanation": "Nitrogen has the compact 1s² 2s² 2p³ configuration, with one electron in each 2p orbital. Adding an electron forces pairing in a 2p orbital, increasing electron–electron repulsion and disturbing the half-filled arrangement. The compact 2p shell also gives strong repulsion to the incoming electron. Consequently, nitrogen has an unusually unfavourable (less negative, and conventionally positive) electron-gain enthalpy compared with the heavier members of Group 15.",
+          "exam_trap": "Do not say nitrogen has zero electron-gain enthalpy. Also distinguish the sign of ΔegH from electron affinity, which is often quoted as positive energy released."
         }
       ]
     },
