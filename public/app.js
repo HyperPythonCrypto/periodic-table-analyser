@@ -336,7 +336,7 @@ function renderBondEnthalpyTable(){
 function renderTrends(){
  renderExamQuickFilters();
  const cats=state.trends.categories.filter(c=>state.trendFilter==="all"||c.id===state.trendFilter);
- $("#trend-filters").innerHTML='<button data-id="all">All Topics</button>'+state.trends.categories.map(c=>'<button data-id="'+esc(c.id)+'">'+esc(c.title)+'</button>').join("");
+ $("#trend-filters").innerHTML='<button data-id="all">All Topics</button>'+state.trends.categories.map(c=>'<button data-id="'+esc(c.id)+'">'+esc(c.title)+'</button>').join("")+'<button data-id="bond-enthalpy">Bond Enthalpy</button>';
  $("#trend-filters").querySelectorAll("button").forEach(b=>{
   b.classList.toggle("active",b.dataset.id===state.trendFilter);
   b.onclick=()=>{state.trendFilter=b.dataset.id;renderTrends()};
@@ -347,7 +347,7 @@ function renderTrends(){
    return '<tr><th scope="row" class="trend-table-topic">'+esc(a.title||"Periodic trend")+'</th><td class="trend-table-order">'+(a.order?esc(a.order):"—")+'</td><td>'+esc(a.explanation||"—")+'</td><td class="trend-table-trap">'+(a.exam_trap?'<b>EXAM TRAP</b><br>'+esc(a.exam_trap):"—")+'</td><td class="trend-table-elements">'+(elements||"—")+'</td></tr>';
   }).join("");
   return '<section class="trend-category" style="--accent:var(--'+esc(c.accent||"yellow")+')"><h2>'+esc(c.title)+'</h2><p class="trend-definition">'+esc(c.definition||"")+'</p><div class="trend-table-wrap" role="region" aria-label="'+esc(c.title)+' trend table" tabindex="0"><table class="trend-table"><thead><tr><th scope="col">Trend / exception</th><th scope="col">Order / sequence</th><th scope="col">Explanation</th><th scope="col">Exam trap</th><th scope="col">Elements</th></tr></thead><tbody>'+ (rows||'<tr><td colspan="5">No trend entries are available in this category.</td></tr>')+'</tbody></table></div></section>';
- }).join("")+(state.trendFilter==="all"?renderBondEnthalpyTable():"");
+ }).join("")+((state.trendFilter==="all"||state.trendFilter==="bond-enthalpy")?renderBondEnthalpyTable():"");
  renderMath($("#trend-content"));
  $("#trend-content").querySelectorAll("[data-symbol]").forEach(b=>b.onclick=()=>{
   const e=state.elements.find(x=>x.symbol===b.dataset.symbol);
