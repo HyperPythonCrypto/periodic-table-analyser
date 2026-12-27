@@ -495,7 +495,7 @@ function bind(){
   try{localStorage.setItem("pta-inverted-theme",invertedTheme?"1":"0")}catch(_){}
  };
  $("#search-open").onclick=()=>{if(state.compareMode)return;$("#search-dock").classList.contains("expanded")?closeSearch():openSearch()};
- $("#ask-doubt-launcher").onclick=()=>{if(state.compareMode)return;const e=state.selected||state.preview;if(e){state.selected=e;const tile=document.querySelector('.element-tile[data-z="'+e.atomic_number+'"]');renderInspector(e,tile)}state.chatHistory=[];showChat()};$("#doubt-close").onclick=closeDoubt;$("#doubt-modal").addEventListener("click",e=>{if(e.target.closest("[data-close-doubt]"))closeDoubt()});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#doubt-modal").classList.contains("hidden"))closeDoubt();if(e.key==="Escape"&&!$("#tool-menu").classList.contains("collapsed"))$("#tool-menu-toggle").click()});
+ $("#ask-doubt-launcher").onclick=()=>{if(state.compareMode)return;const e=state.selected||state.preview;if(e){state.selected=e;const tile=document.querySelector('.element-tile[data-z="'+e.atomic_number+'"]');renderInspector(e,tile)}state.chatHistory=[];showChat()};$("#doubt-close").onclick=closeDoubt;$("#doubt-modal").addEventListener("click",e=>{if(e.target.closest("[data-close-doubt]"))closeDoubt()});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#doubt-modal").classList.contains("hidden"))closeDoubt();if(e.key==="Escape"&&!$("#block-analysis-modal").classList.contains("hidden"))$("#block-analysis-modal").classList.add("hidden");if(e.key==="Escape"&&!$("#tool-menu").classList.contains("collapsed"))$("#tool-menu-toggle").click()});
  installButtonMotion();
  $("#element-search").oninput=()=>{searchSuggestionIndex=-1;updateSearchSuggestions();if(!state.compareMode)renderTiles()};
  $("#element-search").onkeydown=e=>{if(e.key==="ArrowDown"||e.key==="ArrowUp"){const q=e.target.value.trim().toLowerCase(),matches=state.elements.filter(x=>[x.name,x.symbol,String(x.atomic_number)].some(v=>String(v).toLowerCase().includes(q))).slice(0,8);if(matches.length){e.preventDefault();searchSuggestionIndex=(searchSuggestionIndex+(e.key==="ArrowDown"?1:-1)+matches.length)%matches.length;updateSearchSuggestions()}return}if(e.key==="Enter"){const q=e.target.value.trim().toLowerCase(),matches=state.elements.filter(x=>[x.name,x.symbol,String(x.atomic_number)].some(v=>String(v).toLowerCase().includes(q))).slice(0,8),match=searchSuggestionIndex>=0?matches[searchSuggestionIndex]:state.elements.find(x=>[x.name,x.symbol,String(x.atomic_number)].some(v=>String(v).toLowerCase()===q))||matches[0];if(match){closeSearch();selectElement(match)}}};
@@ -508,9 +508,10 @@ function bind(){
  $("#definitions-open").onclick=()=>{setAppRoute("/definitions");window.PeriodicDefinitions?.open()};
  
  $("#oxide-nature-open").onclick=showOxideNature;
+ $("#block-analysis-open").onclick=()=>{$("#block-analysis-modal").classList.remove("hidden");};
  $("#oxide-search").oninput=renderOxideNature;
  document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>{$("#"+b.dataset.close).classList.add("hidden");if(b.dataset.close==="compare-modal"){state.compare=[];setCompareMode(false)}closeAppRoute()});
- ["compare-modal","trends-modal","oxide-nature-modal"].forEach(id=>$("#"+id).onclick=e=>{if(e.target.id===id){$("#"+id).classList.add("hidden");if(id==="compare-modal"){state.compare=[];setCompareMode(false)}closeAppRoute()}});
+ ["compare-modal","trends-modal","oxide-nature-modal","block-analysis-modal"].forEach(id=>$("#"+id).onclick=e=>{if(e.target.id===id){$("#"+id).classList.add("hidden");if(id==="compare-modal"){state.compare=[];setCompareMode(false)}closeAppRoute()}});
  $("#compare-reset").onclick=()=>{state.compare=[];setAppRoute("/compare");$("#compare-modal").classList.add("hidden");$("#compare-finish").classList.add("hidden");$("#compare-finish").disabled=true;setCompareMode(true);$("#compare-banner-text").textContent="0 of 5 selected · select at least 2 elements";$("#compare-banner").classList.remove("hidden")};
  document.addEventListener("keydown",e=>{
   const typing=/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.target.isContentEditable;
