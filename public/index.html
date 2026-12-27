@@ -151,6 +151,7 @@
   <button id="compare-open" class="tool-menu-button compare" type="button">Compare</button>
   <button id="trends-open" class="tool-menu-button trends" type="button">Trends</button>
   <button id="oxide-nature-open" class="tool-menu-button oxides" type="button">Oxide Nature</button>
+  <button id="block-analysis-open" class="tool-menu-button block-analysis" type="button">Block Analysis</button>
  </div>
 </nav>
 <button id="tool-menu-toggle" class="tool-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" title="Open menu"><svg class="command-icon command-menu-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M3 5h18M3 12h18M3 19h18"></path></svg></button>
@@ -201,6 +202,24 @@
 <section id="compare-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Compare elements"><div class="modal-card compare-card"><header class="modal-header"><h2>Compare Elements</h2><button data-close="compare-modal" class="close-button">×</button></header><p class="modal-hint" id="compare-hint">Select two elements from the periodic table.</p><div id="compare-content"></div><button id="compare-reset" class="secondary-button">Choose another pair</button></div></section>
 <section id="trends-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Periodic trends"><div class="modal-card trends-card"><header class="modal-header"><h2>Periodic Trends · JEE / NCERT</h2><button data-close="trends-modal" class="close-button">×</button></header><nav id="trend-filters" class="trend-filters"></nav><section id="exam-quick-filters" class="exam-quick-filters"></section><div id="trend-content" class="trend-content"></div></div></section>
 
+
+<section id="block-analysis-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Periodic table block analysis">
+ <div class="modal-card block-analysis-card">
+  <header class="modal-header"><div><h2>Block Analysis</h2><p class="modal-hint">General valence-shell patterns, group ranges and important electronic-configuration exceptions.</p></div><button data-close="block-analysis-modal" class="close-button" aria-label="Close block analysis">×</button></header>
+  <div class="block-analysis-scroll" tabindex="0">
+   <table class="block-analysis-table">
+    <thead><tr><th>Block</th><th>Groups</th><th>General electronic configuration</th><th>Key exceptions &amp; notes</th></tr></thead>
+    <tbody>
+     <tr><th scope="row"><span class="block-tag s">s-block</span></th><td>1–2</td><td><span class="config">ns<sup>1–2</sup></span></td><td><strong>Helium (He)</strong> is <span class="config">1s<sup>2</sup></span> (electronically s-block, though placed in Group 18).</td></tr>
+     <tr><th scope="row"><span class="block-tag p">p-block</span></th><td>13–18</td><td><span class="config">ns<sup>2</sup> np<sup>1–6</sup></span></td><td><strong>Helium (He)</strong> lacks p-electrons (<span class="config">1s<sup>2</sup></span>). For Periods 4–7, inner <span class="config">(n−1)d<sup>10</sup></span> and <span class="config">(n−2)f<sup>14</sup></span> cores may lie beneath the valence configuration.</td></tr>
+     <tr><th scope="row"><span class="block-tag d">d-block</span></th><td>3–12</td><td><span class="config">(n−1)d<sup>1–10</sup> ns<sup>0–2</sup></span></td><td><strong>Palladium (Pd, Z = 46)</strong> has <span class="config">4d<sup>10</sup> 5s<sup>0</sup></span>, the notable <span class="config">ns<sup>0</sup></span> case. Configurations with <span class="config">ns<sup>1</sup></span> include <strong>Cr, Cu, Nb, Mo, Ru, Rh, Ag, Pt and Au</strong>.</td></tr>
+     <tr><th scope="row"><span class="block-tag f">f-block</span></th><td>Lanthanoids &amp; Actinoids</td><td><span class="config">(n−2)f<sup>1–14</sup> (n−1)d<sup>0–1</sup> ns<sup>2</sup></span></td><td><strong>Thorium (Th, Z = 90)</strong> has <span class="config">5f<sup>0</sup> 6d<sup>2</sup> 7s<sup>2</sup></span>, an important d-electron exception. <strong>Lawrencium (Lr, Z = 103)</strong>: experimentally reported <span class="config">5f<sup>14</sup> 7s<sup>2</sup> 7p<sup>1</sup></span>; NCERT convention gives <span class="config">5f<sup>14</sup> 6d<sup>1</sup> 7s<sup>2</sup></span>.</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="block-analysis-footnote">These are general patterns, not universal filling rules. Actual ground-state configurations can deviate because subshell energies are close and electron–electron interactions matter.</p>
+ </div>
+</section>
 <section id="oxide-nature-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Oxide nature of elements">
  <div class="modal-card oxide-modal-card">
   <header class="modal-header"><div><h2>Oxide Nature</h2><p class="modal-hint">Oxides and their acid–base character across the periodic table.</p></div><button data-close="oxide-nature-modal" class="close-button" aria-label="Close oxide nature dialog">×</button></header>
