@@ -522,6 +522,7 @@ function bind(){
   const plainKey=!typing&&!state.compareMode&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!modalOpen&&!helpOpen;
   if(e.key==="?"&&!typing&&!state.compareMode&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!modalOpen){e.preventDefault();$("#keyboard-help").classList.toggle("hidden");return}
   if(e.key==="Escape"&&!$("#keyboard-help").classList.contains("hidden")){$("#keyboard-help").classList.add("hidden");return}
+  if(plainKey&&e.key.toLowerCase()==="b"){e.preventDefault();$("#block-analysis-modal").classList.remove("hidden");return}
   if(plainKey&&["a","s","p","d","f"].includes(e.key.toLowerCase())){e.preventDefault();state.blockFilter=e.key.toLowerCase()==="a"?"all":e.key.toLowerCase();document.querySelectorAll("#block-selector [data-block-filter]").forEach(b=>{const active=b.dataset.blockFilter===state.blockFilter;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active))});renderTiles();return}
   if(plainKey&&e.key.toLowerCase()==="m"){e.preventDefault();$("#tool-menu-toggle").click();return}
   if(plainKey&&e.key.toLowerCase()==="c"){e.preventDefault();$("#compare-open").click();return}
