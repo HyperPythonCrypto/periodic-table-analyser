@@ -67,7 +67,7 @@ const RADIUS_LABELS={standard:"Standard",covalent:"Covalent",metallic:"Metallic"
 function radiusNumber(e,mode=state.radiusType){const raw=e?.[RADIUS_FIELDS[mode]||RADIUS_FIELDS.standard];return raw==null||raw===""||!Number.isFinite(Number(raw))?null:Number(raw)}
 function radiusTypeLabel(e,mode="standard"){if(mode!=="standard")return radiusNumber(e,mode)==null?"Unmeasured":RADIUS_LABELS[mode];const raw=String(e?.atomic_radius_type||"").trim();if(radiusNumber(e,"standard")==null||!raw||/unmeasured/i.test(raw))return "Unmeasured";const key=raw.toLowerCase();return key.includes("van der waals")?"van der Waals":key.charAt(0).toUpperCase()+key.slice(1)}
 function radiusDisplay(e,mode=state.radiusType){const n=radiusNumber(e,mode);return n==null?"N/M":fmt(n,0)+" pm"}
-function metric(e){const m=activeMode();if(m.kind!=="metric")return NaN;if(m.id==="atomic-radius"){const value=radiusNumber(e);return value==null?NaN:value}const raw=m.id==="ionization-enthalpy"?e["ie"+state.ionizationStage]:m.ionicField?(e.ionic_properties?.[m.ionicField]):m.dataField?state.phaseData?.[m.dataField]?.[e.symbol]:m.id==="melting-point"?state.phaseData?.melting_points?.[e.symbol]:m.id==="boiling-point"?state.phaseData?.boiling_points?.[e.symbol]:e[m.field];if(raw==null||raw==="")return NaN;const value=Number(raw);return Number.isFinite(value)?value:NaN}
+function metric(e){const m=activeMode();if(m.kind!=="metric")return NaN;if(m.id==="atomic-radius"){const value=radiusNumber(e);return value==null?NaN:value}const raw=m.id==="ionization-enthalpy"?(e.ionization_energies_kj_mol?.[state.ionizationStage-1]??null):m.ionicField?(e.ionic_properties?.[m.ionicField]):m.dataField?state.phaseData?.[m.dataField]?.[e.symbol]:m.id==="melting-point"?state.phaseData?.melting_points?.[e.symbol]:m.id==="boiling-point"?state.phaseData?.boiling_points?.[e.symbol]:e[m.field];if(raw==null||raw==="")return NaN;const value=Number(raw);return Number.isFinite(value)?value:NaN}
 function valid(v){return Number.isFinite(v)}
 function convertKelvin(k){switch(state.temperatureUnit){case"°C":return k-273.15;case"°F":return(k-273.15)*9/5+32;case"°R":return k*9/5;default:return k}}function metricDisplay(v,m){if(!valid(v))return"N/A";if(m.id==="melting-point"||m.id==="boiling-point")return fmt(convertKelvin(v),2)+" "+state.temperatureUnit;return fmt(v,m.digits)}
 function heatStyle(e){const m=activeMode();if(m.kind!=="metric")return"";const values=state.elements.map(metric).filter(valid),v=metric(e);if(!valid(v)||!values.length)return"";const min=Math.min(...values),max=Math.max(...values),t=max===min?.5:(v-min)/(max-min);const hue=210-210*t;return"--heat-bg:hsla("+hue+",78%,22%,.92);--heat-border:hsla("+hue+",88%,54%,.9)"}
@@ -243,9 +243,9 @@ function renderInspector(e,tile){
  const atomicRows=[
   cardProperty('Category',category(e).name),
   cardProperty('Atomic weight',e.standard_atomic_weight==null?'':fmt(e.standard_atomic_weight,5)+' u'),
-  cardProperty('IE₁',e.first_ionization_energy_kj_mol==null?'':fmt(e.first_ionization_energy_kj_mol,2)+' kJ mol⁻¹'),
-  cardProperty('IE₂',e.second_ionization_energy_kj_mol==null?'':fmt(e.second_ionization_energy_kj_mol,2)+' kJ mol⁻¹'),
-  cardProperty('IE₃',e.third_ionization_energy_kj_mol!=null?fmt(e.third_ionization_energy_kj_mol,2)+' kJ mol⁻¹':(e.ionization_energies?.[2]!=null?fmt(e.ionization_energies[2],2)+' kJ mol⁻¹':'')),
+  cardProperty('IE₁',e.ionization_energies_kj_mol?.[0]==null?'':fmt(e.ionization_energies_kj_mol[0],2)+' kJ mol⁻¹'),
+  cardProperty('IE₂',e.ionization_energies_kj_mol?.[1]==null?'':fmt(e.ionization_energies_kj_mol[1],2)+' kJ mol⁻¹'),
+  cardProperty('IE₃',e.ionization_energies_kj_mol?.[2]==null?'':fmt(e.ionization_energies_kj_mol[2],2)+' kJ mol⁻¹'),
   cardProperty('Electron-gain enthalpy · ΔegH',e.electron_gain_enthalpy_kj_mol==null?'':fmt(e.electron_gain_enthalpy_kj_mol,2)+' kJ mol⁻¹'),
   cardProperty('Electron affinity · energy released',e.electron_affinity_kj_mol==null?'':fmt(e.electron_affinity_kj_mol,2)+' kJ mol⁻¹'),
   cardProperty('Electronegativity (Pauling)',e.electronegativity_pauling==null?'':fmt(e.electronegativity_pauling,2)),
@@ -553,20 +553,18 @@ function renderOxideNature(){
 }
 function showOxideNature(updateRoute=true){if(updateRoute)setAppRoute("/oxide-nature");$("#oxide-nature-modal").classList.remove("hidden");renderOxideNature()}
 
-function mergeStaticSources(curated,bowserData){
- const byZ=new Map((bowserData?.elements||[]).filter(x=>Number(x.number)>=1&&Number(x.number)<=118).map(x=>[Number(x.number),x]));
+function mergeStaticSources(curated){
  return curated.filter(e=>Number(e.atomic_number)>=1&&Number(e.atomic_number)<=118).map(local=>{
-  const b=byZ.get(Number(local.atomic_number))||{},e={...b,...local},ions=b.ionization_energies||[];
-  const put=(key,value)=>{if((e[key]===null||e[key]===undefined||e[key]==="")&&value!==null&&value!==undefined&&value!=="")e[key]=value};
-  e.atomic_mass=Number(local.atomic_mass??local.standard_atomic_weight??b.atomic_mass);
-  e.standard_atomic_weight=Number(local.standard_atomic_weight??local.atomic_mass??b.atomic_mass);
-  put("actual_electronic_configuration",b.electron_configuration_semantic||b.electron_configuration);
-  put("electronegativity_pauling",b.electronegativity_pauling);
-  const ea=b.electron_affinity==null?null:Number(b.electron_affinity);
-  if(e.electron_affinity_kj_mol==null&&ea!==null)e.electron_affinity_kj_mol=ea;
-  if(e.electron_gain_enthalpy_kj_mol==null&&ea!==null)e.electron_gain_enthalpy_kj_mol=-ea;
-  put("melting_point_k",b.melt);put("boiling_point_k",b.boil);put("shells",b.shells);
-  e.data_sources={curated:"Repository JEE dataset",bowserinator:b.number?"Local Bowserinator JSON":null};
+  const e={...local};
+  e.atomic_mass=Number(local.atomic_mass??local.standard_atomic_weight);
+  e.standard_atomic_weight=Number(local.standard_atomic_weight??local.atomic_mass);
+  const ions=Array.isArray(local.ionization_energies_kj_mol)?local.ionization_energies_kj_mol:[];
+  e.ionization_energies=ions.slice();
+  for(let i=0;i<ions.length;i++)e["ie"+(i+1)]=ions[i]==null?null:Number(ions[i]);
+  e.first_ionization_energy_kj_mol=ions[0]==null?null:Number(ions[0]);
+  e.second_ionization_energy_kj_mol=ions[1]==null?null:Number(ions[1]);
+  e.third_ionization_energy_kj_mol=ions[2]==null?null:Number(ions[2]);
+  e.data_sources={curated:"Repository JEE dataset"};
   return e;
  });
 }
@@ -582,11 +580,10 @@ async function init(){
   if(response.ok){const payload=await response.json();if(Array.isArray(payload.elements)&&payload.elements.length===118){enriched=payload.elements;sourceMeta=payload.meta||null;}}
  }catch{}
  if(!enriched){
-  const [curatedResponse,bowserResponse]=await Promise.all([fetch("/data/periodic_table.json"),fetch("/data/PeriodicTableJSON.json")]);
+  const curatedResponse=await fetch("/data/periodic_table.json");
   if(!curatedResponse.ok)throw Error("Unable to load curated element data ("+curatedResponse.status+").");
-  if(!bowserResponse.ok)throw Error("Unable to load Bowserinator element data ("+bowserResponse.status+").");
-  const [curated,bowser]=await Promise.all([curatedResponse.json(),bowserResponse.json()]);
-  enriched=mergeStaticSources(curated,bowser);sourceMeta={fallback:"Local curated + Bowserinator JSON",notice:"PubChem enrichment unavailable; local datasets loaded."};
+  const curated=await curatedResponse.json();
+  enriched=mergeStaticSources(curated);sourceMeta={fallback:"Local curated dataset",notice:"API enrichment unavailable; local curated data loaded."};
  }
  if(enriched.length!==118)throw Error("Expected exactly 118 element records; received "+enriched.length+".");
  state.elements=enriched;state.dataSources=sourceMeta;state.trends=await trendsResponse.json();try{const ionicResponse=await fetch("/data/ionic_properties.json");if(ionicResponse.ok){const ionicData=await ionicResponse.json();if(ionicData.elements&&Object.keys(ionicData.elements).length===118){state.elements.forEach(e=>{const p=ionicData.elements[String(e.atomic_number)];e.ionic_properties=p?{ion:p.ion??null,mobility_1e4:p.mobility_1e4??null,conductivity_S_cm2_mol:p.conductivity_S_cm2_mol??null,lattice_kJ_mol:p.lattice_kJ_mol??null,lattice_ref:p.lattice_ref??null}:null})}}}catch(error){console.warn("Ionic-property data unavailable:",error)}try{const oxideResponse=await fetch("/data/oxide_nature.json?v=20261221-oxide-dataset-2");if(oxideResponse.ok)state.oxideNature=await oxideResponse.json()}catch(error){console.warn("Oxide-nature data unavailable:",error)}
