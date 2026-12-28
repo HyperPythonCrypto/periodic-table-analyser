@@ -20,7 +20,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.2,
     "atomic_radius_pm": 37,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 72.769,
     "electron_gain_enthalpy_kj_mol": -72.769,
     "oxidation_states": [
@@ -38,9 +38,9 @@
       "+1"
     ],
     "ie1": 1312.0495,
-    "ncert_covalent_radius_pm": 37,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": 120
+    "covalent_radius_pm": 37,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 120
   },
   {
     "atomic_number": 2,
@@ -63,7 +63,7 @@
     "synthetic": false,
     "electronegativity_pauling": null,
     "atomic_radius_pm": 120,
-    "atomic_radius_type": "van der Waals (NCERT)",
+    "atomic_radius_type": "van der Waals",
     "electron_affinity_kj_mol": -48,
     "electron_gain_enthalpy_kj_mol": 48,
     "oxidation_states": [],
@@ -76,9 +76,9 @@
     "common_oxidation_states": [],
     "ie1": 2372.3224,
     "ie2": 5250.5162,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": 120
+    "covalent_radius_pm": 46,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 120
   },
   {
     "atomic_number": 3,
@@ -101,7 +101,7 @@
     "synthetic": false,
     "electronegativity_pauling": 0.98,
     "atomic_radius_pm": 152,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 59.6326,
     "electron_gain_enthalpy_kj_mol": -59.6326,
     "oxidation_states": [
@@ -119,9 +119,9 @@
     "ie1": 520.2214,
     "ie2": 7298.1599,
     "ie3": 11815.0495,
-    "ncert_covalent_radius_pm": 123,
-    "ncert_metallic_radius_pm": 152,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 123,
+    "metallic_radius_pm": 152,
+    "van_der_waals_radius_pm": 182
   },
   {
     "atomic_number": 4,
@@ -144,7 +144,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.57,
     "atomic_radius_pm": 111,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": -48,
     "electron_gain_enthalpy_kj_mol": 48,
     "oxidation_states": [
@@ -165,9 +165,9 @@
     "ie2": 1757.1089,
     "ie3": 14848.7265,
     "ie4": 21006.6499,
-    "ncert_covalent_radius_pm": 89,
-    "ncert_metallic_radius_pm": 111,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 89,
+    "metallic_radius_pm": 111,
+    "van_der_waals_radius_pm": 153
   },
   {
     "atomic_number": 5,
@@ -190,7 +190,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.04,
     "atomic_radius_pm": 88,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 26.989,
     "electron_gain_enthalpy_kj_mol": -26.989,
     "oxidation_states": [
@@ -214,9 +214,9 @@
     "ie3": 3659.7456,
     "ie4": 25025.8231,
     "ie5": 32826.8208,
-    "ncert_covalent_radius_pm": 88,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 88,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 192
   },
   {
     "atomic_number": 6,
@@ -239,7 +239,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.55,
     "atomic_radius_pm": 77,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 121.7763,
     "electron_gain_enthalpy_kj_mol": -121.7763,
     "oxidation_states": [
@@ -274,9 +274,9 @@
     "ie4": 6222.6787,
     "ie5": 37830.9879,
     "ie6": 47277.1574,
-    "ncert_covalent_radius_pm": 77,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 77,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 170
   },
   {
     "atomic_number": 7,
@@ -299,7 +299,7 @@
     "synthetic": false,
     "electronegativity_pauling": 3.04,
     "atomic_radius_pm": 74,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": -6.8,
     "electron_gain_enthalpy_kj_mol": 6.8,
     "oxidation_states": [
@@ -335,9 +335,9 @@
     "ie5": 9444.9588,
     "ie6": 53266.4074,
     "ie7": 64360.1681,
-    "ncert_covalent_radius_pm": 74,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 74,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 155
   },
   {
     "atomic_number": 8,
@@ -360,7 +360,7 @@
     "synthetic": false,
     "electronegativity_pauling": 3.44,
     "atomic_radius_pm": 66,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 140.976,
     "electron_gain_enthalpy_kj_mol": -140.976,
     "oxidation_states": [
@@ -389,9 +389,9 @@
     "ie6": 13326.4479,
     "ie7": 71334.2082,
     "ie8": 84078.2749,
-    "ncert_covalent_radius_pm": 66,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 66,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 152
   },
   {
     "atomic_number": 9,
@@ -414,7 +414,7 @@
     "synthetic": false,
     "electronegativity_pauling": 3.98,
     "atomic_radius_pm": 64,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 328.1649,
     "electron_gain_enthalpy_kj_mol": -328.1649,
     "oxidation_states": [
@@ -438,9 +438,9 @@
     "ie7": 17867.8099,
     "ie8": 92037.1943,
     "ie9": 106434.6613,
-    "ncert_covalent_radius_pm": 64,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": 147
+    "covalent_radius_pm": 64,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 147
   },
   {
     "atomic_number": 10,
@@ -463,7 +463,7 @@
     "synthetic": false,
     "electronegativity_pauling": null,
     "atomic_radius_pm": 160,
-    "atomic_radius_type": "van der Waals (NCERT)",
+    "atomic_radius_type": "van der Waals",
     "electron_affinity_kj_mol": -116,
     "electron_gain_enthalpy_kj_mol": 116,
     "oxidation_states": [],
@@ -484,9 +484,9 @@
     "ie8": 23069.3535,
     "ie9": 115377.9513,
     "ie10": 131432.2476,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": 160
+    "covalent_radius_pm": 67,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 160
   },
   {
     "atomic_number": 11,
@@ -509,7 +509,7 @@
     "synthetic": false,
     "electronegativity_pauling": 0.93,
     "atomic_radius_pm": 186,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 52.867,
     "electron_gain_enthalpy_kj_mol": -52.867,
     "oxidation_states": [
@@ -537,9 +537,9 @@
     "ie9": 28931.7057,
     "ie10": 141360.5829,
     "ie11": 159075.5875,
-    "ncert_covalent_radius_pm": 157,
-    "ncert_metallic_radius_pm": 186,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 157,
+    "metallic_radius_pm": 186,
+    "van_der_waals_radius_pm": 227
   },
   {
     "atomic_number": 12,
@@ -562,7 +562,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.31,
     "atomic_radius_pm": 160,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": -40,
     "electron_gain_enthalpy_kj_mol": 40,
     "oxidation_states": [
@@ -591,9 +591,9 @@
     "ie10": 35457.2982,
     "ie11": 169988.3309,
     "ie12": 189368.2772,
-    "ncert_covalent_radius_pm": 136,
-    "ncert_metallic_radius_pm": 160,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 136,
+    "metallic_radius_pm": 160,
+    "van_der_waals_radius_pm": 173
   },
   {
     "atomic_number": 13,
@@ -616,7 +616,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.61,
     "atomic_radius_pm": 143,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 41.762,
     "electron_gain_enthalpy_kj_mol": -41.762,
     "oxidation_states": [
@@ -648,9 +648,9 @@
     "ie11": 42646.9992,
     "ie12": 201266.1769,
     "ie13": 222315.7478,
-    "ncert_covalent_radius_pm": 125,
-    "ncert_metallic_radius_pm": 143,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 125,
+    "metallic_radius_pm": 143,
+    "van_der_waals_radius_pm": 184
   },
   {
     "atomic_number": 14,
@@ -673,7 +673,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.9,
     "atomic_radius_pm": 117,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 134.0684,
     "electron_gain_enthalpy_kj_mol": -134.0684,
     "oxidation_states": [
@@ -716,9 +716,9 @@
     "ie12": 50501.8701,
     "ie13": 235198.2465,
     "ie14": 257922.4631,
-    "ncert_covalent_radius_pm": 117,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 117,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 210
   },
   {
     "atomic_number": 15,
@@ -741,7 +741,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.19,
     "atomic_radius_pm": 110,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 72.037,
     "electron_gain_enthalpy_kj_mol": -72.037,
     "oxidation_states": [
@@ -785,9 +785,9 @@
     "ie13": 59024.0336,
     "ie14": 271790.3695,
     "ie15": 296194.7389,
-    "ncert_covalent_radius_pm": 110,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 110,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 180
   },
   {
     "atomic_number": 16,
@@ -810,7 +810,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.58,
     "atomic_radius_pm": 104,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 200.4101,
     "electron_gain_enthalpy_kj_mol": -200.4101,
     "oxidation_states": [
@@ -855,9 +855,9 @@
     "ie14": 68214.5509,
     "ie15": 311047.539,
     "ie16": 337137.9396,
-    "ncert_covalent_radius_pm": 104,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 104,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 180
   },
   {
     "atomic_number": 17,
@@ -880,7 +880,7 @@
     "synthetic": false,
     "electronegativity_pauling": 3.16,
     "atomic_radius_pm": 99,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 348.575,
     "electron_gain_enthalpy_kj_mol": -348.575,
     "oxidation_states": [
@@ -926,9 +926,9 @@
     "ie15": 78075.7378,
     "ie16": 352976.503,
     "ie17": 380759.274,
-    "ncert_covalent_radius_pm": 99,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": 175
+    "covalent_radius_pm": 99,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 175
   },
   {
     "atomic_number": 18,
@@ -951,7 +951,7 @@
     "synthetic": false,
     "electronegativity_pauling": null,
     "atomic_radius_pm": 188,
-    "atomic_radius_type": "van der Waals (NCERT)",
+    "atomic_radius_type": "van der Waals",
     "electron_affinity_kj_mol": -96,
     "electron_gain_enthalpy_kj_mol": 96,
     "oxidation_states": [],
@@ -980,9 +980,9 @@
     "ie16": 88609.7169,
     "ie17": 397583.788,
     "ie18": 427065.6994,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": 188
+    "covalent_radius_pm": 96,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 188
   },
   {
     "atomic_number": 19,
@@ -1005,7 +1005,7 @@
     "synthetic": false,
     "electronegativity_pauling": 0.82,
     "atomic_radius_pm": 231,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 48.383,
     "electron_gain_enthalpy_kj_mol": -48.383,
     "oxidation_states": [
@@ -1041,9 +1041,9 @@
     "ie17": 99818.1285,
     "ie18": 444875.2582,
     "ie19": 476063.4327,
-    "ncert_covalent_radius_pm": 203,
-    "ncert_metallic_radius_pm": 231,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 203,
+    "metallic_radius_pm": 231,
+    "van_der_waals_radius_pm": 275
   },
   {
     "atomic_number": 20,
@@ -1066,7 +1066,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1,
     "atomic_radius_pm": 197,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 2.37,
     "electron_gain_enthalpy_kj_mol": -2.37,
     "oxidation_states": [
@@ -1103,9 +1103,9 @@
     "ie18": 111703.5776,
     "ie19": 494859.5289,
     "ie20": 527761.6042,
-    "ncert_covalent_radius_pm": 174,
-    "ncert_metallic_radius_pm": 197,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 174,
+    "metallic_radius_pm": 197,
+    "van_der_waals_radius_pm": 231
   },
   {
     "atomic_number": 21,
@@ -1128,7 +1128,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.36,
     "atomic_radius_pm": 164,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 18,
     "electron_gain_enthalpy_kj_mol": -18,
     "oxidation_states": [
@@ -1168,9 +1168,9 @@
     "ie19": 124268.9589,
     "ie20": 547544.9586,
     "ie21": 582168.9931,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 164,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 148,
+    "metallic_radius_pm": 164,
+    "van_der_waals_radius_pm": 211
   },
   {
     "atomic_number": 22,
@@ -1193,7 +1193,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.54,
     "atomic_radius_pm": 147,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 7.289,
     "electron_gain_enthalpy_kj_mol": -7.289,
     "oxidation_states": [
@@ -1236,9 +1236,9 @@
     "ie20": 137516.395,
     "ie21": 602939.021,
     "ie22": 639293.5006,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 147,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 136,
+    "metallic_radius_pm": 147,
+    "van_der_waals_radius_pm": 215
   },
   {
     "atomic_number": 23,
@@ -1261,7 +1261,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.63,
     "atomic_radius_pm": 135,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 50.911,
     "electron_gain_enthalpy_kj_mol": -50.911,
     "oxidation_states": [
@@ -1309,9 +1309,9 @@
     "ie21": 151448.7805,
     "ie22": 661051.0366,
     "ie23": 699144.8968,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 135,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 134,
+    "metallic_radius_pm": 135,
+    "van_der_waals_radius_pm": 205
   },
   {
     "atomic_number": 24,
@@ -1337,7 +1337,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.66,
     "atomic_radius_pm": 129,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 65.21,
     "electron_gain_enthalpy_kj_mol": -65.21,
     "oxidation_states": [
@@ -1393,9 +1393,9 @@
     "ie22": 166068.9134,
     "ie23": 721889.9785,
     "ie24": 761732.6789,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 129,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 122,
+    "metallic_radius_pm": 129,
+    "van_der_waals_radius_pm": 205
   },
   {
     "atomic_number": 25,
@@ -1418,7 +1418,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.55,
     "atomic_radius_pm": 137,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": -50,
     "electron_gain_enthalpy_kj_mol": 50,
     "oxidation_states": [
@@ -1476,9 +1476,9 @@
     "ie23": 181380.1707,
     "ie24": 785466.4795,
     "ie25": 827067.8653,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 137,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 119,
+    "metallic_radius_pm": 137,
+    "van_der_waals_radius_pm": 205
   },
   {
     "atomic_number": 26,
@@ -1501,7 +1501,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.83,
     "atomic_radius_pm": 126,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 14.785,
     "electron_gain_enthalpy_kj_mol": -14.785,
     "oxidation_states": [
@@ -1556,9 +1556,9 @@
     "ie24": 197385.7366,
     "ie25": 851790.4968,
     "ie26": 895160.8659,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 126,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 116,
+    "metallic_radius_pm": 126,
+    "van_der_waals_radius_pm": 205
   },
   {
     "atomic_number": 27,
@@ -1581,7 +1581,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.88,
     "atomic_radius_pm": 125,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 63.898,
     "electron_gain_enthalpy_kj_mol": -63.898,
     "oxidation_states": [
@@ -1633,9 +1633,9 @@
     "ie25": 214088.9878,
     "ie26": 920873.5411,
     "ie27": 966023.6593,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 125,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 111,
+    "metallic_radius_pm": 125,
+    "van_der_waals_radius_pm": 200
   },
   {
     "atomic_number": 28,
@@ -1658,7 +1658,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.91,
     "atomic_radius_pm": 125,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 111.65,
     "electron_gain_enthalpy_kj_mol": -111.65,
     "oxidation_states": [
@@ -1709,9 +1709,9 @@
     "ie26": 231493.3015,
     "ie27": 992726.4671,
     "ie28": 1039667.546,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 125,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 110,
+    "metallic_radius_pm": 125,
+    "van_der_waals_radius_pm": 163
   },
   {
     "atomic_number": 29,
@@ -1737,7 +1737,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.9,
     "atomic_radius_pm": 128,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 119.235,
     "electron_gain_enthalpy_kj_mol": -119.235,
     "oxidation_states": [
@@ -1790,9 +1790,9 @@
     "ie27": 249603.1159,
     "ie28": 1067362.3194,
     "ie29": 1116106.0145,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 128,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 112,
+    "metallic_radius_pm": 128,
+    "van_der_waals_radius_pm": 140
   },
   {
     "atomic_number": 30,
@@ -1815,7 +1815,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.65,
     "atomic_radius_pm": 137,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": -58,
     "electron_gain_enthalpy_kj_mol": 58,
     "oxidation_states": [
@@ -1862,9 +1862,9 @@
     "ie28": 268421.808,
     "ie29": 1144792.6861,
     "ie30": 1195351.251,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 137,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 118,
+    "metallic_radius_pm": 137,
+    "van_der_waals_radius_pm": 139
   },
   {
     "atomic_number": 31,
@@ -1887,7 +1887,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.81,
     "atomic_radius_pm": 135,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 41,
     "electron_gain_enthalpy_kj_mol": -41,
     "oxidation_states": [
@@ -1937,9 +1937,9 @@
     "ie29": 287953.3338,
     "ie30": 1225031.6251,
     "ie31": 1277417.8344,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 135,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 124,
+    "metallic_radius_pm": 135,
+    "van_der_waals_radius_pm": 187
   },
   {
     "atomic_number": 32,
@@ -1962,7 +1962,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.01,
     "atomic_radius_pm": 122,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 118.9352,
     "electron_gain_enthalpy_kj_mol": -118.9352,
     "oxidation_states": [
@@ -2017,9 +2017,9 @@
     "ie30": 308202.421,
     "ie31": 1308092.3451,
     "ie32": 1362319.4077,
-    "ncert_covalent_radius_pm": 122,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 122,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 211
   },
   {
     "atomic_number": 33,
@@ -2042,7 +2042,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.18,
     "atomic_radius_pm": 121,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 77.65,
     "electron_gain_enthalpy_kj_mol": -77.65,
     "oxidation_states": [
@@ -2096,9 +2096,9 @@
     "ie31": 329173.5079,
     "ie32": 1393989.1935,
     "ie33": 1450070.8297,
-    "ncert_covalent_radius_pm": 121,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 121,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 185
   },
   {
     "atomic_number": 34,
@@ -2121,7 +2121,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.55,
     "atomic_radius_pm": 117,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 194.9587,
     "electron_gain_enthalpy_kj_mol": -194.9587,
     "oxidation_states": [
@@ -2178,9 +2178,9 @@
     "ie32": 350871.4189,
     "ie33": 1482737.666,
     "ie34": 1540688.1555,
-    "ncert_covalent_radius_pm": 117,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 117,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 190
   },
   {
     "atomic_number": 35,
@@ -2203,7 +2203,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.96,
     "atomic_radius_pm": 114,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 324.537,
     "electron_gain_enthalpy_kj_mol": -324.537,
     "oxidation_states": [
@@ -2263,9 +2263,9 @@
     "ie33": 373300.3992,
     "ie34": 1574352.515,
     "ie35": 1634186.514,
-    "ncert_covalent_radius_pm": 114,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": 185
+    "covalent_radius_pm": 114,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 185
   },
   {
     "atomic_number": 36,
@@ -2288,7 +2288,7 @@
     "synthetic": false,
     "electronegativity_pauling": 3,
     "atomic_radius_pm": 202,
-    "atomic_radius_type": "van der Waals (NCERT)",
+    "atomic_radius_type": "van der Waals",
     "electron_affinity_kj_mol": -96,
     "electron_gain_enthalpy_kj_mol": 96,
     "oxidation_states": [
@@ -2339,9 +2339,9 @@
     "ie34": 396466.238,
     "ie35": 1668851.2141,
     "ie36": 1730584.1216,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": 202
+    "covalent_radius_pm": 117,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 202
   },
   {
     "atomic_number": 37,
@@ -2364,7 +2364,7 @@
     "synthetic": false,
     "electronegativity_pauling": 0.82,
     "atomic_radius_pm": 244,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 46.884,
     "electron_gain_enthalpy_kj_mol": -46.884,
     "oxidation_states": [
@@ -2418,9 +2418,9 @@
     "ie35": 420373.5665,
     "ie36": 1766249.4905,
     "ie37": 1829897.2362,
-    "ncert_covalent_radius_pm": 216,
-    "ncert_metallic_radius_pm": 244,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 216,
+    "metallic_radius_pm": 244,
+    "van_der_waals_radius_pm": 303
   },
   {
     "atomic_number": 38,
@@ -2443,7 +2443,7 @@
     "synthetic": false,
     "electronegativity_pauling": 0.95,
     "atomic_radius_pm": 215,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 5.023,
     "electron_gain_enthalpy_kj_mol": -5.023,
     "oxidation_states": [
@@ -2498,9 +2498,9 @@
     "ie36": 445028.6564,
     "ie37": 1866565.6762,
     "ie38": 1932144.5662,
-    "ncert_covalent_radius_pm": 191,
-    "ncert_metallic_radius_pm": 215,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 191,
+    "metallic_radius_pm": 215,
+    "van_der_waals_radius_pm": 249
   },
   {
     "atomic_number": 39,
@@ -2523,7 +2523,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.22,
     "atomic_radius_pm": 180,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 29.6,
     "electron_gain_enthalpy_kj_mol": -29.6,
     "oxidation_states": [
@@ -2581,9 +2581,9 @@
     "ie37": 470436.5249,
     "ie38": 1969817.4282,
     "ie39": 2037344.5211,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 180,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 163,
+    "metallic_radius_pm": 180,
+    "van_der_waals_radius_pm": 232
   },
   {
     "atomic_number": 40,
@@ -2606,7 +2606,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.33,
     "atomic_radius_pm": 160,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 41.806,
     "electron_gain_enthalpy_kj_mol": -41.806,
     "oxidation_states": [
@@ -2667,9 +2667,9 @@
     "ie38": 496603.7329,
     "ie39": 2076023.8505,
     "ie40": 2145516.5426,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 160,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 154,
+    "metallic_radius_pm": 160,
+    "van_der_waals_radius_pm": 223
   },
   {
     "atomic_number": 41,
@@ -2695,7 +2695,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.6,
     "atomic_radius_pm": 146,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 88.516,
     "electron_gain_enthalpy_kj_mol": -88.516,
     "oxidation_states": [
@@ -2762,9 +2762,9 @@
     "ie39": 523535.7801,
     "ie40": 2185204.2402,
     "ie41": 2256680.9602,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 146,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 147,
+    "metallic_radius_pm": 146,
+    "van_der_waals_radius_pm": 218
   },
   {
     "atomic_number": 42,
@@ -2790,7 +2790,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.16,
     "atomic_radius_pm": 139,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 72.1,
     "electron_gain_enthalpy_kj_mol": -72.1,
     "oxidation_states": [
@@ -2864,9 +2864,9 @@
     "ie40": 551239.4206,
     "ie41": 2297378.7627,
     "ie42": 2370858.1322,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 139,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 138,
+    "metallic_radius_pm": 139,
+    "van_der_waals_radius_pm": 217
   },
   {
     "atomic_number": 43,
@@ -2889,7 +2889,7 @@
     "synthetic": true,
     "electronegativity_pauling": 1.9,
     "atomic_radius_pm": 136,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 53,
     "electron_gain_enthalpy_kj_mol": -53,
     "oxidation_states": [
@@ -2963,9 +2963,9 @@
     "ie41": 579721.6011,
     "ie42": 2412570.478,
     "ie43": 2488071.7942,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 136,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 128,
+    "metallic_radius_pm": 136,
+    "van_der_waals_radius_pm": 216
   },
   {
     "atomic_number": 44,
@@ -2991,7 +2991,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.2,
     "atomic_radius_pm": 134,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 100.96,
     "electron_gain_enthalpy_kj_mol": -100.96,
     "oxidation_states": [
@@ -3069,9 +3069,9 @@
     "ie42": 608988.4969,
     "ie43": 2530799.4552,
     "ie44": 2608342.4009,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 134,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 125,
+    "metallic_radius_pm": 134,
+    "van_der_waals_radius_pm": 213
   },
   {
     "atomic_number": 45,
@@ -3097,7 +3097,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.28,
     "atomic_radius_pm": 134,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 110.27,
     "electron_gain_enthalpy_kj_mol": -110.27,
     "oxidation_states": [
@@ -3172,9 +3172,9 @@
     "ie43": 639047.6338,
     "ie44": 2652090.2978,
     "ie45": 2731695.714,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 134,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 125,
+    "metallic_radius_pm": 134,
+    "van_der_waals_radius_pm": 210
   },
   {
     "atomic_number": 46,
@@ -3200,7 +3200,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.2,
     "atomic_radius_pm": 137,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 54.24,
     "electron_gain_enthalpy_kj_mol": -54.24,
     "oxidation_states": [
@@ -3266,9 +3266,9 @@
     "ie44": 669907.02,
     "ie45": 2776465.0046,
     "ie46": 2858153.9251,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 137,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 120,
+    "metallic_radius_pm": 137,
+    "van_der_waals_radius_pm": 163
   },
   {
     "atomic_number": 47,
@@ -3294,7 +3294,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.93,
     "atomic_radius_pm": 144,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 125.862,
     "electron_gain_enthalpy_kj_mol": -125.862,
     "oxidation_states": [
@@ -3365,9 +3365,9 @@
     "ie45": 701573.6025,
     "ie46": 2903949.3372,
     "ie47": 2987743.5677,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 144,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 128,
+    "metallic_radius_pm": 144,
+    "van_der_waals_radius_pm": 172
   },
   {
     "atomic_number": 48,
@@ -3390,7 +3390,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.69,
     "atomic_radius_pm": 151,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": -68,
     "electron_gain_enthalpy_kj_mol": 68,
     "oxidation_states": [
@@ -3455,9 +3455,9 @@
     "ie46": 734055.5825,
     "ie47": 3034566.9345,
     "ie48": 3120488.763,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 151,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 136,
+    "metallic_radius_pm": 151,
+    "van_der_waals_radius_pm": 158
   },
   {
     "atomic_number": 49,
@@ -3480,7 +3480,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.78,
     "atomic_radius_pm": 167,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 37.043,
     "electron_gain_enthalpy_kj_mol": -37.043,
     "oxidation_states": [
@@ -3548,9 +3548,9 @@
     "ie47": 767361.3543,
     "ie48": 3168346.0666,
     "ie49": 3256418.9391,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 167,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 142,
+    "metallic_radius_pm": 167,
+    "van_der_waals_radius_pm": 193
   },
   {
     "atomic_number": 50,
@@ -3572,8 +3572,8 @@
     "state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.96,
-    "atomic_radius_pm": 140,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_pm": 158,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 107.2984,
     "electron_gain_enthalpy_kj_mol": -107.2984,
     "oxidation_states": [
@@ -3642,9 +3642,9 @@
     "ie48": 801498.8297,
     "ie49": 3305312.3023,
     "ie50": 3395560.1471,
-    "ncert_covalent_radius_pm": 140,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 140,
+    "metallic_radius_pm": 158,
+    "van_der_waals_radius_pm": 217
   },
   {
     "atomic_number": 51,
@@ -3667,7 +3667,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.05,
     "atomic_radius_pm": 141,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 101.059,
     "electron_gain_enthalpy_kj_mol": -101.059,
     "oxidation_states": [
@@ -3737,9 +3737,9 @@
     "ie49": 836477.6571,
     "ie50": 3445494.1046,
     "ie51": 3537941.815,
-    "ncert_covalent_radius_pm": 141,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 141,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 206
   },
   {
     "atomic_number": 52,
@@ -3762,7 +3762,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.1,
     "atomic_radius_pm": 137,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 190.161,
     "electron_gain_enthalpy_kj_mol": -190.161,
     "oxidation_states": [
@@ -3837,9 +3837,9 @@
     "ie50": 872307.4852,
     "ie51": 3588918.5859,
     "ie52": 3683591.9235,
-    "ncert_covalent_radius_pm": 137,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 137,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 206
   },
   {
     "atomic_number": 53,
@@ -3862,7 +3862,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.66,
     "atomic_radius_pm": 133,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 295.1531,
     "electron_gain_enthalpy_kj_mol": -295.1531,
     "oxidation_states": [
@@ -3940,9 +3940,9 @@
     "ie51": 908997.9624,
     "ie52": 3735622.6037,
     "ie53": 3832546.8476,
-    "ncert_covalent_radius_pm": 133,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": 198
+    "covalent_radius_pm": 133,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 198
   },
   {
     "atomic_number": 54,
@@ -3965,7 +3965,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.6,
     "atomic_radius_pm": 216,
-    "atomic_radius_type": "van der Waals (NCERT)",
+    "atomic_radius_type": "van der Waals",
     "electron_affinity_kj_mol": -77,
     "electron_gain_enthalpy_kj_mol": 77,
     "oxidation_states": [
@@ -4040,9 +4040,9 @@
     "ie52": 946556.8077,
     "ie53": 3885631.2441,
     "ie54": 3984833.7961,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": 216
+    "covalent_radius_pm": 131,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 216
   },
   {
     "atomic_number": 55,
@@ -4065,7 +4065,7 @@
     "synthetic": false,
     "electronegativity_pauling": 0.79,
     "atomic_radius_pm": 262,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 45.505,
     "electron_gain_enthalpy_kj_mol": -45.505,
     "oxidation_states": [
@@ -4137,9 +4137,9 @@
     "ie53": 984997.5288,
     "ie54": 4038980.2067,
     "ie55": 4140488.9512,
-    "ncert_covalent_radius_pm": 235,
-    "ncert_metallic_radius_pm": 262,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 235,
+    "metallic_radius_pm": 262,
+    "van_der_waals_radius_pm": 343
   },
   {
     "atomic_number": 56,
@@ -4162,7 +4162,7 @@
     "synthetic": false,
     "electronegativity_pauling": 0.89,
     "atomic_radius_pm": 222,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 13.954,
     "electron_gain_enthalpy_kj_mol": -13.954,
     "oxidation_states": [
@@ -4233,9 +4233,9 @@
     "ie54": 1024328.8096,
     "ie55": 4195700.3668,
     "ie56": 4299543.9598,
-    "ncert_covalent_radius_pm": 198,
-    "ncert_metallic_radius_pm": 222,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 198,
+    "metallic_radius_pm": 222,
+    "van_der_waals_radius_pm": 268
   },
   {
     "atomic_number": 57,
@@ -4261,7 +4261,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.1,
     "atomic_radius_pm": 187,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 53,
     "electron_gain_enthalpy_kj_mol": -53,
     "oxidation_states": [
@@ -4338,9 +4338,9 @@
     "ie55": 1064561.2634,
     "ie56": 4355830.3186,
     "ie57": 4462038.4776,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 187,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 180,
+    "metallic_radius_pm": 187,
+    "van_der_waals_radius_pm": 243
   },
   {
     "atomic_number": 58,
@@ -4366,7 +4366,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.12,
     "atomic_radius_pm": 183,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 55,
     "electron_gain_enthalpy_kj_mol": -55,
     "oxidation_states": [
@@ -4446,9 +4446,9 @@
     "ie56": 1105707.4333,
     "ie57": 4519402.867,
     "ie58": 4628004.8271,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 183,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 163,
+    "metallic_radius_pm": 183,
+    "van_der_waals_radius_pm": 242
   },
   {
     "atomic_number": 59,
@@ -4471,7 +4471,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.13,
     "atomic_radius_pm": 182,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 93,
     "electron_gain_enthalpy_kj_mol": -93,
     "oxidation_states": [
@@ -4549,9 +4549,9 @@
     "ie57": 1147778.8975,
     "ie58": 4686457.571,
     "ie59": 4797486.1372,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 182,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 176,
+    "metallic_radius_pm": 182,
+    "van_der_waals_radius_pm": 240
   },
   {
     "atomic_number": 60,
@@ -4574,7 +4574,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.14,
     "atomic_radius_pm": 181,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 184.87,
     "electron_gain_enthalpy_kj_mol": -184.87,
     "oxidation_states": [
@@ -4651,9 +4651,9 @@
     "ie58": 1190789.164,
     "ie59": 4857032.0599,
     "ie60": 4970517.1427,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 181,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 174,
+    "metallic_radius_pm": 181,
+    "van_der_waals_radius_pm": 239
   },
   {
     "atomic_number": 61,
@@ -4676,7 +4676,7 @@
     "synthetic": true,
     "electronegativity_pauling": 1.13,
     "atomic_radius_pm": 181,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 12.45,
     "electron_gain_enthalpy_kj_mol": -12.45,
     "oxidation_states": [
@@ -4752,9 +4752,9 @@
     "ie59": 1234747.8813,
     "ie60": 5031159.1388,
     "ie61": 5147136.4377,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 181,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 173,
+    "metallic_radius_pm": 181,
+    "van_der_waals_radius_pm": 238
   },
   {
     "atomic_number": 62,
@@ -4777,7 +4777,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.17,
     "atomic_radius_pm": 180,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 15.63,
     "electron_gain_enthalpy_kj_mol": -15.63,
     "oxidation_states": [
@@ -4856,9 +4856,9 @@
     "ie60": 1279670.4871,
     "ie61": 5208868.7181,
     "ie62": 5327370.0733,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 180,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 172,
+    "metallic_radius_pm": 180,
+    "van_der_waals_radius_pm": 236
   },
   {
     "atomic_number": 63,
@@ -4881,7 +4881,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.2,
     "atomic_radius_pm": 199,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 11.2,
     "electron_gain_enthalpy_kj_mol": -11.2,
     "oxidation_states": [
@@ -4961,9 +4961,9 @@
     "ie61": 1325571.4542,
     "ie62": 5390242.8102,
     "ie63": 5511303.9213,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 199,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 168,
+    "metallic_radius_pm": 199,
+    "van_der_waals_radius_pm": 235
   },
   {
     "atomic_number": 64,
@@ -4989,7 +4989,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.2,
     "atomic_radius_pm": 180,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 13.22,
     "electron_gain_enthalpy_kj_mol": -13.22,
     "oxidation_states": [
@@ -5075,9 +5075,9 @@
     "ie62": 1372462.3607,
     "ie63": 5575299.7475,
     "ie64": 5698958.2437,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 180,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 169,
+    "metallic_radius_pm": 180,
+    "van_der_waals_radius_pm": 234
   },
   {
     "atomic_number": 65,
@@ -5100,7 +5100,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.1,
     "atomic_radius_pm": 178,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 112.4,
     "electron_gain_enthalpy_kj_mol": -112.4,
     "oxidation_states": [
@@ -5184,9 +5184,9 @@
     "ie63": 1420362.5038,
     "ie64": 5764141.8044,
     "ie65": 5890439.1745,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 178,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 168,
+    "metallic_radius_pm": 178,
+    "van_der_waals_radius_pm": 233
   },
   {
     "atomic_number": 66,
@@ -5209,7 +5209,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.22,
     "atomic_radius_pm": 177,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 33.96,
     "electron_gain_enthalpy_kj_mol": -33.96,
     "oxidation_states": [
@@ -5292,9 +5292,9 @@
     "ie64": 1469284.4266,
     "ie65": 5956678.2847,
     "ie66": 6085641.5444,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 177,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 167,
+    "metallic_radius_pm": 177,
+    "van_der_waals_radius_pm": 231
   },
   {
     "atomic_number": 67,
@@ -5317,7 +5317,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.23,
     "atomic_radius_pm": 176,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 32.61,
     "electron_gain_enthalpy_kj_mol": -32.61,
     "oxidation_states": [
@@ -5399,9 +5399,9 @@
     "ie65": 1519235.8479,
     "ie66": 6153103.1238,
     "ie67": 6284777.6214,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 176,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 166,
+    "metallic_radius_pm": 176,
+    "van_der_waals_radius_pm": 230
   },
   {
     "atomic_number": 68,
@@ -5424,7 +5424,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.24,
     "atomic_radius_pm": 175,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 30.1,
     "electron_gain_enthalpy_kj_mol": -30.1,
     "oxidation_states": [
@@ -5507,9 +5507,9 @@
     "ie66": 1570256.3267,
     "ie67": 6353389.3059,
     "ie68": 6487816.53,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 175,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 165,
+    "metallic_radius_pm": 175,
+    "van_der_waals_radius_pm": 229
   },
   {
     "atomic_number": 69,
@@ -5532,7 +5532,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.25,
     "atomic_radius_pm": 174,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 99,
     "electron_gain_enthalpy_kj_mol": -99,
     "oxidation_states": [
@@ -5618,9 +5618,9 @@
     "ie67": 1622337.1793,
     "ie68": 6557649.7189,
     "ie69": 6694871.1582,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 174,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 164,
+    "metallic_radius_pm": 174,
+    "van_der_waals_radius_pm": 227
   },
   {
     "atomic_number": 70,
@@ -5643,7 +5643,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.1,
     "atomic_radius_pm": 194,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": -1.93,
     "electron_gain_enthalpy_kj_mol": 1.93,
     "oxidation_states": [
@@ -5730,9 +5730,9 @@
     "ie68": 1675510.2458,
     "ie69": 6765844.8037,
     "ie70": 6905901.9469,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 194,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 170,
+    "metallic_radius_pm": 194,
+    "van_der_waals_radius_pm": 226
   },
   {
     "atomic_number": 71,
@@ -5755,7 +5755,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.27,
     "atomic_radius_pm": 173,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 33.4,
     "electron_gain_enthalpy_kj_mol": -33.4,
     "oxidation_states": [
@@ -5841,9 +5841,9 @@
     "ie69": 1729793.8585,
     "ie70": 6978096.1318,
     "ie71": 7121037.2217,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 173,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 162,
+    "metallic_radius_pm": 173,
+    "van_der_waals_radius_pm": 224
   },
   {
     "atomic_number": 72,
@@ -5866,7 +5866,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.3,
     "atomic_radius_pm": 159,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 17.18,
     "electron_gain_enthalpy_kj_mol": -17.18,
     "oxidation_states": [
@@ -5957,9 +5957,9 @@
     "ie70": 1785202.4902,
     "ie71": 7194516.5912,
     "ie72": 7340382.1514,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 159,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 152,
+    "metallic_radius_pm": 159,
+    "van_der_waals_radius_pm": 223
   },
   {
     "atomic_number": 73,
@@ -5982,7 +5982,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.5,
     "atomic_radius_pm": 146,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 31,
     "electron_gain_enthalpy_kj_mol": -31,
     "oxidation_states": [
@@ -6078,9 +6078,9 @@
     "ie71": 1841761.227,
     "ie72": 7415090.7441,
     "ie73": 7563931.912,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 146,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 146,
+    "metallic_radius_pm": 146,
+    "van_der_waals_radius_pm": 222
   },
   {
     "atomic_number": 74,
@@ -6103,7 +6103,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.36,
     "atomic_radius_pm": 139,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 78.76,
     "electron_gain_enthalpy_kj_mol": -78.76,
     "oxidation_states": [
@@ -6206,9 +6206,9 @@
     "ie72": 1899481.6473,
     "ie73": 7639895.7788,
     "ie74": 7791760.797,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 139,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 137,
+    "metallic_radius_pm": 139,
+    "van_der_waals_radius_pm": 218
   },
   {
     "atomic_number": 75,
@@ -6231,7 +6231,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.9,
     "atomic_radius_pm": 137,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 5.8273,
     "electron_gain_enthalpy_kj_mol": -5.8273,
     "oxidation_states": [
@@ -6337,9 +6337,9 @@
     "ie73": 1958401.3802,
     "ie74": 7869013.7079,
     "ie75": 8023952.7487,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 137,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 131,
+    "metallic_radius_pm": 137,
+    "van_der_waals_radius_pm": 216
   },
   {
     "atomic_number": 76,
@@ -6362,7 +6362,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.2,
     "atomic_radius_pm": 135,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 103.99,
     "electron_gain_enthalpy_kj_mol": -103.99,
     "oxidation_states": [
@@ -6469,9 +6469,9 @@
     "ie74": 2018531.0391,
     "ie75": 8102469.6175,
     "ie76": 8260535.748,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 135,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 129,
+    "metallic_radius_pm": 135,
+    "van_der_waals_radius_pm": 216
   },
   {
     "atomic_number": 77,
@@ -6494,7 +6494,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.2,
     "atomic_radius_pm": 136,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 150.94,
     "electron_gain_enthalpy_kj_mol": -150.94,
     "oxidation_states": [
@@ -6604,9 +6604,9 @@
     "ie75": 2079895.7104,
     "ie76": 8340427.5327,
     "ie77": 8501669.9603,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 136,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 122,
+    "metallic_radius_pm": 136,
+    "van_der_waals_radius_pm": 213
   },
   {
     "atomic_number": 78,
@@ -6632,7 +6632,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.28,
     "atomic_radius_pm": 139,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 205.041,
     "electron_gain_enthalpy_kj_mol": -205.041,
     "oxidation_states": [
@@ -6734,9 +6734,9 @@
     "ie76": 2142524.3395,
     "ie77": 8582862.3673,
     "ie78": 8747344.7723,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 139,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 123,
+    "metallic_radius_pm": 139,
+    "van_der_waals_radius_pm": 175
   },
   {
     "atomic_number": 79,
@@ -6762,7 +6762,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.54,
     "atomic_radius_pm": 144,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 222.747,
     "electron_gain_enthalpy_kj_mol": -222.747,
     "oxidation_states": [
@@ -6867,9 +6867,9 @@
     "ie77": 2206436.2235,
     "ie78": 8829932.3572,
     "ie79": 8997702.9824,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 144,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 124,
+    "metallic_radius_pm": 144,
+    "van_der_waals_radius_pm": 166
   },
   {
     "atomic_number": 80,
@@ -6892,7 +6892,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2,
     "atomic_radius_pm": 151,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": -48,
     "electron_gain_enthalpy_kj_mol": 48,
     "oxidation_states": [
@@ -6991,9 +6991,9 @@
     "ie78": 2271660.308,
     "ie79": 9081652.9402,
     "ie80": 9252768.7119,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 151,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 133,
+    "metallic_radius_pm": 151,
+    "van_der_waals_radius_pm": 155
   },
   {
     "atomic_number": 81,
@@ -7016,7 +7016,7 @@
     "synthetic": false,
     "electronegativity_pauling": 1.62,
     "atomic_radius_pm": 170,
-    "atomic_radius_type": "metallic (NCERT)",
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 36.4,
     "electron_gain_enthalpy_kj_mol": -36.4,
     "oxidation_states": [
@@ -7114,9 +7114,9 @@
     "ie79": 2338235.1871,
     "ie80": 9338159.1956,
     "ie81": 9512693.4426,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": 170,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 144,
+    "metallic_radius_pm": 170,
+    "van_der_waals_radius_pm": 196
   },
   {
     "atomic_number": 82,
@@ -7138,8 +7138,8 @@
     "state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.87,
-    "atomic_radius_pm": 146,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_pm": 175,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 34.4204,
     "electron_gain_enthalpy_kj_mol": -34.4204,
     "oxidation_states": [
@@ -7240,9 +7240,9 @@
     "ie80": 2406170.5095,
     "ie81": 9599499.3662,
     "ie82": 9777505.1554,
-    "ncert_covalent_radius_pm": 146,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 146,
+    "metallic_radius_pm": 175,
+    "van_der_waals_radius_pm": 202
   },
   {
     "atomic_number": 83,
@@ -7264,8 +7264,8 @@
     "state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.02,
-    "atomic_radius_pm": 148,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_pm": 178,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 90.924,
     "electron_gain_enthalpy_kj_mol": -90.924,
     "oxidation_states": [
@@ -7367,9 +7367,9 @@
     "ie81": 2475514.5177,
     "ie82": 9865798.8829,
     "ie83": 10047345.6838,
-    "ncert_covalent_radius_pm": 148,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 148,
+    "metallic_radius_pm": 178,
+    "van_der_waals_radius_pm": 207
   },
   {
     "atomic_number": 84,
@@ -7391,8 +7391,8 @@
     "state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2,
-    "atomic_radius_pm": 146,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_pm": 168,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 136,
     "electron_gain_enthalpy_kj_mol": -136,
     "oxidation_states": [
@@ -7497,9 +7497,9 @@
     "ie82": 2546286.5088,
     "ie83": 10137163.8795,
     "ie84": 10322328.8803,
-    "ncert_covalent_radius_pm": 146,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 146,
+    "metallic_radius_pm": 168,
+    "van_der_waals_radius_pm": 197
   },
   {
     "atomic_number": 85,
@@ -7522,7 +7522,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.2,
     "atomic_radius_pm": 140,
-    "atomic_radius_type": "covalent (NCERT)",
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 233,
     "electron_gain_enthalpy_kj_mol": -233,
     "oxidation_states": [
@@ -7630,9 +7630,9 @@
     "ie83": 2618515.4284,
     "ie84": 10413661.8957,
     "ie85": 10602502.9877,
-    "ncert_covalent_radius_pm": 140,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 140,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 202
   },
   {
     "atomic_number": 86,
@@ -7655,7 +7655,7 @@
     "synthetic": false,
     "electronegativity_pauling": 2.2,
     "atomic_radius_pm": 220,
-    "atomic_radius_type": "van der Waals (NCERT)",
+    "atomic_radius_type": "van der Waals",
     "electron_affinity_kj_mol": -68,
     "electron_gain_enthalpy_kj_mol": 68,
     "oxidation_states": [
@@ -7756,9 +7756,9 @@
     "ie84": 2692239.8707,
     "ie85": 10695042.0698,
     "ie86": 10887617.1442,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": 220
+    "covalent_radius_pm": 142,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": 220
   },
   {
     "atomic_number": 87,
@@ -7780,8 +7780,8 @@
     "state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 0.79,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 270,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 46.89,
     "electron_gain_enthalpy_kj_mol": -46.89,
     "oxidation_states": [
@@ -7883,9 +7883,9 @@
     "ie85": 2767527.3753,
     "ie86": 10982143.824,
     "ie87": 11178549.3661,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 223,
+    "metallic_radius_pm": 270,
+    "van_der_waals_radius_pm": 348
   },
   {
     "atomic_number": 88,
@@ -7907,8 +7907,8 @@
     "state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 0.9,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 220,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 9.6485,
     "electron_gain_enthalpy_kj_mol": -9.6485,
     "oxidation_states": [
@@ -8011,9 +8011,9 @@
     "ie86": 2844368.2938,
     "ie87": 11274648.7569,
     "ie88": 11474952.3064,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 201,
+    "metallic_radius_pm": 220,
+    "van_der_waals_radius_pm": 283
   },
   {
     "atomic_number": 89,
@@ -8038,8 +8038,8 @@
     "state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.1,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 188,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 33.77,
     "electron_gain_enthalpy_kj_mol": -33.77,
     "oxidation_states": [
@@ -8148,9 +8148,9 @@
     "ie87": 2922839.8144,
     "ie88": 11573000.7009,
     "ie89": 11777298.7431,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 186,
+    "metallic_radius_pm": 188,
+    "van_der_waals_radius_pm": 247
   },
   {
     "atomic_number": 90,
@@ -8175,8 +8175,8 @@
     "state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 179,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 112.72,
     "electron_gain_enthalpy_kj_mol": -112.72,
     "oxidation_states": [
@@ -8288,9 +8288,9 @@
     "ie88": 3002893.6945,
     "ie89": 11876476.016,
     "ie90": 12084816.7936,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 175,
+    "metallic_radius_pm": 179,
+    "van_der_waals_radius_pm": 245
   },
   {
     "atomic_number": 91,
@@ -8315,8 +8315,8 @@
     "state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.5,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 163,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 53.03,
     "electron_gain_enthalpy_kj_mol": -53.03,
     "oxidation_states": [
@@ -8431,9 +8431,9 @@
     "ie89": 3084790.4444,
     "ie90": 12186560.5764,
     "ie91": 12399040.5747,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 169,
+    "metallic_radius_pm": 163,
+    "van_der_waals_radius_pm": 243
   },
   {
     "atomic_number": 92,
@@ -8458,8 +8458,8 @@
     "state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.38,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 156,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 50.94,
     "electron_gain_enthalpy_kj_mol": -50.94,
     "oxidation_states": [
@@ -8577,9 +8577,9 @@
     "ie90": 3168240.6082,
     "ie91": 12501594.8343,
     "ie92": 12718329.8358,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 170,
+    "metallic_radius_pm": 156,
+    "van_der_waals_radius_pm": 241
   },
   {
     "atomic_number": 93,
@@ -8604,8 +8604,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.36,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 155,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 45.85,
     "electron_gain_enthalpy_kj_mol": -45.85,
     "oxidation_states": [
@@ -8724,9 +8724,9 @@
     "ie91": 3253697.6668,
     "ie92": 12823961.9774,
     "ie93": 13045009.8733,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 171,
+    "metallic_radius_pm": 155,
+    "van_der_waals_radius_pm": 239
   },
   {
     "atomic_number": 94,
@@ -8748,8 +8748,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.28,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 159,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": -48.33,
     "electron_gain_enthalpy_kj_mol": 48.33,
     "oxidation_states": [
@@ -8868,9 +8868,9 @@
     "ie92": 3340881.8129,
     "ie93": 13151442.8431,
     "ie94": 13376745.7422,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 172,
+    "metallic_radius_pm": 159,
+    "van_der_waals_radius_pm": 243
   },
   {
     "atomic_number": 95,
@@ -8892,8 +8892,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.13,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 173,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 9.93,
     "electron_gain_enthalpy_kj_mol": -9.93,
     "oxidation_states": [
@@ -9011,9 +9011,9 @@
     "ie93": 3429995.6657,
     "ie94": 13485706.6277,
     "ie95": 13715727.6595,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 166,
+    "metallic_radius_pm": 173,
+    "van_der_waals_radius_pm": 244
   },
   {
     "atomic_number": 96,
@@ -9038,8 +9038,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.28,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 174,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 27.17,
     "electron_gain_enthalpy_kj_mol": -27.17,
     "oxidation_states": [
@@ -9155,9 +9155,9 @@
     "ie94": 3521039.2251,
     "ie95": 13827409.4314,
     "ie96": 14061781.9517,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 166,
+    "metallic_radius_pm": 174,
+    "van_der_waals_radius_pm": 245
   },
   {
     "atomic_number": 97,
@@ -9179,8 +9179,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 170,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": -165.24,
     "electron_gain_enthalpy_kj_mol": 165.24,
     "oxidation_states": [
@@ -9294,9 +9294,9 @@
     "ie95": 3614108.9764,
     "ie96": 14175335.5391,
     "ie97": 14414715.6481,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 168,
+    "metallic_radius_pm": 170,
+    "van_der_waals_radius_pm": 244
   },
   {
     "atomic_number": 98,
@@ -9318,8 +9318,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 186,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": -97.31,
     "electron_gain_enthalpy_kj_mol": 97.31,
     "oxidation_states": [
@@ -9436,9 +9436,9 @@
     "ie96": 3709233.8654,
     "ie97": 14530015.6199,
     "ie98": 14774219.9955,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 168,
+    "metallic_radius_pm": 186,
+    "van_der_waals_radius_pm": 245
   },
   {
     "atomic_number": 99,
@@ -9460,8 +9460,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 186,
+    "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": -28.6,
     "electron_gain_enthalpy_kj_mol": 28.6,
     "oxidation_states": [
@@ -9577,9 +9577,9 @@
     "ie97": 3806481.4316,
     "ie98": 14891932.1007,
     "ie99": 15141153.7136,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 165,
+    "metallic_radius_pm": 186,
+    "van_der_waals_radius_pm": 245
   },
   {
     "atomic_number": 100,
@@ -9601,8 +9601,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 167,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 33.96,
     "electron_gain_enthalpy_kj_mol": -33.96,
     "oxidation_states": [
@@ -9719,9 +9719,9 @@
     "ie98": 3905938.5119,
     "ie99": 15261181.4668,
     "ie100": 15515613.2876,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 167,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 101,
@@ -9743,8 +9743,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 173,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 93.91,
     "electron_gain_enthalpy_kj_mol": -93.91,
     "oxidation_states": [
@@ -9862,9 +9862,9 @@
     "ie99": 4008772.5789,
     "ie100": 15636991.8354,
     "ie101": 15897309.2614,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 173,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 102,
@@ -9886,8 +9886,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 176,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": -223.22,
     "electron_gain_enthalpy_kj_mol": 223.22,
     "oxidation_states": [
@@ -10006,9 +10006,9 @@
     "ie100": 4113362.6789,
     "ie101": 16021389.3985,
     "ie102": 16287110.0032,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 176,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 103,
@@ -10033,8 +10033,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 161,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": -30.04,
     "electron_gain_enthalpy_kj_mol": 30.04,
     "oxidation_states": [
@@ -10155,9 +10155,9 @@
     "ie101": 4222101.6482,
     "ie102": 16413698.7589,
     "ie103": 16685015.5128,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 161,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 104,
@@ -10179,8 +10179,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 157,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
@@ -10264,9 +10264,9 @@
     "ie101": 4274300.2129,
     "ie103": 16814016.4019,
     "ie104": 17091604.7024,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 157,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 105,
@@ -10288,8 +10288,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 149,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
@@ -10374,9 +10374,9 @@
     "ie102": 4380434.0782,
     "ie104": 17223114.2101,
     "ie105": 17506781.0865,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 149,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 106,
@@ -10398,8 +10398,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 143,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
@@ -10485,9 +10485,9 @@
     "ie103": 4496216.4768,
     "ie105": 17640702.7275,
     "ie106": 17930351.6945,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 143,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 107,
@@ -10509,8 +10509,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 141,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
@@ -10597,9 +10597,9 @@
     "ie104": 4611998.8753,
     "ie106": 18067843.2928,
     "ie107": 18363956.7771,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 141,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 108,
@@ -10621,8 +10621,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 134,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
@@ -10710,9 +10710,9 @@
     "ie105": 4727781.2739,
     "ie107": 18504342.9353,
     "ie108": 18806052.5688,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 134,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 109,
@@ -10734,8 +10734,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 129,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
@@ -10814,9 +10814,9 @@
     "ie106": 4853212.2056,
     "ie108": 18948947.3457,
     "ie109": 19258954.7178,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 129,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 110,
@@ -10841,8 +10841,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 128,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
@@ -10924,9 +10924,9 @@
     "ie107": 4978643.1374,
     "ie109": 19404358.1133,
     "ie110": 19721022.9733,
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 128,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 111,
@@ -10951,8 +10951,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 121,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 151,
     "electron_gain_enthalpy_kj_mol": -151,
     "oxidation_states": [],
@@ -10966,9 +10966,9 @@
     "configuration_analysis": "The predicted ground-state assignment is [Rn]5f¹⁴6d¹⁰7s¹ rather than the simple [Rn]5f¹⁴6d⁹7s² filling. Relativistic stabilisation and contraction of the 7s orbital, together with the detailed 6d/7s energy balance, favour the 6d¹⁰7s¹ arrangement in common theoretical tables. Experimental confirmation is limited.",
     "configuration_source_note": "The configuration is a theoretical prediction for a short-lived superheavy element; experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 121,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 112,
@@ -10990,8 +10990,8 @@
     "state_298k": "Liquid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 122,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
@@ -11002,9 +11002,9 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 122,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 113,
@@ -11026,8 +11026,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 136,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 66.6,
     "electron_gain_enthalpy_kj_mol": -66.6,
     "oxidation_states": [],
@@ -11038,9 +11038,9 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p1. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 136,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 114,
@@ -11062,8 +11062,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 143,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
@@ -11074,9 +11074,9 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p2. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 143,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 115,
@@ -11098,8 +11098,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 162,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 35.3,
     "electron_gain_enthalpy_kj_mol": -35.3,
     "oxidation_states": [],
@@ -11110,9 +11110,9 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p3. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^3. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 162,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 116,
@@ -11134,8 +11134,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 175,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 74.9,
     "electron_gain_enthalpy_kj_mol": -74.9,
     "oxidation_states": [],
@@ -11146,9 +11146,9 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p4. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^4. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 175,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 117,
@@ -11170,8 +11170,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 165,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 165.9,
     "electron_gain_enthalpy_kj_mol": -165.9,
     "oxidation_states": [],
@@ -11182,9 +11182,9 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p5. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^5. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 165,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 118,
@@ -11206,8 +11206,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": null,
-    "atomic_radius_type": "unmeasured (NCERT)",
+    "atomic_radius_pm": 157,
+    "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 5.40318,
     "electron_gain_enthalpy_kj_mol": -5.40318,
     "oxidation_states": [],
@@ -11218,8 +11218,8 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p6. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^6. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "ncert_covalent_radius_pm": null,
-    "ncert_metallic_radius_pm": null,
-    "ncert_van_der_waals_radius_pm": null
+    "covalent_radius_pm": 157,
+    "metallic_radius_pm": null,
+    "van_der_waals_radius_pm": null
   }
 ]
