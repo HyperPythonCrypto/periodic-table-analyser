@@ -147,7 +147,7 @@ function trendDeviationMarkup(e){
  const peers=state.elements.filter(x=>x.period===e.period);
  const rows=specs.map(s=>{
   const actual=Number(e[s.key]);if(e[s.key]==null||!Number.isFinite(actual))return null;
-  const lower=peers.filter(x=>x.atomic_number<e.atomic_number&&Number.isFinite(Number(x[s.key]))).sort((a,b)=>b.atomic_number-a.atomic_number)[0];
+  const lower=peers.filter(x=>x.atomic_number<e.atomic_number&&x[s.key]!=null&&Number.isFinite(Number(x[s.key]))).sort((a,b)=>b.atomic_number-a.atomic_number)[0];
   const upper=peers.filter(x=>x.atomic_number>e.atomic_number&&Number.isFinite(Number(x[s.key]))).sort((a,b)=>a.atomic_number-b.atomic_number)[0];
   if(!lower||!upper)return {label:s.label,actual,unit:s.unit,baseline:null,cause:s.cause};
   const fraction=(e.atomic_number-lower.atomic_number)/(upper.atomic_number-lower.atomic_number);
@@ -214,7 +214,7 @@ function renderInspector(e,tile){
  const oxideRows=(oxide?.oxides||[]).map(o=>'<div class="property"><span>'+esc(o.formula+' · OS '+(o.os||'—'))+'</span><b>'+esc(o.nature||'—')+'</b></div>').join('');
  const oxideSection=oxide&&(oxide.oxides?.length||oxide.note|| (oxide.summary&&oxide.summary!=='Unknown'))?'<section class="data-card oxide-inspector"><h3>OXIDE NATURE · '+esc(oxide.summary||'')+'</h3><div class="property-grid">'+oxideRows+'</div>'+(oxide.note?'<p class="oxide-inspector-note">'+esc(oxide.note)+'</p>':'')+'</section>':'';
   const radiusCards=[["Covalent",radiusValue(e,"covalent"),String(e.atomic_radius_type||"").toLowerCase().startsWith("covalent")],["Metallic",radiusValue(e,"metallic"),String(e.atomic_radius_type||"").toLowerCase().startsWith("metallic")],["van der Waals",radiusValue(e,"van_der_waals"),String(e.atomic_radius_type||"").toLowerCase().startsWith("van der waals")]];
-  const radiusSection='<section class="data-card radius-data-card"><h3>ATOMIC RADII</h3><div class="radius-property-grid">'+radiusCards.map(([label,value,primary])=>'<div class="radius-property'+(primary?' is-standard':'')+'"><span>'+label+(primary?' <small>STANDARD</small>':'')+'</span><b>'+value+'</b></div>').join('')+'</div><p class="electron-config-footnote">Standard value: '+radiusDisplay(e,"standard")+' · '+esc(radiusTypeLabel(e,"standard"))+' · Source: NCERT convention.</p></section>';
+  const radiusSection='<section class="data-card radius-data-card"><h3>ATOMIC RADII <span class="radius-type-badge">ACTIVE: '+esc(radiusTypeLabel(e,state.radiusType))+'</span></h3><div class="radius-property-grid">'+radiusCards.map(([label,value,primary])=>'<div class="radius-property'+(primary?' is-standard':'')+'"><span>'+label+(primary?' <small>STANDARD</small>':'')+'</span><b>'+value+'</b></div>').join('')+'</div><p class="electron-config-footnote">Standard value: '+radiusDisplay(e,"standard")+' · '+esc(radiusTypeLabel(e,"standard"))+' · Source: NCERT convention.</p></section>';
   const ionicRadius=e.common_ionic_radius_pm??e.ionic_radius_pm??(e.ionic_radii?.[e.ionic_properties?.ion]??null);
  const ip=e.ionic_properties||{};
  const ionicRows=[cardProperty('Reference ion',ip.ion),cardProperty('Reference compound',ip.lattice_ref),cardProperty('Lattice dissociation enthalpy',ip.lattice_kJ_mol==null?'':fmt(ip.lattice_kJ_mol,0)+' kJ mol⁻¹')].filter(Boolean).join('');
