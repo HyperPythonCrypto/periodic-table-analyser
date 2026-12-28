@@ -62,10 +62,10 @@ const MODE_CYCLE=[
 ];
 function activeMode(){const mode=MODE_CYCLE.find(m=>m.id===state.propertyMode)||MODE_CYCLE[0];return mode.id==="ionization-enthalpy"?{...mode,title:"Ionization Enthalpy "+state.ionizationStage}:mode}
 const RADIUS_TYPES=[["standard","Standard"],["covalent","Covalent"],["metallic","Metallic"],["van_der_waals","van der Waals"]];
-const RADIUS_FIELDS={standard:"atomic_radius_pm",covalent:"ncert_covalent_radius_pm",metallic:"ncert_metallic_radius_pm",van_der_waals:"ncert_van_der_waals_radius_pm"};
+const RADIUS_FIELDS={standard:"atomic_radius_pm",covalent:"covalent_radius_pm",metallic:"metallic_radius_pm",van_der_waals:"van_der_waals_radius_pm"};
 const RADIUS_LABELS={standard:"Standard",covalent:"Covalent",metallic:"Metallic",van_der_waals:"van der Waals"};
 function radiusNumber(e,mode=state.radiusType){const raw=e?.[RADIUS_FIELDS[mode]||RADIUS_FIELDS.standard];return raw==null||raw===""||!Number.isFinite(Number(raw))?null:Number(raw)}
-function radiusTypeLabel(e,mode="standard"){if(mode!=="standard")return radiusNumber(e,mode)==null?"Unmeasured":RADIUS_LABELS[mode];const raw=String(e?.atomic_radius_type||"").replace(/\s*\(NCERT\)\s*/ig,"").trim();if(radiusNumber(e,"standard")==null||!raw||/unmeasured/i.test(raw))return "Unmeasured";const key=raw.toLowerCase();return key.includes("van der waals")?"van der Waals":key.charAt(0).toUpperCase()+key.slice(1)}
+function radiusTypeLabel(e,mode="standard"){if(mode!=="standard")return radiusNumber(e,mode)==null?"Unmeasured":RADIUS_LABELS[mode];const raw=String(e?.atomic_radius_type||"").trim();if(radiusNumber(e,"standard")==null||!raw||/unmeasured/i.test(raw))return "Unmeasured";const key=raw.toLowerCase();return key.includes("van der waals")?"van der Waals":key.charAt(0).toUpperCase()+key.slice(1)}
 function radiusDisplay(e,mode=state.radiusType){const n=radiusNumber(e,mode);return n==null?"N/M":fmt(n,0)+" pm"}
 function metric(e){const m=activeMode();if(m.kind!=="metric")return NaN;if(m.id==="atomic-radius"){const value=radiusNumber(e);return value==null?NaN:value}const raw=m.id==="ionization-enthalpy"?e["ie"+state.ionizationStage]:m.ionicField?(e.ionic_properties?.[m.ionicField]):m.dataField?state.phaseData?.[m.dataField]?.[e.symbol]:m.id==="melting-point"?state.phaseData?.melting_points?.[e.symbol]:m.id==="boiling-point"?state.phaseData?.boiling_points?.[e.symbol]:e[m.field];if(raw==null||raw==="")return NaN;const value=Number(raw);return Number.isFinite(value)?value:NaN}
 function valid(v){return Number.isFinite(v)}
@@ -137,7 +137,7 @@ function electronIntelligenceMarkup(e){
  return orbitalDiagram(e)+'<section class="data-card electron-summary"><h3>ELECTRONIC STRUCTURE SUMMARY</h3><div class="property-grid">'+property("Total electrons",d.total)+property("Shell distribution",electronShellDistribution(e.actual_electronic_configuration))+property("Subshell distribution",sub)+property("Outer-shell electrons",d.shells[highest]||0)+property("Valence-electron count*",valence)+property("Unpaired electrons",d.unpaired)+property("Magnetic character",magnetic)+'</div><p class="electron-config-footnote">*For d-block elements, this working count includes ns and (n−1)d electrons; for f-block elements it also includes the differentiating f subshell. Chemical valence depends on bonding and oxidation state. Magnetic character refers to the isolated neutral ground-state atom.</p></section><section class="analysis-card electron-principles"><h3>HOW TO READ THE CONFIGURATION</h3><p><b>Aufbau principle:</b> orbitals are occupied in increasing-energy order as a useful ground-state filling guide. <b>Pauli exclusion principle:</b> an orbital holds at most two electrons with opposite spins. <b>Hund’s rule:</b> degenerate orbitals are singly occupied with parallel spins before pairing.</p>'+exception+'<p class="electron-config-footnote">The displayed configuration is for the neutral atom in its ground state. Excited-state configurations are not listed unless a specific excited state is identified.</p></section>';
 }
 function property(label,value){return '<div class="property"><span>'+esc(label)+'</span><b>'+esc(value)+'</b></div>'}
-function radiusValue(e,type){const fields={covalent:"ncert_covalent_radius_pm",metallic:"ncert_metallic_radius_pm",van_der_waals:"ncert_van_der_waals_radius_pm"};const n=e?.[fields[type]];return n==null||n===""?"N/M":fmt(n,0)+" pm"}
+function radiusValue(e,type){const fields={covalent:"covalent_radius_pm",metallic:"metallic_radius_pm",van_der_waals:"van_der_waals_radius_pm"};const n=e?.[fields[type]];return n==null||n===""||!Number.isFinite(Number(n))?"N/M":fmt(Number(n),0)+" pm"}
 function trendDeviationMarkup(e){
  const specs=[
   {key:"first_ionization_energy_kj_mol",label:"First ionization enthalpy",unit:"kJ mol⁻¹",cause:"Across a period, increasing effective nuclear charge usually raises IE₁. Subshell energy and paired-electron repulsion can create local dips."},
@@ -148,7 +148,7 @@ function trendDeviationMarkup(e){
  const rows=specs.map(s=>{
   const actual=Number(e[s.key]);if(e[s.key]==null||!Number.isFinite(actual))return null;
   const lower=peers.filter(x=>x.atomic_number<e.atomic_number&&x[s.key]!=null&&Number.isFinite(Number(x[s.key]))).sort((a,b)=>b.atomic_number-a.atomic_number)[0];
-  const upper=peers.filter(x=>x.atomic_number>e.atomic_number&&Number.isFinite(Number(x[s.key]))).sort((a,b)=>a.atomic_number-b.atomic_number)[0];
+  const upper=peers.filter(x=>x.atomic_number>e.atomic_number&&x[s.key]!=null&&Number.isFinite(Number(x[s.key]))).sort((a,b)=>a.atomic_number-b.atomic_number)[0];
   if(!lower||!upper)return {label:s.label,actual,unit:s.unit,baseline:null,cause:s.cause};
   const fraction=(e.atomic_number-lower.atomic_number)/(upper.atomic_number-lower.atomic_number);
   const baseline=Number(lower[s.key])+(Number(upper[s.key])-Number(lower[s.key]))*fraction;
@@ -562,8 +562,6 @@ function mergeStaticSources(curated,bowserData){
   e.standard_atomic_weight=Number(local.standard_atomic_weight??local.atomic_mass??b.atomic_mass);
   put("actual_electronic_configuration",b.electron_configuration_semantic||b.electron_configuration);
   put("electronegativity_pauling",b.electronegativity_pauling);
-   e.atomic_radii=local.atomic_radii||{};
-   // Curated radius fields are authoritative, including explicit nulls; never backfill from legacy empirical radii.
   const ea=b.electron_affinity==null?null:Number(b.electron_affinity);
   if(e.electron_affinity_kj_mol==null&&ea!==null)e.electron_affinity_kj_mol=ea;
   if(e.electron_gain_enthalpy_kj_mol==null&&ea!==null)e.electron_gain_enthalpy_kj_mol=-ea;
