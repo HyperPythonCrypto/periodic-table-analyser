@@ -76,7 +76,7 @@
     "common_oxidation_states": [],
     "ie1": 2372.3224,
     "ie2": 5250.5162,
-    "covalent_radius_pm": 46,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": 120
   },
@@ -158,7 +158,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [He] 2s2. Its post-core subshell occupancies are 2s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
       "+2"
     ],
     "ie1": 899.5037,
@@ -205,8 +204,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [He] 2s2 2p1. Its post-core subshell occupancies are 2s^2, 2p^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
-      "+2",
       "+3"
     ],
     "ie1": 800.6371,
@@ -260,12 +257,7 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "-4",
-      "-3",
-      "-2",
-      "-1",
-      "+1",
       "+2",
-      "+3",
       "+4"
     ],
     "ie1": 1086.4526,
@@ -320,12 +312,7 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "-3",
-      "-2",
-      "-1",
-      "+1",
-      "+2",
       "+3",
-      "+4",
       "+5"
     ],
     "ie1": 1402.3304,
@@ -377,9 +364,7 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "-2",
-      "-1",
-      "+1",
-      "+2"
+      "-1"
     ],
     "ie1": 1313.9426,
     "ie2": 3388.6729,
@@ -484,7 +469,7 @@
     "ie8": 23069.3535,
     "ie9": 115377.9513,
     "ie10": 131432.2476,
-    "covalent_radius_pm": 67,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": 160
   },
@@ -523,7 +508,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ne] 3s1. Its post-core subshell occupancies are 3s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
       "+1"
     ],
     "ie1": 495.8455,
@@ -576,7 +560,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ne] 3s2. Its post-core subshell occupancies are 3s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
       "+2"
     ],
     "ie1": 737.7496,
@@ -631,8 +614,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ne] 3s2 3p1. Its post-core subshell occupancies are 3s^2, 3p^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
-      "+2",
       "+3"
     ],
     "ie1": 577.5389,
@@ -694,12 +675,7 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "-4",
-      "-3",
-      "-2",
-      "-1",
-      "+1",
       "+2",
-      "+3",
       "+4"
     ],
     "ie1": 786.5176,
@@ -762,12 +738,7 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "-3",
-      "-2",
-      "-1",
-      "+1",
-      "+2",
       "+3",
-      "+4",
       "+5"
     ],
     "ie1": 1011.8114,
@@ -831,12 +802,7 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "-2",
-      "-1",
-      "+1",
-      "+2",
-      "+3",
       "+4",
-      "+5",
       "+6"
     ],
     "ie1": 999.5897,
@@ -902,11 +868,8 @@
     "common_oxidation_states": [
       "-1",
       "+1",
-      "+2",
       "+3",
-      "+4",
       "+5",
-      "+6",
       "+7"
     ],
     "ie1": 1251.1864,
@@ -980,7 +943,7 @@
     "ie16": 88609.7169,
     "ie17": 397583.788,
     "ie18": 427065.6994,
-    "covalent_radius_pm": 96,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": 188
   },
@@ -1019,7 +982,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 4s1. Its post-core subshell occupancies are 4s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
       "+1"
     ],
     "ie1": 418.8104,
@@ -1080,7 +1042,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 4s2. Its post-core subshell occupancies are 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
       "+2"
     ],
     "ie1": 589.8298,
@@ -1143,8 +1104,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d1 4s2. Its post-core subshell occupancies are 3d^1, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
-      "+2",
       "+3"
     ],
     "ie1": 633.0875,
@@ -1168,9 +1127,9 @@
     "ie19": 124268.9589,
     "ie20": 547544.9586,
     "ie21": 582168.9931,
-    "covalent_radius_pm": 148,
+    "covalent_radius_pm": 170,
     "metallic_radius_pm": 164,
-    "van_der_waals_radius_pm": 211
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 22,
@@ -1209,7 +1168,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d2 4s2. Its post-core subshell occupancies are 3d^2, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
       "+2",
       "+3",
       "+4"
@@ -1236,9 +1194,9 @@
     "ie20": 137516.395,
     "ie21": 602939.021,
     "ie22": 639293.5006,
-    "covalent_radius_pm": 136,
+    "covalent_radius_pm": 160,
     "metallic_radius_pm": 147,
-    "van_der_waals_radius_pm": 215
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 23,
@@ -1279,8 +1237,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d3 4s2. Its post-core subshell occupancies are 3d^3, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
-      "+1",
       "+2",
       "+3",
       "+4",
@@ -1309,9 +1265,9 @@
     "ie21": 151448.7805,
     "ie22": 661051.0366,
     "ie23": 699144.8968,
-    "covalent_radius_pm": 134,
+    "covalent_radius_pm": 153,
     "metallic_radius_pm": 135,
-    "van_der_waals_radius_pm": 205
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 24,
@@ -1360,13 +1316,8 @@
     "configuration_analysis": "The 4s and 3d subshells are close in energy. Moving one 4s electron into 3d gives a half-filled 3d⁵ arrangement; exchange stabilisation and the small energy separation make this lower in energy than the simple 4s²3d⁴ prediction. Do not treat half-filled stability as an independent rule that overrides orbital energies in every atom.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-2",
-      "-1",
-      "+1",
       "+2",
       "+3",
-      "+4",
-      "+5",
       "+6"
     ],
     "ie1": 652.869,
@@ -1393,9 +1344,9 @@
     "ie22": 166068.9134,
     "ie23": 721889.9785,
     "ie24": 761732.6789,
-    "covalent_radius_pm": 122,
+    "covalent_radius_pm": 139,
     "metallic_radius_pm": 129,
-    "van_der_waals_radius_pm": 205
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 25,
@@ -1440,15 +1391,8 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d5 4s2. Its post-core subshell occupancies are 3d^5, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-3",
-      "-2",
-      "-1",
-      "+1",
       "+2",
-      "+3",
       "+4",
-      "+5",
-      "+6",
       "+7"
     ],
     "ie1": 717.2756,
@@ -1476,9 +1420,9 @@
     "ie23": 181380.1707,
     "ie24": 785466.4795,
     "ie25": 827067.8653,
-    "covalent_radius_pm": 119,
+    "covalent_radius_pm": 139,
     "metallic_radius_pm": 137,
-    "van_der_waals_radius_pm": 205
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 26,
@@ -1521,14 +1465,8 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d6 4s2. Its post-core subshell occupancies are 3d^6, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-2",
-      "-1",
-      "+1",
       "+2",
-      "+3",
-      "+4",
-      "+5",
-      "+6"
+      "+3"
     ],
     "ie1": 762.4723,
     "ie2": 1562.9862,
@@ -1556,9 +1494,9 @@
     "ie24": 197385.7366,
     "ie25": 851790.4968,
     "ie26": 895160.8659,
-    "covalent_radius_pm": 116,
+    "covalent_radius_pm": 132,
     "metallic_radius_pm": 126,
-    "van_der_waals_radius_pm": 205
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 27,
@@ -1599,12 +1537,8 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d7 4s2. Its post-core subshell occupancies are 3d^7, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
-      "+1",
       "+2",
-      "+3",
-      "+4",
-      "+5"
+      "+3"
     ],
     "ie1": 760.4019,
     "ie2": 1648.394,
@@ -1633,9 +1567,9 @@
     "ie25": 214088.9878,
     "ie26": 920873.5411,
     "ie27": 966023.6593,
-    "covalent_radius_pm": 111,
+    "covalent_radius_pm": 126,
     "metallic_radius_pm": 125,
-    "van_der_waals_radius_pm": 200
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 28,
@@ -1675,11 +1609,7 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d8 4s2. Its post-core subshell occupancies are 3d^8, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
-      "+1",
-      "+2",
-      "+3",
-      "+4"
+      "+2"
     ],
     "ie1": 737.1362,
     "ie2": 1753.0264,
@@ -1709,7 +1639,7 @@
     "ie26": 231493.3015,
     "ie27": 992726.4671,
     "ie28": 1039667.546,
-    "covalent_radius_pm": 110,
+    "covalent_radius_pm": 124,
     "metallic_radius_pm": 125,
     "van_der_waals_radius_pm": 163
   },
@@ -1757,9 +1687,7 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "+1",
-      "+2",
-      "+3",
-      "+4"
+      "+2"
     ],
     "ie1": 745.4823,
     "ie2": 1957.918,
@@ -1790,7 +1718,7 @@
     "ie27": 249603.1159,
     "ie28": 1067362.3194,
     "ie29": 1116106.0145,
-    "covalent_radius_pm": 112,
+    "covalent_radius_pm": 132,
     "metallic_radius_pm": 128,
     "van_der_waals_radius_pm": 140
   },
@@ -1829,7 +1757,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d10 4s2. Its post-core subshell occupancies are 3d^10, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
       "+2"
     ],
     "ie1": 906.4022,
@@ -1862,7 +1789,7 @@
     "ie28": 268421.808,
     "ie29": 1144792.6861,
     "ie30": 1195351.251,
-    "covalent_radius_pm": 118,
+    "covalent_radius_pm": 122,
     "metallic_radius_pm": 137,
     "van_der_waals_radius_pm": 139
   },
@@ -1902,8 +1829,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d10 4s2 4p1. Its post-core subshell occupancies are 3d^10, 4s^2, 4p^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
-      "+2",
       "+3"
     ],
     "ie1": 578.8446,
@@ -1937,7 +1862,7 @@
     "ie29": 287953.3338,
     "ie30": 1225031.6251,
     "ie31": 1277417.8344,
-    "covalent_radius_pm": 124,
+    "covalent_radius_pm": 122,
     "metallic_radius_pm": 135,
     "van_der_waals_radius_pm": 187
   },
@@ -1979,10 +1904,7 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d10 4s2 4p2. Its post-core subshell occupancies are 3d^10, 4s^2, 4p^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-4",
-      "+1",
       "+2",
-      "+3",
       "+4"
     ],
     "ie1": 762.1796,
@@ -2059,7 +1981,6 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "-3",
-      "+2",
       "+3",
       "+5"
     ],
@@ -2139,8 +2060,6 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "-2",
-      "+1",
-      "+2",
       "+4",
       "+6"
     ],
@@ -2224,9 +2143,7 @@
       "-1",
       "+1",
       "+3",
-      "+4",
-      "+5",
-      "+7"
+      "+5"
     ],
     "ie1": 1139.8594,
     "ie2": 2083.2148,
@@ -2339,7 +2256,7 @@
     "ie34": 396466.238,
     "ie35": 1668851.2141,
     "ie36": 1730584.1216,
-    "covalent_radius_pm": 117,
+    "covalent_radius_pm": 116,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": 202
   },
@@ -2378,7 +2295,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 5s1. Its post-core subshell occupancies are 5s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
       "+1"
     ],
     "ie1": 403.0316,
@@ -2457,7 +2373,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 5s2. Its post-core subshell occupancies are 5s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
       "+2"
     ],
     "ie1": 549.4712,
@@ -2538,8 +2453,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d1 5s2. Its post-core subshell occupancies are 4d^1, 5s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
-      "+2",
       "+3"
     ],
     "ie1": 599.8744,
@@ -2581,9 +2494,9 @@
     "ie37": 470436.5249,
     "ie38": 1969817.4282,
     "ie39": 2037344.5211,
-    "covalent_radius_pm": 163,
+    "covalent_radius_pm": 190,
     "metallic_radius_pm": 180,
-    "van_der_waals_radius_pm": 232
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 40,
@@ -2622,9 +2535,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d2 5s2. Its post-core subshell occupancies are 4d^2, 5s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
-      "+2",
-      "+3",
       "+4"
     ],
     "ie1": 640.0959,
@@ -2667,9 +2577,9 @@
     "ie38": 496603.7329,
     "ie39": 2076023.8505,
     "ie40": 2145516.5426,
-    "covalent_radius_pm": 154,
+    "covalent_radius_pm": 175,
     "metallic_radius_pm": 160,
-    "van_der_waals_radius_pm": 223
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 41,
@@ -2715,10 +2625,7 @@
     "configuration_analysis": "The 4d and 5s levels are very close in energy. The observed 4d⁴5s¹ arrangement is the experimentally established ground state; the simple half-filled/fully-filled mnemonic is not a sufficient explanation for every 4d-series anomaly.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
-      "+2",
       "+3",
-      "+4",
       "+5"
     ],
     "ie1": 652.1299,
@@ -2762,9 +2669,9 @@
     "ie39": 523535.7801,
     "ie40": 2185204.2402,
     "ie41": 2256680.9602,
-    "covalent_radius_pm": 147,
+    "covalent_radius_pm": 164,
     "metallic_radius_pm": 146,
-    "van_der_waals_radius_pm": 218
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 42,
@@ -2813,13 +2720,7 @@
     "configuration_analysis": "The 4d and 5s subshells have comparable energies. The ground state adopts 4d⁵5s¹, gaining the stabilisation associated with a half-filled d subshell, together with the full many-electron energy balance.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-2",
-      "-1",
-      "+1",
-      "+2",
-      "+3",
       "+4",
-      "+5",
       "+6"
     ],
     "ie1": 684.3155,
@@ -2864,9 +2765,9 @@
     "ie40": 551239.4206,
     "ie41": 2297378.7627,
     "ie42": 2370858.1322,
-    "covalent_radius_pm": 138,
+    "covalent_radius_pm": 154,
     "metallic_radius_pm": 139,
-    "van_der_waals_radius_pm": 217
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 43,
@@ -2910,14 +2811,7 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d5 5s2. Its post-core subshell occupancies are 4d^5, 5s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-3",
-      "-1",
-      "+1",
-      "+2",
-      "+3",
       "+4",
-      "+5",
-      "+6",
       "+7"
     ],
     "ie1": 686.9157,
@@ -2963,9 +2857,9 @@
     "ie41": 579721.6011,
     "ie42": 2412570.478,
     "ie43": 2488071.7942,
-    "covalent_radius_pm": 128,
+    "covalent_radius_pm": 147,
     "metallic_radius_pm": 136,
-    "van_der_waals_radius_pm": 216
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 44,
@@ -3015,14 +2909,8 @@
     "configuration_analysis": "The 4d and 5s orbital energies are close and their ordering is affected by electron–electron interactions. The observed ground state is 4d⁷5s¹; it should be memorised as an experimentally established configuration rather than forced into a simplistic half-filled rule.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-2",
-      "+1",
-      "+2",
       "+3",
       "+4",
-      "+5",
-      "+6",
-      "+7",
       "+8"
     ],
     "ie1": 710.1803,
@@ -3069,9 +2957,9 @@
     "ie42": 608988.4969,
     "ie43": 2530799.4552,
     "ie44": 2608342.4009,
-    "covalent_radius_pm": 125,
+    "covalent_radius_pm": 146,
     "metallic_radius_pm": 134,
-    "van_der_waals_radius_pm": 213
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 45,
@@ -3119,13 +3007,7 @@
     "configuration_analysis": "The 4d and 5s levels are close enough that the lowest total-energy arrangement is 4d⁸5s¹. The anomaly reflects the balance of orbital energies, shielding, pairing and exchange interactions in a many-electron atom.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
-      "+1",
-      "+2",
-      "+3",
-      "+4",
-      "+5",
-      "+6"
+      "+3"
     ],
     "ie1": 719.6744,
     "ie2": 1744.4548,
@@ -3172,9 +3054,9 @@
     "ie43": 639047.6338,
     "ie44": 2652090.2978,
     "ie45": 2731695.714,
-    "covalent_radius_pm": 125,
+    "covalent_radius_pm": 142,
     "metallic_radius_pm": 134,
-    "van_der_waals_radius_pm": 210
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 46,
@@ -3266,7 +3148,7 @@
     "ie44": 669907.02,
     "ie45": 2776465.0046,
     "ie46": 2858153.9251,
-    "covalent_radius_pm": 120,
+    "covalent_radius_pm": 139,
     "metallic_radius_pm": 137,
     "van_der_waals_radius_pm": 163
   },
@@ -3313,10 +3195,7 @@
     "configuration_analysis": "The ground state has a filled 4d¹⁰ subshell and one 5s electron. The small 4d–5s energy difference makes this arrangement energetically favourable; Ag⁺ then commonly forms a d¹⁰ ion.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
-      "+2",
-      "+3",
-      "+4"
+      "+1"
     ],
     "ie1": 730.9955,
     "ie2": 2072.9295,
@@ -3365,7 +3244,7 @@
     "ie45": 701573.6025,
     "ie46": 2903949.3372,
     "ie47": 2987743.5677,
-    "covalent_radius_pm": 128,
+    "covalent_radius_pm": 145,
     "metallic_radius_pm": 144,
     "van_der_waals_radius_pm": 172
   },
@@ -3404,7 +3283,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d10 5s2. Its post-core subshell occupancies are 4d^10, 5s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
       "+2"
     ],
     "ie1": 867.7717,
@@ -3455,7 +3333,7 @@
     "ie46": 734055.5825,
     "ie47": 3034566.9345,
     "ie48": 3120488.763,
-    "covalent_radius_pm": 136,
+    "covalent_radius_pm": 144,
     "metallic_radius_pm": 151,
     "van_der_waals_radius_pm": 158
   },
@@ -3496,7 +3374,6 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "+1",
-      "+2",
       "+3"
     ],
     "ie1": 558.2985,
@@ -3588,7 +3465,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d10 5s2 5p2. Its post-core subshell occupancies are 4d^10, 5s^2, 5p^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-4",
       "+2",
       "+4"
     ],
@@ -3780,9 +3656,7 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "-2",
-      "+2",
       "+4",
-      "+5",
       "+6"
     ],
     "ie1": 869.3143,
@@ -3882,8 +3756,6 @@
     "common_oxidation_states": [
       "-1",
       "+1",
-      "+3",
-      "+4",
       "+5",
       "+7"
     ],
@@ -4040,7 +3912,7 @@
     "ie52": 946556.8077,
     "ie53": 3885631.2441,
     "ie54": 3984833.7961,
-    "covalent_radius_pm": 131,
+    "covalent_radius_pm": 140,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": 216
   },
@@ -4079,7 +3951,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 6s1. Its post-core subshell occupancies are 6s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
       "+1"
     ],
     "ie1": 375.7048,
@@ -4278,7 +4149,6 @@
     "configuration_analysis": "At the start of the lanthanoid series, 4f and 5d energies are extremely close. The 5d orbital is occupied in the ground state of La, so its accepted configuration is [Xe]5d¹6s² rather than a mechanically extrapolated 4f¹ arrangement.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
       "+3"
     ],
     "ie1": 538.089,
@@ -4338,9 +4208,9 @@
     "ie55": 1064561.2634,
     "ie56": 4355830.3186,
     "ie57": 4462038.4776,
-    "covalent_radius_pm": 180,
+    "covalent_radius_pm": 207,
     "metallic_radius_pm": 187,
-    "van_der_waals_radius_pm": 243
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 58,
@@ -4384,7 +4254,6 @@
     "configuration_analysis": "The 4f and 5d subshells are nearly degenerate. One electron occupies each subshell in the ground state; this illustrates why early lanthanoids do not follow a perfectly uniform 4f filling sequence.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
       "+3",
       "+4"
     ],
@@ -4446,9 +4315,9 @@
     "ie56": 1105707.4333,
     "ie57": 4519402.867,
     "ie58": 4628004.8271,
-    "covalent_radius_pm": 163,
+    "covalent_radius_pm": 204,
     "metallic_radius_pm": 183,
-    "van_der_waals_radius_pm": 242
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 59,
@@ -4486,9 +4355,7 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f3 6s2. Its post-core subshell occupancies are 4f^3, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
-      "+3",
-      "+4"
+      "+3"
     ],
     "ie1": 527.7941,
     "ie2": 1025.7356,
@@ -4549,9 +4416,9 @@
     "ie57": 1147778.8975,
     "ie58": 4686457.571,
     "ie59": 4797486.1372,
-    "covalent_radius_pm": 176,
+    "covalent_radius_pm": 203,
     "metallic_radius_pm": 182,
-    "van_der_waals_radius_pm": 240
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 60,
@@ -4588,7 +4455,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f4 6s2. Its post-core subshell occupancies are 4f^4, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
       "+3"
     ],
     "ie1": 533.0573,
@@ -4651,9 +4517,9 @@
     "ie58": 1190789.164,
     "ie59": 4857032.0599,
     "ie60": 4970517.1427,
-    "covalent_radius_pm": 174,
+    "covalent_radius_pm": 201,
     "metallic_radius_pm": 181,
-    "van_der_waals_radius_pm": 239
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 61,
@@ -4752,9 +4618,9 @@
     "ie59": 1234747.8813,
     "ie60": 5031159.1388,
     "ie61": 5147136.4377,
-    "covalent_radius_pm": 173,
+    "covalent_radius_pm": 199,
     "metallic_radius_pm": 181,
-    "van_der_waals_radius_pm": 238
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 62,
@@ -4856,9 +4722,9 @@
     "ie60": 1279670.4871,
     "ie61": 5208868.7181,
     "ie62": 5327370.0733,
-    "covalent_radius_pm": 172,
+    "covalent_radius_pm": 198,
     "metallic_radius_pm": 180,
-    "van_der_waals_radius_pm": 236
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 63,
@@ -4961,9 +4827,9 @@
     "ie61": 1325571.4542,
     "ie62": 5390242.8102,
     "ie63": 5511303.9213,
-    "covalent_radius_pm": 168,
+    "covalent_radius_pm": 198,
     "metallic_radius_pm": 199,
-    "van_der_waals_radius_pm": 235
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 64,
@@ -5007,8 +4873,6 @@
     "configuration_analysis": "Gadolinium adopts 4f⁷5d¹6s². Keeping 4f exactly half-filled gives extra exchange stabilisation, while one electron occupies 5d because the 4f and 5d energies are close. This is a genuine ground-state configuration exception.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
-      "+2",
       "+3"
     ],
     "ie1": 593.3655,
@@ -5075,9 +4939,9 @@
     "ie62": 1372462.3607,
     "ie63": 5575299.7475,
     "ie64": 5698958.2437,
-    "covalent_radius_pm": 169,
+    "covalent_radius_pm": 196,
     "metallic_radius_pm": 180,
-    "van_der_waals_radius_pm": 234
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 65,
@@ -5115,7 +4979,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f9 6s2. Its post-core subshell occupancies are 4f^9, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+1",
       "+3",
       "+4"
     ],
@@ -5184,9 +5047,9 @@
     "ie63": 1420362.5038,
     "ie64": 5764141.8044,
     "ie65": 5890439.1745,
-    "covalent_radius_pm": 168,
+    "covalent_radius_pm": 194,
     "metallic_radius_pm": 178,
-    "van_der_waals_radius_pm": 233
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 66,
@@ -5223,7 +5086,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f10 6s2. Its post-core subshell occupancies are 4f^10, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
       "+3"
     ],
     "ie1": 573.0323,
@@ -5292,9 +5154,9 @@
     "ie64": 1469284.4266,
     "ie65": 5956678.2847,
     "ie66": 6085641.5444,
-    "covalent_radius_pm": 167,
+    "covalent_radius_pm": 192,
     "metallic_radius_pm": 177,
-    "van_der_waals_radius_pm": 231
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 67,
@@ -5399,9 +5261,9 @@
     "ie65": 1519235.8479,
     "ie66": 6153103.1238,
     "ie67": 6284777.6214,
-    "covalent_radius_pm": 166,
+    "covalent_radius_pm": 192,
     "metallic_radius_pm": 176,
-    "van_der_waals_radius_pm": 230
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 68,
@@ -5507,9 +5369,9 @@
     "ie66": 1570256.3267,
     "ie67": 6353389.3059,
     "ie68": 6487816.53,
-    "covalent_radius_pm": 165,
+    "covalent_radius_pm": 189,
     "metallic_radius_pm": 175,
-    "van_der_waals_radius_pm": 229
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 69,
@@ -5546,7 +5408,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f13 6s2. Its post-core subshell occupancies are 4f^13, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
       "+3"
     ],
     "ie1": 596.7041,
@@ -5618,9 +5479,9 @@
     "ie67": 1622337.1793,
     "ie68": 6557649.7189,
     "ie69": 6694871.1582,
-    "covalent_radius_pm": 164,
+    "covalent_radius_pm": 190,
     "metallic_radius_pm": 174,
-    "van_der_waals_radius_pm": 227
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 70,
@@ -5730,9 +5591,9 @@
     "ie68": 1675510.2458,
     "ie69": 6765844.8037,
     "ie70": 6905901.9469,
-    "covalent_radius_pm": 170,
+    "covalent_radius_pm": 187,
     "metallic_radius_pm": 194,
-    "van_der_waals_radius_pm": 226
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 71,
@@ -5841,9 +5702,9 @@
     "ie69": 1729793.8585,
     "ie70": 6978096.1318,
     "ie71": 7121037.2217,
-    "covalent_radius_pm": 162,
+    "covalent_radius_pm": 187,
     "metallic_radius_pm": 173,
-    "van_der_waals_radius_pm": 224
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 72,
@@ -5881,8 +5742,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d2 6s2. Its post-core subshell occupancies are 4f^14, 5d^2, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
-      "+3",
       "+4"
     ],
     "ie1": 658.5191,
@@ -5957,9 +5816,9 @@
     "ie70": 1785202.4902,
     "ie71": 7194516.5912,
     "ie72": 7340382.1514,
-    "covalent_radius_pm": 152,
+    "covalent_radius_pm": 175,
     "metallic_radius_pm": 159,
-    "van_der_waals_radius_pm": 223
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 73,
@@ -5999,10 +5858,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d3 6s2. Its post-core subshell occupancies are 4f^14, 5d^3, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
-      "+2",
-      "+3",
-      "+4",
       "+5"
     ],
     "ie1": 728.4229,
@@ -6078,9 +5933,9 @@
     "ie71": 1841761.227,
     "ie72": 7415090.7441,
     "ie73": 7563931.912,
-    "covalent_radius_pm": 146,
+    "covalent_radius_pm": 170,
     "metallic_radius_pm": 146,
-    "van_der_waals_radius_pm": 222
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 74,
@@ -6123,13 +5978,7 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d4 6s2. Its post-core subshell occupancies are 4f^14, 5d^4, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-2",
-      "-1",
-      "+1",
-      "+2",
-      "+3",
       "+4",
-      "+5",
       "+6"
     ],
     "ie1": 758.7635,
@@ -6206,9 +6055,9 @@
     "ie72": 1899481.6473,
     "ie73": 7639895.7788,
     "ie74": 7791760.797,
-    "covalent_radius_pm": 137,
+    "covalent_radius_pm": 162,
     "metallic_radius_pm": 139,
-    "van_der_waals_radius_pm": 218
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 75,
@@ -6252,14 +6101,7 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d5 6s2. Its post-core subshell occupancies are 4f^14, 5d^5, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-3",
-      "-1",
-      "+1",
-      "+2",
-      "+3",
       "+4",
-      "+5",
-      "+6",
       "+7"
     ],
     "ie1": 755.8198,
@@ -6337,9 +6179,9 @@
     "ie73": 1958401.3802,
     "ie74": 7869013.7079,
     "ie75": 8023952.7487,
-    "covalent_radius_pm": 131,
+    "covalent_radius_pm": 151,
     "metallic_radius_pm": 137,
-    "van_der_waals_radius_pm": 216
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 76,
@@ -6383,14 +6225,7 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d6 6s2. Its post-core subshell occupancies are 4f^14, 5d^6, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-2",
-      "+1",
-      "+2",
-      "+3",
       "+4",
-      "+5",
-      "+6",
-      "+7",
       "+8"
     ],
     "ie1": 814.1654,
@@ -6469,9 +6304,9 @@
     "ie74": 2018531.0391,
     "ie75": 8102469.6175,
     "ie76": 8260535.748,
-    "covalent_radius_pm": 129,
+    "covalent_radius_pm": 144,
     "metallic_radius_pm": 135,
-    "van_der_waals_radius_pm": 216
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 77,
@@ -6516,16 +6351,8 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d7 6s2. Its post-core subshell occupancies are 4f^14, 5d^7, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-3",
-      "-1",
-      "+1",
-      "+2",
       "+3",
-      "+4",
-      "+5",
-      "+6",
-      "+7",
-      "+8"
+      "+4"
     ],
     "ie1": 865.1859,
     "ie2": 1640.2506,
@@ -6604,9 +6431,9 @@
     "ie75": 2079895.7104,
     "ie76": 8340427.5327,
     "ie77": 8501669.9603,
-    "covalent_radius_pm": 122,
+    "covalent_radius_pm": 141,
     "metallic_radius_pm": 136,
-    "van_der_waals_radius_pm": 213
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 78,
@@ -6652,9 +6479,7 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "+2",
-      "+4",
-      "+5",
-      "+6"
+      "+4"
     ],
     "ie1": 864.3957,
     "ie2": 1790.7678,
@@ -6734,7 +6559,7 @@
     "ie76": 2142524.3395,
     "ie77": 8582862.3673,
     "ie78": 8747344.7723,
-    "covalent_radius_pm": 123,
+    "covalent_radius_pm": 136,
     "metallic_radius_pm": 139,
     "van_der_waals_radius_pm": 175
   },
@@ -6782,11 +6607,8 @@
     "configuration_analysis": "Gold has [Xe]4f¹⁴5d¹⁰6s¹. Relativistic stabilisation and contraction of the 6s orbital, together with the 5d/6s energy balance, favour the filled 5d¹⁰ subshell. This contributes to gold's distinctive chemistry and colour.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-1",
       "+1",
-      "+2",
-      "+3",
-      "+5"
+      "+3"
     ],
     "ie1": 890.1306,
     "ie2": 1949.2932,
@@ -6867,7 +6689,7 @@
     "ie77": 2206436.2235,
     "ie78": 8829932.3572,
     "ie79": 8997702.9824,
-    "covalent_radius_pm": 124,
+    "covalent_radius_pm": 136,
     "metallic_radius_pm": 144,
     "van_der_waals_radius_pm": 166
   },
@@ -6908,8 +6730,7 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "+1",
-      "+2",
-      "+4"
+      "+2"
     ],
     "ie1": 1007.066,
     "ie2": 1809.7638,
@@ -6991,7 +6812,7 @@
     "ie78": 2271660.308,
     "ie79": 9081652.9402,
     "ie80": 9252768.7119,
-    "covalent_radius_pm": 133,
+    "covalent_radius_pm": 132,
     "metallic_radius_pm": 151,
     "van_der_waals_radius_pm": 155
   },
@@ -7114,7 +6935,7 @@
     "ie79": 2338235.1871,
     "ie80": 9338159.1956,
     "ie81": 9512693.4426,
-    "covalent_radius_pm": 144,
+    "covalent_radius_pm": 145,
     "metallic_radius_pm": 170,
     "van_der_waals_radius_pm": 196
   },
@@ -7154,7 +6975,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d10 6s2 6p2. Its post-core subshell occupancies are 4f^14, 5d^10, 6s^2, 6p^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-4",
       "+2",
       "+4"
     ],
@@ -7280,7 +7100,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d10 6s2 6p3. Its post-core subshell occupancies are 4f^14, 5d^10, 6s^2, 6p^3. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-3",
       "+3",
       "+5"
     ],
@@ -7408,10 +7227,8 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d10 6s2 6p4. Its post-core subshell occupancies are 4f^14, 5d^10, 6s^2, 6p^4. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "-2",
       "+2",
-      "+4",
-      "+6"
+      "+4"
     ],
     "ie1": 812.2203,
     "ie2": 1862.1669,
@@ -7515,8 +7332,8 @@
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d10 6s2 6p5. Its post-core subshell occupancies are 4f^14, 5d^10, 6s^2, 6p^5. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "standard_atomic_weight": 210,
-    "category": "Metalloid",
-    "series": "Metalloid",
+    "category": "Nonmetal",
+    "series": "Nonmetal",
     "standard_state_298k": "Solid",
     "state_298k": "Solid",
     "synthetic": false,
@@ -7540,10 +7357,7 @@
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
       "-1",
-      "+1",
-      "+3",
-      "+5",
-      "+7"
+      "+1"
     ],
     "ie1": 899.003,
     "ie2": 1725.1577,
@@ -7756,7 +7570,7 @@
     "ie84": 2692239.8707,
     "ie85": 10695042.0698,
     "ie86": 10887617.1442,
-    "covalent_radius_pm": 142,
+    "covalent_radius_pm": 150,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": 220
   },
@@ -7779,7 +7593,7 @@
     "standard_state_298k": "Solid",
     "state_298k": "Solid",
     "synthetic": false,
-    "electronegativity_pauling": 0.79,
+    "electronegativity_pauling": 0.7,
     "atomic_radius_pm": 270,
     "atomic_radius_type": "metallic",
     "electron_affinity_kj_mol": 46.89,
@@ -7883,7 +7697,7 @@
     "ie85": 2767527.3753,
     "ie86": 10982143.824,
     "ie87": 11178549.3661,
-    "covalent_radius_pm": 223,
+    "covalent_radius_pm": 260,
     "metallic_radius_pm": 270,
     "van_der_waals_radius_pm": 348
   },
@@ -8011,7 +7825,7 @@
     "ie86": 2844368.2938,
     "ie87": 11274648.7569,
     "ie88": 11474952.3064,
-    "covalent_radius_pm": 201,
+    "covalent_radius_pm": 221,
     "metallic_radius_pm": 220,
     "van_der_waals_radius_pm": 283
   },
@@ -8056,7 +7870,6 @@
     "configuration_analysis": "At the beginning of the actinide series, 5f and 6d energies are close. The ground state of actinium occupies 6d rather than 5f; the early actinides therefore show less regular subshell filling than a simple Aufbau diagram predicts.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
       "+3"
     ],
     "ie1": 519.1138,
@@ -8148,9 +7961,9 @@
     "ie87": 2922839.8144,
     "ie88": 11573000.7009,
     "ie89": 11777298.7431,
-    "covalent_radius_pm": 186,
+    "covalent_radius_pm": 215,
     "metallic_radius_pm": 188,
-    "van_der_waals_radius_pm": 247
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 90,
@@ -8194,8 +8007,6 @@
     "configuration_analysis": "Thorium's ground-state configuration is [Rn]6d²7s², with no 5f electron in the standard assignment. The 5f and 6d levels are close in energy at the start of the actinide series; the actual occupancy reflects their detailed energy balance.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
-      "+3",
       "+4"
     ],
     "ie1": 608.504,
@@ -8288,9 +8099,9 @@
     "ie88": 3002893.6945,
     "ie89": 11876476.016,
     "ie90": 12084816.7936,
-    "covalent_radius_pm": 175,
+    "covalent_radius_pm": 206,
     "metallic_radius_pm": 179,
-    "van_der_waals_radius_pm": 245
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 91,
@@ -8335,8 +8146,6 @@
     "configuration_analysis": "Protactinium has the observed [Rn]5f²6d¹7s² configuration. The 5f and 6d subshells are close in energy, so the ground state is not obtained by blindly placing every added electron into 5f.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
-      "+3",
       "+4",
       "+5"
     ],
@@ -8431,9 +8240,9 @@
     "ie89": 3084790.4444,
     "ie90": 12186560.5764,
     "ie91": 12399040.5747,
-    "covalent_radius_pm": 169,
+    "covalent_radius_pm": 200,
     "metallic_radius_pm": 163,
-    "van_der_waals_radius_pm": 243
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 92,
@@ -8479,7 +8288,6 @@
     "configuration_analysis": "Uranium's ground state is [Rn]5f³6d¹7s². The 5f and 6d levels are sufficiently close that one electron remains in 6d. This flexible occupancy helps explain the broad range of actinide oxidation states and bonding behaviour.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
       "+3",
       "+4",
       "+5",
@@ -8577,9 +8385,9 @@
     "ie90": 3168240.6082,
     "ie91": 12501594.8343,
     "ie92": 12718329.8358,
-    "covalent_radius_pm": 170,
+    "covalent_radius_pm": 196,
     "metallic_radius_pm": 156,
-    "van_der_waals_radius_pm": 241
+    "van_der_waals_radius_pm": 186
   },
   {
     "atomic_number": 93,
@@ -8628,8 +8436,7 @@
       "+3",
       "+4",
       "+5",
-      "+6",
-      "+7"
+      "+6"
     ],
     "ie1": 604.5393,
     "ie2": 1109.5813,
@@ -8724,9 +8531,9 @@
     "ie91": 3253697.6668,
     "ie92": 12823961.9774,
     "ie93": 13045009.8733,
-    "covalent_radius_pm": 171,
+    "covalent_radius_pm": 190,
     "metallic_radius_pm": 155,
-    "van_der_waals_radius_pm": 239
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 94,
@@ -8770,9 +8577,7 @@
       "+3",
       "+4",
       "+5",
-      "+6",
-      "+7",
-      "+8"
+      "+6"
     ],
     "ie1": 581.3975,
     "ie2": 1109.5813,
@@ -8868,9 +8673,9 @@
     "ie92": 3340881.8129,
     "ie93": 13151442.8431,
     "ie94": 13376745.7422,
-    "covalent_radius_pm": 172,
+    "covalent_radius_pm": 187,
     "metallic_radius_pm": 159,
-    "van_der_waals_radius_pm": 243
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 95,
@@ -8910,7 +8715,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f7 7s2. Its post-core subshell occupancies are 5f^7, 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
       "+3",
       "+4",
       "+5",
@@ -9011,9 +8815,9 @@
     "ie93": 3429995.6657,
     "ie94": 13485706.6277,
     "ie95": 13715727.6595,
-    "covalent_radius_pm": 166,
+    "covalent_radius_pm": 180,
     "metallic_radius_pm": 173,
-    "van_der_waals_radius_pm": 244
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 96,
@@ -9056,8 +8860,7 @@
     "configuration_analysis": "Curium adopts [Rn]5f⁷6d¹7s². One electron occupies 6d so that the 5f subshell remains half-filled (5f⁷), gaining exchange stabilisation. This is the actinide analogue of the half-filled-subshell argument, modified by close 5f/6d energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+3",
-      "+4"
+      "+3"
     ],
     "ie1": 578.1634,
     "ie2": 1196.4181,
@@ -9155,9 +8958,9 @@
     "ie94": 3521039.2251,
     "ie95": 13827409.4314,
     "ie96": 14061781.9517,
-    "covalent_radius_pm": 166,
+    "covalent_radius_pm": 169,
     "metallic_radius_pm": 174,
-    "van_der_waals_radius_pm": 245
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 97,
@@ -9294,9 +9097,9 @@
     "ie95": 3614108.9764,
     "ie96": 14175335.5391,
     "ie97": 14414715.6481,
-    "covalent_radius_pm": 168,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": 170,
-    "van_der_waals_radius_pm": 244
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 98,
@@ -9334,9 +9137,7 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f10 7s2. Its post-core subshell occupancies are 5f^10, 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
-      "+3",
-      "+4"
+      "+3"
     ],
     "ie1": 606.1091,
     "ie2": 1157.824,
@@ -9436,9 +9237,9 @@
     "ie96": 3709233.8654,
     "ie97": 14530015.6199,
     "ie98": 14774219.9955,
-    "covalent_radius_pm": 168,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": 186,
-    "van_der_waals_radius_pm": 245
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 99,
@@ -9475,7 +9276,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f11 7s2. Its post-core subshell occupancies are 5f^11, 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
       "+3"
     ],
     "ie1": 614.4572,
@@ -9577,9 +9377,9 @@
     "ie97": 3806481.4316,
     "ie98": 14891932.1007,
     "ie99": 15141153.7136,
-    "covalent_radius_pm": 165,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": 186,
-    "van_der_waals_radius_pm": 245
+    "van_der_waals_radius_pm": null
   },
   {
     "atomic_number": 100,
@@ -9601,8 +9401,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": 167,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 33.96,
     "electron_gain_enthalpy_kj_mol": -33.96,
     "oxidation_states": [
@@ -9616,7 +9416,6 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f12 7s2. Its post-core subshell occupancies are 5f^12, 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
     "common_oxidation_states": [
-      "+2",
       "+3"
     ],
     "ie1": 627.1547,
@@ -9719,7 +9518,7 @@
     "ie98": 3905938.5119,
     "ie99": 15261181.4668,
     "ie100": 15515613.2876,
-    "covalent_radius_pm": 167,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null
   },
@@ -9743,8 +9542,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": 173,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 93.91,
     "electron_gain_enthalpy_kj_mol": -93.91,
     "oxidation_states": [
@@ -9862,7 +9661,7 @@
     "ie99": 4008772.5789,
     "ie100": 15636991.8354,
     "ie101": 15897309.2614,
-    "covalent_radius_pm": 173,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null
   },
@@ -9886,8 +9685,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": 176,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": -223.22,
     "electron_gain_enthalpy_kj_mol": 223.22,
     "oxidation_states": [
@@ -10006,7 +9805,7 @@
     "ie100": 4113362.6789,
     "ie101": 16021389.3985,
     "ie102": 16287110.0032,
-    "covalent_radius_pm": 176,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null
   },
@@ -10017,7 +9816,7 @@
     "atomic_mass": 266,
     "group": 3,
     "period": 7,
-    "block": "d",
+    "block": "f",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d1",
     "actual_electronic_configuration": "[Rn] 5f14 7s2 7p1",
     "has_aufbau_exception": true,
@@ -10033,8 +9832,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.3,
-    "atomic_radius_pm": 161,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": -30.04,
     "electron_gain_enthalpy_kj_mol": 30.04,
     "oxidation_states": [
@@ -10155,7 +9954,7 @@
     "ie101": 4222101.6482,
     "ie102": 16413698.7589,
     "ie103": 16685015.5128,
-    "covalent_radius_pm": 161,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null
   },
@@ -10179,8 +9978,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 157,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
@@ -10264,7 +10063,7 @@
     "ie101": 4274300.2129,
     "ie103": 16814016.4019,
     "ie104": 17091604.7024,
-    "covalent_radius_pm": 157,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null
   },
@@ -10288,8 +10087,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 149,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
@@ -10374,7 +10173,7 @@
     "ie102": 4380434.0782,
     "ie104": 17223114.2101,
     "ie105": 17506781.0865,
-    "covalent_radius_pm": 149,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null
   },
@@ -10398,8 +10197,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 143,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
@@ -10485,7 +10284,7 @@
     "ie103": 4496216.4768,
     "ie105": 17640702.7275,
     "ie106": 17930351.6945,
-    "covalent_radius_pm": 143,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null
   },
@@ -10509,8 +10308,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 141,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
@@ -10597,7 +10396,7 @@
     "ie104": 4611998.8753,
     "ie106": 18067843.2928,
     "ie107": 18363956.7771,
-    "covalent_radius_pm": 141,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null
   },
@@ -10621,8 +10420,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 134,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [
@@ -10710,7 +10509,7 @@
     "ie105": 4727781.2739,
     "ie107": 18504342.9353,
     "ie108": 18806052.5688,
-    "covalent_radius_pm": 134,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null
   },
@@ -10734,8 +10533,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 129,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
@@ -10814,9 +10613,10 @@
     "ie106": 4853212.2056,
     "ie108": 18948947.3457,
     "ie109": 19258954.7178,
-    "covalent_radius_pm": 129,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
-    "van_der_waals_radius_pm": null
+    "van_der_waals_radius_pm": null,
+    "ie1": null
   },
   {
     "atomic_number": 110,
@@ -10841,8 +10641,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 128,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
@@ -10924,9 +10724,10 @@
     "ie107": 4978643.1374,
     "ie109": 19404358.1133,
     "ie110": 19721022.9733,
-    "covalent_radius_pm": 128,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
-    "van_der_waals_radius_pm": null
+    "van_der_waals_radius_pm": null,
+    "ie1": null
   },
   {
     "atomic_number": 111,
@@ -10951,8 +10752,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 121,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 151,
     "electron_gain_enthalpy_kj_mol": -151,
     "oxidation_states": [],
@@ -10966,9 +10767,10 @@
     "configuration_analysis": "The predicted ground-state assignment is [Rn]5f¹⁴6d¹⁰7s¹ rather than the simple [Rn]5f¹⁴6d⁹7s² filling. Relativistic stabilisation and contraction of the 7s orbital, together with the detailed 6d/7s energy balance, favour the 6d¹⁰7s¹ arrangement in common theoretical tables. Experimental confirmation is limited.",
     "configuration_source_note": "The configuration is a theoretical prediction for a short-lived superheavy element; experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "covalent_radius_pm": 121,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
-    "van_der_waals_radius_pm": null
+    "van_der_waals_radius_pm": null,
+    "ie1": null
   },
   {
     "atomic_number": 112,
@@ -10990,8 +10792,8 @@
     "state_298k": "Liquid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 122,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
@@ -11002,9 +10804,10 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "covalent_radius_pm": 122,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
-    "van_der_waals_radius_pm": null
+    "van_der_waals_radius_pm": null,
+    "ie1": null
   },
   {
     "atomic_number": 113,
@@ -11026,8 +10829,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 136,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 66.6,
     "electron_gain_enthalpy_kj_mol": -66.6,
     "oxidation_states": [],
@@ -11038,9 +10841,10 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p1. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "covalent_radius_pm": 136,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
-    "van_der_waals_radius_pm": null
+    "van_der_waals_radius_pm": null,
+    "ie1": null
   },
   {
     "atomic_number": 114,
@@ -11062,8 +10866,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 143,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 0,
     "electron_gain_enthalpy_kj_mol": 0,
     "oxidation_states": [],
@@ -11074,9 +10878,10 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p2. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "covalent_radius_pm": 143,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
-    "van_der_waals_radius_pm": null
+    "van_der_waals_radius_pm": null,
+    "ie1": null
   },
   {
     "atomic_number": 115,
@@ -11098,8 +10903,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 162,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 35.3,
     "electron_gain_enthalpy_kj_mol": -35.3,
     "oxidation_states": [],
@@ -11110,9 +10915,10 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p3. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^3. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "covalent_radius_pm": 162,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
-    "van_der_waals_radius_pm": null
+    "van_der_waals_radius_pm": null,
+    "ie1": null
   },
   {
     "atomic_number": 116,
@@ -11134,8 +10940,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 175,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 74.9,
     "electron_gain_enthalpy_kj_mol": -74.9,
     "oxidation_states": [],
@@ -11146,9 +10952,10 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p4. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^4. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "covalent_radius_pm": 175,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
-    "van_der_waals_radius_pm": null
+    "van_der_waals_radius_pm": null,
+    "ie1": null
   },
   {
     "atomic_number": 117,
@@ -11170,8 +10977,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 165,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 165.9,
     "electron_gain_enthalpy_kj_mol": -165.9,
     "oxidation_states": [],
@@ -11182,9 +10989,10 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p5. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^5. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "covalent_radius_pm": 165,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
-    "van_der_waals_radius_pm": null
+    "van_der_waals_radius_pm": null,
+    "ie1": null
   },
   {
     "atomic_number": 118,
@@ -11206,8 +11014,8 @@
     "state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": null,
-    "atomic_radius_pm": 157,
-    "atomic_radius_type": "covalent",
+    "atomic_radius_pm": null,
+    "atomic_radius_type": "unmeasured",
     "electron_affinity_kj_mol": 5.40318,
     "electron_gain_enthalpy_kj_mol": -5.40318,
     "oxidation_states": [],
@@ -11218,8 +11026,9 @@
     "configuration_analysis": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d10 7s2 7p6. Its post-core subshell occupancies are 5f^14, 6d^10, 7s^2, 7p^6. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
     "configuration_source_note": "Superheavy-element configurations are theoretical assignments; relativistic effects are significant and experimental confirmation is limited.",
     "common_oxidation_states": [],
-    "covalent_radius_pm": 157,
+    "covalent_radius_pm": null,
     "metallic_radius_pm": null,
-    "van_der_waals_radius_pm": null
+    "van_der_waals_radius_pm": null,
+    "ie1": null
   }
 ]
