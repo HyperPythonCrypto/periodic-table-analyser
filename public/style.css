@@ -1655,3 +1655,17 @@ body.theme-inverted{filter:invert(1)!important}
 .bond-enthalpy-table td.bond-value{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;color:#dce5f2}
 .bond-enthalpy-table td.bond-reason{min-width:330px;color:#f2d58a;line-height:1.65}
 .bond-enthalpy-table tbody th{min-width:185px}
+
+
+/* NCERT-standard atomic-radius modes and three-convention inspection panel */
+.radius-type-controls button{flex:1 1 calc(25% - 5px);min-width:0;white-space:nowrap}
+.radius-source-note{margin:6px 0 0;color:#8e9bad;font:9px/1.4 var(--font-mono)}
+.radius-data-card .radius-type-badge{display:inline-block;margin-left:7px;padding:3px 6px;border:1px solid #2d6687;border-radius:5px;color:#72cfff;font:700 8px/1.2 var(--font-mono);letter-spacing:.04em;vertical-align:middle}
+.radius-property-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:9px}
+.radius-property{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-width:0;padding:10px;border:1px solid #ffffff18;border-radius:8px;background:#ffffff05}
+.radius-property>span{display:flex;flex-wrap:wrap;align-items:center;gap:5px;color:#aeb9c9;font-size:10px}
+.radius-property>span small{padding:2px 4px;border-radius:3px;background:#00e67618;color:#00e676;font:700 7px var(--font-mono)}
+.radius-property>b{color:#f2f6fc;font:700 14px var(--font-mono)}
+.radius-property.is-standard{border-color:#00e67688;background:#00e6760d;box-shadow:inset 0 0 0 1px #00e67618}
+.radius-property.is-standard>b{color:#00e676}
+@media(max-width:560px){.radius-property-grid{gap:5px}.radius-property{padding:7px}.radius-property>b{font-size:12px}.radius-property>span{font-size:9px}}
