@@ -243,8 +243,8 @@
       "ion": "Al3+",
       "mobility_1e4": 6.32,
       "conductivity_S_cm2_mol": 183,
-      "lattice_kJ_mol": null,
-      "lattice_ref": null
+      "lattice_kJ_mol": 5492,
+      "lattice_ref": "AlCl3"
     },
     "14": {
       "atomic_number": 14,

@@ -562,20 +562,20 @@
   "32": {
     "symbol": "Ge",
     "name": "Germanium",
-    "summary": "Acidic (+2) to Amphoteric (+4)",
+    "summary": "Amphoteric/Weakly Basic (+2) to Acidic (+4)",
     "oxides": [
       {
         "formula": "GeO",
         "os": "+2",
-        "nature": "Acidic"
+        "nature": "Amphoteric"
       },
       {
         "formula": "GeO2",
         "os": "+4",
-        "nature": "Amphoteric"
+        "nature": "Acidic"
       }
     ],
-    "note": "NCERT Group 14 classifies GeO as distinctly acidic and GeO2 as weakly acidic/amphoteric."
+    "note": "Acidity increases with oxidation state: GeO is amphoteric/weakly basic, while GeO2 is predominantly acidic (weakly amphoteric)."
   },
   "33": {
     "symbol": "As",
