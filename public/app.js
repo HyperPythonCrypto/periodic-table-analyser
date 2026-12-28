@@ -164,9 +164,10 @@ function trendDeviationMarkup(e){
 function thermodynamicExamHighlights(e){
  const g=state.phaseData?.exam_high_yield_groups||{},sym=e.symbol,items=[];
  const has=key=>Array.isArray(g[key])&&g[key].includes(sym);
- if(has("liquids_at_298_15_K_25C"))items.push("Liquid at 25 °C");
+ if(has("liquid_at_room_temperature")||has("liquids_at_298_15_K_25C"))items.push("Liquid at room temperature");
+ if(has("melts_near_room_temperature")||has("metals_melting_below_373_15_K_100C"))items.push("Melts near room temperature");
+ if(has("gases_at_room_temperature"))items.push("Gas at room temperature");
  if(has("liquids_at_303_15_K_30C"))items.push("Liquid at 30 °C");
- if(has("metals_melting_below_373_15_K_100C"))items.push("Metal melting below 100 °C");
  if(has("sublimes_at_1_atm_no_normal_liquid"))items.push("Sublimes at 1 atm; no normal liquid phase");
  if(has("common_misconception_has_normal_liquid_phase_at_1_atm"))items.push("Has a normal liquid phase at 1 atm");
  if(has("expands_upon_freezing_negative_dP_dT_fusion_slope"))items.push("Expands on freezing");
