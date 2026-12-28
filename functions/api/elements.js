@@ -17,7 +17,9 @@ function mergeElement(curated,bowser,pubchem){
  e.actual_electronic_configuration=curated.actual_electronic_configuration||b.electron_configuration_semantic||b.electron_configuration||p.ElectronConfiguration;
  put(e,"expected_electronic_configuration",b.electron_configuration_semantic||b.electron_configuration);
  put(e,"electronegativity_pauling",num(b.electronegativity_pauling)??num(p.Electronegativity));
- // Radius fields and explicit nulls are curated; never backfill from empirical Bowserinator or PubChem values.
+ // Preserve the consolidated curated radius schema verbatim; explicit nulls must not be backfilled.
+ for(const key of ["atomic_radius_pm","covalent_radius_pm","metallic_radius_pm","van_der_waals_radius_pm"])e[key]=num(curated[key]);
+ e.atomic_radius_type=typeof curated.atomic_radius_type==="string"?curated.atomic_radius_type:null;
  const ions=b.ionization_energies||[];
  put(e,"first_ionization_energy_kj_mol",num(ions[0])??(num(p.IonizationEnergy)!==null?num(p.IonizationEnergy)*EV_TO_KJ_MOL:null));
  put(e,"second_ionization_energy_kj_mol",num(ions[1]));
