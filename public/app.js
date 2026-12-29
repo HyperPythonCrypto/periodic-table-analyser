@@ -265,8 +265,7 @@ function renderInspector(e,tile){
   cardProperty('Electron-gain enthalpy · ΔegH',e.electron_gain_enthalpy_kj_mol==null?'':fmt(e.electron_gain_enthalpy_kj_mol,2)+' kJ mol⁻¹'),
   cardProperty('Electron affinity · energy released',e.electron_affinity_kj_mol==null?'':fmt(e.electron_affinity_kj_mol,2)+' kJ mol⁻¹'),
   cardProperty('Electronegativity (Pauling)',e.electronegativity_pauling==null?'':fmt(e.electronegativity_pauling,2)),
-  cardProperty('Observed oxidation states',(e.oxidation_states||[]).join(', ')),
-  cardProperty('Common oxidation states',(e.common_oxidation_states||[]).join(', '))
+  cardProperty('Oxidation states',(e.oxidation_states||e.common_oxidation_states||[]).join(', '))
  ].filter(Boolean).join('');
  $("#inspector").innerHTML=
   '<header class="inspector-head"><div class="inspector-title">'+esc(e.symbol)+' · '+esc(e.name)+'<small>ATOMIC NUMBER '+e.atomic_number+' · PERIOD '+e.period+' · GROUP '+(e.group??'—')+' · '+e.block.toUpperCase()+' BLOCK</small></div><button class="close-button" id="inspector-close" aria-label="Close element card">×</button></header>'+
