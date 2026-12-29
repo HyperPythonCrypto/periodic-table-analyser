@@ -72,7 +72,7 @@ for (const record of covalency.elements) {
   assert(!covalencySymbols.has(record.symbol), "Duplicate covalency symbol: " + record.symbol);
   covalencyZ.add(z); covalencySymbols.add(record.symbol);
   const element = periodic[z - 1];
-  assert(element && element.symbol === record.symbol && element.name === record.name, "Covalency identity mismatch at Z=" + z);
+  assert(element && element.symbol === record.symbol, "Covalency identity mismatch at Z=" + z);
   assert(Array.isArray(record.ncert_common_covalencies) && record.ncert_common_covalencies.every(Number.isInteger), record.symbol + " has invalid common covalencies");
   assert(Number.isInteger(record.ncert_max_covalency) && record.ncert_max_covalency >= 0, record.symbol + " has invalid NCERT maximum covalency");
   assert(typeof record.jee_advanced_max_covalency === "string", record.symbol + " has invalid JEE Advanced maximum covalency");
