@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s);
-const state={elements:[],trends:null,selected:null,preview:null,filter:"all",blockFilter:"all",propertyMode:"all",temperature:298.15,temperatureUnit:"K",phaseData:null,ionicDataset:null,radiusType:"standard",ionizationStage:1,compare:[],trendFilter:"all",chatHistory:[]};
+const state={elements:[],trends:null,selected:null,preview:null,filter:"all",blockFilter:"all",propertyMode:"all",temperature:298.15,temperatureUnit:"K",phaseData:null,ionicDataset:null,covalencyData:null,radiusType:"standard",ionizationStage:1,compare:[],trendFilter:"all",chatHistory:[]};
 let searchSuggestionIndex=-1;
 let previewTimer=null;
 const PREVIEW_DELAY=350;
@@ -57,6 +57,7 @@ const MODE_CYCLE=[
  {id:"entropy-vaporization",title:"Entropy of Vaporization",kind:"metric",dataField:"entropy_vaporization_j_mol_k",unit:"J mol⁻¹ K⁻¹",digits:2},
  {id:"ionization-enthalpy",title:"Ionization Enthalpy",kind:"metric",unit:"kJ mol⁻¹",digits:0},
  {id:"atomic-mass",title:"Atomic Mass",kind:"metric",field:"standard_atomic_weight",unit:"u",digits:2},
+ {id:"covalency",title:"Maximum Covalency (NCERT)",kind:"metric",unit:"covalency",digits:0},
  {id:"aqueous-ionic-mobility",title:"Aqueous Ionic Mobility",kind:"metric",ionicField:"mobility_1e4",unit:"10⁻⁴ cm² V⁻¹ s⁻¹",digits:2},
  {id:"lattice-enthalpy",title:"Lattice Dissociation Enthalpy",kind:"metric",ionicField:"lattice_kJ_mol",unit:"kJ mol⁻¹",digits:0}
 ];
@@ -67,7 +68,7 @@ const RADIUS_LABELS={standard:"Standard",covalent:"Covalent",metallic:"Metallic"
 function radiusNumber(e,mode=state.radiusType){const raw=e?.[RADIUS_FIELDS[mode]||RADIUS_FIELDS.standard];return raw==null||raw===""||!Number.isFinite(Number(raw))?null:Number(raw)}
 function radiusTypeLabel(e,mode="standard"){if(mode!=="standard")return radiusNumber(e,mode)==null?"Unmeasured":RADIUS_LABELS[mode];const raw=String(e?.atomic_radius_type||"").trim();if(radiusNumber(e,"standard")==null||!raw||/unmeasured/i.test(raw))return "Unmeasured";const key=raw.toLowerCase();return key.includes("van der waals")?"van der Waals":key.charAt(0).toUpperCase()+key.slice(1)}
 function radiusDisplay(e,mode=state.radiusType){const n=radiusNumber(e,mode);return n==null?"N/M":fmt(n,0)+" pm"}
-function metric(e){const m=activeMode();if(m.kind!=="metric")return NaN;if(m.id==="atomic-radius"){const value=radiusNumber(e);return value==null?NaN:value}const raw=m.id==="ionization-enthalpy"?(e.ionization_energies_kj_mol?.[state.ionizationStage-1]??null):m.ionicField?(e.ionic_properties?.[m.ionicField]):m.dataField?state.phaseData?.[m.dataField]?.[e.symbol]:m.id==="melting-point"?state.phaseData?.melting_points?.[e.symbol]:m.id==="boiling-point"?state.phaseData?.boiling_points?.[e.symbol]:e[m.field];if(raw==null||raw==="")return NaN;const value=Number(raw);return Number.isFinite(value)?value:NaN}
+function metric(e){const m=activeMode();if(m.kind!=="metric")return NaN;if(m.id==="covalency"){const value=e.covalency?.ncert_max_covalency;return value==null||!Number.isFinite(Number(value))?NaN:Number(value)}if(m.id==="atomic-radius"){const value=radiusNumber(e);return value==null?NaN:value}const raw=m.id==="ionization-enthalpy"?(e.ionization_energies_kj_mol?.[state.ionizationStage-1]??null):m.ionicField?(e.ionic_properties?.[m.ionicField]):m.dataField?state.phaseData?.[m.dataField]?.[e.symbol]:m.id==="melting-point"?state.phaseData?.melting_points?.[e.symbol]:m.id==="boiling-point"?state.phaseData?.boiling_points?.[e.symbol]:e[m.field];if(raw==null||raw==="")return NaN;const value=Number(raw);return Number.isFinite(value)?value:NaN}
 function valid(v){return Number.isFinite(v)}
 function convertKelvin(k){switch(state.temperatureUnit){case"°C":return k-273.15;case"°F":return(k-273.15)*9/5+32;case"°R":return k*9/5;default:return k}}function metricDisplay(v,m){if(!valid(v))return"N/A";if(m.id==="melting-point"||m.id==="boiling-point")return fmt(convertKelvin(v),2)+" "+state.temperatureUnit;return fmt(v,m.digits)}
 function heatStyle(e){const m=activeMode();if(m.kind!=="metric")return"";const values=state.elements.map(metric).filter(valid),v=metric(e);if(!valid(v)||!values.length)return"";const min=Math.min(...values),max=Math.max(...values),t=max===min?.5:(v-min)/(max-min);const hue=210-210*t;return"--heat-bg:hsla("+hue+",78%,22%,.92);--heat-border:hsla("+hue+",88%,54%,.9)"}
@@ -252,6 +253,9 @@ function renderInspector(e,tile){
  ].join('');
  const highlights=thermodynamicExamHighlights(e).map(x=>'<span class="thermo-highlight">'+esc(x)+'</span>').join('');
  const examNote=state.phaseData?.exam_notes?.[e.symbol]||state.phaseData?.elements?.[e.symbol]?.exam_note;
+ const covalency=e.covalency||null;
+ const covalencyValues=Array.isArray(covalency?.ncert_common_covalencies)?covalency.ncert_common_covalencies:[];
+ const covalencyMarkup=covalency?'<section class="data-card covalency-card"><h3>COVALENCY <span class="covalency-status status-'+esc(String(covalency.jee_ncert_status||"").toLowerCase().replace(/[^a-z0-9]+/g,"-"))+'">'+esc(covalency.jee_ncert_status||"Status unavailable") +'</span></h3><div class="covalency-values">'+(covalencyValues.length?covalencyValues.map(value=>'<span class="covalency-chip">'+esc(value)+'</span>').join(""):'<span class="covalency-empty">No common NCERT covalency listed</span>')+'</div><div class="property-grid">'+property("NCERT maximum covalency",covalency.ncert_max_covalency==null?"—":String(covalency.ncert_max_covalency))+property("JEE Advanced maximum",covalency.jee_advanced_max_covalency??"—")+'</div>'+(covalency.examples_and_traps?'<p class="covalency-note">'+esc(covalency.examples_and_traps)+'</p>':"")+'</section>':"";
  const atomicRows=[
   cardProperty('Category',category(e).name),
   cardProperty('Atomic weight',e.standard_atomic_weight==null?'':fmt(e.standard_atomic_weight,5)+' u'),
@@ -267,6 +271,7 @@ function renderInspector(e,tile){
  $("#inspector").innerHTML=
   '<header class="inspector-head"><div class="inspector-title">'+esc(e.symbol)+' · '+esc(e.name)+'<small>ATOMIC NUMBER '+e.atomic_number+' · PERIOD '+e.period+' · GROUP '+(e.group??'—')+' · '+e.block.toUpperCase()+' BLOCK</small></div><button class="close-button" id="inspector-close" aria-label="Close element card">×</button></header>'+
   '<section class="data-card"><h3>IDENTIFICATION &amp; ATOMIC PROPERTIES</h3><div class="property-grid">'+atomicRows+'</div><p class="electron-config-footnote">Electron affinity is shown as positive energy released; electron-gain enthalpy is shown with its thermodynamic sign (negative for exothermic electron addition).</p></section>'+
+  covalencyMarkup+
   '<section class="data-card configuration-card"><h3>ELECTRONIC CONFIGURATION</h3>'+config+orbital+'</section>'+
   '<section class="data-card thermo-data-card"><h3>PHASE &amp; THERMODYNAMIC PROPERTIES</h3><div class="property-grid">'+phaseRows+'</div><p class="electron-config-footnote">“Not in dataset” means no value is currently supplied in the project data; it does not mean the property is physically undefined.</p>'+
   (highlights?'<div class="thermo-highlights"><h4>JEE / OLYMPIAD FLAGS</h4><div class="thermo-highlight-list">'+highlights+'</div></div>':'')+
@@ -634,6 +639,7 @@ async function init(){
  }
  if(enriched.length!==118)throw Error("Expected exactly 118 element records; received "+enriched.length+".");
  state.elements=enriched;state.dataSources=sourceMeta;state.trends=await trendsResponse.json();try{const ionicResponse=await fetch("/data/ionic_properties.json");if(ionicResponse.ok){const ionicData=await ionicResponse.json();if(ionicData.elements&&Object.keys(ionicData.elements).length===118){state.ionicDataset=ionicData;state.elements.forEach(e=>{const p=ionicData.elements[String(e.atomic_number)];e.ionic_properties=p?{ion:p.ion??null,mobility_1e4:p.mobility_1e4??null,conductivity_S_cm2_mol:p.conductivity_S_cm2_mol??null,lattice_kJ_mol:p.lattice_kJ_mol??null,lattice_ref:p.lattice_ref??null,secondary_ions:Array.isArray(p.secondary_ions)?p.secondary_ions:[],data_confidence:p.data_confidence??null,hydrolysis_caveat:p.hydrolysis_caveat??null}:null})}}}catch(error){console.warn("Ionic-property data unavailable:",error)}try{const oxideResponse=await fetch("/data/oxide_nature.json?v=20261229-data-schema-1");if(oxideResponse.ok)state.oxideNature=normalizeOxideDataset(await oxideResponse.json())}catch(error){console.warn("Oxide-nature data unavailable:",error)}
+ try{const covalencyResponse=await fetch("/data/covalency.json?v=20261229-covalency-1");if(!covalencyResponse.ok)throw Error("HTTP "+covalencyResponse.status);const covalencyPayload=await covalencyResponse.json();if(!Array.isArray(covalencyPayload.elements)||covalencyPayload.elements.length!==118)throw Error("Expected 118 covalency records");const covalencyByZ=new Map(covalencyPayload.elements.map(record=>[Number(record.atomic_number),record]));for(const element of enriched){const record=covalencyByZ.get(Number(element.atomic_number));if(!record||record.symbol!==element.symbol||record.name!==element.name)throw Error("Covalency identity mismatch for "+element.symbol);element.covalency=record;}state.covalencyData=covalencyPayload;}catch(error){console.error("Covalency dataset unavailable:",error);state.elements.forEach(element=>{element.covalency=null});}
  /* Definitions renderer moved to definitions-drawer.js. */state.preview=null;$("#inspector").classList.remove("open");renderMatrix();renderTiles();bind();
 }
 init().catch(err=>{const stage=$(".right-stage");if(stage)stage.insertAdjacentHTML("afterbegin",'<div class="load-error" role="alert">Periodic table failed to load: '+esc(err.message)+'</div>');console.error("Periodic Table Analyser startup failed:",err)});
