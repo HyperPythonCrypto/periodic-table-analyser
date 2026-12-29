@@ -167,6 +167,9 @@ function thermodynamicExamHighlights(e){
  if(has("liquid_at_room_temperature")||has("liquids_at_298_15_K_25C"))items.push("Liquid at room temperature");
  if(has("melts_near_room_temperature")||has("metals_melting_below_373_15_K_100C"))items.push("Melts near room temperature");
  if(has("gases_at_room_temperature"))items.push("Gas at room temperature");
+ if(has("no_solid_phase_at_1atm"))items.push("No solid phase at 1 atm");
+ if(has("unusual_liquid_behaviour"))items.push("Unusual liquid-phase behaviour");
+ if(has("uncertain_bulk_phase"))items.push("Bulk phase is uncertain or not experimentally established");
  if(has("liquids_at_303_15_K_30C"))items.push("Liquid at 30 °C");
  if(has("sublimes_at_1atm")||has("sublimes_at_1_atm_no_normal_liquid"))items.push("Sublimes at 1 atm; no normal liquid phase");
  if(has("common_misconception_has_normal_liquid_phase_at_1_atm"))items.push("Has a normal liquid phase at 1 atm");
