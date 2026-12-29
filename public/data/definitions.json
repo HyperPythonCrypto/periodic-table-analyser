@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Periodic Trends Definitions",
-    "version": "2.3.0",
+    "version": "2.0.0",
     "schema_version": "1.0.0",
     "batch_range": "1-68",
     "total_planned": 68,
@@ -761,8 +761,8 @@
             "simplified": "The average of how hard it is to take an electron away from an atom and how strongly the atom attracts an extra electron."
           },
           "mathematical_expression": {
-            "latex": "\\chi_M = \\frac{\\text{IE}_1 + \\text{EA}}{2}; \\quad \\chi_P \\approx \\frac{\\chi_M}{2.8}\\text{ (in eV)} \\approx \\frac{\\text{IE}_1 + \\text{EA}}{540}\\text{ (in kJ/mol)}",
-            "plain_text": "χ_M = (IE_1 + EA) / 2; χ_P ≈ χ_M / 2.8 (in eV) ≈ (IE_1 + EA) / 540 (in kJ/mol)",
+            "latex": "\\chi_M = \\frac{\\text{IE}_1 + \\text{EA}}{2}; \\quad \\chi_P \\approx \\frac{\\chi_M}{2.8} = \\frac{\\text{IE}_1 + \\text{EA}}{5.6}\\text{ (in eV)} \\approx \\frac{\\text{IE}_1 + \\text{EA}}{540}\\text{ (in kJ/mol)}",
+            "plain_text": "χ_M = (IE_1 + EA) / 2; χ_P ≈ χ_M / 2.8 = (IE_1 + EA) / 5.6 (in eV) ≈ (IE_1 + EA) / 540 (in kJ/mol)",
             "variables": [
               {
                 "symbol": "χ_M",
@@ -837,8 +837,8 @@
                 "meaning": "Relativistic electron mass"
               },
               {
-                "symbol": "v",
-                "meaning": "Average velocity of the 1s electron"
+                "symbol": "v_1s",
+                "meaning": "Velocity of the 1s electron in the Bohr model (not an average across all states)"
               },
               {
                 "symbol": "c",
@@ -937,8 +937,8 @@
             "For a one-electron hydrogen-like species, σ = 0 and Z_eff = Z."
           ],
           "trends": {
-            "across_period": "Depends on the relevant periodic property and the elements compared.",
-            "down_group": "Depends on the relevant periodic property and the elements compared."
+            "across_period": "Increases across a period (e.g., Δσ ≈ +0.35 per step for ns/np electrons under Slater's rules), though less rapidly than Z.",
+            "down_group": "Increases substantially down a group as inner electron shells accumulate."
           },
           "related_definitions": [
             "effective_nuclear_charge",
@@ -1674,7 +1674,7 @@
             "Used to predict why hypothetical compounds like MgCl or NeCl do not form stably (endothermic Δ_f H°)."
           ],
           "examples": [
-            "For NaCl(s): Δ_f H° (-411) = Δ_sub H (108) + 0.5*Δ_bond H (121) + Δ_i H (496) + Δ_eg H (-349) - U -> U = +787 kJ/mol."
+            "For NaCl(s): Δ_f H° (-411) = Δ_sub H (108) + 0.5*Δ_bond H (0.5 × 242 = 121) + Δ_i H (496) + Δ_eg H (-349) - U -> U = +787 kJ/mol (often rounded to +788 kJ/mol in NCERT using unrounded enthalpy data)."
           ],
           "exceptions": [
             "Discrepancies between Born-Haber experimental lattice enthalpies and theoretical Born-Landé values indicate significant covalent character (e.g., AgI, CuCl)."
@@ -1814,8 +1814,8 @@
             "Fluorine is the most electronegative element on the conventional Pauling scale."
           ],
           "trends": {
-            "across_period": "Depends on the relevant periodic property and the elements compared.",
-            "down_group": "Depends on the relevant periodic property and the elements compared."
+            "across_period": "Increases from left to right across a period as Z_eff rises and atomic radius contracts.",
+            "down_group": "Generally decreases from top to bottom as valence orbitals move farther from the nucleus."
           },
           "related_definitions": [
             "electronegativity",
@@ -2197,7 +2197,7 @@
           },
           "types": [],
           "explanation": [
-            "Also causes IE1(Ga) ≈ 579 kJ/mol > IE1(Al) ≈ 577 kJ/mol."
+            "Also causes IE1(Ga) ≈ 579 kJ/mol > IE1(Al) ≈ 578 kJ/mol."
           ],
           "examples": [
             "Group 13 atomic radii: B (85) < Ga (135) < Al (143) < In (167) < Tl (170) pm."
@@ -2572,20 +2572,20 @@
           "difficulty": "intermediate",
           "definition": {
             "primary": "An empirical estimate of the percentage ionic character of a bond from the absolute difference in Pauling electronegativities.",
-            "detailed": "The commonly used empirical relation is % ionic character = 16|Δχ| + 3.5|Δχ|², where Δχ = χA − χB. It estimates bond polarity; it is not an exact quantum-mechanical partition of electron density.",
+            "detailed": "Two commonly used empirical relations estimate percentage ionic character from the Pauling electronegativity difference (|Δχ| = |χA − χB|): (1) the Hannay–Smyth quadratic approximation, % ionic character = 16|Δχ| + 3.5|Δχ|², and (2) Pauling's original exponential relation, % ionic character = 100 × [1 − exp(−0.25|Δχ|²)]. Both estimate bond polarity rather than an exact quantum-mechanical partition of electron density.",
             "simplified": "Greater electronegativity difference generally corresponds to greater ionic contribution."
           },
           "mathematical_expression": {
-            "latex": "\\%\\,\\text{ionic character}=16|\\Delta\\chi|+3.5|\\Delta\\chi|^2",
-            "plain_text": "% ionic character = 16|Δχ| + 3.5|Δχ|²",
+            "latex": "\\text{\\% ionic character (Hannay--Smyth)} = 16|\\Delta\\chi| + 3.5|\\Delta\\chi|^2; \\quad \\text{\\% ionic character (Pauling)} = 100\\left(1 - e^{-0.25|\\Delta\\chi|^2}\\right)",
+            "plain_text": "Hannay–Smyth: % ionic character = 16|Δχ| + 3.5|Δχ|²; Pauling: % ionic character = 100 × [1 − exp(−0.25|Δχ|²)]",
             "variables": [
               {
                 "symbol": "Δχ",
-                "meaning": "Difference between Pauling electronegativities"
+                "meaning": "Difference between Pauling electronegativities (χA − χB)"
               },
               {
                 "symbol": "% ionic character",
-                "meaning": "Empirical percentage estimate"
+                "meaning": "Empirical percentage estimate of ionic character"
               }
             ]
           },
@@ -2595,15 +2595,15 @@
             "Treat the result as an empirical estimate."
           ],
           "examples": [
-            "For Δχ = 1.0, the estimate is 16 + 3.5 = 19.5%."
+            "For |Δχ| = 1.0: Hannay–Smyth gives 16(1.0) + 3.5(1.0)² = 19.5%; Pauling gives 100 × [1 − exp(−0.25)] ≈ 22.1%."
           ],
           "exceptions": [],
           "important_notes": [
-            "Avoid extrapolation to very large electronegativity differences."
+            "The Hannay–Smyth quadratic equation (16|Δχ| + 3.5|Δχ|²) is an empirical approximation to Pauling's exponential relation and can exceed 100% if extrapolated to very large |Δχ| (e.g., |Δχ| > 3.5); Pauling's exponential formula asymptotically approaches 100%."
           ],
           "trends": {
-            "across_period": "Depends on the relevant periodic property and the elements compared.",
-            "down_group": "Depends on the relevant periodic property and the elements compared."
+            "across_period": "For oxides and halides of a given period, generally increases from right to left as Δχ with O or X widens.",
+            "down_group": "For halides/oxides of a given group, generally increases down the group as metal electronegativity drops."
           },
           "related_definitions": [
             "electronegativity",
@@ -2655,11 +2655,11 @@
               },
               {
                 "symbol": "r",
-                "meaning": "Cation radius"
+                "meaning": "Ionic radius (for ionic/metallic oxides) or covalent/atomic radius (rule of thumb for covalent/non-metallic oxides)"
               },
               {
                 "symbol": "q",
-                "meaning": "Oxidation state (charge) of the cation"
+                "meaning": "Oxidation state (formal charge) of the central element"
               }
             ]
           },
@@ -2675,7 +2675,8 @@
             "Lanthanoid hydroxides Ln(OH)3 decrease in basicity from La(OH)3 to Lu(OH)3 due to lanthanoid contraction."
           ],
           "important_notes": [
-            "Also governed by the Cartledge ionic potential parameter sqrt(φ) = sqrt(q/r)."
+            "Also governed by the Cartledge ionic potential parameter sqrt(φ) = sqrt(q/r).",
+            "The r/q relation is a qualitative rule of thumb; for covalent non-metal oxides, r represents the covalent/atomic radius rather than a cation radius."
           ],
           "trends": {
             "across_period": "Decreases from left to right as non-metallic character rises.",
@@ -2718,11 +2719,11 @@
               },
               {
                 "symbol": "q",
-                "meaning": "Oxidation state"
+                "meaning": "Oxidation state of the central element"
               },
               {
                 "symbol": "r",
-                "meaning": "Ionic/atomic radius"
+                "meaning": "Ionic radius (for metal oxides) or covalent/atomic radius (rule of thumb for non-metallic oxides)"
               }
             ]
           },
@@ -2736,7 +2737,8 @@
           ],
           "exceptions": [],
           "important_notes": [
-            "In oxyacids of the same element, acidity increases with oxidation state: HClO < HClO2 < HClO3 < HClO4."
+            "In oxyacids of the same element, acidity increases with oxidation state: HClO < HClO2 < HClO3 < HClO4.",
+            "The q/r relation is a qualitative rule of thumb; for covalent non-metal oxides, r represents the covalent/atomic radius rather than a cation radius."
           ],
           "trends": {
             "across_period": "Increases from left to right.",
@@ -3387,7 +3389,7 @@
             "Group 2 limiting molar conductivities: Be2+ < Mg2+ < Ca2+ < Sr2+ < Ba2+."
           ],
           "exceptions": [
-            "H+ (λ° ≈ 349.8 S cm^2 mol^-1) and OH- (λ° ≈ 198.3 S cm^2 mol^-1) exhibit anomalously high conductivities via the Grotthuss proton-hopping mechanism across hydrogen-bonded water chains rather than physical translation."
+            "H+ (λ° ≈ 349.6 S cm^2 mol^-1) and OH- (λ° ≈ 199.1 S cm^2 mol^-1) exhibit anomalously high conductivities via the Grotthuss proton-hopping mechanism across hydrogen-bonded water chains rather than physical translation."
           ],
           "important_notes": [
             "Aqueous ionic mobility order is the exact inverse of crystal ionic radius and hydration enthalpy magnitude."
@@ -3457,8 +3459,8 @@
             "Li2CO3 is comparatively sparingly soluble among Group 1 carbonates."
           ],
           "trends": {
-            "across_period": "Depends on the relevant periodic property and the elements compared.",
-            "down_group": "Depends on the relevant periodic property and the elements compared."
+            "across_period": "Basicity of hydroxides generally decreases from left to right as electronegativity rises; solubility depends on competing lattice and hydration enthalpies across groups.",
+            "down_group": "Group 2 hydroxide solubility/basicity generally increases down the group, whereas Group 2 sulfate and carbonate solubilities generally decrease."
           },
           "related_definitions": [
             "basicity_of_oxides",
@@ -4076,8 +4078,8 @@
             "Period lengths for periods 1–6 are 2, 8, 8, 18, 18 and 32."
           ],
           "trends": {
-            "across_period": "Depends on the relevant periodic property and the elements compared.",
-            "down_group": "Depends on the relevant periodic property and the elements compared."
+            "across_period": "Properties repeat or evolve systematically across each period as valence shells fill at period lengths 2, 8, 8, 18, 18, and 32.",
+            "down_group": "Similar valence configurations and chemical behaviors recur down a group, modified by contractions and shielding."
           },
           "related_definitions": [
             "modern_periodic_law",
@@ -4142,8 +4144,8 @@
             "Do not use temporary names as current official names for elements that have since been named."
           ],
           "trends": {
-            "across_period": "Depends on the relevant periodic property and the elements compared.",
-            "down_group": "Depends on the relevant periodic property and the elements compared."
+            "across_period": "Not a physical-property trend; systematic names advance digit-by-digit with atomic number Z until IUPAC approves official names.",
+            "down_group": "Not a physical-property trend; temporary names apply across all blocks for Z > 100 prior to official naming."
           },
           "related_definitions": [
             "modern_periodic_law",
