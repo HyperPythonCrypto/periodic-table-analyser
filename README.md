@@ -229,37 +229,33 @@ The application expects 118 element records and uses a layered data strategy to 
 
 `public/data/periodic_table.json` is the repository's curated element dataset. It contains the element records and project-specific chemistry annotations, including JEE-focused configuration analysis and exception metadata. Curated values take precedence over enrichment values.
 
-### Bowserinator Periodic Table JSON
+### Data enrichment
 
-A local copy of [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) is stored at `public/data/PeriodicTableJSON.json`.
-
-It supplies or enriches fields such as atomic mass, element classification, electron configurations, shell distributions, electronegativity, atomic radii, ionization-energy series, electron affinity, melting point, boiling point and density.
-
-### PubChem Periodic Table
-
-The Cloudflare Pages Function attempts to retrieve the [PubChem PUG REST Periodic Table](https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON) for additional enrichment and fallback values.
+The Cloudflare Pages Function attempts to retrieve the [PubChem PUG REST Periodic Table](https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON) for supported supplementary fields. The repository's `periodic_table.json` remains the primary source for curated values, configurations, radii, successive ionisation enthalpies and oxidation-state data.
 
 ### Merge precedence
 
-The browser first requests `/api/elements`. The server-side function combines the datasets using this precedence:
-
-1. Repository-curated values and JEE-specific fields remain authoritative.
-2. Bowserinator data fills supported missing fields.
-3. PubChem fills remaining supported gaps.
-
-The merge is non-destructive: enrichment should not overwrite an existing curated value. If the API endpoint is unavailable, the browser falls back to the local curated and Bowserinator JSON files. The local fallback does not depend on PubChem.
+The browser first requests `/api/elements`. The server-side function preserves repository-curated values and uses PubChem only to fill supported missing fields. If the API endpoint is unavailable, the browser falls back to the local `periodic_table.json` dataset. The fallback does not depend on PubChem.
 
 ### Periodic-trend data
 
-`public/data/trends.json` stores trend definitions, anomaly records, element lists, comparison orders, explanations and exam traps. Additional definition topics are curated in the application code.
+`public/data/trends.json` stores trend categories, definitions, anomaly records, element lists, comparison orders, explanations and exam traps.
+
+### Definitions data
+
+`public/data/definitions.json` contains the structured, category-based definitions used by the Definitions drawer. The drawer normalizes the dataset's primary and detailed definitions, mathematical expressions, types, examples, exceptions, notes, trends and references for display.
+
+### Thermodynamic data
+
+`public/data/elements_states.json` stores an element-keyed `elements` object. Each record contains `state_transition_temperatures`, triple-point data, molar enthalpies and entropies, and optional exam notes. The application adapts this schema into the lookup maps used by the temperature heatmap and element inspector. Null values remain missing values; they are not treated as zero. Carbon and arsenic are handled as 1-atm sublimation cases rather than assigned normal melting and boiling points.
 
 ### Oxide data
 
-`public/data/oxide_nature.json` stores oxide formulae, oxidation states, acid–base classifications and element-specific notes.
+`public/data/oxide_nature.json` stores 118 element records with compound formulae, oxidation states, classifications and notes. The application derives separate Oxides, Peroxides, Superoxides and Oxygen fluorides groups from the compound classification text, so the source records do not need duplicate arrays.
 
 ### Ionic-property data
 
-`public/data/ionic_properties.json` contains 118 element-indexed records and metadata describing the dataset's scope and validation.
+`public/data/ionic_properties.json` contains 118 element-indexed records, secondary-ion records and a separate `polyatomic_ions` collection. It describes limiting aqueous ionic mobility and conductivity at 25 °C, plus lattice dissociation enthalpy for the specific reference compounds named in the data.
 
 Fields include:
 
