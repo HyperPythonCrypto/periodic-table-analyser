@@ -13,7 +13,7 @@
     "lattice_enthalpy_sign_convention": "Positive dissociation enthalpy for separating the solid into gaseous ions",
     "lattice_enthalpy_scope": "Values refer to the specific reference compound listed for each element, not to an isolated element.",
     "missing_data": "null means no value supplied or no sufficiently supported value included; it is not zero.",
-    "quality_note": "Only values directly compared with the cited reference tables are marked as corrected below. Remaining transition-metal, lanthanide, actinide and other less-common entries are retained from the uploaded file and are not all independently verified."
+    "quality_note": "Existing corrections and mobility calculations are documented in audit. Values not explicitly corrected or tied to a datum-level reference remain unverified; source-level citations do not imply every element record was independently validated."
   },
   "audit": {
     "structural_checks": [
