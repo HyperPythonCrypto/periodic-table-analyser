@@ -486,7 +486,7 @@ function bind(){
   if(state.propertyMode!=="temperature")return;
   const value=Number(event.detail?.temperatureK);
   if(!Number.isFinite(value))return;
-  state.temperature=Math.max(0,Math.min(6000,value));
+  state.temperature=Math.max(0,Math.min(5869,value));
   updateTemperatureTiles();
   const label=$("#temperature-label");
   if(label)label.textContent=fmt(state.temperature,2)+" K";
