@@ -387,7 +387,9 @@
         "os": "+1",
         "nature": "Basic (Peroxide)",
         "status": "unverified"
-      },
+      }
+    ],
+    "superoxides": [
       {
         "formula": "KO2",
         "os": "+1",
@@ -395,7 +397,6 @@
         "status": "unverified"
       }
     ],
-    "superoxides": [],
     "oxygen_fluorides": [],
     "classification_status": "unverified"
   },
@@ -812,7 +813,9 @@
         "os": "+1",
         "nature": "Basic (Peroxide)",
         "status": "unverified"
-      },
+      }
+    ],
+    "superoxides": [
       {
         "formula": "RbO2",
         "os": "+1",
@@ -820,7 +823,6 @@
         "status": "unverified"
       }
     ],
-    "superoxides": [],
     "oxygen_fluorides": [],
     "classification_status": "unverified"
   },
@@ -1203,7 +1205,9 @@
         "os": "+1",
         "nature": "Basic (Peroxide)",
         "status": "unverified"
-      },
+      }
+    ],
+    "superoxides": [
       {
         "formula": "CsO2",
         "os": "+1",
@@ -1211,7 +1215,6 @@
         "status": "unverified"
       }
     ],
-    "superoxides": [],
     "oxygen_fluorides": [],
     "classification_status": "unverified"
   },
