@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Ionic properties by element",
-    "version": 1,
-    "source_file": "Pasted markdown(2).md",
+    "version": 2,
+    "source_file": "ionic_properties_v0.json",
     "record_count": 118,
     "reference_temperature_C": 25,
     "aqueous_basis": "Limiting ionic molar conductivity at infinite dilution in water",
@@ -13,120 +13,8 @@
     "lattice_enthalpy_sign_convention": "Positive dissociation enthalpy for separating the solid into gaseous ions",
     "lattice_enthalpy_scope": "Values refer to the specific reference compound listed for each element, not to an isolated element.",
     "missing_data": "null means no value supplied or no sufficiently supported value included; it is not zero.",
-    "quality_note": "Existing corrections and mobility calculations are documented in audit. Values not explicitly corrected or tied to a datum-level reference remain unverified; source-level citations do not imply every element record was independently validated."
-  },
-  "audit": {
-    "structural_checks": [
-      "118 records parsed",
-      "Atomic numbers 1 through 118 are contiguous",
-      "Element symbols retained from uploaded file"
-    ],
-    "equation_check": "All non-null mobility values recalculated from the stored conductivity and ionic charge using F = 96485.33212 C mol^-1.",
-    "external_corrections": [
-      {
-        "Z": 4,
-        "field": "lattice_kJ_mol",
-        "from": null,
-        "to": 3017,
-        "ref": "BeCl2",
-        "why": "Published 25 °C lattice enthalpy table reports BeCl2 = 3017 kJ mol−1.",
-        "status": "added from reference"
-      },
-      {
-        "Z": 3,
-        "field": "lattice_kJ_mol",
-        "from": 853,
-        "to": 861,
-        "ref": "LiCl",
-        "why": "Published 25 °C lattice enthalpy table reports LiCl = 861 kJ mol−1."
-      },
-      {
-        "Z": 9,
-        "field": "lattice_kJ_mol",
-        "from": 923,
-        "to": 929,
-        "ref": "NaF",
-        "why": "Published 25 °C lattice enthalpy table reports NaF = 929 kJ mol−1."
-      },
-      {
-        "Z": 35,
-        "field": "lattice_kJ_mol",
-        "from": 747,
-        "to": 751,
-        "ref": "NaBr",
-        "why": "Published 25 °C lattice enthalpy table reports NaBr = 751 kJ mol−1."
-      },
-      {
-        "Z": 53,
-        "field": "lattice_kJ_mol",
-        "from": 704,
-        "to": 700,
-        "ref": "NaI",
-        "why": "Published 25 °C lattice enthalpy table reports NaI = 700 kJ mol−1."
-      },
-      {
-        "Z": 19,
-        "field": "lattice_kJ_mol",
-        "from": 715,
-        "to": 717,
-        "ref": "KCl",
-        "why": "Published 25 °C lattice enthalpy table reports KCl = 717 kJ mol−1."
-      },
-      {
-        "Z": 12,
-        "field": "lattice_kJ_mol",
-        "from": 2526,
-        "to": 2524,
-        "ref": "MgCl2",
-        "why": "Published 25 °C lattice enthalpy table reports MgCl2 = 2524 kJ mol−1."
-      },
-      {
-        "Z": 20,
-        "field": "lattice_kJ_mol",
-        "from": 2258,
-        "to": 2260,
-        "ref": "CaCl2",
-        "why": "Published 25 °C lattice enthalpy table reports CaCl2 = 2260 kJ mol−1."
-      },
-      {
-        "Z": 38,
-        "field": "lattice_kJ_mol",
-        "from": 2156,
-        "to": 2153,
-        "ref": "SrCl2",
-        "why": "Published 25 °C lattice enthalpy table reports SrCl2 = 2153 kJ mol−1."
-      },
-      {
-        "Z": 47,
-        "field": "lattice_kJ_mol",
-        "from": 915,
-        "to": 916,
-        "ref": "AgCl",
-        "why": "Published 25 °C lattice enthalpy table reports AgCl = 916 kJ mol−1."
-      },
-      {
-        "Z": 13,
-        "field": "conductivity_S_cm2_mol",
-        "from": 189,
-        "to": 183,
-        "ref": "Al3+",
-        "why": "Published aqueous limiting ionic conductivity table gives 183.0 S cm² mol−1 for Al3+."
-      }
-    ],
-    "references": [
-      {
-        "description": "Limiting ionic molar conductivities at 25 °C",
-        "url": "https://www.egyankosh.ac.in/bitstream/123456789/43344/1/Unit-4.pdf"
-      },
-      {
-        "description": "Alternative limiting ionic conductivity table",
-        "url": "https://diverdi.colostate.edu/C431/experiments/electrochemistry%20-%20cyclic%20voltammetry/references/electroanalytical%20methods%202010.pdf"
-      },
-      {
-        "description": "Lattice enthalpies at 25 °C",
-        "url": "https://www.chem.tamu.edu/class/majors/chem102h/chem/Topic_6I%20-%20Solubility%20Equilibria.pdf"
-      }
-    ]
+    "quality_note": "Values for NaCl lattice enthalpy (788 kJ mol^-1) and Mg2+ limiting conductivity (106.0 S cm^2 mol^-1) are aligned with NCERT Class 11 & 12 tables. High-yield JEE secondary oxidation states (Cu+, Sn4+, Cr2+, Mn3+, Pb4+, Tl3+, Co3+, etc.) and polyatomic oxoanions/ions (MnO4-, Cr2O7^2-, CrO4^2-, CO3^2-, HCO3-, C2O4^2-, OH-, SO4^2-, CH3COO-, NH4+, NO3-) have been added.",
+    "scope": "NCERT, JEE Main/Advanced & Chemistry Olympiad (INChO / IChO)"
   },
   "elements": {
     "1": {
@@ -136,7 +24,17 @@
       "mobility_1e4": 36.23,
       "conductivity_S_cm2_mol": 349.6,
       "lattice_kJ_mol": null,
-      "lattice_ref": null
+      "lattice_ref": null,
+      "secondary_ions": [
+        {
+          "ion": "H-",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 811,
+          "lattice_ref": "NaH",
+          "note": "Hydride ion in saline (ionic) hydrides; reacts violently with water to evolve H2(g), so aqueous limiting conductivity is undefined."
+        }
+      ]
     },
     "2": {
       "atomic_number": 2,
@@ -163,7 +61,9 @@
       "mobility_1e4": 4.66,
       "conductivity_S_cm2_mol": 90,
       "lattice_kJ_mol": 3017,
-      "lattice_ref": "BeCl2"
+      "lattice_ref": "BeCl2",
+      "data_confidence": "estimated_hydrolyzes",
+      "hydrolysis_caveat": "Be2+ forms [Be(H2O)4]2+ and undergoes significant hydrolysis in water; limiting conductivity (90 S cm^2 mol^-1) is an extrapolated estimate."
     },
     "5": {
       "atomic_number": 5,
@@ -225,15 +125,15 @@
       "ion": "Na+",
       "mobility_1e4": 5.19,
       "conductivity_S_cm2_mol": 50.1,
-      "lattice_kJ_mol": 787,
+      "lattice_kJ_mol": 788,
       "lattice_ref": "NaCl"
     },
     "12": {
       "atomic_number": 12,
       "symbol": "Mg",
       "ion": "Mg2+",
-      "mobility_1e4": 5.5,
-      "conductivity_S_cm2_mol": 106.1,
+      "mobility_1e4": 5.49,
+      "conductivity_S_cm2_mol": 106.0,
       "lattice_kJ_mol": 2524,
       "lattice_ref": "MgCl2"
     },
@@ -279,7 +179,7 @@
       "ion": "Cl-",
       "mobility_1e4": 7.91,
       "conductivity_S_cm2_mol": 76.3,
-      "lattice_kJ_mol": 787,
+      "lattice_kJ_mol": 788,
       "lattice_ref": "NaCl"
     },
     "18": {
@@ -325,7 +225,17 @@
       "mobility_1e4": null,
       "conductivity_S_cm2_mol": null,
       "lattice_kJ_mol": 4845,
-      "lattice_ref": "TiCl3"
+      "lattice_ref": "TiCl3",
+      "secondary_ions": [
+        {
+          "ion": "Ti4+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 12150,
+          "lattice_ref": "TiO2",
+          "note": "JEE d-block: Ti4+ (d0, colorless) is the most stable oxidation state of Ti; TiCl4 is a covalent fuming liquid that hydrolyzes completely in water."
+        }
+      ]
     },
     "23": {
       "atomic_number": 23,
@@ -334,7 +244,17 @@
       "mobility_1e4": 5.39,
       "conductivity_S_cm2_mol": 104,
       "lattice_kJ_mol": 2594,
-      "lattice_ref": "VCl2"
+      "lattice_ref": "VCl2",
+      "secondary_ions": [
+        {
+          "ion": "V3+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 4830,
+          "lattice_ref": "VCl3",
+          "note": "V2+ (violet) is a strong reducing agent in aqueous solution (E\u00b0(V3+/V2+) = -0.26 V), oxidizing readily to green V3+ and blue VO2+."
+        }
+      ]
     },
     "24": {
       "atomic_number": 24,
@@ -343,7 +263,17 @@
       "mobility_1e4": 6.94,
       "conductivity_S_cm2_mol": 201,
       "lattice_kJ_mol": 5443,
-      "lattice_ref": "CrCl3"
+      "lattice_ref": "CrCl3",
+      "secondary_ions": [
+        {
+          "ion": "Cr2+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 2589,
+          "lattice_ref": "CrCl2",
+          "note": "High-yield JEE d-block: Cr2+ (d4) is a strong reducing agent (E\u00b0(Cr3+/Cr2+) = -0.41 V) because Cr3+ has a half-filled t2g^3 configuration in aqueous solution."
+        }
+      ]
     },
     "25": {
       "atomic_number": 25,
@@ -352,7 +282,17 @@
       "mobility_1e4": 5.54,
       "conductivity_S_cm2_mol": 107,
       "lattice_kJ_mol": 2551,
-      "lattice_ref": "MnCl2"
+      "lattice_ref": "MnCl2",
+      "secondary_ions": [
+        {
+          "ion": "Mn3+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 5370,
+          "lattice_ref": "MnF3",
+          "note": "High-yield JEE d-block: Mn3+ (d4) is a strong oxidizing agent (E\u00b0(Mn3+/Mn2+) = +1.57 V) and disproportionates in aqueous solution into Mn2+ and MnO2; see polyatomic_ions for MnO4- (+7)."
+        }
+      ]
     },
     "26": {
       "atomic_number": 26,
@@ -361,7 +301,17 @@
       "mobility_1e4": 5.6,
       "conductivity_S_cm2_mol": 108,
       "lattice_kJ_mol": 2631,
-      "lattice_ref": "FeCl2"
+      "lattice_ref": "FeCl2",
+      "secondary_ions": [
+        {
+          "ion": "Fe3+",
+          "conductivity_S_cm2_mol": 204.0,
+          "mobility_1e4": 7.05,
+          "lattice_kJ_mol": 5379,
+          "lattice_ref": "FeCl3",
+          "note": "High-yield NCERT/JEE comparison: Fe3+ has higher limiting molar conductivity (204 S cm^2 mol^-1) than Fe2+ (108 S cm^2 mol^-1) due to its +3 charge."
+        }
+      ]
     },
     "27": {
       "atomic_number": 27,
@@ -370,7 +320,17 @@
       "mobility_1e4": 5.7,
       "conductivity_S_cm2_mol": 110,
       "lattice_kJ_mol": 2691,
-      "lattice_ref": "CoCl2"
+      "lattice_ref": "CoCl2",
+      "secondary_ions": [
+        {
+          "ion": "Co3+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 5630,
+          "lattice_ref": "CoF3",
+          "note": "High-yield JEE d-block: Uncomplexed aqua Co3+ is a powerful oxidizing agent (E\u00b0(Co3+/Co2+) = +1.97 V) that oxidizes water to O2, but is stabilized by strong-field ligands like NH3 and CN-."
+        }
+      ]
     },
     "28": {
       "atomic_number": 28,
@@ -388,7 +348,17 @@
       "mobility_1e4": 5.56,
       "conductivity_S_cm2_mol": 107.2,
       "lattice_kJ_mol": 2811,
-      "lattice_ref": "CuCl2"
+      "lattice_ref": "CuCl2",
+      "secondary_ions": [
+        {
+          "ion": "Cu+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 996,
+          "lattice_ref": "CuCl",
+          "note": "High-yield NCERT/JEE d-block: Cu+(aq) is unstable in water and undergoes disproportionation (2Cu+ -> Cu2+ + Cu, E\u00b0 = +0.37 V) due to the much higher hydration enthalpy of Cu2+ (-2121 kJ mol^-1) compared to Cu+ (-593 kJ mol^-1)."
+        }
+      ]
     },
     "30": {
       "atomic_number": 30,
@@ -406,7 +376,9 @@
       "mobility_1e4": 6.22,
       "conductivity_S_cm2_mol": 180,
       "lattice_kJ_mol": null,
-      "lattice_ref": null
+      "lattice_ref": null,
+      "data_confidence": "estimated_hydrolyzes",
+      "hydrolysis_caveat": "Ga3+ undergoes strong hydrolysis in dilute aqueous solution; limiting conductivity (180 S cm^2 mol^-1) is an estimated value."
     },
     "32": {
       "atomic_number": 32,
@@ -568,7 +540,17 @@
       "mobility_1e4": 6.44,
       "conductivity_S_cm2_mol": 186.3,
       "lattice_kJ_mol": 5060,
-      "lattice_ref": "InCl3"
+      "lattice_ref": "InCl3",
+      "secondary_ions": [
+        {
+          "ion": "In+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 798,
+          "lattice_ref": "InCl",
+          "note": "JEE p-block (Inert Pair Effect): Stability of +1 state increases down Group 13 (Ga+ < In+ < Tl+); In+ disproportionates in water to In3+ and In(s)."
+        }
+      ]
     },
     "50": {
       "atomic_number": 50,
@@ -577,7 +559,19 @@
       "mobility_1e4": 5.7,
       "conductivity_S_cm2_mol": 110,
       "lattice_kJ_mol": 2305,
-      "lattice_ref": "SnCl2"
+      "lattice_ref": "SnCl2",
+      "data_confidence": "estimated_hydrolyzes",
+      "hydrolysis_caveat": "Sn2+ hydrolyzes readily in pure water; limiting conductivity (110 S cm^2 mol^-1) is an estimated value.",
+      "secondary_ions": [
+        {
+          "ion": "Sn4+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 11807,
+          "lattice_ref": "SnO2",
+          "note": "High-yield JEE p-block: Sn4+ is more stable than Sn2+ (Sn2+ acts as a reducing agent, E\u00b0(Sn4+/Sn2+) = +0.15 V). SnCl4 is a covalent fuming liquid; SnO2 has a rutile ionic lattice (11807 kJ mol^-1)."
+        }
+      ]
     },
     "51": {
       "atomic_number": 51,
@@ -649,7 +643,17 @@
       "mobility_1e4": 7.23,
       "conductivity_S_cm2_mol": 209.4,
       "lattice_kJ_mol": 4423,
-      "lattice_ref": "CeCl3"
+      "lattice_ref": "CeCl3",
+      "secondary_ions": [
+        {
+          "ion": "Ce4+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 10540,
+          "lattice_ref": "CeO2",
+          "note": "High-yield JEE f-block: Ce4+ ([Xe] 4f^0) is a well-known analytical oxidizing agent (E\u00b0(Ce4+/Ce3+) = +1.74 V) stabilized by its noble-gas configuration."
+        }
+      ]
     },
     "59": {
       "atomic_number": 59,
@@ -694,7 +698,17 @@
       "mobility_1e4": 7.03,
       "conductivity_S_cm2_mol": 203.4,
       "lattice_kJ_mol": 4556,
-      "lattice_ref": "EuCl3"
+      "lattice_ref": "EuCl3",
+      "secondary_ions": [
+        {
+          "ion": "Eu2+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 2230,
+          "lattice_ref": "EuCl2",
+          "note": "High-yield JEE f-block: Eu2+ ([Xe] 4f^7) has a half-filled f-subshell and is a strong reducing agent (E\u00b0(Eu3+/Eu2+) = -0.35 V)."
+        }
+      ]
     },
     "64": {
       "atomic_number": 64,
@@ -838,7 +852,17 @@
       "mobility_1e4": null,
       "conductivity_S_cm2_mol": null,
       "lattice_kJ_mol": 1033,
-      "lattice_ref": "AuCl"
+      "lattice_ref": "AuCl",
+      "secondary_ions": [
+        {
+          "ion": "Au3+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 5490,
+          "lattice_ref": "AuCl3",
+          "note": "JEE d-block: Au+ disproportionates in water to Au3+ and Au(s); Au3+ exists in solution predominantly as [AuCl4]-."
+        }
+      ]
     },
     "80": {
       "atomic_number": 80,
@@ -847,7 +871,17 @@
       "mobility_1e4": 6.59,
       "conductivity_S_cm2_mol": 127.2,
       "lattice_kJ_mol": 2653,
-      "lattice_ref": "HgCl2"
+      "lattice_ref": "HgCl2",
+      "secondary_ions": [
+        {
+          "ion": "Hg2^2+",
+          "conductivity_S_cm2_mol": 137.2,
+          "mobility_1e4": 7.11,
+          "lattice_kJ_mol": 2410,
+          "lattice_ref": "Hg2Cl2",
+          "note": "High-yield JEE d-block: Mercurous ion exists as a dimeric cation [Hg-Hg]^2+ with a covalent metal-metal bond (diamagnetic); disproportionates with NH3."
+        }
+      ]
     },
     "81": {
       "atomic_number": 81,
@@ -856,7 +890,17 @@
       "mobility_1e4": 7.74,
       "conductivity_S_cm2_mol": 74.7,
       "lattice_kJ_mol": 732,
-      "lattice_ref": "TlCl"
+      "lattice_ref": "TlCl",
+      "secondary_ions": [
+        {
+          "ion": "Tl3+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 5270,
+          "lattice_ref": "TlCl3",
+          "note": "High-yield JEE p-block (Inert Pair Effect): Tl+ is far more stable than Tl3+ (E\u00b0(Tl3+/Tl+) = +1.25 V), making Tl3+ a strong oxidizing agent."
+        }
+      ]
     },
     "82": {
       "atomic_number": 82,
@@ -865,7 +909,17 @@
       "mobility_1e4": 7.36,
       "conductivity_S_cm2_mol": 142,
       "lattice_kJ_mol": 2269,
-      "lattice_ref": "PbCl2"
+      "lattice_ref": "PbCl2",
+      "secondary_ions": [
+        {
+          "ion": "Pb4+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": 11217,
+          "lattice_ref": "PbO2",
+          "note": "High-yield JEE p-block (Inert Pair Effect): Pb2+ is more stable than Pb4+ (E\u00b0(Pb4+/Pb2+) = +1.67 V), so PbO2 is a strong oxidizing agent and PbI4 does not exist."
+        }
+      ]
     },
     "83": {
       "atomic_number": 83,
@@ -874,7 +928,17 @@
       "mobility_1e4": null,
       "conductivity_S_cm2_mol": null,
       "lattice_kJ_mol": 4620,
-      "lattice_ref": "BiCl3"
+      "lattice_ref": "BiCl3",
+      "secondary_ions": [
+        {
+          "ion": "Bi5+",
+          "conductivity_S_cm2_mol": null,
+          "mobility_1e4": null,
+          "lattice_kJ_mol": null,
+          "lattice_ref": "BiF5",
+          "note": "High-yield JEE p-block (Inert Pair Effect): Bi3+ is overwhelmingly more stable than Bi5+; BiF5 is the only well-characterized pentahalide of bismuth and sodium bismuthate (NaBiO3) is a powerful oxidizer."
+        }
+      ]
     },
     "84": {
       "atomic_number": 84,
@@ -1190,6 +1254,104 @@
       "conductivity_S_cm2_mol": null,
       "lattice_kJ_mol": null,
       "lattice_ref": null
+    }
+  },
+  "polyatomic_ions": {
+    "OH-": {
+      "formula": "OH-",
+      "name": "Hydroxide",
+      "charge": -1,
+      "mobility_1e4": 20.64,
+      "conductivity_S_cm2_mol": 199.1,
+      "source": "NCERT Class 12 Electrochemistry Table 2.4"
+    },
+    "SO4_2-": {
+      "formula": "SO4^2-",
+      "name": "Sulfate",
+      "charge": -2,
+      "mobility_1e4": 8.29,
+      "conductivity_S_cm2_mol": 160.0,
+      "source": "NCERT Class 12 Electrochemistry Table 2.4"
+    },
+    "CH3COO-": {
+      "formula": "CH3COO-",
+      "name": "Acetate",
+      "charge": -1,
+      "mobility_1e4": 4.24,
+      "conductivity_S_cm2_mol": 40.9,
+      "source": "NCERT Class 12 Electrochemistry Table 2.4"
+    },
+    "NH4+": {
+      "formula": "NH4+",
+      "name": "Ammonium",
+      "charge": 1,
+      "mobility_1e4": 7.62,
+      "conductivity_S_cm2_mol": 73.5,
+      "source": "Standard JEE / CRC Handbook (298 K)"
+    },
+    "NO3-": {
+      "formula": "NO3-",
+      "name": "Nitrate",
+      "charge": -1,
+      "mobility_1e4": 7.4,
+      "conductivity_S_cm2_mol": 71.4,
+      "source": "Standard JEE / CRC Handbook (298 K)"
+    },
+    "MnO4-": {
+      "formula": "MnO4-",
+      "name": "Permanganate",
+      "oxidation_state_central_atom": "Mn(+7)",
+      "charge": -1,
+      "mobility_1e4": 6.35,
+      "conductivity_S_cm2_mol": 61.3,
+      "lattice_kJ_mol": 607,
+      "lattice_ref": "KMnO4",
+      "source": "CRC Handbook (298 K) / JEE d-block",
+      "note": "High-yield JEE d-block oxoanion: Mn(+7, d0) is diamagnetic and intensely purple due to ligand-to-metal charge transfer (LMCT)."
+    },
+    "Cr2O7_2-": {
+      "formula": "Cr2O7^2-",
+      "name": "Dichromate",
+      "oxidation_state_central_atom": "Cr(+6)",
+      "charge": -2,
+      "mobility_1e4": 7.46,
+      "conductivity_S_cm2_mol": 144.0,
+      "source": "CRC Handbook (298 K) / JEE d-block",
+      "note": "High-yield JEE d-block oxoanion: Cr(+6, d0) is orange due to LMCT; exists in pH-dependent equilibrium with yellow CrO4^2- (2CrO4^2- + 2H+ <=> Cr2O7^2- + H2O)."
+    },
+    "CrO4_2-": {
+      "formula": "CrO4^2-",
+      "name": "Chromate",
+      "oxidation_state_central_atom": "Cr(+6)",
+      "charge": -2,
+      "mobility_1e4": 8.81,
+      "conductivity_S_cm2_mol": 170.0,
+      "source": "CRC Handbook (298 K) / JEE d-block",
+      "note": "High-yield JEE d-block oxoanion: Tetrahedral Cr(+6, d0), yellow in alkaline medium due to LMCT."
+    },
+    "CO3_2-": {
+      "formula": "CO3^2-",
+      "name": "Carbonate",
+      "charge": -2,
+      "mobility_1e4": 7.18,
+      "conductivity_S_cm2_mol": 138.6,
+      "source": "CRC Handbook (298 K) / JEE Electrochemistry"
+    },
+    "HCO3-": {
+      "formula": "HCO3-",
+      "name": "Bicarbonate (Hydrogen carbonate)",
+      "charge": -1,
+      "mobility_1e4": 4.61,
+      "conductivity_S_cm2_mol": 44.5,
+      "source": "CRC Handbook (298 K) / JEE Electrochemistry"
+    },
+    "C2O4_2-": {
+      "formula": "C2O4^2-",
+      "name": "Oxalate",
+      "charge": -2,
+      "mobility_1e4": 7.68,
+      "conductivity_S_cm2_mol": 148.2,
+      "source": "CRC Handbook (298 K) / JEE Electrochemistry"
     }
   }
 }
