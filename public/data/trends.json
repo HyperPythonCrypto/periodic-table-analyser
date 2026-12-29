@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Periodic Trends — JEE Advanced & NCERT",
     "scope": "Definitions, causes, standard orders, exceptions and exam traps",
-    "note": "Electron-gain enthalpy is negative for exothermic addition; electron affinity is often quoted as the positive energy released. Radius orders depend on the radius convention. Unknown superheavy-element measurements remain null. Successive ionisation exceptions must be analysed from the configuration of X⁺, X²⁺, etc., immediately before each removal. Additional cautions: compare radii only under a consistent radius convention and coordination; transition-metal trends can be irregular; second electron addition to an anion is generally endothermic. 3d metallic-radius and first-ionisation sequences are irregular; tabulated radii depend on convention. Periodic oxide acidity is a broad trend, not an absolute rule for every oxide."
+    "note": "Dataset provenance limitation: trend statements are educational summaries and are not a datum-level reference registry. Treat numerical values in linked element datasets according to their individual data_status fields."
   },
   "categories": [
     {

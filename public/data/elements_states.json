@@ -6,7 +6,20 @@
     "pressure_reference": "101.325 kPa (1 atm)",
     "enthalpy_unit": "kJ/mol",
     "entropy_unit": "J/(mol*K)",
-    "source": "CRC Handbook of Chemistry and Physics / NIST / IUPAC / ITS-90 / NCERT"
+    "source": "CRC Handbook of Chemistry and Physics / NIST / IUPAC / ITS-90 / NCERT",
+    "temperature_scale_fixed_points": {
+      "scale": "ITS-90",
+      "oxygen": {
+        "T_K": 54.3584,
+        "description": "Assigned oxygen triple-point temperature used as an ITS-90 defining fixed point; not the thermodynamic triple-point value stored under triple_points.O."
+      },
+      "gallium": {
+        "T_K": 302.9146,
+        "description": "Gallium melting-point fixed point on ITS-90; distinct from the thermodynamic triple-point temperature."
+      }
+    },
+    "oxygen_temperature_convention": "Oxygen's thermodynamic triple point is stored as 54.361 K at 0.1463 kPa. The ITS-90 assigned oxygen fixed-point temperature is 54.3584 K. These values represent different conventions and must not be substituted for one another.",
+    "data_quality_note": "Triple-point temperatures and ITS-90 defining fixed-point assignments are distinct data types. Null pressure indicates unavailable/unverified pressure, not zero."
   },
   "melting_points": {
     "H": 13.99,
@@ -286,8 +299,10 @@
       "P_kPa": 68.89
     },
     "Ga": {
-      "T_K": 302.9146,
-      "P_kPa": 1e-06
+      "T_K": 302.9166,
+      "P_kPa": null,
+      "pressure_status": "unverified",
+      "note": "Temperature is the reported gallium triple-point value; pressure omitted because the repository's prior value was not adequately sourced. Do not infer it from the ITS-90 melting-point fixed point."
     },
     "As": {
       "T_K": 1090,
@@ -311,7 +326,7 @@
     },
     "Hg": {
       "T_K": 234.3156,
-      "P_kPa": 1.65e-07
+      "P_kPa": 1.65e-7
     }
   },
   "enthalpy_fusion_kj_mol": {
