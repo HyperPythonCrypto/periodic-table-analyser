@@ -34,11 +34,14 @@
     "ionization_energies_kj_mol": [
       1312.0495
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1"
+    ],
+    "common_oxidation_states": [
+      "-1",
+      "+1"
+    ]
   },
   {
     "atomic_number": 2,
@@ -53,7 +56,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is 1s2. Its post-core subshell occupancies are 1s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Noble",
+    "category": "Noble gas",
     "standard_state_298k": "Gas",
     "synthetic": false,
     "electronegativity_pauling": null,
@@ -73,11 +76,8 @@
       2372.3224,
       5250.5162
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 3,
@@ -92,7 +92,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [He] 2s1. Its post-core subshell occupancies are 2s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkali",
+    "category": "Alkali metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 0.98,
@@ -115,11 +115,12 @@
       7298.1599,
       11815.0495
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1"
+    ],
+    "common_oxidation_states": [
+      "+1"
+    ]
   },
   {
     "atomic_number": 4,
@@ -134,7 +135,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [He] 2s2. Its post-core subshell occupancies are 2s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkaline",
+    "category": "Alkaline earth metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.57,
@@ -143,7 +144,6 @@
     "electron_affinity_kj_mol": -48,
     "electron_gain_enthalpy_kj_mol": 48,
     "oxidation_states": [
-      "+1",
       "+2"
     ],
     "melting_point_k": 1560,
@@ -159,11 +159,13 @@
       14848.7265,
       21006.6499
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2"
+    ],
+    "common_oxidation_states": [
+      "+2"
+    ]
   },
   {
     "atomic_number": 5,
@@ -182,20 +184,18 @@
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.04,
-    "atomic_radius_pm": 85,
+    "atomic_radius_pm": 88,
     "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 26.989,
     "electron_gain_enthalpy_kj_mol": -26.989,
     "oxidation_states": [
-      "+1",
-      "+2",
       "+3"
     ],
     "melting_point_k": 2349,
     "boiling_point_k": 4200,
     "physical_data_confidence": "tabulated",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
-    "covalent_radius_pm": 85,
+    "covalent_radius_pm": 88,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": 192,
     "ionization_energies_kj_mol": [
@@ -205,11 +205,19 @@
       25025.8231,
       32826.8208
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ],
+    "iupac_reference_values": {
+      "atomic_radius_pm": 85,
+      "covalent_radius_pm": 85
+    },
+    "ncert_note": "NCERT Class 11 Table 3.6 lists Boron covalent radius as 88 pm (IUPAC/experimental is ~85 pm)."
   },
   {
     "atomic_number": 6,
@@ -234,12 +242,7 @@
     "electron_gain_enthalpy_kj_mol": -121.7763,
     "oxidation_states": [
       "-4",
-      "-3",
-      "-2",
-      "-1",
-      "+1",
       "+2",
-      "+3",
       "+4"
     ],
     "melting_point_k": null,
@@ -258,11 +261,21 @@
       47277.1574
     ],
     "sublimation_point_k": 3915,
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-4",
+      "-3",
+      "-2",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "-4",
+      "+2",
+      "+4"
+    ]
   },
   {
     "atomic_number": 7,
@@ -311,11 +324,26 @@
       53266.4074,
       64360.1681
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-3",
+      "-2",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "-3",
+      "-2",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5"
+    ]
   },
   {
     "atomic_number": 8,
@@ -361,11 +389,18 @@
       71334.2082,
       84078.2749
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-2",
+      "-1",
+      "+1",
+      "+2"
+    ],
+    "common_oxidation_states": [
+      "-2",
+      "-1",
+      "+1",
+      "+2"
+    ]
   },
   {
     "atomic_number": 9,
@@ -384,7 +419,7 @@
     "standard_state_298k": "Gas",
     "synthetic": false,
     "electronegativity_pauling": 3.98,
-    "atomic_radius_pm": 72,
+    "atomic_radius_pm": 64,
     "atomic_radius_type": "covalent",
     "electron_affinity_kj_mol": 328.1649,
     "electron_gain_enthalpy_kj_mol": -328.1649,
@@ -395,7 +430,7 @@
     "boiling_point_k": 85.03,
     "physical_data_confidence": "tabulated",
     "configuration_source_note": "Ground-state configuration is a tabulated neutral-atom assignment.",
-    "covalent_radius_pm": 72,
+    "covalent_radius_pm": 64,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": 147,
     "ionization_energies_kj_mol": [
@@ -409,11 +444,17 @@
       92037.1943,
       106434.6613
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1"
+    ],
+    "common_oxidation_states": [
+      "-1"
+    ],
+    "iupac_reference_values": {
+      "atomic_radius_pm": 72,
+      "covalent_radius_pm": 72
+    },
+    "ncert_note": "NCERT Class 11 Table 3.6 lists Fluorine covalent radius as 64 pm, making it strictly the smallest in Period 2."
   },
   {
     "atomic_number": 10,
@@ -428,7 +469,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [He] 2s2 2p6. Its post-core subshell occupancies are 2s^2, 2p^6. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Noble",
+    "category": "Noble gas",
     "standard_state_298k": "Gas",
     "synthetic": false,
     "electronegativity_pauling": null,
@@ -456,11 +497,8 @@
       115377.9513,
       131432.2476
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 11,
@@ -475,7 +513,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ne] 3s1. Its post-core subshell occupancies are 3s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkali",
+    "category": "Alkali metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 0.93,
@@ -484,7 +522,6 @@
     "electron_affinity_kj_mol": 52.867,
     "electron_gain_enthalpy_kj_mol": -52.867,
     "oxidation_states": [
-      "-1",
       "+1"
     ],
     "melting_point_k": 370.944,
@@ -507,11 +544,13 @@
       141360.5829,
       159075.5875
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1"
+    ],
+    "common_oxidation_states": [
+      "+1"
+    ]
   },
   {
     "atomic_number": 12,
@@ -526,7 +565,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ne] 3s2. Its post-core subshell occupancies are 3s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkaline",
+    "category": "Alkaline earth metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.31,
@@ -535,7 +574,6 @@
     "electron_affinity_kj_mol": -40,
     "electron_gain_enthalpy_kj_mol": 40,
     "oxidation_states": [
-      "+1",
       "+2"
     ],
     "melting_point_k": 923,
@@ -559,11 +597,13 @@
       169988.3309,
       189368.2772
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2"
+    ],
+    "common_oxidation_states": [
+      "+2"
+    ]
   },
   {
     "atomic_number": 13,
@@ -578,7 +618,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ne] 3s2 3p1. Its post-core subshell occupancies are 3s^2, 3p^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Poor",
+    "category": "Post-transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.61,
@@ -587,8 +627,6 @@
     "electron_affinity_kj_mol": 41.762,
     "electron_gain_enthalpy_kj_mol": -41.762,
     "oxidation_states": [
-      "+1",
-      "+2",
       "+3"
     ],
     "melting_point_k": 933.473,
@@ -613,11 +651,14 @@
       201266.1769,
       222315.7478
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 14,
@@ -642,12 +683,7 @@
     "electron_gain_enthalpy_kj_mol": -134.0684,
     "oxidation_states": [
       "-4",
-      "-3",
-      "-2",
-      "-1",
-      "+1",
       "+2",
-      "+3",
       "+4"
     ],
     "melting_point_k": 1687,
@@ -673,11 +709,21 @@
       235198.2465,
       257922.4631
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-4",
+      "-3",
+      "-2",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "-4",
+      "+2",
+      "+4"
+    ]
   },
   {
     "atomic_number": 15,
@@ -702,12 +748,7 @@
     "electron_gain_enthalpy_kj_mol": -72.037,
     "oxidation_states": [
       "-3",
-      "-2",
-      "-1",
-      "+1",
-      "+2",
       "+3",
-      "+4",
       "+5"
     ],
     "melting_point_k": 317.3,
@@ -734,11 +775,21 @@
       271790.3695,
       296194.7389
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-3",
+      "-2",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "-3",
+      "+3",
+      "+5"
+    ]
   },
   {
     "atomic_number": 16,
@@ -763,12 +814,7 @@
     "electron_gain_enthalpy_kj_mol": -200.4101,
     "oxidation_states": [
       "-2",
-      "-1",
-      "+1",
-      "+2",
-      "+3",
       "+4",
-      "+5",
       "+6"
     ],
     "melting_point_k": 388.36,
@@ -796,11 +842,21 @@
       311047.539,
       337137.9396
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-2",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "-2",
+      "+4",
+      "+6"
+    ]
   },
   {
     "atomic_number": 17,
@@ -826,11 +882,8 @@
     "oxidation_states": [
       "-1",
       "+1",
-      "+2",
       "+3",
-      "+4",
       "+5",
-      "+6",
       "+7"
     ],
     "melting_point_k": 171.6,
@@ -859,11 +912,23 @@
       352976.503,
       380759.274
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6",
+      "+7"
+    ],
+    "common_oxidation_states": [
+      "-1",
+      "+1",
+      "+3",
+      "+5",
+      "+7"
+    ]
   },
   {
     "atomic_number": 18,
@@ -878,7 +943,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ne] 3s2 3p6. Its post-core subshell occupancies are 3s^2, 3p^6. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Noble",
+    "category": "Noble gas",
     "standard_state_298k": "Gas",
     "synthetic": false,
     "electronegativity_pauling": null,
@@ -914,11 +979,8 @@
       397583.788,
       427065.6994
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 19,
@@ -933,7 +995,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 4s1. Its post-core subshell occupancies are 4s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkali",
+    "category": "Alkali metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 0.82,
@@ -942,7 +1004,6 @@
     "electron_affinity_kj_mol": 48.383,
     "electron_gain_enthalpy_kj_mol": -48.383,
     "oxidation_states": [
-      "-1",
       "+1"
     ],
     "melting_point_k": 336.7,
@@ -973,11 +1034,13 @@
       444875.2582,
       476063.4327
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1"
+    ],
+    "common_oxidation_states": [
+      "+1"
+    ]
   },
   {
     "atomic_number": 20,
@@ -992,7 +1055,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 4s2. Its post-core subshell occupancies are 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkaline",
+    "category": "Alkaline earth metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1,
@@ -1001,7 +1064,6 @@
     "electron_affinity_kj_mol": 2.37,
     "electron_gain_enthalpy_kj_mol": -2.37,
     "oxidation_states": [
-      "+1",
       "+2"
     ],
     "melting_point_k": 1115,
@@ -1033,11 +1095,13 @@
       494859.5289,
       527761.6042
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2"
+    ],
+    "common_oxidation_states": [
+      "+2"
+    ]
   },
   {
     "atomic_number": 21,
@@ -1052,7 +1116,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d1 4s2. Its post-core subshell occupancies are 3d^1, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.36,
@@ -1061,8 +1125,6 @@
     "electron_affinity_kj_mol": 18,
     "electron_gain_enthalpy_kj_mol": -18,
     "oxidation_states": [
-      "+1",
-      "+2",
       "+3"
     ],
     "melting_point_k": 1814,
@@ -1095,11 +1157,14 @@
       547544.9586,
       582168.9931
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 22,
@@ -1114,7 +1179,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d2 4s2. Its post-core subshell occupancies are 3d^2, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.54,
@@ -1123,7 +1188,6 @@
     "electron_affinity_kj_mol": 7.289,
     "electron_gain_enthalpy_kj_mol": -7.289,
     "oxidation_states": [
-      "-1",
       "+2",
       "+3",
       "+4"
@@ -1159,11 +1223,17 @@
       602939.021,
       639293.5006
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3",
+      "+4"
+    ]
   },
   {
     "atomic_number": 23,
@@ -1178,7 +1248,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d3 4s2. Its post-core subshell occupancies are 3d^3, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.63,
@@ -1187,8 +1257,6 @@
     "electron_affinity_kj_mol": 50.911,
     "electron_gain_enthalpy_kj_mol": -50.911,
     "oxidation_states": [
-      "-1",
-      "+1",
       "+2",
       "+3",
       "+4",
@@ -1226,11 +1294,20 @@
       661051.0366,
       699144.8968
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3",
+      "+4",
+      "+5"
+    ]
   },
   {
     "atomic_number": 24,
@@ -1248,7 +1325,7 @@
       "ground-state configuration"
     ],
     "summary_note": "The 4s and 3d subshells are close in energy. Moving one 4s electron into 3d gives a half-filled 3d⁵ arrangement; exchange stabilisation and the small energy separation make this lower in energy than the simple 4s²3d⁴ prediction. Do not treat half-filled stability as an independent rule that overrides orbital energies in every atom.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.66,
@@ -1257,13 +1334,8 @@
     "electron_affinity_kj_mol": 65.21,
     "electron_gain_enthalpy_kj_mol": -65.21,
     "oxidation_states": [
-      "-2",
-      "-1",
-      "+1",
       "+2",
       "+3",
-      "+4",
-      "+5",
       "+6"
     ],
     "melting_point_k": 2180,
@@ -1299,11 +1371,21 @@
       721889.9785,
       761732.6789
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-2",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3",
+      "+6"
+    ]
   },
   {
     "atomic_number": 25,
@@ -1318,7 +1400,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d5 4s2. Its post-core subshell occupancies are 3d^5, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.55,
@@ -1327,14 +1409,8 @@
     "electron_affinity_kj_mol": -50,
     "electron_gain_enthalpy_kj_mol": 50,
     "oxidation_states": [
-      "-3",
-      "-2",
-      "-1",
-      "+1",
       "+2",
-      "+3",
       "+4",
-      "+5",
       "+6",
       "+7"
     ],
@@ -1372,11 +1448,24 @@
       785466.4795,
       827067.8653
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-3",
+      "-2",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6",
+      "+7"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+4",
+      "+6",
+      "+7"
+    ]
   },
   {
     "atomic_number": 26,
@@ -1391,7 +1480,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d6 4s2. Its post-core subshell occupancies are 3d^6, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.83,
@@ -1400,13 +1489,8 @@
     "electron_affinity_kj_mol": 14.785,
     "electron_gain_enthalpy_kj_mol": -14.785,
     "oxidation_states": [
-      "-2",
-      "-1",
-      "+1",
       "+2",
       "+3",
-      "+4",
-      "+5",
       "+6"
     ],
     "melting_point_k": 1811,
@@ -1444,11 +1528,21 @@
       851790.4968,
       895160.8659
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-2",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3",
+      "+6"
+    ]
   },
   {
     "atomic_number": 27,
@@ -1463,7 +1557,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d7 4s2. Its post-core subshell occupancies are 3d^7, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.88,
@@ -1472,12 +1566,8 @@
     "electron_affinity_kj_mol": 63.898,
     "electron_gain_enthalpy_kj_mol": -63.898,
     "oxidation_states": [
-      "-1",
-      "+1",
       "+2",
-      "+3",
-      "+4",
-      "+5"
+      "+3"
     ],
     "melting_point_k": 1768,
     "boiling_point_k": 3200,
@@ -1515,11 +1605,18 @@
       920873.5411,
       966023.6593
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3"
+    ]
   },
   {
     "atomic_number": 28,
@@ -1534,7 +1631,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d8 4s2. Its post-core subshell occupancies are 3d^8, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.91,
@@ -1543,8 +1640,6 @@
     "electron_affinity_kj_mol": 111.65,
     "electron_gain_enthalpy_kj_mol": -111.65,
     "oxidation_states": [
-      "-1",
-      "+1",
       "+2",
       "+3",
       "+4"
@@ -1586,11 +1681,18 @@
       992726.4671,
       1039667.546
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3",
+      "+4"
+    ]
   },
   {
     "atomic_number": 29,
@@ -1608,7 +1710,7 @@
       "ground-state configuration"
     ],
     "summary_note": "One 4s electron is promoted into 3d, producing a completely filled 3d¹⁰ subshell. The 3d–4s energy separation is small enough that the resulting total-energy balance favours 3d¹⁰4s¹ over 3d⁹4s². Cu⁺ consequently has a particularly stable d¹⁰ configuration.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.9,
@@ -1618,9 +1720,7 @@
     "electron_gain_enthalpy_kj_mol": -119.235,
     "oxidation_states": [
       "+1",
-      "+2",
-      "+3",
-      "+4"
+      "+2"
     ],
     "melting_point_k": 1357.77,
     "boiling_point_k": 2835,
@@ -1660,11 +1760,16 @@
       1067362.3194,
       1116106.0145
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+1",
+      "+2"
+    ]
   },
   {
     "atomic_number": 30,
@@ -1679,7 +1784,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d10 4s2. Its post-core subshell occupancies are 3d^10, 4s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.65,
@@ -1688,7 +1793,6 @@
     "electron_affinity_kj_mol": -58,
     "electron_gain_enthalpy_kj_mol": 58,
     "oxidation_states": [
-      "+1",
       "+2"
     ],
     "melting_point_k": 692.677,
@@ -1730,11 +1834,13 @@
       1144792.6861,
       1195351.251
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2"
+    ],
+    "common_oxidation_states": [
+      "+2"
+    ]
   },
   {
     "atomic_number": 31,
@@ -1749,7 +1855,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d10 4s2 4p1. Its post-core subshell occupancies are 3d^10, 4s^2, 4p^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Poor",
+    "category": "Post-transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.81,
@@ -1759,7 +1865,6 @@
     "electron_gain_enthalpy_kj_mol": -41,
     "oxidation_states": [
       "+1",
-      "+2",
       "+3"
     ],
     "melting_point_k": 302.9146,
@@ -1802,11 +1907,15 @@
       1225031.6251,
       1277417.8344
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+1",
+      "+3"
+    ]
   },
   {
     "atomic_number": 32,
@@ -1830,10 +1939,7 @@
     "electron_affinity_kj_mol": 118.9352,
     "electron_gain_enthalpy_kj_mol": -118.9352,
     "oxidation_states": [
-      "-4",
-      "+1",
       "+2",
-      "+3",
       "+4"
     ],
     "melting_point_k": 1211.4,
@@ -1877,11 +1983,17 @@
       1308092.3451,
       1362319.4077
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-4",
+      "+1",
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+4"
+    ]
   },
   {
     "atomic_number": 33,
@@ -1906,7 +2018,6 @@
     "electron_gain_enthalpy_kj_mol": -77.65,
     "oxidation_states": [
       "-3",
-      "+2",
       "+3",
       "+5"
     ],
@@ -1953,11 +2064,17 @@
       1450070.8297
     ],
     "sublimation_point_k": 887,
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-3",
+      "+2",
+      "+3",
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "-3",
+      "+3",
+      "+5"
+    ]
   },
   {
     "atomic_number": 34,
@@ -1982,8 +2099,6 @@
     "electron_gain_enthalpy_kj_mol": -194.9587,
     "oxidation_states": [
       "-2",
-      "+1",
-      "+2",
       "+4",
       "+6"
     ],
@@ -2030,11 +2145,18 @@
       1482737.666,
       1540688.1555
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-2",
+      "+1",
+      "+2",
+      "+4",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "-2",
+      "+4",
+      "+6"
+    ]
   },
   {
     "atomic_number": 35,
@@ -2061,7 +2183,6 @@
       "-1",
       "+1",
       "+3",
-      "+4",
       "+5",
       "+7"
     ],
@@ -2109,11 +2230,21 @@
       1574352.515,
       1634186.514
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1",
+      "+3",
+      "+4",
+      "+5",
+      "+7"
+    ],
+    "common_oxidation_states": [
+      "-1",
+      "+1",
+      "+3",
+      "+5",
+      "+7"
+    ]
   },
   {
     "atomic_number": 36,
@@ -2128,7 +2259,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Ar] 3d10 4s2 4p6. Its post-core subshell occupancies are 3d^10, 4s^2, 4p^6. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Noble",
+    "category": "Noble gas",
     "standard_state_298k": "Gas",
     "synthetic": false,
     "electronegativity_pauling": 3,
@@ -2184,11 +2315,12 @@
       1668851.2141,
       1730584.1216
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2"
+    ],
+    "common_oxidation_states": [
+      "+2"
+    ]
   },
   {
     "atomic_number": 37,
@@ -2203,7 +2335,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 5s1. Its post-core subshell occupancies are 5s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkali",
+    "category": "Alkali metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 0.82,
@@ -2212,7 +2344,6 @@
     "electron_affinity_kj_mol": 46.884,
     "electron_gain_enthalpy_kj_mol": -46.884,
     "oxidation_states": [
-      "-1",
       "+1"
     ],
     "melting_point_k": 312.45,
@@ -2261,11 +2392,13 @@
       1766249.4905,
       1829897.2362
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1"
+    ],
+    "common_oxidation_states": [
+      "+1"
+    ]
   },
   {
     "atomic_number": 38,
@@ -2280,7 +2413,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 5s2. Its post-core subshell occupancies are 5s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkaline",
+    "category": "Alkaline earth metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 0.95,
@@ -2289,7 +2422,6 @@
     "electron_affinity_kj_mol": 5.023,
     "electron_gain_enthalpy_kj_mol": -5.023,
     "oxidation_states": [
-      "+1",
       "+2"
     ],
     "melting_point_k": 1050,
@@ -2339,11 +2471,13 @@
       1866565.6762,
       1932144.5662
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2"
+    ],
+    "common_oxidation_states": [
+      "+2"
+    ]
   },
   {
     "atomic_number": 39,
@@ -2358,7 +2492,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d1 5s2. Its post-core subshell occupancies are 4d^1, 5s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.22,
@@ -2367,8 +2501,6 @@
     "electron_affinity_kj_mol": 29.6,
     "electron_gain_enthalpy_kj_mol": -29.6,
     "oxidation_states": [
-      "+1",
-      "+2",
       "+3"
     ],
     "melting_point_k": 1799,
@@ -2419,17 +2551,20 @@
       1969817.4282,
       2037344.5211
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 40,
     "symbol": "Zr",
     "name": "Zirconium",
-    "atomic_mass": 91.222,
+    "atomic_mass": 91.2242,
     "group": 4,
     "period": 5,
     "block": "d",
@@ -2438,7 +2573,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d2 5s2. Its post-core subshell occupancies are 4d^2, 5s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.33,
@@ -2447,9 +2582,6 @@
     "electron_affinity_kj_mol": 41.806,
     "electron_gain_enthalpy_kj_mol": -41.806,
     "oxidation_states": [
-      "+1",
-      "+2",
-      "+3",
       "+4"
     ],
     "melting_point_k": 2128,
@@ -2501,11 +2633,15 @@
       2076023.8505,
       2145516.5426
     ],
-    "data_status": {
-      "atomic_mass": "evaluated",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+4"
+    ]
   },
   {
     "atomic_number": 41,
@@ -2523,7 +2659,7 @@
       "ground-state configuration"
     ],
     "summary_note": "The 4d and 5s levels are very close in energy. The observed 4d⁴5s¹ arrangement is the experimentally established ground state; the simple half-filled/fully-filled mnemonic is not a sufficient explanation for every 4d-series anomaly.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.6,
@@ -2532,10 +2668,7 @@
     "electron_affinity_kj_mol": 88.516,
     "electron_gain_enthalpy_kj_mol": -88.516,
     "oxidation_states": [
-      "-1",
-      "+2",
       "+3",
-      "+4",
       "+5"
     ],
     "melting_point_k": 2750,
@@ -2588,11 +2721,17 @@
       2185204.2402,
       2256680.9602
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+2",
+      "+3",
+      "+4",
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+5"
+    ]
   },
   {
     "atomic_number": 42,
@@ -2610,7 +2749,7 @@
       "ground-state configuration"
     ],
     "summary_note": "The 4d and 5s subshells have comparable energies. The ground state adopts 4d⁵5s¹, gaining the stabilisation associated with a half-filled d subshell, together with the full many-electron energy balance.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.16,
@@ -2619,9 +2758,6 @@
     "electron_affinity_kj_mol": 72.1,
     "electron_gain_enthalpy_kj_mol": -72.1,
     "oxidation_states": [
-      "-2",
-      "-1",
-      "+1",
       "+2",
       "+3",
       "+4",
@@ -2679,11 +2815,23 @@
       2297378.7627,
       2370858.1322
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-2",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6"
+    ]
   },
   {
     "atomic_number": 43,
@@ -2694,11 +2842,14 @@
     "period": 5,
     "block": "d",
     "expected_electronic_configuration": "[Kr] 5s2 4d5",
-    "actual_electronic_configuration": "[Kr] 4d5 5s2",
-    "has_aufbau_exception": false,
-    "exception_types": [],
-    "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d5 5s2. Its post-core subshell occupancies are 4d^5, 5s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "actual_electronic_configuration": "[Kr] 4d6 5s1",
+    "has_aufbau_exception": true,
+    "exception_types": [
+      "NCERT textbook configuration",
+      "ground-state configuration"
+    ],
+    "summary_note": "NCERT Class 12 Table 4.1 tabulates Technetium's ground-state configuration as [Kr] 4d6 5s1 (treated as an Aufbau deviation in NCERT), whereas modern NIST/IUPAC spectroscopy assigns [Kr] 4d5 5s2.",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": true,
     "electronegativity_pauling": 1.9,
@@ -2707,14 +2858,7 @@
     "electron_affinity_kj_mol": 53,
     "electron_gain_enthalpy_kj_mol": -53,
     "oxidation_states": [
-      "-3",
-      "-1",
-      "+1",
-      "+2",
-      "+3",
       "+4",
-      "+5",
-      "+6",
       "+7"
     ],
     "melting_point_k": 2430,
@@ -2769,11 +2913,28 @@
       2412570.478,
       2488071.7942
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "evaluated",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-3",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6",
+      "+7"
+    ],
+    "common_oxidation_states": [
+      "+4",
+      "+7"
+    ],
+    "iupac_reference_values": {
+      "actual_electronic_configuration": "[Kr] 4d5 5s2",
+      "has_aufbau_exception": false,
+      "exception_types": [],
+      "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d5 5s2. Its post-core subshell occupancies are 4d^5, 5s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies."
+    },
+    "ncert_note": "NCERT Class 12 Table 4.1 prints [Kr] 4d6 5s1 for Technetium (modern NIST/IUPAC value is [Kr] 4d5 5s2)."
   },
   {
     "atomic_number": 44,
@@ -2791,7 +2952,7 @@
       "ground-state configuration"
     ],
     "summary_note": "The 4d and 5s orbital energies are close and their ordering is affected by electron–electron interactions. The observed ground state is 4d⁷5s¹; it should be memorised as an experimentally established configuration rather than forced into a simplistic half-filled rule.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.2,
@@ -2800,14 +2961,10 @@
     "electron_affinity_kj_mol": 100.96,
     "electron_gain_enthalpy_kj_mol": -100.96,
     "oxidation_states": [
-      "-2",
-      "+1",
       "+2",
       "+3",
       "+4",
-      "+5",
       "+6",
-      "+7",
       "+8"
     ],
     "melting_point_k": 2607,
@@ -2863,11 +3020,24 @@
       2530799.4552,
       2608342.4009
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-2",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6",
+      "+7",
+      "+8"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3",
+      "+4",
+      "+6",
+      "+8"
+    ]
   },
   {
     "atomic_number": 45,
@@ -2885,7 +3055,7 @@
       "ground-state configuration"
     ],
     "summary_note": "The 4d and 5s levels are close enough that the lowest total-energy arrangement is 4d⁸5s¹. The anomaly reflects the balance of orbital energies, shielding, pairing and exchange interactions in a many-electron atom.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.28,
@@ -2894,13 +3064,7 @@
     "electron_affinity_kj_mol": 110.27,
     "electron_gain_enthalpy_kj_mol": -110.27,
     "oxidation_states": [
-      "-1",
-      "+1",
-      "+2",
-      "+3",
-      "+4",
-      "+5",
-      "+6"
+      "+3"
     ],
     "melting_point_k": 2237,
     "boiling_point_k": 3968,
@@ -2956,11 +3120,18 @@
       2652090.2978,
       2731695.714
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 46,
@@ -2978,7 +3149,7 @@
       "ground-state configuration"
     ],
     "summary_note": "Palladium is a major exception: both 5s electrons are accommodated in 4d, leaving 5s empty and giving [Kr]4d¹⁰5s⁰. The unusually favourable filled 4d subshell and the close 4d/5s energy balance make this the ground state; do not write 4d⁹5s¹.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.2,
@@ -3045,11 +3216,14 @@
       2776465.0046,
       2858153.9251
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+4"
+    ]
   },
   {
     "atomic_number": 47,
@@ -3067,7 +3241,7 @@
       "ground-state configuration"
     ],
     "summary_note": "The ground state has a filled 4d¹⁰ subshell and one 5s electron. The small 4d–5s energy difference makes this arrangement energetically favourable; Ag⁺ then commonly forms a d¹⁰ ion.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.93,
@@ -3076,10 +3250,7 @@
     "electron_affinity_kj_mol": 125.862,
     "electron_gain_enthalpy_kj_mol": -125.862,
     "oxidation_states": [
-      "+1",
-      "+2",
-      "+3",
-      "+4"
+      "+1"
     ],
     "melting_point_k": 1234.93,
     "boiling_point_k": 2435,
@@ -3137,11 +3308,15 @@
       2903949.3372,
       2987743.5677
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+1"
+    ]
   },
   {
     "atomic_number": 48,
@@ -3156,7 +3331,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d10 5s2. Its post-core subshell occupancies are 4d^10, 5s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.69,
@@ -3165,7 +3340,6 @@
     "electron_affinity_kj_mol": -68,
     "electron_gain_enthalpy_kj_mol": 68,
     "oxidation_states": [
-      "+1",
       "+2"
     ],
     "melting_point_k": 594.22,
@@ -3225,11 +3399,13 @@
       3034566.9345,
       3120488.763
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2"
+    ],
+    "common_oxidation_states": [
+      "+2"
+    ]
   },
   {
     "atomic_number": 49,
@@ -3244,7 +3420,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d10 5s2 5p1. Its post-core subshell occupancies are 4d^10, 5s^2, 5p^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Poor",
+    "category": "Post-transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.78,
@@ -3254,7 +3430,6 @@
     "electron_gain_enthalpy_kj_mol": -37.043,
     "oxidation_states": [
       "+1",
-      "+2",
       "+3"
     ],
     "melting_point_k": 429.7485,
@@ -3315,11 +3490,15 @@
       3168346.0666,
       3256418.9391
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+1",
+      "+3"
+    ]
   },
   {
     "atomic_number": 50,
@@ -3334,7 +3513,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d10 5s2 5p2. Its post-core subshell occupancies are 4d^10, 5s^2, 5p^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Poor",
+    "category": "Post-transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.96,
@@ -3343,7 +3522,6 @@
     "electron_affinity_kj_mol": 107.2984,
     "electron_gain_enthalpy_kj_mol": -107.2984,
     "oxidation_states": [
-      "-4",
       "+2",
       "+4"
     ],
@@ -3406,11 +3584,15 @@
       3305312.3023,
       3395560.1471
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-4",
+      "+2",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+4"
+    ]
   },
   {
     "atomic_number": 51,
@@ -3498,11 +3680,16 @@
       3445494.1046,
       3537941.815
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-3",
+      "+3",
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "-3",
+      "+3",
+      "+5"
+    ]
   },
   {
     "atomic_number": 52,
@@ -3527,9 +3714,7 @@
     "electron_gain_enthalpy_kj_mol": -190.161,
     "oxidation_states": [
       "-2",
-      "+2",
       "+4",
-      "+5",
       "+6"
     ],
     "melting_point_k": 722.66,
@@ -3593,11 +3778,18 @@
       3588918.5859,
       3683591.9235
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-2",
+      "+2",
+      "+4",
+      "+5",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "-2",
+      "+4",
+      "+6"
+    ]
   },
   {
     "atomic_number": 53,
@@ -3624,7 +3816,6 @@
       "-1",
       "+1",
       "+3",
-      "+4",
       "+5",
       "+7"
     ],
@@ -3690,11 +3881,21 @@
       3735622.6037,
       3832546.8476
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1",
+      "+3",
+      "+4",
+      "+5",
+      "+7"
+    ],
+    "common_oxidation_states": [
+      "-1",
+      "+1",
+      "+3",
+      "+5",
+      "+7"
+    ]
   },
   {
     "atomic_number": 54,
@@ -3709,7 +3910,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Kr] 4d10 5s2 5p6. Its post-core subshell occupancies are 4d^10, 5s^2, 5p^6. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Noble",
+    "category": "Noble gas",
     "standard_state_298k": "Gas",
     "synthetic": false,
     "electronegativity_pauling": 2.6,
@@ -3786,11 +3987,18 @@
       3885631.2441,
       3984833.7961
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+4",
+      "+6",
+      "+8"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+4",
+      "+6",
+      "+8"
+    ]
   },
   {
     "atomic_number": 55,
@@ -3805,7 +4013,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 6s1. Its post-core subshell occupancies are 6s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkali",
+    "category": "Alkali metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 0.79,
@@ -3814,7 +4022,6 @@
     "electron_affinity_kj_mol": 45.505,
     "electron_gain_enthalpy_kj_mol": -45.505,
     "oxidation_states": [
-      "-1",
       "+1"
     ],
     "melting_point_k": 301.7,
@@ -3881,11 +4088,13 @@
       4038980.2067,
       4140488.9512
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1"
+    ],
+    "common_oxidation_states": [
+      "+1"
+    ]
   },
   {
     "atomic_number": 56,
@@ -3900,7 +4109,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 6s2. Its post-core subshell occupancies are 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkaline",
+    "category": "Alkaline earth metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 0.89,
@@ -3976,11 +4185,12 @@
       4195700.3668,
       4299543.9598
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2"
+    ],
+    "common_oxidation_states": [
+      "+2"
+    ]
   },
   {
     "atomic_number": 57,
@@ -3989,7 +4199,7 @@
     "atomic_mass": 138.905477,
     "group": 3,
     "period": 6,
-    "block": "f",
+    "block": "d",
     "expected_electronic_configuration": "[Xe] 6s2 4f1",
     "actual_electronic_configuration": "[Xe] 5d1 6s2",
     "has_aufbau_exception": true,
@@ -4007,7 +4217,6 @@
     "electron_affinity_kj_mol": 53,
     "electron_gain_enthalpy_kj_mol": -53,
     "oxidation_states": [
-      "+2",
       "+3"
     ],
     "melting_point_k": 1193,
@@ -4076,11 +4285,14 @@
       4355830.3186,
       4462038.4776
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "iupac_block": "f",
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 58,
@@ -4107,7 +4319,6 @@
     "electron_affinity_kj_mol": 55,
     "electron_gain_enthalpy_kj_mol": -55,
     "oxidation_states": [
-      "+2",
       "+3",
       "+4"
     ],
@@ -4178,11 +4389,15 @@
       4519402.867,
       4628004.8271
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+4"
+    ]
   },
   {
     "atomic_number": 59,
@@ -4206,7 +4421,6 @@
     "electron_affinity_kj_mol": 93,
     "electron_gain_enthalpy_kj_mol": -93,
     "oxidation_states": [
-      "+2",
       "+3",
       "+4"
     ],
@@ -4278,11 +4492,15 @@
       4686457.571,
       4797486.1372
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+4"
+    ]
   },
   {
     "atomic_number": 60,
@@ -4306,7 +4524,6 @@
     "electron_affinity_kj_mol": 184.87,
     "electron_gain_enthalpy_kj_mol": -184.87,
     "oxidation_states": [
-      "+2",
       "+3"
     ],
     "melting_point_k": 1297,
@@ -4378,11 +4595,13 @@
       4857032.0599,
       4970517.1427
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 61,
@@ -4478,11 +4697,12 @@
       5031159.1388,
       5147136.4377
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 62,
@@ -4580,11 +4800,14 @@
       5208868.7181,
       5327370.0733
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3"
+    ]
   },
   {
     "atomic_number": 63,
@@ -4683,17 +4906,20 @@
       5390242.8102,
       5511303.9213
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3"
+    ]
   },
   {
     "atomic_number": 64,
     "symbol": "Gd",
     "name": "Gadolinium",
-    "atomic_mass": 157.249,
+    "atomic_mass": 157.253,
     "group": 3,
     "period": 6,
     "block": "f",
@@ -4714,8 +4940,6 @@
     "electron_affinity_kj_mol": 13.22,
     "electron_gain_enthalpy_kj_mol": -13.22,
     "oxidation_states": [
-      "+1",
-      "+2",
       "+3"
     ],
     "melting_point_k": 1585,
@@ -4791,11 +5015,14 @@
       5575299.7475,
       5698958.2437
     ],
-    "data_status": {
-      "atomic_mass": "evaluated",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 65,
@@ -4819,7 +5046,6 @@
     "electron_affinity_kj_mol": 112.4,
     "electron_gain_enthalpy_kj_mol": -112.4,
     "oxidation_states": [
-      "+1",
       "+3",
       "+4"
     ],
@@ -4897,11 +5123,15 @@
       5764141.8044,
       5890439.1745
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+4"
+    ]
   },
   {
     "atomic_number": 66,
@@ -4925,7 +5155,6 @@
     "electron_affinity_kj_mol": 33.96,
     "electron_gain_enthalpy_kj_mol": -33.96,
     "oxidation_states": [
-      "+2",
       "+3"
     ],
     "melting_point_k": 1680,
@@ -5003,11 +5232,13 @@
       5956678.2847,
       6085641.5444
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 67,
@@ -5109,11 +5340,12 @@
       6153103.1238,
       6284777.6214
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 68,
@@ -5216,11 +5448,12 @@
       6353389.3059,
       6487816.53
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 69,
@@ -5325,11 +5558,14 @@
       6557649.7189,
       6694871.1582
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3"
+    ]
   },
   {
     "atomic_number": 70,
@@ -5435,20 +5671,23 @@
       6765844.8037,
       6905901.9469
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3"
+    ]
   },
   {
     "atomic_number": 71,
     "symbol": "Lu",
     "name": "Lutetium",
-    "atomic_mass": 174.96669,
+    "atomic_mass": 174.96681,
     "group": 3,
     "period": 6,
-    "block": "d",
+    "block": "f",
     "expected_electronic_configuration": "[Xe] 6s2 4f14 5d1",
     "actual_electronic_configuration": "[Xe] 4f14 5d1 6s2",
     "has_aufbau_exception": false,
@@ -5545,11 +5784,13 @@
       6978096.1318,
       7121037.2217
     ],
-    "data_status": {
-      "atomic_mass": "evaluated",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "iupac_block": "d",
+    "all_experimental_oxidation_states": [
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 72,
@@ -5564,7 +5805,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d2 6s2. Its post-core subshell occupancies are 4f^14, 5d^2, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.3,
@@ -5573,8 +5814,6 @@
     "electron_affinity_kj_mol": 17.18,
     "electron_gain_enthalpy_kj_mol": -17.18,
     "oxidation_states": [
-      "+2",
-      "+3",
       "+4"
     ],
     "melting_point_k": 2506,
@@ -5658,11 +5897,14 @@
       7194516.5912,
       7340382.1514
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+4"
+    ]
   },
   {
     "atomic_number": 73,
@@ -5677,7 +5919,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d3 6s2. Its post-core subshell occupancies are 4f^14, 5d^3, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.5,
@@ -5686,10 +5928,6 @@
     "electron_affinity_kj_mol": 31,
     "electron_gain_enthalpy_kj_mol": -31,
     "oxidation_states": [
-      "-1",
-      "+2",
-      "+3",
-      "+4",
       "+5"
     ],
     "melting_point_k": 3290,
@@ -5774,11 +6012,16 @@
       7415090.7441,
       7563931.912
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+2",
+      "+3",
+      "+4",
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "+5"
+    ]
   },
   {
     "atomic_number": 74,
@@ -5793,7 +6036,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d4 6s2. Its post-core subshell occupancies are 4f^14, 5d^4, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.36,
@@ -5802,13 +6045,7 @@
     "electron_affinity_kj_mol": 78.76,
     "electron_gain_enthalpy_kj_mol": -78.76,
     "oxidation_states": [
-      "-2",
-      "-1",
-      "+1",
-      "+2",
-      "+3",
       "+4",
-      "+5",
       "+6"
     ],
     "melting_point_k": 3695,
@@ -5894,11 +6131,20 @@
       7639895.7788,
       7791760.797
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-2",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "+4",
+      "+6"
+    ]
   },
   {
     "atomic_number": 75,
@@ -5913,7 +6159,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d5 6s2. Its post-core subshell occupancies are 4f^14, 5d^5, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.9,
@@ -5922,13 +6168,7 @@
     "electron_affinity_kj_mol": 5.8273,
     "electron_gain_enthalpy_kj_mol": -5.8273,
     "oxidation_states": [
-      "-3",
-      "-1",
-      "+1",
-      "+2",
-      "+3",
       "+4",
-      "+5",
       "+6",
       "+7"
     ],
@@ -6016,11 +6256,22 @@
       7869013.7079,
       8023952.7487
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-3",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6",
+      "+7"
+    ],
+    "common_oxidation_states": [
+      "+4",
+      "+6",
+      "+7"
+    ]
   },
   {
     "atomic_number": 76,
@@ -6035,7 +6286,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d6 6s2. Its post-core subshell occupancies are 4f^14, 5d^6, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.2,
@@ -6044,14 +6295,8 @@
     "electron_affinity_kj_mol": 103.99,
     "electron_gain_enthalpy_kj_mol": -103.99,
     "oxidation_states": [
-      "-2",
-      "+1",
-      "+2",
-      "+3",
       "+4",
-      "+5",
       "+6",
-      "+7",
       "+8"
     ],
     "melting_point_k": 3306,
@@ -6139,11 +6384,22 @@
       8102469.6175,
       8260535.748
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-2",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6",
+      "+7",
+      "+8"
+    ],
+    "common_oxidation_states": [
+      "+4",
+      "+6",
+      "+8"
+    ]
   },
   {
     "atomic_number": 77,
@@ -6158,7 +6414,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d7 6s2. Its post-core subshell occupancies are 4f^14, 5d^7, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.2,
@@ -6167,16 +6423,8 @@
     "electron_affinity_kj_mol": 150.94,
     "electron_gain_enthalpy_kj_mol": -150.94,
     "oxidation_states": [
-      "-3",
-      "-1",
-      "+1",
-      "+2",
       "+3",
-      "+4",
-      "+5",
-      "+6",
-      "+7",
-      "+8"
+      "+4"
     ],
     "melting_point_k": 2719,
     "boiling_point_k": 4403,
@@ -6264,11 +6512,22 @@
       8340427.5327,
       8501669.9603
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-3",
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6",
+      "+7",
+      "+8"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+4"
+    ]
   },
   {
     "atomic_number": 78,
@@ -6286,7 +6545,7 @@
       "ground-state configuration"
     ],
     "summary_note": "The 5d and 6s levels are close. The observed ground state is 5d⁹6s¹, not the naive 5d⁸6s² prediction. In heavy atoms, relativistic effects and detailed electron correlation alter orbital energies, so the anomaly is not explained by a universal half-filled rule.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.28,
@@ -6296,9 +6555,7 @@
     "electron_gain_enthalpy_kj_mol": -205.041,
     "oxidation_states": [
       "+2",
-      "+4",
-      "+5",
-      "+6"
+      "+4"
     ],
     "melting_point_k": 2041.4,
     "boiling_point_k": 4098,
@@ -6387,11 +6644,16 @@
       8582862.3673,
       8747344.7723
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+4",
+      "+5",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+4"
+    ]
   },
   {
     "atomic_number": 79,
@@ -6409,7 +6671,7 @@
       "ground-state configuration"
     ],
     "summary_note": "Gold has [Xe]4f¹⁴5d¹⁰6s¹. Relativistic stabilisation and contraction of the 6s orbital, together with the 5d/6s energy balance, favour the filled 5d¹⁰ subshell. This contributes to gold's distinctive chemistry and colour.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.54,
@@ -6418,11 +6680,8 @@
     "electron_affinity_kj_mol": 222.747,
     "electron_gain_enthalpy_kj_mol": -222.747,
     "oxidation_states": [
-      "-1",
       "+1",
-      "+2",
-      "+3",
-      "+5"
+      "+3"
     ],
     "melting_point_k": 1337.33,
     "boiling_point_k": 3129,
@@ -6512,11 +6771,17 @@
       8829932.3572,
       8997702.9824
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1",
+      "+2",
+      "+3",
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "+1",
+      "+3"
+    ]
   },
   {
     "atomic_number": 80,
@@ -6531,7 +6796,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d10 6s2. Its post-core subshell occupancies are 4f^14, 5d^10, 6s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Liquid",
     "synthetic": false,
     "electronegativity_pauling": 2,
@@ -6541,8 +6806,7 @@
     "electron_gain_enthalpy_kj_mol": 48,
     "oxidation_states": [
       "+1",
-      "+2",
-      "+4"
+      "+2"
     ],
     "melting_point_k": 234.321,
     "boiling_point_k": 629.88,
@@ -6633,11 +6897,15 @@
       9081652.9402,
       9252768.7119
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+2",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+1",
+      "+2"
+    ]
   },
   {
     "atomic_number": 81,
@@ -6652,7 +6920,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d10 6s2 6p1. Its post-core subshell occupancies are 4f^14, 5d^10, 6s^2, 6p^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Poor",
+    "category": "Post-transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.62,
@@ -6754,11 +7022,14 @@
       9338159.1956,
       9512693.4426
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+1",
+      "+3"
+    ]
   },
   {
     "atomic_number": 82,
@@ -6773,7 +7044,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d10 6s2 6p2. Its post-core subshell occupancies are 4f^14, 5d^10, 6s^2, 6p^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Poor",
+    "category": "Post-transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 1.87,
@@ -6782,7 +7053,6 @@
     "electron_affinity_kj_mol": 34.4204,
     "electron_gain_enthalpy_kj_mol": -34.4204,
     "oxidation_states": [
-      "-4",
       "+2",
       "+4"
     ],
@@ -6877,11 +7147,15 @@
       9599499.3662,
       9777505.1554
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-4",
+      "+2",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+4"
+    ]
   },
   {
     "atomic_number": 83,
@@ -6896,7 +7170,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d10 6s2 6p3. Its post-core subshell occupancies are 4f^14, 5d^10, 6s^2, 6p^3. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Poor",
+    "category": "Post-transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2.02,
@@ -6905,7 +7179,6 @@
     "electron_affinity_kj_mol": 90.924,
     "electron_gain_enthalpy_kj_mol": -90.924,
     "oxidation_states": [
-      "-3",
       "+3",
       "+5"
     ],
@@ -7001,11 +7274,15 @@
       9865798.8829,
       10047345.6838
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-3",
+      "+3",
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+5"
+    ]
   },
   {
     "atomic_number": 84,
@@ -7020,19 +7297,17 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d10 6s2 6p4. Its post-core subshell occupancies are 4f^14, 5d^10, 6s^2, 6p^4. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Poor",
+    "category": "Post-transition metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 2,
     "atomic_radius_pm": 168,
     "atomic_radius_type": "metallic",
-    "electron_affinity_kj_mol": 136,
-    "electron_gain_enthalpy_kj_mol": -136,
+    "electron_affinity_kj_mol": 174,
+    "electron_gain_enthalpy_kj_mol": -174,
     "oxidation_states": [
-      "-2",
       "+2",
-      "+4",
-      "+6"
+      "+4"
     ],
     "melting_point_k": 527,
     "boiling_point_k": 1235,
@@ -7127,11 +7402,21 @@
       10137163.8795,
       10322328.8803
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-2",
+      "+2",
+      "+4",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+4"
+    ],
+    "iupac_reference_values": {
+      "electron_gain_enthalpy_kj_mol": -136,
+      "electron_affinity_kj_mol": 136
+    },
+    "ncert_note": "NCERT Class 11 Table 3.7 lists Polonium electron gain enthalpy as -174 kJ/mol."
   },
   {
     "atomic_number": 85,
@@ -7152,8 +7437,8 @@
     "electronegativity_pauling": 2.2,
     "atomic_radius_pm": 140,
     "atomic_radius_type": "covalent",
-    "electron_affinity_kj_mol": 233,
-    "electron_gain_enthalpy_kj_mol": -233,
+    "electron_affinity_kj_mol": 270,
+    "electron_gain_enthalpy_kj_mol": -270,
     "oxidation_states": [
       "-1",
       "+1",
@@ -7255,11 +7540,25 @@
       10413661.8957,
       10602502.9877
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "-1",
+      "+1",
+      "+3",
+      "+5",
+      "+7"
+    ],
+    "common_oxidation_states": [
+      "-1",
+      "+1",
+      "+3",
+      "+5",
+      "+7"
+    ],
+    "iupac_reference_values": {
+      "electron_gain_enthalpy_kj_mol": -233,
+      "electron_affinity_kj_mol": 233
+    },
+    "ncert_note": "NCERT Class 11 Table 3.7 lists Astatine electron gain enthalpy as -270 kJ/mol."
   },
   {
     "atomic_number": 86,
@@ -7274,7 +7573,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Xe] 4f14 5d10 6s2 6p6. Its post-core subshell occupancies are 4f^14, 5d^10, 6s^2, 6p^6. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Noble",
+    "category": "Noble gas",
     "standard_state_298k": "Gas",
     "synthetic": false,
     "electronegativity_pauling": null,
@@ -7380,11 +7679,12 @@
       10695042.0698,
       10887617.1442
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2"
+    ],
+    "common_oxidation_states": [
+      "+2"
+    ]
   },
   {
     "atomic_number": 87,
@@ -7399,7 +7699,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 7s1. Its post-core subshell occupancies are 7s^1. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkali",
+    "category": "Alkali metal",
     "standard_state_298k": "Unknown",
     "synthetic": false,
     "electronegativity_pauling": 0.7,
@@ -7506,11 +7806,12 @@
       10982143.824,
       11178549.3661
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+1"
+    ],
+    "common_oxidation_states": [
+      "+1"
+    ]
   },
   {
     "atomic_number": 88,
@@ -7525,7 +7826,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 7s2. Its post-core subshell occupancies are 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Alkaline",
+    "category": "Alkaline earth metal",
     "standard_state_298k": "Solid",
     "synthetic": false,
     "electronegativity_pauling": 0.9,
@@ -7633,11 +7934,12 @@
       11274648.7569,
       11474952.3064
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2"
+    ],
+    "common_oxidation_states": [
+      "+2"
+    ]
   },
   {
     "atomic_number": 89,
@@ -7646,7 +7948,7 @@
     "atomic_mass": 227,
     "group": 3,
     "period": 7,
-    "block": "f",
+    "block": "d",
     "expected_electronic_configuration": "[Rn] 7s2 5f1",
     "actual_electronic_configuration": "[Rn] 6d1 7s2",
     "has_aufbau_exception": true,
@@ -7664,7 +7966,6 @@
     "electron_affinity_kj_mol": 33.77,
     "electron_gain_enthalpy_kj_mol": -33.77,
     "oxidation_states": [
-      "+2",
       "+3"
     ],
     "melting_point_k": 1323,
@@ -7765,11 +8066,14 @@
       11573000.7009,
       11777298.7431
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "iupac_block": "f",
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 90,
@@ -7796,8 +8100,6 @@
     "electron_affinity_kj_mol": 112.72,
     "electron_gain_enthalpy_kj_mol": -112.72,
     "oxidation_states": [
-      "+2",
-      "+3",
       "+4"
     ],
     "melting_point_k": 2023,
@@ -7899,11 +8201,14 @@
       11876476.016,
       12084816.7936
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+4"
+    ]
   },
   {
     "atomic_number": 91,
@@ -7930,8 +8235,6 @@
     "electron_affinity_kj_mol": 53.03,
     "electron_gain_enthalpy_kj_mol": -53.03,
     "oxidation_states": [
-      "+2",
-      "+3",
       "+4",
       "+5"
     ],
@@ -8035,11 +8338,16 @@
       12186560.5764,
       12399040.5747
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3",
+      "+4",
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "+4",
+      "+5"
+    ]
   },
   {
     "atomic_number": 92,
@@ -8066,7 +8374,6 @@
     "electron_affinity_kj_mol": 50.94,
     "electron_gain_enthalpy_kj_mol": -50.94,
     "oxidation_states": [
-      "+2",
       "+3",
       "+4",
       "+5",
@@ -8173,11 +8480,19 @@
       12501594.8343,
       12718329.8358
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+4",
+      "+5",
+      "+6"
+    ]
   },
   {
     "atomic_number": 93,
@@ -8312,11 +8627,20 @@
       12823961.9774,
       13045009.8733
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+3",
+      "+4",
+      "+5",
+      "+6",
+      "+7"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+4",
+      "+5",
+      "+6",
+      "+7"
+    ]
   },
   {
     "atomic_number": 94,
@@ -8344,8 +8668,7 @@
       "+4",
       "+5",
       "+6",
-      "+7",
-      "+8"
+      "+7"
     ],
     "melting_point_k": 912.5,
     "boiling_point_k": 3501,
@@ -8450,11 +8773,21 @@
       13151442.8431,
       13376745.7422
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+3",
+      "+4",
+      "+5",
+      "+6",
+      "+7",
+      "+8"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+4",
+      "+5",
+      "+6",
+      "+7"
+    ]
   },
   {
     "atomic_number": 95,
@@ -8478,7 +8811,6 @@
     "electron_affinity_kj_mol": 9.93,
     "electron_gain_enthalpy_kj_mol": -9.93,
     "oxidation_states": [
-      "+2",
       "+3",
       "+4",
       "+5",
@@ -8588,11 +8920,19 @@
       13485706.6277,
       13715727.6595
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3",
+      "+4",
+      "+5",
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+4",
+      "+5",
+      "+6"
+    ]
   },
   {
     "atomic_number": 96,
@@ -8727,11 +9067,14 @@
       13827409.4314,
       14061781.9517
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+4"
+    ]
   },
   {
     "atomic_number": 97,
@@ -8864,11 +9207,14 @@
       14175335.5391,
       14414715.6481
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+3",
+      "+4"
+    ]
   },
   {
     "atomic_number": 98,
@@ -8892,9 +9238,7 @@
     "electron_affinity_kj_mol": -97.31,
     "electron_gain_enthalpy_kj_mol": 97.31,
     "oxidation_states": [
-      "+2",
-      "+3",
-      "+4"
+      "+3"
     ],
     "melting_point_k": 1173,
     "boiling_point_k": 1743,
@@ -9003,11 +9347,14 @@
       14530015.6199,
       14774219.9955
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3",
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 99,
@@ -9031,7 +9378,6 @@
     "electron_affinity_kj_mol": -28.6,
     "electron_gain_enthalpy_kj_mol": 28.6,
     "oxidation_states": [
-      "+2",
       "+3"
     ],
     "melting_point_k": 1133,
@@ -9142,11 +9488,13 @@
       14891932.1007,
       15141153.7136
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 100,
@@ -9170,7 +9518,6 @@
     "electron_affinity_kj_mol": 33.96,
     "electron_gain_enthalpy_kj_mol": -33.96,
     "oxidation_states": [
-      "+2",
       "+3"
     ],
     "melting_point_k": null,
@@ -9282,11 +9629,13 @@
       15261181.4668,
       15515613.2876
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ]
   },
   {
     "atomic_number": 101,
@@ -9423,11 +9772,14 @@
       15636991.8354,
       15897309.2614
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3"
+    ]
   },
   {
     "atomic_number": 102,
@@ -9565,11 +9917,14 @@
       16021389.3985,
       16287110.0032
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+2",
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+2",
+      "+3"
+    ]
   },
   {
     "atomic_number": 103,
@@ -9580,13 +9935,10 @@
     "period": 7,
     "block": "f",
     "expected_electronic_configuration": "[Rn] 7s2 5f14 6d1",
-    "actual_electronic_configuration": "[Rn] 5f14 7s2 7p1",
-    "has_aufbau_exception": true,
-    "exception_types": [
-      "Aufbau deviation",
-      "ground-state configuration"
-    ],
-    "summary_note": "The modern accepted ground-state assignment for neutral lawrencium is [Rn]5f¹⁴7s²7p¹, supported by spectroscopy and relativistic calculations. Older tables often print 6d¹ because the 6d and 7p₁/₂ levels are very close; for an updated table use 7p¹ and note the historical disagreement.",
+    "actual_electronic_configuration": "[Rn] 5f14 6d1 7s2",
+    "has_aufbau_exception": false,
+    "exception_types": [],
+    "summary_note": "NCERT Class 12 Table 4.10 tabulates Lawrencium's ground-state configuration as [Rn] 5f14 6d1 7s2, following standard Aufbau filling after Yb (5f14 7s2). Modern relativistic spectroscopy assigns [Rn] 5f14 7s2 7p1.",
     "category": "Actinoid",
     "standard_state_298k": "Unknown",
     "synthetic": true,
@@ -9710,11 +10062,23 @@
       16413698.7589,
       16685015.5128
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "evaluated",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "iupac_block": "f",
+    "all_experimental_oxidation_states": [
+      "+3"
+    ],
+    "common_oxidation_states": [
+      "+3"
+    ],
+    "iupac_reference_values": {
+      "actual_electronic_configuration": "[Rn] 5f14 7s2 7p1",
+      "has_aufbau_exception": true,
+      "exception_types": [
+        "Aufbau deviation",
+        "ground-state configuration"
+      ],
+      "summary_note": "The modern accepted ground-state assignment for neutral lawrencium is [Rn]5f¹⁴7s²7p¹, supported by spectroscopy and relativistic calculations. Older tables often print 6d¹ because the 6d and 7p₁/₂ levels are very close; for an updated table use 7p¹ and note the historical disagreement."
+    },
+    "ncert_note": "NCERT Class 12 Table 4.10 prints [Rn] 5f14 6d1 7s2 for Lawrencium (modern relativistic/spectroscopic assignment is [Rn] 5f14 7s2 7p1)."
   },
   {
     "atomic_number": 104,
@@ -9729,7 +10093,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d2 7s2. Its post-core subshell occupancies are 5f^14, 6d^2, 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Unknown",
     "synthetic": true,
     "electronegativity_pauling": null,
@@ -9853,116 +10217,11 @@
       16814016.4019,
       17091604.7024
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    },
-    "ionization_energy_status_by_stage": [
-      "theoretical",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified",
-      "unverified"
+    "all_experimental_oxidation_states": [
+      "+4"
+    ],
+    "common_oxidation_states": [
+      "+4"
     ]
   },
   {
@@ -9978,7 +10237,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d3 7s2. Its post-core subshell occupancies are 5f^14, 6d^3, 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Unknown",
     "synthetic": true,
     "electronegativity_pauling": null,
@@ -10103,11 +10362,12 @@
       17223114.2101,
       17506781.0865
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+5"
+    ],
+    "common_oxidation_states": [
+      "+5"
+    ]
   },
   {
     "atomic_number": 106,
@@ -10122,7 +10382,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d4 7s2. Its post-core subshell occupancies are 5f^14, 6d^4, 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Unknown",
     "synthetic": true,
     "electronegativity_pauling": null,
@@ -10248,11 +10508,12 @@
       17640702.7275,
       17930351.6945
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+6"
+    ],
+    "common_oxidation_states": [
+      "+6"
+    ]
   },
   {
     "atomic_number": 107,
@@ -10267,7 +10528,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d5 7s2. Its post-core subshell occupancies are 5f^14, 6d^5, 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Unknown",
     "synthetic": true,
     "electronegativity_pauling": null,
@@ -10394,11 +10655,12 @@
       18067843.2928,
       18363956.7771
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+7"
+    ],
+    "common_oxidation_states": [
+      "+7"
+    ]
   },
   {
     "atomic_number": 108,
@@ -10413,7 +10675,7 @@
     "has_aufbau_exception": false,
     "exception_types": [],
     "summary_note": "The experimentally tabulated neutral-atom ground-state assignment is [Rn] 5f14 6d6 7s2. Its post-core subshell occupancies are 5f^14, 6d^6, 7s^2. No special Aufbau rearrangement is required for the standard assignment. Electrons occupy the available subshells according to the Pauli exclusion principle; within degenerate orbitals, Hund's rule favours maximum unpaired occupancy before pairing. For d- and f-block atoms, nearby subshell energies mean that the written order is a compact configuration convention, not a claim that those orbitals have widely separated energies.",
-    "category": "Transition",
+    "category": "Transition metal",
     "standard_state_298k": "Unknown",
     "synthetic": true,
     "electronegativity_pauling": null,
@@ -10541,11 +10803,12 @@
       18504342.9353,
       18806052.5688
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [
+      "+8"
+    ],
+    "common_oxidation_states": [
+      "+8"
+    ]
   },
   {
     "atomic_number": 109,
@@ -10687,11 +10950,8 @@
       18948947.3457,
       19258954.7178
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 110,
@@ -10837,11 +11097,8 @@
       19404358.1133,
       19721022.9733
     ],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 111,
@@ -10876,11 +11133,8 @@
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 112,
@@ -10912,11 +11166,8 @@
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 113,
@@ -10948,11 +11199,8 @@
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 114,
@@ -10984,11 +11232,8 @@
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 115,
@@ -11020,11 +11265,8 @@
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 116,
@@ -11056,11 +11298,8 @@
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 117,
@@ -11092,11 +11331,8 @@
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   },
   {
     "atomic_number": 118,
@@ -11128,10 +11364,7 @@
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
-    "data_status": {
-      "atomic_mass": "unverified",
-      "actual_electronic_configuration": "unverified",
-      "ionization_energies_kj_mol": "unverified"
-    }
+    "all_experimental_oxidation_states": [],
+    "common_oxidation_states": []
   }
 ]
