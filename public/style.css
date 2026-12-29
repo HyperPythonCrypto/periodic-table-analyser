@@ -1671,4 +1671,4 @@ body.theme-inverted{filter:invert(1)!important}
 .radius-property.is-standard>b{color:#00e676}
 @media(max-width:560px){.radius-property-grid{gap:5px}.radius-property{padding:7px}.radius-property>b{font-size:12px}.radius-property>span{font-size:9px}}
 
-.radius-property>span .radius-predicted-badge{display:inline-block;padding:2px 5px;border:1px solid #d6a84b55;border-radius:3px;background:#d6a84b12;color:#e6bd68;font:700 7px/1.25 var(--font-mono);letter-spacing:.035em;vertical-align:middle}
+.radius-predicted-badge{display:inline-block;padding:2px 5px;border:1px solid #d6a84b55;border-radius:3px;background:#d6a84b12;color:#e6bd68;font:700 7px/1.25 var(--font-mono);letter-spacing:.035em;vertical-align:middle}
