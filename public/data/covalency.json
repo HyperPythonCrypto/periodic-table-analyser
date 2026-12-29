@@ -1,0 +1,1518 @@
+{
+  "metadata": {
+    "title": "JEE-Filtered Covalency Dataset (Elements 1-118)",
+    "sources": [
+      "NCERT",
+      "IUPAC",
+      "NIST",
+      "CRC Handbook of Chemistry and Physics"
+    ],
+    "total_elements": 118,
+    "status_categories": {
+      "NCERT Core": "Directly from Class 11 & 12 NCERT textbooks; high probability for JEE Main & Advanced.",
+      "JEE Adv. / Coord.": "Involves organometallics, complex ions, or expanded coordination numbers tested in JEE Advanced.",
+      "Exotic / Cryogenic": "Exists only under extreme laboratory conditions; treat covalency as 0 for standard NCERT questions.",
+      "Predicted (Group Trend)": "Superheavy elements (Z = 109-118) mapped via periodic trends and inert pair effect."
+    }
+  },
+  "elements": [
+    {
+      "atomic_number": 1,
+      "symbol": "H",
+      "name": "Hydrogen",
+      "ncert_common_covalencies": [
+        1
+      ],
+      "ncert_max_covalency": 1,
+      "jee_advanced_max_covalency": "2 (bridge)",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "H2O (1); B2H6 has 3c-2e bridge bonds (Adv.)"
+    },
+    {
+      "atomic_number": 2,
+      "symbol": "He",
+      "name": "Helium",
+      "ncert_common_covalencies": [
+        0
+      ],
+      "ncert_max_covalency": 0,
+      "jee_advanced_max_covalency": "0",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Inert; forms no covalent compounds"
+    },
+    {
+      "atomic_number": 3,
+      "symbol": "Li",
+      "name": "Lithium",
+      "ncert_common_covalencies": [
+        1
+      ],
+      "ncert_max_covalency": 1,
+      "jee_advanced_max_covalency": "4 (clusters)",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Mostly ionic; Li2 gas (1), (CH3Li)4 clusters (Adv.)"
+    },
+    {
+      "atomic_number": 4,
+      "symbol": "Be",
+      "name": "Beryllium",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "BeCl2 monomer (2), [Be(OH)4]2- (4)"
+    },
+    {
+      "atomic_number": 5,
+      "symbol": "B",
+      "name": "Boron",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "BF3 (3), [BH4]- (4, Period 2 limit)"
+    },
+    {
+      "atomic_number": 6,
+      "symbol": "C",
+      "name": "Carbon",
+      "ncert_common_covalencies": [
+        4
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "CH4, CO2 (4); CO (3, coordinate bond)"
+    },
+    {
+      "atomic_number": 7,
+      "symbol": "N",
+      "name": "Nitrogen",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Trap: Max is 4 (NH4+, N2O5), never 5"
+    },
+    {
+      "atomic_number": 8,
+      "symbol": "O",
+      "name": "Oxygen",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 3,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "H2O (2), H3O+ & O3 (3); Be4O(OAc)6 (4, Adv.)"
+    },
+    {
+      "atomic_number": 9,
+      "symbol": "F",
+      "name": "Fluorine",
+      "ncert_common_covalencies": [
+        1
+      ],
+      "ncert_max_covalency": 1,
+      "jee_advanced_max_covalency": "2 (H-bond)",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "HF (1); [F-H-F]- symmetric H-bond (Adv.)"
+    },
+    {
+      "atomic_number": 10,
+      "symbol": "Ne",
+      "name": "Neon",
+      "ncert_common_covalencies": [
+        0
+      ],
+      "ncert_max_covalency": 0,
+      "jee_advanced_max_covalency": "0",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Inert; no covalent compounds"
+    },
+    {
+      "atomic_number": 11,
+      "symbol": "Na",
+      "name": "Sodium",
+      "ncert_common_covalencies": [
+        1
+      ],
+      "ncert_max_covalency": 1,
+      "jee_advanced_max_covalency": "1",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Ionic in solids; Na2 gas-phase dimer (1)"
+    },
+    {
+      "atomic_number": 12,
+      "symbol": "Mg",
+      "name": "Magnesium",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 2,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "RMgX Grignard reagents (2-4 in ether)"
+    },
+    {
+      "atomic_number": 13,
+      "symbol": "Al",
+      "name": "Aluminium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "AlCl3 (3), Al2Cl6 (4), [AlF6]3- (6, d-orbitals)"
+    },
+    {
+      "atomic_number": 14,
+      "symbol": "Si",
+      "name": "Silicon",
+      "ncert_common_covalencies": [
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "SiCl4 (4), [SiF6]2- (6)"
+    },
+    {
+      "atomic_number": 15,
+      "symbol": "P",
+      "name": "Phosphorus",
+      "ncert_common_covalencies": [
+        3,
+        5
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "PCl3 (3), PCl5 (5), [PCl6]- (6)"
+    },
+    {
+      "atomic_number": 16,
+      "symbol": "S",
+      "name": "Sulfur",
+      "ncert_common_covalencies": [
+        2,
+        4,
+        6
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "H2S (2), SF4 (4), SF6 (6)"
+    },
+    {
+      "atomic_number": 17,
+      "symbol": "Cl",
+      "name": "Chlorine",
+      "ncert_common_covalencies": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "ncert_max_covalency": 7,
+      "jee_advanced_max_covalency": "7",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "HCl (1), ClF3 (3), HClO3 (5), Cl2O7 (7)"
+    },
+    {
+      "atomic_number": 18,
+      "symbol": "Ar",
+      "name": "Argon",
+      "ncert_common_covalencies": [
+        0
+      ],
+      "ncert_max_covalency": 0,
+      "jee_advanced_max_covalency": "2",
+      "jee_ncert_status": "Exotic / Cryogenic",
+      "examples_and_traps": "NCERT = 0. HArF (2) exists only below 17 K"
+    },
+    {
+      "atomic_number": 19,
+      "symbol": "K",
+      "name": "Potassium",
+      "ncert_common_covalencies": [
+        1
+      ],
+      "ncert_max_covalency": 1,
+      "jee_advanced_max_covalency": "1",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Ionic; K2 gas dimer (1)"
+    },
+    {
+      "atomic_number": 20,
+      "symbol": "Ca",
+      "name": "Calcium",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 2,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Ionic; [Ca(EDTA)]2- coordination (6, Adv.)"
+    },
+    {
+      "atomic_number": 21,
+      "symbol": "Sc",
+      "name": "Scandium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "ScCl3 (3), [Sc(H2O)6]3+ (6)"
+    },
+    {
+      "atomic_number": 22,
+      "symbol": "Ti",
+      "name": "Titanium",
+      "ncert_common_covalencies": [
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "TiCl4 (4), [TiF6]2- (6)"
+    },
+    {
+      "atomic_number": 23,
+      "symbol": "V",
+      "name": "Vanadium",
+      "ncert_common_covalencies": [
+        3,
+        4,
+        5
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "VOCl3 (5), V(CO)6 (6)"
+    },
+    {
+      "atomic_number": 24,
+      "symbol": "Cr",
+      "name": "Chromium",
+      "ncert_common_covalencies": [
+        3,
+        6
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "CrO2Cl2 (6), Cr(CO)6 (6)"
+    },
+    {
+      "atomic_number": 25,
+      "symbol": "Mn",
+      "name": "Manganese",
+      "ncert_common_covalencies": [
+        2,
+        4,
+        7
+      ],
+      "ncert_max_covalency": 7,
+      "jee_advanced_max_covalency": "7",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Mn2O7 (7), MnO4- (7)"
+    },
+    {
+      "atomic_number": 26,
+      "symbol": "Fe",
+      "name": "Iron",
+      "ncert_common_covalencies": [
+        2,
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Fe(CO)5 (5), [Fe(CN)6]4- (6)"
+    },
+    {
+      "atomic_number": 27,
+      "symbol": "Co",
+      "name": "Cobalt",
+      "ncert_common_covalencies": [
+        2,
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "[Co(NH3)6]3+ (6)"
+    },
+    {
+      "atomic_number": 28,
+      "symbol": "Ni",
+      "name": "Nickel",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Ni(CO)4 (4), [Ni(CN)4]2- (4), [Ni(H2O)6]2+ (6)"
+    },
+    {
+      "atomic_number": 29,
+      "symbol": "Cu",
+      "name": "Copper",
+      "ncert_common_covalencies": [
+        1,
+        2
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "[Cu(NH3)4]2+ (4)"
+    },
+    {
+      "atomic_number": 30,
+      "symbol": "Zn",
+      "name": "Zinc",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "[Zn(OH)4]2- (4), [Zn(NH3)4]2+ (4)"
+    },
+    {
+      "atomic_number": 31,
+      "symbol": "Ga",
+      "name": "Gallium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "GaCl3 (3), [GaF6]3- (6)"
+    },
+    {
+      "atomic_number": 32,
+      "symbol": "Ge",
+      "name": "Germanium",
+      "ncert_common_covalencies": [
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "GeH4 (4), [GeF6]2- (6)"
+    },
+    {
+      "atomic_number": 33,
+      "symbol": "As",
+      "name": "Arsenic",
+      "ncert_common_covalencies": [
+        3,
+        5
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "AsH3 (3), AsF5 (5), [AsF6]- (6)"
+    },
+    {
+      "atomic_number": 34,
+      "symbol": "Se",
+      "name": "Selenium",
+      "ncert_common_covalencies": [
+        2,
+        4,
+        6
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "H2Se (2), SeF4 (4), SeF6 (6)"
+    },
+    {
+      "atomic_number": 35,
+      "symbol": "Br",
+      "name": "Bromine",
+      "ncert_common_covalencies": [
+        1,
+        3,
+        5
+      ],
+      "ncert_max_covalency": 7,
+      "jee_advanced_max_covalency": "7",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "HBr (1), BrF3 (3), BrF5 (5), BrO4- (7)"
+    },
+    {
+      "atomic_number": 36,
+      "symbol": "Kr",
+      "name": "Krypton",
+      "ncert_common_covalencies": [
+        0,
+        2
+      ],
+      "ncert_max_covalency": 2,
+      "jee_advanced_max_covalency": "2",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "KrF2 (2, explicitly mentioned in NCERT)"
+    },
+    {
+      "atomic_number": 37,
+      "symbol": "Rb",
+      "name": "Rubidium",
+      "ncert_common_covalencies": [
+        1
+      ],
+      "ncert_max_covalency": 1,
+      "jee_advanced_max_covalency": "1",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Ionic; Rb2 gas dimer (1)"
+    },
+    {
+      "atomic_number": 38,
+      "symbol": "Sr",
+      "name": "Strontium",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 2,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Primarily ionic"
+    },
+    {
+      "atomic_number": 39,
+      "symbol": "Y",
+      "name": "Yttrium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "YCl3 (3)"
+    },
+    {
+      "atomic_number": 40,
+      "symbol": "Zr",
+      "name": "Zirconium",
+      "ncert_common_covalencies": [
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "ZrCl4 (4), [ZrF8]4- (8)"
+    },
+    {
+      "atomic_number": 41,
+      "symbol": "Nb",
+      "name": "Niobium",
+      "ncert_common_covalencies": [
+        5
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "NbCl5 (5), [NbF8]3- (8)"
+    },
+    {
+      "atomic_number": 42,
+      "symbol": "Mo",
+      "name": "Molybdenum",
+      "ncert_common_covalencies": [
+        4,
+        6
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "MoF6 (6), [Mo(CN)8]4- (8)"
+    },
+    {
+      "atomic_number": 43,
+      "symbol": "Tc",
+      "name": "Technetium",
+      "ncert_common_covalencies": [
+        4,
+        7
+      ],
+      "ncert_max_covalency": 7,
+      "jee_advanced_max_covalency": "7",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "TcO4- (7)"
+    },
+    {
+      "atomic_number": 44,
+      "symbol": "Ru",
+      "name": "Ruthenium",
+      "ncert_common_covalencies": [
+        3,
+        4,
+        8
+      ],
+      "ncert_max_covalency": 8,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "RuO4 (8)"
+    },
+    {
+      "atomic_number": 45,
+      "symbol": "Rh",
+      "name": "Rhodium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "Wilkinson's catalyst [RhCl(PPh3)3] (4)"
+    },
+    {
+      "atomic_number": 46,
+      "symbol": "Pd",
+      "name": "Palladium",
+      "ncert_common_covalencies": [
+        2,
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "[PdCl4]2- (4), [PdCl6]2- (6)"
+    },
+    {
+      "atomic_number": 47,
+      "symbol": "Ag",
+      "name": "Silver",
+      "ncert_common_covalencies": [
+        1
+      ],
+      "ncert_max_covalency": 2,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "[Ag(NH3)2]+ (2), [Ag(CN)2]- (2)"
+    },
+    {
+      "atomic_number": 48,
+      "symbol": "Cd",
+      "name": "Cadmium",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "[Cd(CN)4]2- (4)"
+    },
+    {
+      "atomic_number": 49,
+      "symbol": "In",
+      "name": "Indium",
+      "ncert_common_covalencies": [
+        1,
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "InCl3 (3), [InCl6]3- (6)"
+    },
+    {
+      "atomic_number": 50,
+      "symbol": "Sn",
+      "name": "Tin",
+      "ncert_common_covalencies": [
+        2,
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "SnCl2 (2), SnCl4 (4), [SnCl6]2- (6)"
+    },
+    {
+      "atomic_number": 51,
+      "symbol": "Sb",
+      "name": "Antimony",
+      "ncert_common_covalencies": [
+        3,
+        5
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "SbH3 (3), SbF5 (5), [SbF6]- (6)"
+    },
+    {
+      "atomic_number": 52,
+      "symbol": "Te",
+      "name": "Tellurium",
+      "ncert_common_covalencies": [
+        2,
+        4,
+        6
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "TeF6 (6); [TeF8]2- (8, Adv.)"
+    },
+    {
+      "atomic_number": 53,
+      "symbol": "I",
+      "name": "Iodine",
+      "ncert_common_covalencies": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "ncert_max_covalency": 7,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "IF7 (7); [IF8]- (8, Adv.)"
+    },
+    {
+      "atomic_number": 54,
+      "symbol": "Xe",
+      "name": "Xenon",
+      "ncert_common_covalencies": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "ncert_max_covalency": 8,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "XeF2 (2), XeF4 (4), XeF6 (6), XeO4 (8)"
+    },
+    {
+      "atomic_number": 55,
+      "symbol": "Cs",
+      "name": "Caesium",
+      "ncert_common_covalencies": [
+        1
+      ],
+      "ncert_max_covalency": 1,
+      "jee_advanced_max_covalency": "1",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Most electropositive; ionic"
+    },
+    {
+      "atomic_number": 56,
+      "symbol": "Ba",
+      "name": "Barium",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 2,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Ionic"
+    },
+    {
+      "atomic_number": 57,
+      "symbol": "La",
+      "name": "Lanthanum",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "9",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "[La(H2O)9]3+ (9, Adv.)"
+    },
+    {
+      "atomic_number": 58,
+      "symbol": "Ce",
+      "name": "Cerium",
+      "ncert_common_covalencies": [
+        3,
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Ce4+ oxidant; Ce(C8H8)2 (Adv.)"
+    },
+    {
+      "atomic_number": 59,
+      "symbol": "Pr",
+      "name": "Praseodymium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Predominantly +3 / covalency 3 in halides"
+    },
+    {
+      "atomic_number": 60,
+      "symbol": "Nd",
+      "name": "Neodymium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "NdCl3 (3)"
+    },
+    {
+      "atomic_number": 61,
+      "symbol": "Pm",
+      "name": "Promethium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Radioactive lanthanide; PmCl3 (3)"
+    },
+    {
+      "atomic_number": 62,
+      "symbol": "Sm",
+      "name": "Samarium",
+      "ncert_common_covalencies": [
+        2,
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "SmI2 (2), SmCl3 (3)"
+    },
+    {
+      "atomic_number": 63,
+      "symbol": "Eu",
+      "name": "Europium",
+      "ncert_common_covalencies": [
+        2,
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "EuCl2 (2, half-filled 4f7 stability)"
+    },
+    {
+      "atomic_number": 64,
+      "symbol": "Gd",
+      "name": "Gadolinium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "GdCl3 (3)"
+    },
+    {
+      "atomic_number": 65,
+      "symbol": "Tb",
+      "name": "Terbium",
+      "ncert_common_covalencies": [
+        3,
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "TbF4 (4, half-filled 4f7 stability)"
+    },
+    {
+      "atomic_number": 66,
+      "symbol": "Dy",
+      "name": "Dysprosium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "DyCl3 (3)"
+    },
+    {
+      "atomic_number": 67,
+      "symbol": "Ho",
+      "name": "Holmium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "HoCl3 (3)"
+    },
+    {
+      "atomic_number": 68,
+      "symbol": "Er",
+      "name": "Erbium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "ErCl3 (3)"
+    },
+    {
+      "atomic_number": 69,
+      "symbol": "Tm",
+      "name": "Thulium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "TmCl3 (3)"
+    },
+    {
+      "atomic_number": 70,
+      "symbol": "Yb",
+      "name": "Ytterbium",
+      "ncert_common_covalencies": [
+        2,
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "YbI2 (2, full 4f14 stability)"
+    },
+    {
+      "atomic_number": 71,
+      "symbol": "Lu",
+      "name": "Lutetium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "LuCl3 (3)"
+    },
+    {
+      "atomic_number": 72,
+      "symbol": "Hf",
+      "name": "Hafnium",
+      "ncert_common_covalencies": [
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "HfCl4 (4, similar to Zr due to lanthanide contraction)"
+    },
+    {
+      "atomic_number": 73,
+      "symbol": "Ta",
+      "name": "Tantalum",
+      "ncert_common_covalencies": [
+        5
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "TaCl5 (5), [TaF8]3- (8)"
+    },
+    {
+      "atomic_number": 74,
+      "symbol": "W",
+      "name": "Tungsten",
+      "ncert_common_covalencies": [
+        4,
+        6
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "WF6 (6), [W(CN)8]4- (8)"
+    },
+    {
+      "atomic_number": 75,
+      "symbol": "Re",
+      "name": "Rhenium",
+      "ncert_common_covalencies": [
+        4,
+        7
+      ],
+      "ncert_max_covalency": 7,
+      "jee_advanced_max_covalency": "9",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "Re2O7 (7); [ReH9]2- (9, classic Adv. question)"
+    },
+    {
+      "atomic_number": 76,
+      "symbol": "Os",
+      "name": "Osmium",
+      "ncert_common_covalencies": [
+        4,
+        8
+      ],
+      "ncert_max_covalency": 8,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "OsO4 (8, highest common oxidation/covalency)"
+    },
+    {
+      "atomic_number": 77,
+      "symbol": "Ir",
+      "name": "Iridium",
+      "ncert_common_covalencies": [
+        3,
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "9",
+      "jee_ncert_status": "JEE Adv. / Coord.",
+      "examples_and_traps": "IrF6 (6); [IrO4]+ (9, Adv.)"
+    },
+    {
+      "atomic_number": 78,
+      "symbol": "Pt",
+      "name": "Platinum",
+      "ncert_common_covalencies": [
+        2,
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "[PtCl4]2- (4), [PtCl6]2- (6)"
+    },
+    {
+      "atomic_number": 79,
+      "symbol": "Au",
+      "name": "Gold",
+      "ncert_common_covalencies": [
+        1,
+        3
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Au2Cl6 (3), [AuCl4]- (4)"
+    },
+    {
+      "atomic_number": 80,
+      "symbol": "Hg",
+      "name": "Mercury",
+      "ncert_common_covalencies": [
+        1,
+        2
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Hg2Cl2 (2, Hg-Hg bond), [HgI4]2- (4)"
+    },
+    {
+      "atomic_number": 81,
+      "symbol": "Tl",
+      "name": "Thallium",
+      "ncert_common_covalencies": [
+        1,
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Inert Pair Effect: Covalency 1 (TlCl) is more stable"
+    },
+    {
+      "atomic_number": 82,
+      "symbol": "Pb",
+      "name": "Lead",
+      "ncert_common_covalencies": [
+        2,
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Inert Pair Effect: PbCl2 (2) > PbCl4 (4) in stability"
+    },
+    {
+      "atomic_number": 83,
+      "symbol": "Bi",
+      "name": "Bismuth",
+      "ncert_common_covalencies": [
+        3,
+        5
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Inert Pair Effect: Only BiF5 exists in +5 state"
+    },
+    {
+      "atomic_number": 84,
+      "symbol": "Po",
+      "name": "Polonium",
+      "ncert_common_covalencies": [
+        2,
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "PoCl2 (2), PoCl4 (4)"
+    },
+    {
+      "atomic_number": 85,
+      "symbol": "At",
+      "name": "Astatine",
+      "ncert_common_covalencies": [
+        1,
+        3,
+        5
+      ],
+      "ncert_max_covalency": 7,
+      "jee_advanced_max_covalency": "7",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Radioactive halogen; HAt (1)"
+    },
+    {
+      "atomic_number": 86,
+      "symbol": "Rn",
+      "name": "Radon",
+      "ncert_common_covalencies": [
+        0,
+        2
+      ],
+      "ncert_max_covalency": 2,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "Exotic / Cryogenic",
+      "examples_and_traps": "NCERT: RnF2 identified (2); higher fluorides unconfirmed"
+    },
+    {
+      "atomic_number": 87,
+      "symbol": "Fr",
+      "name": "Francium",
+      "ncert_common_covalencies": [
+        1
+      ],
+      "ncert_max_covalency": 1,
+      "jee_advanced_max_covalency": "1",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Radioactive alkali metal"
+    },
+    {
+      "atomic_number": 88,
+      "symbol": "Ra",
+      "name": "Radium",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 2,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Radioactive alkaline earth metal"
+    },
+    {
+      "atomic_number": 89,
+      "symbol": "Ac",
+      "name": "Actinium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "AcCl3 (3)"
+    },
+    {
+      "atomic_number": 90,
+      "symbol": "Th",
+      "name": "Thorium",
+      "ncert_common_covalencies": [
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "ThCl4 (4)"
+    },
+    {
+      "atomic_number": 91,
+      "symbol": "Pa",
+      "name": "Protactinium",
+      "ncert_common_covalencies": [
+        4,
+        5
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "PaCl5 (5)"
+    },
+    {
+      "atomic_number": 92,
+      "symbol": "U",
+      "name": "Uranium",
+      "ncert_common_covalencies": [
+        4,
+        5,
+        6
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "UF6 (6, used in uranium enrichment)"
+    },
+    {
+      "atomic_number": 93,
+      "symbol": "Np",
+      "name": "Neptunium",
+      "ncert_common_covalencies": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "ncert_max_covalency": 7,
+      "jee_advanced_max_covalency": "7",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Max ox. state/covalency = 7 in actinides"
+    },
+    {
+      "atomic_number": 94,
+      "symbol": "Pu",
+      "name": "Plutonium",
+      "ncert_common_covalencies": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "ncert_max_covalency": 7,
+      "jee_advanced_max_covalency": "7",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Max ox. state/covalency = 7 in actinides"
+    },
+    {
+      "atomic_number": 95,
+      "symbol": "Am",
+      "name": "Americium",
+      "ncert_common_covalencies": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "AmF6 (6)"
+    },
+    {
+      "atomic_number": 96,
+      "symbol": "Cm",
+      "name": "Curium",
+      "ncert_common_covalencies": [
+        3,
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "CmF4 (4)"
+    },
+    {
+      "atomic_number": 97,
+      "symbol": "Bk",
+      "name": "Berkelium",
+      "ncert_common_covalencies": [
+        3,
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "BkF4 (4)"
+    },
+    {
+      "atomic_number": 98,
+      "symbol": "Cf",
+      "name": "Californium",
+      "ncert_common_covalencies": [
+        3,
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "CfF4 (4)"
+    },
+    {
+      "atomic_number": 99,
+      "symbol": "Es",
+      "name": "Einsteinium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Predominantly +3"
+    },
+    {
+      "atomic_number": 100,
+      "symbol": "Fm",
+      "name": "Fermium",
+      "ncert_common_covalencies": [
+        2,
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Predominantly +3"
+    },
+    {
+      "atomic_number": 101,
+      "symbol": "Md",
+      "name": "Mendelevium",
+      "ncert_common_covalencies": [
+        2,
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Predominantly +3"
+    },
+    {
+      "atomic_number": 102,
+      "symbol": "No",
+      "name": "Nobelium",
+      "ncert_common_covalencies": [
+        2,
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "+2 is uniquely stable (5f14 configuration)"
+    },
+    {
+      "atomic_number": 103,
+      "symbol": "Lr",
+      "name": "Lawrencium",
+      "ncert_common_covalencies": [
+        3
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Last actinide; +3"
+    },
+    {
+      "atomic_number": 104,
+      "symbol": "Rf",
+      "name": "Rutherfordium",
+      "ncert_common_covalencies": [
+        4
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Group 4 (like Zr/Hf); RfCl4"
+    },
+    {
+      "atomic_number": 105,
+      "symbol": "Db",
+      "name": "Dubnium",
+      "ncert_common_covalencies": [
+        5
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Group 5 (like Nb/Ta); DbCl5"
+    },
+    {
+      "atomic_number": 106,
+      "symbol": "Sg",
+      "name": "Seaborgium",
+      "ncert_common_covalencies": [
+        6
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Group 6 (like Mo/W); Sg(CO)6"
+    },
+    {
+      "atomic_number": 107,
+      "symbol": "Bh",
+      "name": "Bohrium",
+      "ncert_common_covalencies": [
+        7
+      ],
+      "ncert_max_covalency": 7,
+      "jee_advanced_max_covalency": "7",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Group 7 (like Tc/Re); BhO3Cl"
+    },
+    {
+      "atomic_number": 108,
+      "symbol": "Hs",
+      "name": "Hassium",
+      "ncert_common_covalencies": [
+        8
+      ],
+      "ncert_max_covalency": 8,
+      "jee_advanced_max_covalency": "8",
+      "jee_ncert_status": "NCERT Core",
+      "examples_and_traps": "Group 8 (like Ru/Os); HsO4"
+    },
+    {
+      "atomic_number": 109,
+      "symbol": "Mt",
+      "name": "Meitnerium",
+      "ncert_common_covalencies": [
+        3,
+        6
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "Predicted (Group Trend)",
+      "examples_and_traps": "Group 9 (like Rh/Ir)"
+    },
+    {
+      "atomic_number": 110,
+      "symbol": "Ds",
+      "name": "Darmstadtium",
+      "ncert_common_covalencies": [
+        2,
+        4,
+        6
+      ],
+      "ncert_max_covalency": 6,
+      "jee_advanced_max_covalency": "6",
+      "jee_ncert_status": "Predicted (Group Trend)",
+      "examples_and_traps": "Group 10 (like Pd/Pt)"
+    },
+    {
+      "atomic_number": 111,
+      "symbol": "Rg",
+      "name": "Roentgenium",
+      "ncert_common_covalencies": [
+        1,
+        3
+      ],
+      "ncert_max_covalency": 5,
+      "jee_advanced_max_covalency": "5",
+      "jee_ncert_status": "Predicted (Group Trend)",
+      "examples_and_traps": "Group 11 (like Ag/Au)"
+    },
+    {
+      "atomic_number": 112,
+      "symbol": "Cn",
+      "name": "Copernicium",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "Predicted (Group Trend)",
+      "examples_and_traps": "Group 12 (like Cd/Hg)"
+    },
+    {
+      "atomic_number": 113,
+      "symbol": "Nh",
+      "name": "Nihonium",
+      "ncert_common_covalencies": [
+        1,
+        3
+      ],
+      "ncert_max_covalency": 3,
+      "jee_advanced_max_covalency": "3",
+      "jee_ncert_status": "Predicted (Group Trend)",
+      "examples_and_traps": "Group 13 (like Tl; inert pair favors 1)"
+    },
+    {
+      "atomic_number": 114,
+      "symbol": "Fl",
+      "name": "Flerovium",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "Predicted (Group Trend)",
+      "examples_and_traps": "Group 14 (like Pb; inert pair favors 2)"
+    },
+    {
+      "atomic_number": 115,
+      "symbol": "Mc",
+      "name": "Moscovium",
+      "ncert_common_covalencies": [
+        1,
+        3
+      ],
+      "ncert_max_covalency": 3,
+      "jee_advanced_max_covalency": "3",
+      "jee_ncert_status": "Predicted (Group Trend)",
+      "examples_and_traps": "Group 15 (like Bi; inert pair favors 1 or 3)"
+    },
+    {
+      "atomic_number": 116,
+      "symbol": "Lv",
+      "name": "Livermorium",
+      "ncert_common_covalencies": [
+        2
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "Predicted (Group Trend)",
+      "examples_and_traps": "Group 16 (like Po; inert pair favors 2)"
+    },
+    {
+      "atomic_number": 117,
+      "symbol": "Ts",
+      "name": "Tennessine",
+      "ncert_common_covalencies": [
+        1,
+        3
+      ],
+      "ncert_max_covalency": 3,
+      "jee_advanced_max_covalency": "3",
+      "jee_ncert_status": "Predicted (Group Trend)",
+      "examples_and_traps": "Group 17 (like At; halogen trend)"
+    },
+    {
+      "atomic_number": 118,
+      "symbol": "Og",
+      "name": "Oganesson",
+      "ncert_common_covalencies": [
+        0,
+        2,
+        4
+      ],
+      "ncert_max_covalency": 4,
+      "jee_advanced_max_covalency": "4",
+      "jee_ncert_status": "Predicted (Group Trend)",
+      "examples_and_traps": "Group 18 (like Rn; predicted reactive noble gas)"
+    }
+  ]
+}
