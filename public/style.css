@@ -1680,3 +1680,14 @@ body.theme-inverted{filter:invert(1)!important}
 /* Delayed per-element covalency detail in the heatmap legend. */
 #heatmap-legend .covalency-hover-values{display:none;flex:1;min-width:0;margin:0 5px;align-self:center;text-align:center;white-space:nowrap;color:#eaf6ff;font:600 11px var(--font-mono);letter-spacing:.06em;text-shadow:0 0 10px #168eae66}
 #heatmap-legend .covalency-hover-values.visible{display:block}
+
+
+/* Smoothly dismiss hover previews without removing the card before its motion ends. */
+#inspector.closing{
+  opacity:0!important;
+  transform:translateX(18px)!important;
+  pointer-events:none!important;
+  transition:opacity .38s ease,transform .42s cubic-bezier(.22,1,.36,1)!important;
+}
+#inspector[data-side="left"].closing{transform:translateX(-18px)!important}
+@media(prefers-reduced-motion:reduce){#inspector.closing{transition:none!important;transform:none!important}}
