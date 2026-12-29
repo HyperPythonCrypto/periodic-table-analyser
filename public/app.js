@@ -3,10 +3,10 @@ const state={elements:[],trends:null,selected:null,preview:null,filter:"all",blo
 let searchSuggestionIndex=-1;
 let previewTimer=null;
 let covalencyHoverTimer=null;
-function scheduleCovalencyDetails(e){clearTimeout(covalencyHoverTimer);if(state.propertyMode!=="covalency"||!e)return;covalencyHoverTimer=setTimeout(()=>{covalencyHoverTimer=null;if(state.propertyMode!=="covalency")return;const values=e.covalency?.ncert_common_covalencies;const row=$("#covalency-hover-values");if(!row)return;row.textContent=Array.isArray(values)&&values.length?values.join(" | "):"No known covalencies listed";row.classList.add("visible")},500)}
+function scheduleCovalencyDetails(e){clearTimeout(covalencyHoverTimer);if(state.propertyMode!=="covalency"||!e)return;covalencyHoverTimer=setTimeout(()=>{covalencyHoverTimer=null;if(state.propertyMode!=="covalency")return;const values=e.covalency?.ncert_common_covalencies;const row=$("#covalency-hover-values");if(!row)return;row.textContent=Array.isArray(values)&&values.length?values.join(" | "):"No known covalencies listed";row.classList.add("visible");cancelPreview();if(!state.selected)hidePreview()},500)}
 function clearCovalencyDetails(){clearTimeout(covalencyHoverTimer);covalencyHoverTimer=null;const row=$("#covalency-hover-values");if(row){row.textContent="";row.classList.remove("visible")}}
 const PREVIEW_DELAY=350;
-function schedulePreview(e,tile){clearTimeout(previewTimer);if(!e||state.selected||state.compareMode)return;previewTimer=setTimeout(()=>{previewTimer=null;renderPreview(e,tile)},PREVIEW_DELAY)}
+function schedulePreview(e,tile){clearTimeout(previewTimer);if(!e||state.selected||state.compareMode||$("#covalency-hover-values")?.classList.contains("visible"))return;previewTimer=setTimeout(()=>{previewTimer=null;if(!$("#covalency-hover-values")?.classList.contains("visible"))renderPreview(e,tile)},PREVIEW_DELAY)}
 function cancelPreview(){clearTimeout(previewTimer);previewTimer=null}
 const CATEGORIES=[
 {id:"alkali",name:"Alkali Metals",color:"#FF9100",symbols:["Li","Na","K","Rb","Cs","Fr"]},
