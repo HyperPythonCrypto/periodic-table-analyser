@@ -436,3 +436,8 @@ At least one key is required for AI features. If both are configured, Groq is at
 ---
 
 **Periodic Table Analyser** · An interactive chemistry reference and exploration tool for NCERT and JEE learning.
+
+
+### Covalency data
+
+`public/data/covalency.json` contains 118 element records. The heatmap uses `ncert_max_covalency` (NCERT maximum covalency) as its numeric value. Element cards show the listed common NCERT covalencies, NCERT maximum, JEE Advanced maximum, classification status and examples/traps notes. Element identity is validated by atomic number and chemical symbol; names may use accepted spelling variants.
