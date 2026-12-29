@@ -4,7 +4,7 @@
   const ROOT_ID = "pta-temperature-slider";
   const STYLE_ID = "pta-temperature-slider-style";
   const MIN = 0;
-  const MAX = 6000;
+  const MAX = 5869;
   const TARGET_TITLE = "State at Temperature (K)";
 
   function installStyle() {
@@ -45,8 +45,8 @@
         <span class="pta-temp-title">Temperature</span>
         <output id="pta-temperature-value" for="pta-temperature-range">298.15 K</output>
       </div>
-      <input id="pta-temperature-range" type="range" min="0" max="6000" step="1" value="298" aria-label="Temperature in kelvin" />
-      <div class="pta-temp-scale"><span>0 K</span><span>6000 K</span></div>
+      <input id="pta-temperature-range" type="range" min="0" max="5869" step="1" value="298" aria-label="Temperature in kelvin" />
+      <div class="pta-temp-scale"><span>0 K</span><span>5869 K</span></div>
       <div class="pta-temp-hint">Move the cursor across the slider to set the temperature</div>
     `;
     host.appendChild(panel);
