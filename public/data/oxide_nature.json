@@ -8,31 +8,21 @@
         "formula": "H2O",
         "os": "+1",
         "nature": "Amphoteric"
-      }
-    ],
-    "note": "Water is amphoteric; hydrogen peroxide is a weak acid.",
-    "peroxides": [
+      },
       {
         "formula": "H2O2",
         "os": "+1",
-        "nature": "Acidic (Peroxide)",
-        "status": "unverified"
+        "nature": "Acidic (Peroxide)"
       }
     ],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Water is amphoteric; hydrogen peroxide is a weak acid."
   },
   "2": {
     "symbol": "He",
     "name": "Helium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Helium is chemically inert and forms no known stable oxides.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Helium is chemically inert and forms no known stable oxides."
   },
   "3": {
     "symbol": "Li",
@@ -43,20 +33,14 @@
         "formula": "Li2O",
         "os": "+1",
         "nature": "Basic"
-      }
-    ],
-    "note": "Forms primarily normal oxide (Li2O) upon burning in air.",
-    "peroxides": [
+      },
       {
         "formula": "Li2O2",
         "os": "+1",
-        "nature": "Basic (Peroxide)",
-        "status": "unverified"
+        "nature": "Basic (Peroxide)"
       }
     ],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Forms primarily normal oxide (Li2O) upon burning in air."
   },
   "4": {
     "symbol": "Be",
@@ -69,11 +53,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "Covalent polymeric solid; exception among Group 2 basic oxides.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Covalent polymeric solid; exception among Group 2 basic oxides."
   },
   "5": {
     "symbol": "B",
@@ -86,11 +66,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Weakly acidic glassy solid; forms boric acid in water.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Weakly acidic glassy solid; forms boric acid in water."
   },
   "6": {
     "symbol": "C",
@@ -99,7 +75,7 @@
     "oxides": [
       {
         "formula": "C3O2",
-        "os": "+2, 0",
+        "os": "+2, 0 (avg +4/3)",
         "nature": "Acidic (Suboxide)"
       },
       {
@@ -113,11 +89,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "CO is one of the classic NCERT neutral oxides (along with N2O and NO).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "CO is one of the classic NCERT neutral oxides (along with N2O and NO)."
   },
   "7": {
     "symbol": "N",
@@ -155,57 +127,39 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Acidity increases with oxidation state; NO2 dimerizes to N2O4.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Acidity increases with oxidation state; NO2 dimerizes to N2O4 and acts as a mixed anhydride forming HNO2 and HNO3 in water."
   },
   "8": {
     "symbol": "O",
     "name": "Oxygen",
     "summary": "N/A",
     "oxides": [],
-    "note": "Oxygen does not form conventional oxides of itself. Oxygen fluorides are catalogued separately under fluorine.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Oxygen does not form conventional oxides of itself; compounds with fluorine (OF2, O2F2) are oxygen fluorides."
   },
   "9": {
     "symbol": "F",
     "name": "Fluorine",
     "summary": "N/A (Oxygen fluorides)",
-    "oxides": [],
-    "note": "Fluorine is more electronegative than oxygen; OF2 and O2F2 are oxygen fluorides, not ordinary oxides.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [
+    "oxides": [
       {
         "formula": "OF2",
         "os": "-1",
-        "nature": "Oxygen fluoride",
-        "status": "unverified"
+        "nature": "Not applicable (Oxygen fluoride)"
       },
       {
         "formula": "O2F2",
         "os": "-1",
-        "nature": "Oxygen fluoride",
-        "status": "unverified"
+        "nature": "Not applicable (Oxygen fluoride)"
       }
     ],
-    "classification_status": "unverified"
+    "note": "Fluorine is more electronegative than oxygen, so compounds are oxygen fluorides."
   },
   "10": {
     "symbol": "Ne",
     "name": "Neon",
     "summary": "N/A",
     "oxides": [],
-    "note": "Neon is chemically inert and forms no known stable oxides.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Neon is chemically inert and forms no known stable oxides."
   },
   "11": {
     "symbol": "Na",
@@ -216,20 +170,14 @@
         "formula": "Na2O",
         "os": "+1",
         "nature": "Basic"
-      }
-    ],
-    "note": "Forms peroxide (Na2O2) as major product in excess oxygen.",
-    "peroxides": [
+      },
       {
         "formula": "Na2O2",
         "os": "+1",
-        "nature": "Basic (Peroxide)",
-        "status": "unverified"
+        "nature": "Basic (Peroxide)"
       }
     ],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Forms peroxide (Na2O2) as major product in excess oxygen."
   },
   "12": {
     "symbol": "Mg",
@@ -242,11 +190,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Strongly basic ionic oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Strongly basic ionic oxide."
   },
   "13": {
     "symbol": "Al",
@@ -259,11 +203,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "Reacts with both HCl and NaOH; classic amphoteric oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Reacts with both HCl and NaOH; classic amphoteric oxide."
   },
   "14": {
     "symbol": "Si",
@@ -276,11 +216,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "3D covalent network solid; reacts with strong alkalis and HF.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "3D covalent network solid; reacts with strong alkalis and HF."
   },
   "15": {
     "symbol": "P",
@@ -298,11 +234,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Exist as cage-like dimers of P2O3 and P2O5.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Exist as cage-like dimers of P2O3 and P2O5."
   },
   "16": {
     "symbol": "S",
@@ -320,11 +252,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "SO3 is more strongly acidic than SO2.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "SO3 is more strongly acidic than SO2."
   },
   "17": {
     "symbol": "Cl",
@@ -352,22 +280,14 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Cl2O7 is the most acidic oxide in Period 3.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Cl2O7 is the most acidic oxide in Period 3; ClO2 acts as a mixed anhydride forming chlorite and chlorate ions in alkali."
   },
   "18": {
     "symbol": "Ar",
     "name": "Argon",
     "summary": "N/A",
     "oxides": [],
-    "note": "Argon forms no known stable bulk oxides.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Argon forms no known stable bulk oxides."
   },
   "19": {
     "symbol": "K",
@@ -378,27 +298,19 @@
         "formula": "K2O",
         "os": "+1",
         "nature": "Basic"
-      }
-    ],
-    "note": "Forms paramagnetic superoxide (KO2) when burned in excess air.",
-    "peroxides": [
+      },
       {
         "formula": "K2O2",
         "os": "+1",
-        "nature": "Basic (Peroxide)",
-        "status": "unverified"
-      }
-    ],
-    "superoxides": [
+        "nature": "Basic (Peroxide)"
+      },
       {
         "formula": "KO2",
         "os": "+1",
-        "nature": "Basic (Superoxide)",
-        "status": "unverified"
+        "nature": "Basic (Superoxide)"
       }
     ],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Forms paramagnetic superoxide (KO2) when burned in excess air."
   },
   "20": {
     "symbol": "Ca",
@@ -409,20 +321,14 @@
         "formula": "CaO",
         "os": "+2",
         "nature": "Basic"
-      }
-    ],
-    "note": "Quicklime (CaO) reacts vigorously with water to form slaked lime.",
-    "peroxides": [
+      },
       {
         "formula": "CaO2",
         "os": "+2",
-        "nature": "Basic (Peroxide)",
-        "status": "unverified"
+        "nature": "Basic (Peroxide)"
       }
     ],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Quicklime (CaO) reacts vigorously with water to form slaked lime."
   },
   "21": {
     "symbol": "Sc",
@@ -435,11 +341,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Only exhibits +3 oxidation state.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Only exhibits +3 oxidation state."
   },
   "22": {
     "symbol": "Ti",
@@ -462,11 +364,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "TiO2 is predominantly amphoteric (weakly acidic/basic).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "TiO2 is predominantly amphoteric (weakly acidic/basic)."
   },
   "23": {
     "symbol": "V",
@@ -494,16 +392,12 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "NCERT notes V2O5 is amphoteric though mainly acidic.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "NCERT notes V2O5 is amphoteric though mainly acidic."
   },
   "24": {
     "symbol": "Cr",
     "name": "Chromium",
-    "summary": "Basic (+2) -> Amphoteric (+3) -> Acidic (+6)",
+    "summary": "Basic (+2) -> Amphoteric (+3) -> Acidic (+4, +6)",
     "oxides": [
       {
         "formula": "CrO",
@@ -516,21 +410,27 @@
         "nature": "Amphoteric"
       },
       {
+        "formula": "CrO2",
+        "os": "+4",
+        "nature": "Weakly Acidic"
+      },
+      {
         "formula": "CrO3",
         "os": "+6",
         "nature": "Acidic"
+      },
+      {
+        "formula": "CrO5",
+        "os": "+6",
+        "nature": "Acidic (Peroxide)"
       }
     ],
-    "note": "Classic NCERT 3d transition series trend across oxidation states.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Classic NCERT 3d trend (CrO basic, Cr2O3 amphoteric, CrO3 acidic). CrO2 (+4) is ferromagnetic; CrO5 (+6) has a butterfly structure with two peroxo (-O-O-) linkages and decomposes in water."
   },
   "25": {
     "symbol": "Mn",
     "name": "Manganese",
-    "summary": "Basic (+2) -> Amphoteric (+3, +4) -> Acidic (+7)",
+    "summary": "Basic (+2, +3) -> Amphoteric (+4) -> Acidic (+7)",
     "oxides": [
       {
         "formula": "MnO",
@@ -540,12 +440,12 @@
       {
         "formula": "Mn3O4",
         "os": "+2, +3",
-        "nature": "Amphoteric"
+        "nature": "Basic"
       },
       {
         "formula": "Mn2O3",
         "os": "+3",
-        "nature": "Amphoteric"
+        "nature": "Basic"
       },
       {
         "formula": "MnO2",
@@ -558,11 +458,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Forms the largest series of isolable oxides among transition metals.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "MnO, Mn3O4, and Mn2O3 are basic; MnO2 is amphoteric; Mn2O7 is acidic (NCERT Class 12 Unit 4)."
   },
   "26": {
     "symbol": "Fe",
@@ -577,7 +473,7 @@
       {
         "formula": "Fe3O4",
         "os": "+2, +3",
-        "nature": "Amphoteric"
+        "nature": "Basic (Mixed oxide)"
       },
       {
         "formula": "Fe2O3",
@@ -585,16 +481,12 @@
         "nature": "Basic"
       }
     ],
-    "note": "FeO is typically slightly non-stoichiometric (Fe0.95O).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "FeO is typically slightly non-stoichiometric (Fe0.95O); Fe3O4 is a mixed oxide (FeO·Fe2O3)."
   },
   "27": {
     "symbol": "Co",
     "name": "Cobalt",
-    "summary": "Basic (+2) to Amphoteric (+2/+3)",
+    "summary": "Basic (+2) & Mixed (+2/+3)",
     "oxides": [
       {
         "formula": "CoO",
@@ -604,14 +496,10 @@
       {
         "formula": "Co3O4",
         "os": "+2, +3",
-        "nature": "Amphoteric"
+        "nature": "Basic (Mixed oxide)"
       }
     ],
-    "note": "Co2O3 is poorly characterized in anhydrous bulk form.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Co2O3 is poorly characterized in anhydrous bulk form; Co3O4 is a mixed oxide (CoO·Co2O3)."
   },
   "28": {
     "symbol": "Ni",
@@ -624,11 +512,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "NiO is the only well-characterized anhydrous binary oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "NiO is the only well-characterized anhydrous binary oxide."
   },
   "29": {
     "symbol": "Cu",
@@ -646,11 +530,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Cu2O is red; CuO is black.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Cu2O is red; CuO is black."
   },
   "30": {
     "symbol": "Zn",
@@ -663,16 +543,12 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "Amphoteric oxide; turns yellow on heating and white on cooling.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Amphoteric oxide; turns yellow on heating and white on cooling."
   },
   "31": {
     "symbol": "Ga",
     "name": "Gallium",
-    "summary": "Amphoteric",
+    "summary": "Basic (+1) to Amphoteric (+3)",
     "oxides": [
       {
         "formula": "Ga2O",
@@ -685,11 +561,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "Ga2O3 is amphoteric like Al2O3 (NCERT Group 13).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Ga2O3 is amphoteric like Al2O3 (NCERT Group 13)."
   },
   "32": {
     "symbol": "Ge",
@@ -707,11 +579,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Acidity increases with oxidation state: GeO is amphoteric/weakly basic, while GeO2 is predominantly acidic (weakly amphoteric).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Acidity increases with oxidation state: GeO is amphoteric/weakly basic, while GeO2 is predominantly acidic (weakly amphoteric)."
   },
   "33": {
     "symbol": "As",
@@ -729,11 +597,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "NCERT Group 15 classifies As2O3 (As4O6) as amphoteric.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "NCERT Group 15 classifies As2O3 (dimer As4O6) as amphoteric and As2O5 as acidic."
   },
   "34": {
     "symbol": "Se",
@@ -751,11 +615,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "SeO2 is a polymeric solid, unlike gaseous SO2.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "SeO2 is a polymeric solid, unlike gaseous SO2."
   },
   "35": {
     "symbol": "Br",
@@ -778,22 +638,14 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Least stable among halogen oxides (middle-row anomaly, NCERT Group 17).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Least stable among halogen oxides (middle-row anomaly, NCERT Group 17)."
   },
   "36": {
     "symbol": "Kr",
     "name": "Krypton",
     "summary": "N/A",
     "oxides": [],
-    "note": "No stable isolable bulk oxide at ambient conditions.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "No stable isolable bulk oxide at ambient conditions."
   },
   "37": {
     "symbol": "Rb",
@@ -804,27 +656,19 @@
         "formula": "Rb2O",
         "os": "+1",
         "nature": "Basic"
-      }
-    ],
-    "note": "Forms superoxide (RbO2) preferentially in excess oxygen.",
-    "peroxides": [
+      },
       {
         "formula": "Rb2O2",
         "os": "+1",
-        "nature": "Basic (Peroxide)",
-        "status": "unverified"
-      }
-    ],
-    "superoxides": [
+        "nature": "Basic (Peroxide)"
+      },
       {
         "formula": "RbO2",
         "os": "+1",
-        "nature": "Basic (Superoxide)",
-        "status": "unverified"
+        "nature": "Basic (Superoxide)"
       }
     ],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Forms superoxide (RbO2) preferentially in excess oxygen."
   },
   "38": {
     "symbol": "Sr",
@@ -835,20 +679,14 @@
         "formula": "SrO",
         "os": "+2",
         "nature": "Basic"
-      }
-    ],
-    "note": "Strongly basic alkaline earth oxide.",
-    "peroxides": [
+      },
       {
         "formula": "SrO2",
         "os": "+2",
-        "nature": "Basic (Peroxide)",
-        "status": "unverified"
+        "nature": "Basic (Peroxide)"
       }
     ],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Strongly basic alkaline earth oxide."
   },
   "39": {
     "symbol": "Y",
@@ -861,11 +699,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Basic rare-earth-like oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Basic rare-earth-like oxide."
   },
   "40": {
     "symbol": "Zr",
@@ -878,16 +712,12 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "High-melting refractory ceramic (zirconia).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "High-melting refractory ceramic (zirconia)."
   },
   "41": {
     "symbol": "Nb",
     "name": "Niobium",
-    "summary": "Basic (+2) to Acidic/Amphoteric (+5)",
+    "summary": "Basic (+2) to Amphoteric (+4, +5)",
     "oxides": [
       {
         "formula": "NbO",
@@ -902,14 +732,10 @@
       {
         "formula": "Nb2O5",
         "os": "+5",
-        "nature": "Acidic"
+        "nature": "Amphoteric"
       }
     ],
-    "note": "Nb2O5 is much less oxidizing than V2O5.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Nb2O5 is amphoteric (predominantly weakly acidic) and far less oxidizing than V2O5."
   },
   "42": {
     "symbol": "Mo",
@@ -927,11 +753,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Higher oxidation state (+6) is far more stable than in Cr.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Higher oxidation state (+6) is far more stable than in Cr."
   },
   "43": {
     "symbol": "Tc",
@@ -949,11 +771,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Tc2O7 is a volatile yellow solid, more stable than Mn2O7.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Tc2O7 is a volatile yellow solid, more stable than Mn2O7."
   },
   "44": {
     "symbol": "Ru",
@@ -971,11 +789,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Exhibits maximum group oxidation state +8 in RuO4.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Exhibits maximum group oxidation state +8 in RuO4."
   },
   "45": {
     "symbol": "Rh",
@@ -993,11 +807,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "Rh2O3 is the most thermally stable oxide of rhodium.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Rh2O3 is the most thermally stable oxide of rhodium."
   },
   "46": {
     "symbol": "Pd",
@@ -1010,11 +820,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Decomposes to Pd metal and O2 upon strong heating (~800 C).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Decomposes to Pd metal and O2 upon strong heating (~800 °C)."
   },
   "47": {
     "symbol": "Ag",
@@ -1032,11 +838,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "AgO is diamagnetic mixed-valence Ag(I)Ag(III)O2.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "AgO is diamagnetic mixed-valence Ag(I)Ag(III)O2."
   },
   "48": {
     "symbol": "Cd",
@@ -1049,11 +851,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Basic oxide, unlike amphoteric ZnO.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Basic oxide, unlike amphoteric ZnO."
   },
   "49": {
     "symbol": "In",
@@ -1066,11 +864,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "NCERT Group 13 classifies In2O3 as basic.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "NCERT Group 13 classifies In2O3 as basic."
   },
   "50": {
     "symbol": "Sn",
@@ -1088,11 +882,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "Both SnO and SnO2 are amphoteric (NCERT Group 14).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Both SnO and SnO2 are amphoteric (NCERT Group 14)."
   },
   "51": {
     "symbol": "Sb",
@@ -1110,11 +900,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "NCERT Group 15 classifies Sb2O3 (Sb4O6) as amphoteric.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "NCERT Group 15 classifies Sb2O3 (dimer Sb4O6) as amphoteric and Sb2O5 as acidic."
   },
   "52": {
     "symbol": "Te",
@@ -1132,11 +918,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "TeO2 is amphoteric due to increased metallic character down Group 16.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "TeO2 is amphoteric due to increased metallic character down Group 16."
   },
   "53": {
     "symbol": "I",
@@ -1159,11 +941,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "I2O5 is a stable white solid used to estimate CO quantitatively.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "I2O5 is a stable white solid used to estimate CO quantitatively."
   },
   "54": {
     "symbol": "Xe",
@@ -1181,42 +959,30 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Both XeO3 (explosive solid) and XeO4 (gas) are covered in NCERT Group 18.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Both XeO3 (explosive solid) and XeO4 (gas) are covered in NCERT Group 18."
   },
   "55": {
     "symbol": "Cs",
-    "name": "Caesium",
+    "name": "Cesium",
     "summary": "Basic",
     "oxides": [
       {
         "formula": "Cs2O",
         "os": "+1",
         "nature": "Basic"
-      }
-    ],
-    "note": "Most strongly basic alkali metal oxide; also forms suboxides (e.g., Cs11O3).",
-    "peroxides": [
+      },
       {
         "formula": "Cs2O2",
         "os": "+1",
-        "nature": "Basic (Peroxide)",
-        "status": "unverified"
-      }
-    ],
-    "superoxides": [
+        "nature": "Basic (Peroxide)"
+      },
       {
         "formula": "CsO2",
         "os": "+1",
-        "nature": "Basic (Superoxide)",
-        "status": "unverified"
+        "nature": "Basic (Superoxide)"
       }
     ],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Most strongly basic alkali metal oxide; also forms suboxides (e.g., Cs11O3)."
   },
   "56": {
     "symbol": "Ba",
@@ -1227,20 +993,14 @@
         "formula": "BaO",
         "os": "+2",
         "nature": "Basic"
-      }
-    ],
-    "note": "BaO2 is used in laboratory preparation of H2O2.",
-    "peroxides": [
+      },
       {
         "formula": "BaO2",
         "os": "+2",
-        "nature": "Basic (Peroxide)",
-        "status": "unverified"
+        "nature": "Basic (Peroxide)"
       }
     ],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "BaO2 is used in laboratory preparation of H2O2."
   },
   "57": {
     "symbol": "La",
@@ -1253,11 +1013,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Most basic lanthanoid sesquioxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Most basic lanthanoid sesquioxide."
   },
   "58": {
     "symbol": "Ce",
@@ -1275,11 +1031,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "CeO2 (ceria) is the most stable +4 lanthanoid oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "CeO2 (ceria) is the most stable +4 lanthanoid oxide."
   },
   "59": {
     "symbol": "Pr",
@@ -1302,11 +1054,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Pr6O11 is the standard air-stable commercial oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Pr6O11 is the standard air-stable commercial oxide."
   },
   "60": {
     "symbol": "Nd",
@@ -1319,11 +1067,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Characteristic +3 lanthanoid oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Characteristic +3 lanthanoid oxide."
   },
   "61": {
     "symbol": "Pm",
@@ -1336,11 +1080,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Radioactive lanthanoid; forms standard +3 sesquioxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Radioactive lanthanoid; forms standard +3 sesquioxide."
   },
   "62": {
     "symbol": "Sm",
@@ -1358,11 +1098,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Sm2O3 is the stable ambient oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Sm2O3 is the stable ambient oxide."
   },
   "63": {
     "symbol": "Eu",
@@ -1385,11 +1121,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Eu2+ is stabilized by half-filled 4f7 configuration.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Eu2+ is stabilized by half-filled 4f7 configuration."
   },
   "64": {
     "symbol": "Gd",
@@ -1402,11 +1134,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Strictly +3 due to half-filled 4f7 core.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Strictly +3 due to half-filled 4f7 core."
   },
   "65": {
     "symbol": "Tb",
@@ -1429,11 +1157,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Tb4O7 is the standard mixed-valence oxide obtained on ignition.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Tb4O7 is the standard mixed-valence oxide obtained on ignition."
   },
   "66": {
     "symbol": "Dy",
@@ -1446,11 +1170,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Characteristic +3 lanthanoid oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Characteristic +3 lanthanoid oxide."
   },
   "67": {
     "symbol": "Ho",
@@ -1463,11 +1183,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Characteristic +3 lanthanoid oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Characteristic +3 lanthanoid oxide."
   },
   "68": {
     "symbol": "Er",
@@ -1480,11 +1196,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Characteristic +3 lanthanoid oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Characteristic +3 lanthanoid oxide."
   },
   "69": {
     "symbol": "Tm",
@@ -1497,11 +1209,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Characteristic +3 lanthanoid oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Characteristic +3 lanthanoid oxide."
   },
   "70": {
     "symbol": "Yb",
@@ -1519,11 +1227,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Yb2+ has a full 4f14 shell, though Yb2O3 is the air-stable oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Yb2+ has a full 4f14 shell, though Yb2O3 is the air-stable oxide."
   },
   "71": {
     "symbol": "Lu",
@@ -1536,11 +1240,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Least basic of the lanthanoid sesquioxides due to lanthanoid contraction.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Least basic of the lanthanoid sesquioxides due to lanthanoid contraction."
   },
   "72": {
     "symbol": "Hf",
@@ -1553,28 +1253,20 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "Very similar in size and chemistry to ZrO2 due to lanthanoid contraction.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Very similar in size and chemistry to ZrO2 due to lanthanoid contraction."
   },
   "73": {
     "symbol": "Ta",
     "name": "Tantalum",
-    "summary": "Acidic",
+    "summary": "Amphoteric",
     "oxides": [
       {
         "formula": "Ta2O5",
         "os": "+5",
-        "nature": "Acidic"
+        "nature": "Amphoteric"
       }
     ],
-    "note": "Weakly acidic refractory oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Ta2O5 is a refractory amphoteric oxide (predominantly weakly acidic)."
   },
   "74": {
     "symbol": "W",
@@ -1592,11 +1284,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "WO3 is yellow and acidic, forming tungstates with bases.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "WO3 is yellow and acidic, forming tungstates with bases."
   },
   "75": {
     "symbol": "Re",
@@ -1619,11 +1307,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "Re2O7 is much more thermally stable than Mn2O7.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Re2O7 is much more thermally stable than Mn2O7."
   },
   "76": {
     "symbol": "Os",
@@ -1641,11 +1325,7 @@
         "nature": "Acidic"
       }
     ],
-    "note": "OsO4 is a volatile, toxic crystalline solid (maximum group OS +8).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "OsO4 is a volatile, toxic crystalline solid (maximum group OS +8)."
   },
   "77": {
     "symbol": "Ir",
@@ -1663,11 +1343,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "IrO2 is a stable conducting rutile-type oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "IrO2 is a stable conducting rutile-type oxide."
   },
   "78": {
     "symbol": "Pt",
@@ -1685,11 +1361,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "PtO2 (Adams' catalyst precursor) is the most stable platinum oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "PtO2 (Adams' catalyst precursor) is the most stable platinum oxide."
   },
   "79": {
     "symbol": "Au",
@@ -1702,11 +1374,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "Only well-characterized binary gold oxide; decomposes to Au and O2 above ~160 C.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Only well-characterized binary gold oxide; decomposes to Au and O2 above ~160 °C."
   },
   "80": {
     "symbol": "Hg",
@@ -1714,16 +1382,17 @@
     "summary": "Basic",
     "oxides": [
       {
+        "formula": "Hg2O",
+        "os": "+1",
+        "nature": "Basic"
+      },
+      {
         "formula": "HgO",
         "os": "+2",
         "nature": "Basic"
       }
     ],
-    "note": "Hg2O disproportionates into Hg and HgO; HgO decomposes on heating.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Hg2O (+1) is unstable and disproportionates into Hg and HgO (+2); HgO decomposes on heating."
   },
   "81": {
     "symbol": "Tl",
@@ -1741,11 +1410,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Tl2O is strongly basic (resembling alkali oxides) due to the inert pair effect.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Tl2O is strongly basic (resembling alkali oxides) due to the inert pair effect."
   },
   "82": {
     "symbol": "Pb",
@@ -1768,11 +1433,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "PbO (+2) is more thermally stable than PbO2 (+4) due to the inert pair effect; Pb3O4 is red lead.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "PbO (+2) is more thermally stable than PbO2 (+4) due to the inert pair effect; Pb3O4 is red lead."
   },
   "83": {
     "symbol": "Bi",
@@ -1790,16 +1451,12 @@
         "nature": "Acidic"
       }
     ],
-    "note": "NCERT Group 15 highlights Bi2O3 as distinctly basic; Bi2O5 is unstable.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "NCERT Group 15 highlights Bi2O3 as distinctly basic; Bi2O5 is unstable."
   },
   "84": {
     "symbol": "Po",
     "name": "Polonium",
-    "summary": "Amphoteric",
+    "summary": "Basic (+2) to Amphoteric (+4)",
     "oxides": [
       {
         "formula": "PoO",
@@ -1812,44 +1469,28 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "PoO2 is the most stable polonium oxide, predominantly basic/amphoteric.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "PoO2 is the most stable polonium oxide, predominantly basic/amphoteric."
   },
   "85": {
     "symbol": "At",
     "name": "Astatine",
     "summary": "N/A",
     "oxides": [],
-    "note": "Extremely radioactive; no well-characterized bulk binary oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Extremely radioactive; no well-characterized bulk binary oxide isolated."
   },
   "86": {
     "symbol": "Rn",
     "name": "Radon",
     "summary": "N/A",
     "oxides": [],
-    "note": "Radioactive noble gas; only trace uncharacterized oxide claims exist.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Radioactive noble gas; only trace uncharacterized oxide claims exist."
   },
   "87": {
     "symbol": "Fr",
     "name": "Francium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Extremely short-lived radioactive alkali metal; predicted basic Fr2O.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Extremely short-lived radioactive alkali metal; predicted basic Fr2O."
   },
   "88": {
     "symbol": "Ra",
@@ -1862,11 +1503,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Strongly basic alkaline earth oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Strongly basic alkaline earth oxide."
   },
   "89": {
     "symbol": "Ac",
@@ -1879,11 +1516,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Strongly basic actinoid oxide, analogous to La2O3.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Strongly basic actinoid oxide, analogous to La2O3."
   },
   "90": {
     "symbol": "Th",
@@ -1896,11 +1529,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Thoria (ThO2) has the highest melting point of any binary oxide (~3390 C).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Thoria (ThO2) has the highest melting point of any binary oxide (~3390 °C)."
   },
   "91": {
     "symbol": "Pa",
@@ -1918,11 +1547,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "Pa2O5 is the white air-stable oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Pa2O5 is the white air-stable oxide."
   },
   "92": {
     "symbol": "U",
@@ -1945,11 +1570,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "U3O8 is the most kinetically stable oxide in air; UO2 is used in nuclear fuel.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "U3O8 is the most kinetically stable oxide in air; UO2 is used in nuclear fuel."
   },
   "93": {
     "symbol": "Np",
@@ -1967,11 +1588,7 @@
         "nature": "Amphoteric"
       }
     ],
-    "note": "NpO2 is the most thermally stable neptunium oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "NpO2 is the most thermally stable neptunium oxide."
   },
   "94": {
     "symbol": "Pu",
@@ -1989,11 +1606,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "PuO2 is the standard stable plutonium oxide.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "PuO2 is the standard stable plutonium oxide."
   },
   "95": {
     "symbol": "Am",
@@ -2011,11 +1624,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "From Am onward, the +3 state becomes increasingly dominant like lanthanoids.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "From Am onward, the +3 state becomes increasingly dominant like lanthanoids."
   },
   "96": {
     "symbol": "Cm",
@@ -2033,11 +1642,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Cm2O3 is favored due to the half-filled 5f7 configuration of Cm3+.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Cm2O3 is favored due to the half-filled 5f7 configuration of Cm3+."
   },
   "97": {
     "symbol": "Bk",
@@ -2055,11 +1660,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "BkO2 forms upon ignition in air (analogous to Tb).",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "BkO2 forms upon ignition in air (analogous to Tb)."
   },
   "98": {
     "symbol": "Cf",
@@ -2077,11 +1678,7 @@
         "nature": "Basic"
       }
     ],
-    "note": "Cf2O3 is the standard ambient oxide; CfO2 requires high oxygen pressure.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Cf2O3 is the standard ambient oxide; CfO2 requires high oxygen pressure."
   },
   "99": {
     "symbol": "Es",
@@ -2094,219 +1691,139 @@
         "nature": "Basic"
       }
     ],
-    "note": "Heaviest element whose bulk oxide (Es2O3) has been characterized by diffraction.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Heaviest element whose bulk oxide (Es2O3) has been characterized by diffraction."
   },
   "100": {
     "symbol": "Fm",
     "name": "Fermium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Synthetic short-lived actinoid; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Synthetic short-lived actinoid; no bulk oxide isolated."
   },
   "101": {
     "symbol": "Md",
     "name": "Mendelevium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Synthetic short-lived actinoid; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Synthetic short-lived actinoid; no bulk oxide isolated."
   },
   "102": {
     "symbol": "No",
     "name": "Nobelium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Synthetic short-lived actinoid; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Synthetic short-lived actinoid; no bulk oxide isolated."
   },
   "103": {
     "symbol": "Lr",
     "name": "Lawrencium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Synthetic short-lived actinoid; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Synthetic short-lived actinoid; no bulk oxide isolated."
   },
   "104": {
     "symbol": "Rf",
     "name": "Rutherfordium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy transactinide; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy transactinide; no bulk oxide isolated."
   },
   "105": {
     "symbol": "Db",
     "name": "Dubnium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy transactinide; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy transactinide; no bulk oxide isolated."
   },
   "106": {
     "symbol": "Sg",
     "name": "Seaborgium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy transactinide; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy transactinide; no bulk oxide isolated."
   },
   "107": {
     "symbol": "Bh",
     "name": "Bohrium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy transactinide; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy transactinide; no bulk oxide isolated."
   },
   "108": {
     "symbol": "Hs",
     "name": "Hassium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy transactinide; volatile HsO4 observed only in single-atom gas-phase experiments.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy transactinide; volatile HsO4 observed only in single-atom gas-phase experiments."
   },
   "109": {
     "symbol": "Mt",
     "name": "Meitnerium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy transactinide; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy transactinide; no bulk oxide isolated."
   },
   "110": {
     "symbol": "Ds",
     "name": "Darmstadtium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy transactinide; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy transactinide; no bulk oxide isolated."
   },
   "111": {
     "symbol": "Rg",
     "name": "Roentgenium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy transactinide; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy transactinide; no bulk oxide isolated."
   },
   "112": {
     "symbol": "Cn",
     "name": "Copernicium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy transactinide; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy transactinide; no bulk oxide isolated."
   },
   "113": {
     "symbol": "Nh",
     "name": "Nihonium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy post-transition element; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy post-transition element; no bulk oxide isolated."
   },
   "114": {
     "symbol": "Fl",
     "name": "Flerovium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy post-transition element; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy post-transition element; no bulk oxide isolated."
   },
   "115": {
     "symbol": "Mc",
     "name": "Moscovium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy pnictogen; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy pnictogen; no bulk oxide isolated."
   },
   "116": {
     "symbol": "Lv",
     "name": "Livermorium",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy chalcogen; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy chalcogen; no bulk oxide isolated."
   },
   "117": {
     "symbol": "Ts",
     "name": "Tennessine",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy halogen; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy halogen; no bulk oxide isolated."
   },
   "118": {
     "symbol": "Og",
     "name": "Oganesson",
     "summary": "N/A",
     "oxides": [],
-    "note": "Superheavy noble gas; no bulk oxide isolated.",
-    "peroxides": [],
-    "superoxides": [],
-    "oxygen_fluorides": [],
-    "classification_status": "unverified"
+    "note": "Superheavy noble gas; no bulk oxide isolated."
   }
 }
