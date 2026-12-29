@@ -1,8 +1,9 @@
 {
   "metadata": {
     "title": "Periodic Trends — JEE Advanced & NCERT",
+    "version": 2,
     "scope": "Definitions, causes, standard orders, exceptions and exam traps",
-    "note": "Dataset provenance limitation: trend statements are educational summaries and are not a datum-level reference registry. Treat numerical values in linked element datasets according to their individual data_status fields."
+    "note": "Electron-gain enthalpy is negative for exothermic addition; electron affinity is often quoted as the positive energy released. Radius orders depend on the radius convention. Unknown superheavy-element measurements remain null. Successive ionisation exceptions must be analysed from the configuration of X⁺, X²⁺, etc., immediately before each removal. Additional cautions: compare radii only under a consistent radius convention and coordination; transition-metal trends can be irregular; second electron addition to an anion is generally endothermic. 3d metallic-radius and first-ionisation sequences are irregular; tabulated radii depend on convention. Periodic oxide acidity is a broad trend, not an absolute rule for every oxide."
   },
   "categories": [
     {
@@ -157,6 +158,22 @@
           "order": "IE₁: Li < B < Be < C < O < N < F < Ne",
           "explanation": "IE₁ generally rises across a period as Zeff increases. Be (2s²) exceeds B (2s²2p¹) because a 2p electron is higher in energy and less penetrating; N (2p³) exceeds O (2p⁴) because O contains a paired p electron with additional repulsion.",
           "exam_trap": "The analogous Period 3 reversals are Mg > Al and P > S."
+        },
+        {
+          "title": "Complete Period 2 second ionisation enthalpy (IE₂) sequence",
+          "elements": [
+            "Be",
+            "C",
+            "B",
+            "N",
+            "F",
+            "O",
+            "Ne",
+            "Li"
+          ],
+          "order": "IE₂: Be < C < B < N < F < O < Ne < Li (kJ mol⁻¹: Be 1757 < C 2353 < B 2427 < N 2856 < F 3374 < O 3388 < Ne 3952 < Li 7298)",
+          "explanation": "IE₂ corresponds to removing an electron from the singly charged cations X⁺(g). Shifting the Period 2 configurations by one electron produces two subshell reversals: B⁺ (2s²) > C⁺ (2s²2p¹) due to filled 2s² penetration, and O⁺ (2p³) > F⁺ (2p⁴) due to half-filled 2p³ stability. Meanwhile, Li⁺ has the closed 1s² noble-gas core, giving by far the largest IE₂ in Period 2.",
+          "exam_trap": "Never apply the neutral-atom IE₁ order to IE₂. Always write the X⁺ configurations first, and remember Li⁺ jumps to the top (7298 kJ mol⁻¹)."
         },
         {
           "title": "Be > B and Mg > Al",
@@ -409,7 +426,7 @@
           "exam_trap": "Do not conclude that O²⁻ cannot exist because its second electron-gain step is endothermic. Consider the full Born–Haber cycle and lattice enthalpy."
         },
         {
-          "title": "Group 15: P has more negative electron-gain enthalpy than N",
+          "title": "Group 15: NCERT ΔegH values and non-monotonic trend",
           "elements": [
             "N",
             "P",
@@ -417,9 +434,9 @@
             "Sb",
             "Bi"
           ],
-          "order": "ΔegH(P) is more negative than ΔegH(N); nitrogen is unusually unfavourable.",
-          "explanation": "Nitrogen has the compact 2p³ half-filled configuration. An incoming electron must pair in a 2p orbital, causing appreciable repulsion in the small 2p shell. Phosphorus has a larger 3p shell, where the incoming electron experiences less crowding. Electron addition to P is therefore more exothermic (its electron-gain enthalpy is more negative) than electron addition to N.",
-          "exam_trap": "Do not say nitrogen has the more negative value because it is smaller. The compact 2p shell makes electron addition unusually unfavourable."
+          "order": "More negative ΔegH (NCERT Class 12 Table 7.1): Sb (−103) > Bi (−91) > As (−78) > P (−74) > N (+31 kJ mol⁻¹)",
+          "explanation": "Nitrogen has an endothermic electron-gain enthalpy (+31 kJ mol⁻¹) due to its compact, half-filled 2p³ subshell. Down the rest of Group 15, electron-gain enthalpy becomes more exothermic from P (−74 kJ mol⁻¹) through As (−78 kJ mol⁻¹) to Sb (−103 kJ mol⁻¹) as p-orbital crowding decreases, before becoming slightly less negative at Bi (−91 kJ mol⁻¹) due to larger atomic radius and screening.",
+          "exam_trap": "Unlike Groups 16 and 17, Group 15 does not become monotonically less negative from P to Bi in NCERT tables. Know both that ΔegH(P) is far more negative than ΔegH(N) and that Sb (−103 kJ mol⁻¹) is the most negative in NCERT Group 15."
         }
       ]
     },
@@ -689,6 +706,23 @@
           "order": "Na₂O (strongly basic) → MgO (basic) → Al₂O₃ (amphoteric) → SiO₂ (acidic) → P₄O₁₀, SO₃, Cl₂O₇ (acidic)",
           "explanation": "Across Period 3, metallic character decreases and non-metallic character increases. The oxides change from predominantly ionic/basic on the left to covalent/acidic on the right. Al₂O₃ is amphoteric: it reacts with both acids and bases. SiO₂ and the higher non-metal oxides are acidic; for example, Cl₂O₇ forms perchloric acid with water. Neutral oxides such as CO, NO and N₂O are important exceptions to a simplistic 'all non-metal oxides are acidic' rule.",
           "exam_trap": "Do not classify every oxide solely by the element's position. Oxidation state matters: transition-metal and p-block elements can form oxides of different acid–base character. Also remember neutral oxides CO, NO and N₂O."
+        },
+        {
+          "title": "High-yield JEE amphoteric oxides and oxidation-state dependence",
+          "elements": [
+            "Be",
+            "Al",
+            "Ga",
+            "Zn",
+            "Sn",
+            "Pb",
+            "Cr",
+            "V",
+            "Mn"
+          ],
+          "order": "Common amphoteric oxides: BeO, Al₂O₃, Ga₂O₃, ZnO, SnO, SnO₂, PbO, PbO₂, Cr₂O₃, V₂O₅, MnO₂; within one metal: CrO (basic) < Cr₂O₃ (amphoteric) < CrO₃ (acidic)",
+          "explanation": "Elements near the metal–non-metal borderline (Be, Al, Ga, Zn, Sn, Pb) and transition metals in intermediate oxidation states (such as Cr(+3) in Cr₂O₃, V(+5) in V₂O₅, and Mn(+4) in MnO₂) form amphoteric oxides that dissolve in both strong acids and strong alkalis (e.g., ZnO + 2OH⁻ + H₂O → [Zn(OH)₄]²⁻). For a single transition metal, oxide acidity increases with oxidation state: MnO (basic) → MnO₂ (amphoteric) → Mn₂O₇ (strongly acidic).",
+          "exam_trap": "JEE frequently tests lists of amphoteric oxides: BeO, Al₂O₃, ZnO, PbO, SnO, Cr₂O₃ and V₂O₅ are amphoteric, whereas MgO, CaO and CrO are purely basic and CO, NO, N₂O are neutral."
         }
       ]
     }
