@@ -10222,7 +10222,9 @@
     ],
     "common_oxidation_states": [
       "+4"
-    ]
+    ],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 105,
@@ -10367,7 +10369,9 @@
     ],
     "common_oxidation_states": [
       "+5"
-    ]
+    ],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 106,
@@ -10513,7 +10517,9 @@
     ],
     "common_oxidation_states": [
       "+6"
-    ]
+    ],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 107,
@@ -10660,7 +10666,9 @@
     ],
     "common_oxidation_states": [
       "+7"
-    ]
+    ],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 108,
@@ -10808,7 +10816,9 @@
     ],
     "common_oxidation_states": [
       "+8"
-    ]
+    ],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 109,
@@ -10951,7 +10961,9 @@
       19258954.7178
     ],
     "all_experimental_oxidation_states": [],
-    "common_oxidation_states": []
+    "common_oxidation_states": [],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 110,
@@ -11098,7 +11110,9 @@
       19721022.9733
     ],
     "all_experimental_oxidation_states": [],
-    "common_oxidation_states": []
+    "common_oxidation_states": [],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 111,
@@ -11134,7 +11148,9 @@
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
     "all_experimental_oxidation_states": [],
-    "common_oxidation_states": []
+    "common_oxidation_states": [],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 112,
@@ -11167,7 +11183,9 @@
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
     "all_experimental_oxidation_states": [],
-    "common_oxidation_states": []
+    "common_oxidation_states": [],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 113,
@@ -11200,7 +11218,9 @@
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
     "all_experimental_oxidation_states": [],
-    "common_oxidation_states": []
+    "common_oxidation_states": [],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 114,
@@ -11233,7 +11253,9 @@
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
     "all_experimental_oxidation_states": [],
-    "common_oxidation_states": []
+    "common_oxidation_states": [],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 115,
@@ -11266,7 +11288,9 @@
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
     "all_experimental_oxidation_states": [],
-    "common_oxidation_states": []
+    "common_oxidation_states": [],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 116,
@@ -11299,7 +11323,9 @@
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
     "all_experimental_oxidation_states": [],
-    "common_oxidation_states": []
+    "common_oxidation_states": [],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 117,
@@ -11332,7 +11358,9 @@
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
     "all_experimental_oxidation_states": [],
-    "common_oxidation_states": []
+    "common_oxidation_states": [],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   },
   {
     "atomic_number": 118,
@@ -11365,6 +11393,8 @@
     "van_der_waals_radius_pm": null,
     "ionization_energies_kj_mol": [],
     "all_experimental_oxidation_states": [],
-    "common_oxidation_states": []
+    "common_oxidation_states": [],
+    "atomic_radius_status": "predicted",
+    "covalent_radius_status": "predicted"
   }
 ]
