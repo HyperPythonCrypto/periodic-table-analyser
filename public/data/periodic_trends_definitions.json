@@ -5,7 +5,7 @@
     "schema_version": "1.0.0",
     "batch_range": "1-50",
     "total_planned": 50,
-    "description": "Scientifically verified chemistry definitions for periodic trends, covering CBSE, JEE Main, and JEE Advanced curricula.",
+    "description": "Definitions are curriculum-oriented explanatory content. The description is not a claim that every statement has undergone independent primary-literature review.",
     "curriculum": [
       "CBSE",
       "JEE Main",
