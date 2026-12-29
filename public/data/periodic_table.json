@@ -33,7 +33,12 @@
     "van_der_waals_radius_pm": 120,
     "ionization_energies_kj_mol": [
       1312.0495
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 2,
@@ -67,7 +72,12 @@
     "ionization_energies_kj_mol": [
       2372.3224,
       5250.5162
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 3,
@@ -104,7 +114,12 @@
       520.2214,
       7298.1599,
       11815.0495
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 4,
@@ -143,7 +158,12 @@
       1757.1089,
       14848.7265,
       21006.6499
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 5,
@@ -184,7 +204,12 @@
       3659.7456,
       25025.8231,
       32826.8208
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 6,
@@ -232,7 +257,12 @@
       37830.9879,
       47277.1574
     ],
-    "sublimation_point_k": 3915
+    "sublimation_point_k": 3915,
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 7,
@@ -280,7 +310,12 @@
       9444.9588,
       53266.4074,
       64360.1681
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 8,
@@ -325,7 +360,12 @@
       13326.4479,
       71334.2082,
       84078.2749
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 9,
@@ -368,7 +408,12 @@
       17867.8099,
       92037.1943,
       106434.6613
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 10,
@@ -410,7 +455,12 @@
       23069.3535,
       115377.9513,
       131432.2476
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 11,
@@ -456,7 +506,12 @@
       28931.7057,
       141360.5829,
       159075.5875
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 12,
@@ -503,7 +558,12 @@
       35457.2982,
       169988.3309,
       189368.2772
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 13,
@@ -552,7 +612,12 @@
       42646.9992,
       201266.1769,
       222315.7478
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 14,
@@ -607,7 +672,12 @@
       50501.8701,
       235198.2465,
       257922.4631
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 15,
@@ -663,7 +733,12 @@
       59024.0336,
       271790.3695,
       296194.7389
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 16,
@@ -720,7 +795,12 @@
       68214.5509,
       311047.539,
       337137.9396
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 17,
@@ -778,7 +858,12 @@
       78075.7378,
       352976.503,
       380759.274
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 18,
@@ -828,7 +913,12 @@
       88609.7169,
       397583.788,
       427065.6994
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 19,
@@ -882,7 +972,12 @@
       99818.1285,
       444875.2582,
       476063.4327
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 20,
@@ -937,7 +1032,12 @@
       111703.5776,
       494859.5289,
       527761.6042
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 21,
@@ -994,7 +1094,12 @@
       124268.9589,
       547544.9586,
       582168.9931
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 22,
@@ -1053,7 +1158,12 @@
       137516.395,
       602939.021,
       639293.5006
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 23,
@@ -1115,7 +1225,12 @@
       151448.7805,
       661051.0366,
       699144.8968
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 24,
@@ -1183,7 +1298,12 @@
       166068.9134,
       721889.9785,
       761732.6789
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 25,
@@ -1251,7 +1371,12 @@
       181380.1707,
       785466.4795,
       827067.8653
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 26,
@@ -1318,7 +1443,12 @@
       197385.7366,
       851790.4968,
       895160.8659
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 27,
@@ -1384,7 +1514,12 @@
       214088.9878,
       920873.5411,
       966023.6593
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 28,
@@ -1450,7 +1585,12 @@
       231493.3015,
       992726.4671,
       1039667.546
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 29,
@@ -1519,7 +1659,12 @@
       249603.1159,
       1067362.3194,
       1116106.0145
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 30,
@@ -1584,7 +1729,12 @@
       268421.808,
       1144792.6861,
       1195351.251
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 31,
@@ -1651,7 +1801,12 @@
       287953.3338,
       1225031.6251,
       1277417.8344
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 32,
@@ -1721,7 +1876,12 @@
       308202.421,
       1308092.3451,
       1362319.4077
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 33,
@@ -1792,7 +1952,12 @@
       1393989.1935,
       1450070.8297
     ],
-    "sublimation_point_k": 887
+    "sublimation_point_k": 887,
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 34,
@@ -1864,7 +2029,12 @@
       350871.4189,
       1482737.666,
       1540688.1555
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 35,
@@ -1938,7 +2108,12 @@
       373300.3992,
       1574352.515,
       1634186.514
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 36,
@@ -2008,7 +2183,12 @@
       396466.238,
       1668851.2141,
       1730584.1216
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 37,
@@ -2080,7 +2260,12 @@
       420373.5665,
       1766249.4905,
       1829897.2362
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 38,
@@ -2153,7 +2338,12 @@
       445028.6564,
       1866565.6762,
       1932144.5662
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 39,
@@ -2228,13 +2418,18 @@
       470436.5249,
       1969817.4282,
       2037344.5211
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 40,
     "symbol": "Zr",
     "name": "Zirconium",
-    "atomic_mass": 91.2242,
+    "atomic_mass": 91.222,
     "group": 4,
     "period": 5,
     "block": "d",
@@ -2305,7 +2500,12 @@
       496603.7329,
       2076023.8505,
       2145516.5426
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "evaluated",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 41,
@@ -2387,7 +2587,12 @@
       523535.7801,
       2185204.2402,
       2256680.9602
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 42,
@@ -2473,7 +2678,12 @@
       551239.4206,
       2297378.7627,
       2370858.1322
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 43,
@@ -2558,7 +2768,12 @@
       579721.6011,
       2412570.478,
       2488071.7942
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "evaluated",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 44,
@@ -2647,7 +2862,12 @@
       608988.4969,
       2530799.4552,
       2608342.4009
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 45,
@@ -2735,7 +2955,12 @@
       639047.6338,
       2652090.2978,
       2731695.714
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 46,
@@ -2819,7 +3044,12 @@
       669907.02,
       2776465.0046,
       2858153.9251
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 47,
@@ -2906,7 +3136,12 @@
       701573.6025,
       2903949.3372,
       2987743.5677
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 48,
@@ -2989,7 +3224,12 @@
       734055.5825,
       3034566.9345,
       3120488.763
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 49,
@@ -3074,7 +3314,12 @@
       767361.3543,
       3168346.0666,
       3256418.9391
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 50,
@@ -3160,7 +3405,12 @@
       801498.8297,
       3305312.3023,
       3395560.1471
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 51,
@@ -3247,7 +3497,12 @@
       836477.6571,
       3445494.1046,
       3537941.815
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 52,
@@ -3337,7 +3592,12 @@
       872307.4852,
       3588918.5859,
       3683591.9235
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 53,
@@ -3429,7 +3689,12 @@
       908997.9624,
       3735622.6037,
       3832546.8476
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 54,
@@ -3520,7 +3785,12 @@
       946556.8077,
       3885631.2441,
       3984833.7961
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 55,
@@ -3610,7 +3880,12 @@
       984997.5288,
       4038980.2067,
       4140488.9512
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 56,
@@ -3700,7 +3975,12 @@
       1024328.8096,
       4195700.3668,
       4299543.9598
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 57,
@@ -3795,7 +4075,12 @@
       1064561.2634,
       4355830.3186,
       4462038.4776
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 58,
@@ -3892,7 +4177,12 @@
       1105707.4333,
       4519402.867,
       4628004.8271
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 59,
@@ -3987,7 +4277,12 @@
       1147778.8975,
       4686457.571,
       4797486.1372
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 60,
@@ -4082,7 +4377,12 @@
       1190789.164,
       4857032.0599,
       4970517.1427
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 61,
@@ -4177,7 +4477,12 @@
       1234747.8813,
       5031159.1388,
       5147136.4377
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 62,
@@ -4274,7 +4579,12 @@
       1279670.4871,
       5208868.7181,
       5327370.0733
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 63,
@@ -4372,13 +4682,18 @@
       1325571.4542,
       5390242.8102,
       5511303.9213
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 64,
     "symbol": "Gd",
     "name": "Gadolinium",
-    "atomic_mass": 157.253,
+    "atomic_mass": 157.249,
     "group": 3,
     "period": 6,
     "block": "f",
@@ -4475,7 +4790,12 @@
       1372462.3607,
       5575299.7475,
       5698958.2437
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "evaluated",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 65,
@@ -4576,7 +4896,12 @@
       1420362.5038,
       5764141.8044,
       5890439.1745
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 66,
@@ -4677,7 +5002,12 @@
       1469284.4266,
       5956678.2847,
       6085641.5444
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 67,
@@ -4778,7 +5108,12 @@
       1519235.8479,
       6153103.1238,
       6284777.6214
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 68,
@@ -4880,7 +5215,12 @@
       1570256.3267,
       6353389.3059,
       6487816.53
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 69,
@@ -4984,7 +5324,12 @@
       1622337.1793,
       6557649.7189,
       6694871.1582
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 70,
@@ -5089,13 +5434,18 @@
       1675510.2458,
       6765844.8037,
       6905901.9469
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 71,
     "symbol": "Lu",
     "name": "Lutetium",
-    "atomic_mass": 174.96681,
+    "atomic_mass": 174.96669,
     "group": 3,
     "period": 6,
     "block": "d",
@@ -5194,7 +5544,12 @@
       1729793.8585,
       6978096.1318,
       7121037.2217
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "evaluated",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 72,
@@ -5302,7 +5657,12 @@
       1785202.4902,
       7194516.5912,
       7340382.1514
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 73,
@@ -5413,7 +5773,12 @@
       1841761.227,
       7415090.7441,
       7563931.912
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 74,
@@ -5528,7 +5893,12 @@
       1899481.6473,
       7639895.7788,
       7791760.797
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 75,
@@ -5645,7 +6015,12 @@
       1958401.3802,
       7869013.7079,
       8023952.7487
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 76,
@@ -5763,7 +6138,12 @@
       2018531.0391,
       8102469.6175,
       8260535.748
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 77,
@@ -5883,7 +6263,12 @@
       2079895.7104,
       8340427.5327,
       8501669.9603
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 78,
@@ -6001,7 +6386,12 @@
       2142524.3395,
       8582862.3673,
       8747344.7723
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 79,
@@ -6121,7 +6511,12 @@
       2206436.2235,
       8829932.3572,
       8997702.9824
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 80,
@@ -6237,7 +6632,12 @@
       2271660.308,
       9081652.9402,
       9252768.7119
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 81,
@@ -6353,7 +6753,12 @@
       2338235.1871,
       9338159.1956,
       9512693.4426
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 82,
@@ -6471,7 +6876,12 @@
       2406170.5095,
       9599499.3662,
       9777505.1554
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 83,
@@ -6590,7 +7000,12 @@
       2475514.5177,
       9865798.8829,
       10047345.6838
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 84,
@@ -6711,7 +7126,12 @@
       2546286.5088,
       10137163.8795,
       10322328.8803
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 85,
@@ -6834,7 +7254,12 @@
       2618515.4284,
       10413661.8957,
       10602502.9877
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 86,
@@ -6954,7 +7379,12 @@
       2692239.8707,
       10695042.0698,
       10887617.1442
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 87,
@@ -7075,7 +7505,12 @@
       2767527.3753,
       10982143.824,
       11178549.3661
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 88,
@@ -7197,7 +7632,12 @@
       2844368.2938,
       11274648.7569,
       11474952.3064
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 89,
@@ -7324,7 +7764,12 @@
       2922839.8144,
       11573000.7009,
       11777298.7431
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 90,
@@ -7453,7 +7898,12 @@
       3002893.6945,
       11876476.016,
       12084816.7936
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 91,
@@ -7584,7 +8034,12 @@
       3084790.4444,
       12186560.5764,
       12399040.5747
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 92,
@@ -7717,7 +8172,12 @@
       3168240.6082,
       12501594.8343,
       12718329.8358
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 93,
@@ -7851,7 +8311,12 @@
       3253697.6668,
       12823961.9774,
       13045009.8733
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 94,
@@ -7984,7 +8449,12 @@
       3340881.8129,
       13151442.8431,
       13376745.7422
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 95,
@@ -8117,7 +8587,12 @@
       3429995.6657,
       13485706.6277,
       13715727.6595
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 96,
@@ -8251,7 +8726,12 @@
       3521039.2251,
       13827409.4314,
       14061781.9517
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 97,
@@ -8383,7 +8863,12 @@
       3614108.9764,
       14175335.5391,
       14414715.6481
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 98,
@@ -8517,7 +9002,12 @@
       3709233.8654,
       14530015.6199,
       14774219.9955
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 99,
@@ -8651,7 +9141,12 @@
       3806481.4316,
       14891932.1007,
       15141153.7136
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 100,
@@ -8786,7 +9281,12 @@
       3905938.5119,
       15261181.4668,
       15515613.2876
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 101,
@@ -8922,7 +9422,12 @@
       4008772.5789,
       15636991.8354,
       15897309.2614
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 102,
@@ -9059,7 +9564,12 @@
       4113362.6789,
       16021389.3985,
       16287110.0032
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 103,
@@ -9199,7 +9709,12 @@
       4222101.6482,
       16413698.7589,
       16685015.5128
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "evaluated",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 104,
@@ -9337,6 +9852,117 @@
       null,
       16814016.4019,
       17091604.7024
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    },
+    "ionization_energy_status_by_stage": [
+      "theoretical",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified",
+      "unverified"
     ]
   },
   {
@@ -9476,7 +10102,12 @@
       null,
       17223114.2101,
       17506781.0865
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 106,
@@ -9616,7 +10247,12 @@
       null,
       17640702.7275,
       17930351.6945
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 107,
@@ -9757,7 +10393,12 @@
       null,
       18067843.2928,
       18363956.7771
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 108,
@@ -9899,7 +10540,12 @@
       null,
       18504342.9353,
       18806052.5688
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 109,
@@ -10040,7 +10686,12 @@
       null,
       18948947.3457,
       19258954.7178
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 110,
@@ -10185,7 +10836,12 @@
       null,
       19404358.1133,
       19721022.9733
-    ]
+    ],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 111,
@@ -10219,7 +10875,12 @@
     "covalent_radius_pm": 121,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
-    "ionization_energies_kj_mol": []
+    "ionization_energies_kj_mol": [],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 112,
@@ -10250,7 +10911,12 @@
     "covalent_radius_pm": 122,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
-    "ionization_energies_kj_mol": []
+    "ionization_energies_kj_mol": [],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 113,
@@ -10281,7 +10947,12 @@
     "covalent_radius_pm": 136,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
-    "ionization_energies_kj_mol": []
+    "ionization_energies_kj_mol": [],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 114,
@@ -10312,7 +10983,12 @@
     "covalent_radius_pm": 143,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
-    "ionization_energies_kj_mol": []
+    "ionization_energies_kj_mol": [],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 115,
@@ -10343,7 +11019,12 @@
     "covalent_radius_pm": 162,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
-    "ionization_energies_kj_mol": []
+    "ionization_energies_kj_mol": [],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 116,
@@ -10374,7 +11055,12 @@
     "covalent_radius_pm": 175,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
-    "ionization_energies_kj_mol": []
+    "ionization_energies_kj_mol": [],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 117,
@@ -10405,7 +11091,12 @@
     "covalent_radius_pm": 165,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
-    "ionization_energies_kj_mol": []
+    "ionization_energies_kj_mol": [],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   },
   {
     "atomic_number": 118,
@@ -10436,6 +11127,11 @@
     "covalent_radius_pm": 157,
     "metallic_radius_pm": null,
     "van_der_waals_radius_pm": null,
-    "ionization_energies_kj_mol": []
+    "ionization_energies_kj_mol": [],
+    "data_status": {
+      "atomic_mass": "unverified",
+      "actual_electronic_configuration": "unverified",
+      "ionization_energies_kj_mol": "unverified"
+    }
   }
 ]
