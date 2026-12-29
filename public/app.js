@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s);
-const state={elements:[],trends:null,selected:null,preview:null,filter:"all",blockFilter:"all",propertyMode:"all",temperature:298.15,temperatureUnit:"K",phaseData:null,radiusType:"standard",ionizationStage:1,compare:[],trendFilter:"all",chatHistory:[]};
+const state={elements:[],trends:null,selected:null,preview:null,filter:"all",blockFilter:"all",propertyMode:"all",temperature:298.15,temperatureUnit:"K",phaseData:null,ionicDataset:null,covalencyData:null,radiusType:"standard",ionizationStage:1,compare:[],trendFilter:"all",chatHistory:[]};
 let searchSuggestionIndex=-1;
 let previewTimer=null;
 const PREVIEW_DELAY=350;
@@ -38,8 +38,8 @@ function categoryMatches(e,c){
 function trendSet(id){return new Set((state.trends?.categories.find(c=>c.id===id)?.anomalies||[]).flatMap(a=>a.elements||[]))}
 function searchMatches(e){const q=$("#element-search").value.trim().toLowerCase();return !q||[e.name,e.symbol,String(e.atomic_number)].some(x=>String(x).toLowerCase().includes(q))}
 function isFiltered(e){if(state.examFilterSymbols?.length&&!state.examFilterSymbols.includes(e.symbol))return false;if(state.blockFilter!=="all"&&e.block!==state.blockFilter)return false;const activeCategory=state.hoverCategory||state.activeCategory;if(activeCategory&&!categoryMatches(e,CATEGORIES.find(c=>c.id===activeCategory)))return false;if(!searchMatches(e))return false;switch(state.filter){case"aufbau":return !!e.has_aufbau_exception;case"ionization":return trendSet(TREND_MAP.ionization).has(e.symbol);case"electron":return trendSet(TREND_MAP.electron).has(e.symbol);case"radius":return trendSet(TREND_MAP.radius).has(e.symbol)||trendSet("contraction").has(e.symbol);case"inert":return trendSet(TREND_MAP.inert).has(e.symbol);default:return true}}
-function phase(e){const d=state.phaseData;if(!d)return"unknown";const T=state.temperature,sub=d.sublimation_points_1atm?.[e.symbol],mp=d.melting_points?.[e.symbol],bp=d.boiling_points?.[e.symbol];if(sub!=null)return T<sub?"solid":"gas";if(e.symbol==="He")return T<(bp??4.222)?"liquid":"gas";if(mp==null)return"unknown";if(T<mp)return"solid";if(bp==null)return"liquid";return T<bp?"liquid":"gas"}
-function updateTemperatureTiles(){document.querySelectorAll(".element-tile").forEach(tile=>{const e=state.elements[Number(tile.dataset.z)-1];if(!e)return;const p=phase(e);tile.classList.remove("phase-solid","phase-liquid","phase-gas","phase-unknown");tile.classList.add("phase-"+p);const value=tile.querySelector(".metric");if(value)value.textContent=p.toUpperCase();tile.title=e.name+": "+p.toUpperCase()+" at "+state.temperature+" K"});if(state.selected||state.preview)restoreElementCard()}
+function phase(e){const d=state.phaseData;if(!d)return"unknown";const T=state.temperature,sub=d.sublimation_points_1atm?.[e.symbol],mp=d.melting_points?.[e.symbol],bp=d.boiling_points?.[e.symbol];if(sub!=null)return T<sub?"solid":"gas";if(e.symbol==="He")return T<(bp??4.222)?"liquid":"gas";if(mp==null)return"unknown";if(T<mp)return"solid";if(bp==null)return"unknown";return T<bp?"liquid":"gas"}
+function updateTemperatureTiles(){document.querySelectorAll(".element-tile").forEach(tile=>{const e=state.elements[Number(tile.dataset.z)-1];if(!e)return;const p=phase(e);tile.classList.remove("phase-solid","phase-liquid","phase-gas","phase-unknown");tile.classList.add("phase-"+p);const value=tile.querySelector(".metric");if(value)value.textContent=p.toUpperCase();tile.title=e.name+": "+(p==="unknown"?"PHASE UNDETERMINED — required transition data unavailable":p.toUpperCase())+" at "+state.temperature+" K"});if(state.selected||state.preview)restoreElementCard()}
 const MODE_CYCLE=[
  {id:"all",title:"All Elements",kind:"filter",filter:"all"},
  {id:"aufbau",title:"Aufbau Exceptions",kind:"filter",filter:"aufbau"},
@@ -57,6 +57,7 @@ const MODE_CYCLE=[
  {id:"entropy-vaporization",title:"Entropy of Vaporization",kind:"metric",dataField:"entropy_vaporization_j_mol_k",unit:"J mol⁻¹ K⁻¹",digits:2},
  {id:"ionization-enthalpy",title:"Ionization Enthalpy",kind:"metric",unit:"kJ mol⁻¹",digits:0},
  {id:"atomic-mass",title:"Atomic Mass",kind:"metric",field:"standard_atomic_weight",unit:"u",digits:2},
+ {id:"covalency",title:"Maximum Covalency (NCERT)",kind:"metric",unit:"covalency",digits:0},
  {id:"aqueous-ionic-mobility",title:"Aqueous Ionic Mobility",kind:"metric",ionicField:"mobility_1e4",unit:"10⁻⁴ cm² V⁻¹ s⁻¹",digits:2},
  {id:"lattice-enthalpy",title:"Lattice Dissociation Enthalpy",kind:"metric",ionicField:"lattice_kJ_mol",unit:"kJ mol⁻¹",digits:0}
 ];
@@ -67,11 +68,11 @@ const RADIUS_LABELS={standard:"Standard",covalent:"Covalent",metallic:"Metallic"
 function radiusNumber(e,mode=state.radiusType){const raw=e?.[RADIUS_FIELDS[mode]||RADIUS_FIELDS.standard];return raw==null||raw===""||!Number.isFinite(Number(raw))?null:Number(raw)}
 function radiusTypeLabel(e,mode="standard"){if(mode!=="standard")return radiusNumber(e,mode)==null?"Unmeasured":RADIUS_LABELS[mode];const raw=String(e?.atomic_radius_type||"").trim();if(radiusNumber(e,"standard")==null||!raw||/unmeasured/i.test(raw))return "Unmeasured";const key=raw.toLowerCase();return key.includes("van der waals")?"van der Waals":key.charAt(0).toUpperCase()+key.slice(1)}
 function radiusDisplay(e,mode=state.radiusType){const n=radiusNumber(e,mode);return n==null?"N/M":fmt(n,0)+" pm"}
-function metric(e){const m=activeMode();if(m.kind!=="metric")return NaN;if(m.id==="atomic-radius"){const value=radiusNumber(e);return value==null?NaN:value}const raw=m.id==="ionization-enthalpy"?(e.ionization_energies_kj_mol?.[state.ionizationStage-1]??null):m.ionicField?(e.ionic_properties?.[m.ionicField]):m.dataField?state.phaseData?.[m.dataField]?.[e.symbol]:m.id==="melting-point"?state.phaseData?.melting_points?.[e.symbol]:m.id==="boiling-point"?state.phaseData?.boiling_points?.[e.symbol]:e[m.field];if(raw==null||raw==="")return NaN;const value=Number(raw);return Number.isFinite(value)?value:NaN}
+function metric(e){const m=activeMode();if(m.kind!=="metric")return NaN;if(m.id==="covalency"){const value=e.covalency?.ncert_max_covalency;return value==null||!Number.isFinite(Number(value))?NaN:Number(value)}if(m.id==="atomic-radius"){const value=radiusNumber(e);return value==null?NaN:value}const raw=m.id==="ionization-enthalpy"?(e.ionization_energies_kj_mol?.[state.ionizationStage-1]??null):m.ionicField?(e.ionic_properties?.[m.ionicField]):m.dataField?state.phaseData?.[m.dataField]?.[e.symbol]:m.id==="melting-point"?state.phaseData?.melting_points?.[e.symbol]:m.id==="boiling-point"?state.phaseData?.boiling_points?.[e.symbol]:e[m.field];if(raw==null||raw==="")return NaN;const value=Number(raw);return Number.isFinite(value)?value:NaN}
 function valid(v){return Number.isFinite(v)}
 function convertKelvin(k){switch(state.temperatureUnit){case"°C":return k-273.15;case"°F":return(k-273.15)*9/5+32;case"°R":return k*9/5;default:return k}}function metricDisplay(v,m){if(!valid(v))return"N/A";if(m.id==="melting-point"||m.id==="boiling-point")return fmt(convertKelvin(v),2)+" "+state.temperatureUnit;return fmt(v,m.digits)}
 function heatStyle(e){const m=activeMode();if(m.kind!=="metric")return"";const values=state.elements.map(metric).filter(valid),v=metric(e);if(!valid(v)||!values.length)return"";const min=Math.min(...values),max=Math.max(...values),t=max===min?.5:(v-min)/(max-min);const hue=210-210*t;return"--heat-bg:hsla("+hue+",78%,22%,.92);--heat-border:hsla("+hue+",88%,54%,.9)"}
-function tile(e){const selected=state.selected?.atomic_number===e.atomic_number,comp=state.compare.some(x=>x.atomic_number===e.atomic_number),searchActive=$("#search-dock")&&$("#search-dock").classList.contains("expanded"),searchQueryActive=searchActive&&$("#element-search").value.trim().length>0,match=searchQueryActive&&searchMatches(e),m=activeMode(),v=metric(e);let value=m.kind==="filter"?(m.id==="all"?fmt(e.atomic_mass,3):m.id==="aufbau"?(e.has_aufbau_exception?"EXC":"—"):m.id==="ionization-anomalies"?(trendSet(TREND_MAP.ionization).has(e.symbol)?"IE":"—"):(trendSet(TREND_MAP.inert).has(e.symbol)?"IP":"—")):m.kind==="temperature"?phase(e).toUpperCase():metricDisplay(v,m);const ph=m.kind==="temperature"?" phase-"+phase(e):"";const heat=m.kind==="metric"?" heatmap":"";const missing=m.kind==="metric"&&!valid(v);const sub=state.phaseData?.sublimation_points_1atm?.[e.symbol];const subliming=missing&&sub!=null;if(missing)value="N/M";const outlier=m.id==="entropy-vaporization"&&valid(v)&&(v<85||v>88);const tip=m.kind==="metric"?(missing?(subliming?"Sublimes at 1 atm · "+fmt(sub,2)+" K":"Unmeasured"):(m.title+": "+fmt(v,m.digits)+" "+m.unit+(outlier?" · Deviates from Trouton’s Rule (~85–88 J mol⁻¹ K⁻¹)":""))):m.kind==="temperature"?(e.name+": "+phase(e).toUpperCase()+" at "+state.temperature+" K"):(e.name+" · "+e.symbol);return '<button class="element-tile '+e.block+(isFiltered(e)?"":" dim")+(selected?" selected":"")+(comp?" compare-selected":"")+(searchQueryActive?(match?" search-match":" search-dim"):"")+heat+ph+(missing?" heatmap-unmeasured":"")+(outlier?" trouton-deviation":"")+'" style="'+heatStyle(e)+'" data-z="'+e.atomic_number+'" title="'+esc(tip)+'" aria-label="'+esc(e.name)+" ("+e.symbol+"), atomic number "+e.atomic_number+'"><span class="number">'+e.atomic_number+'</span>'+(e.has_aufbau_exception?'<i class="exception-dot" title="Aufbau configuration exception"></i>':"")+(subliming?'<span class="sublimation-badge">Sublimes</span>':"")+(outlier?'<span class="trouton-badge">Δ</span>':"")+'<span class="symbol">'+e.symbol+'</span><span class="metric">'+esc(value)+'</span></button>'}
+function tile(e){const selected=state.selected?.atomic_number===e.atomic_number,comp=state.compare.some(x=>x.atomic_number===e.atomic_number),searchActive=$("#search-dock")&&$("#search-dock").classList.contains("expanded"),searchQueryActive=searchActive&&$("#element-search").value.trim().length>0,match=searchQueryActive&&searchMatches(e),m=activeMode(),v=metric(e);let value=m.kind==="filter"?(m.id==="all"?fmt(e.atomic_mass,3):m.id==="aufbau"?(e.has_aufbau_exception?"EXC":"—"):m.id==="ionization-anomalies"?(trendSet(TREND_MAP.ionization).has(e.symbol)?"IE":"—"):(trendSet(TREND_MAP.inert).has(e.symbol)?"IP":"—")):m.kind==="temperature"?phase(e).toUpperCase():metricDisplay(v,m);const ph=m.kind==="temperature"?" phase-"+phase(e):"";const heat=m.kind==="metric"?" heatmap":"";const missing=m.kind==="metric"&&!valid(v);const sub=state.phaseData?.sublimation_points_1atm?.[e.symbol];const subliming=missing&&sub!=null;if(missing)value="N/M";const outlier=m.id==="entropy-vaporization"&&valid(v)&&(v<85||v>88);const tip=m.kind==="metric"?(missing?(subliming?"Sublimes at 1 atm · "+fmt(sub,2)+" K":"Unmeasured"):(m.title+": "+fmt(v,m.digits)+" "+m.unit+(outlier?" · Deviates from Trouton’s Rule (~85–88 J mol⁻¹ K⁻¹)":""))):m.kind==="temperature"?(e.name+": "+(phase(e)==="unknown"?"PHASE UNDETERMINED — required transition data unavailable":phase(e).toUpperCase())+" at "+state.temperature+" K"):(e.name+" · "+e.symbol);return '<button class="element-tile '+e.block+(isFiltered(e)?"":" dim")+(selected?" selected":"")+(comp?" compare-selected":"")+(searchQueryActive?(match?" search-match":" search-dim"):"")+heat+ph+(missing?" heatmap-unmeasured":"")+(outlier?" trouton-deviation":"")+'" style="'+heatStyle(e)+'" data-z="'+e.atomic_number+'" title="'+esc(tip)+'" aria-label="'+esc(e.name)+" ("+e.symbol+"), atomic number "+e.atomic_number+'"><span class="number">'+e.atomic_number+'</span>'+(e.has_aufbau_exception?'<i class="exception-dot" title="Aufbau configuration exception"></i>':"")+(subliming?'<span class="sublimation-badge">Sublimes</span>':"")+(outlier?'<span class="trouton-badge">Δ</span>':"")+'<span class="symbol">'+e.symbol+'</span><span class="metric">'+esc(value)+'</span></button>'}
 function shellDistribution(z){const order=[[1,2],[2,8],[3,18],[4,32],[5,18],[6,8],[7,2]];let left=z;return order.map(x=>{const n=Math.min(left,x[1]);left-=n;return n}).filter((x,i)=>x||i<3).join(", ")}
 function configPretty(s){return esc(String(s||"—"))}
 const NOBLE_GAS_CORES={
@@ -138,6 +139,8 @@ function electronIntelligenceMarkup(e){
 }
 function property(label,value){return '<div class="property"><span>'+esc(label)+'</span><b>'+esc(value)+'</b></div>'}
 function radiusValue(e,type){const fields={covalent:"covalent_radius_pm",metallic:"metallic_radius_pm",van_der_waals:"van_der_waals_radius_pm"};const n=e?.[fields[type]];return n==null||n===""||!Number.isFinite(Number(n))?"N/M":fmt(Number(n),0)+" pm"}
+function radiusStatus(e,type){const fields={standard:"atomic_radius_status",covalent:"covalent_radius_status",metallic:"metallic_radius_status",van_der_waals:"van_der_waals_radius_status"};return String(e?.[fields[type]||""]||"").trim().toLowerCase()}
+function radiusStatusBadge(e,type){return radiusStatus(e,type)==="predicted"?' <small class="radius-predicted-badge" title="The radius is theoretically predicted or estimated, not experimentally established.">PREDICTED</small>':""}
 function trendDeviationMarkup(e){
  const specs=[
   {key:"first_ionization_energy_kj_mol",label:"First ionization enthalpy",unit:"kJ mol⁻¹",cause:"Across a period, increasing effective nuclear charge usually raises IE₁. Subshell energy and paired-electron repulsion can create local dips."},
@@ -167,8 +170,11 @@ function thermodynamicExamHighlights(e){
  if(has("liquid_at_room_temperature")||has("liquids_at_298_15_K_25C"))items.push("Liquid at room temperature");
  if(has("melts_near_room_temperature")||has("metals_melting_below_373_15_K_100C"))items.push("Melts near room temperature");
  if(has("gases_at_room_temperature"))items.push("Gas at room temperature");
+ if(has("no_solid_phase_at_1atm"))items.push("No solid phase at 1 atm");
+ if(has("unusual_liquid_behaviour"))items.push("Unusual liquid-phase behaviour");
+ if(has("uncertain_bulk_phase"))items.push("Bulk phase is uncertain or not experimentally established");
  if(has("liquids_at_303_15_K_30C"))items.push("Liquid at 30 °C");
- if(has("sublimes_at_1_atm_no_normal_liquid"))items.push("Sublimes at 1 atm; no normal liquid phase");
+ if(has("sublimes_at_1atm")||has("sublimes_at_1_atm_no_normal_liquid"))items.push("Sublimes at 1 atm; no normal liquid phase");
  if(has("common_misconception_has_normal_liquid_phase_at_1_atm"))items.push("Has a normal liquid phase at 1 atm");
  if(has("expands_upon_freezing_negative_dP_dT_fusion_slope"))items.push("Expands on freezing");
  if(has("anomalous_d_block_low_mp_half_or_full_d_subshell"))items.push("d-block melting-point anomaly");
@@ -215,14 +221,19 @@ function renderInspector(e,tile){
  const oxideGroups=[['Oxides',oxide?.oxides],['Peroxides',oxide?.peroxides],['Superoxides',oxide?.superoxides],['Oxygen fluorides',oxide?.oxygen_fluorides]];
  const oxideRows=oxideGroups.filter(([,items])=>items?.length).map(([label,items])=>'<div class="oxide-inspector-group"><h4>'+label+'</h4>'+items.map(o=>'<div class="property"><span>'+esc(o.formula+' · OS '+(o.os||'—'))+'</span><b>'+esc(o.nature||'—')+'</b></div>').join('')+'</div>').join('');
  const oxideSection=oxide&&(oxideRows||oxide.note||(oxide.summary&&oxide.summary!=='Unknown'))?'<section class="data-card oxide-inspector"><h3>OXIDE NATURE · '+esc(oxide.summary||'')+'</h3><div class="property-grid">'+(oxideRows||'<p class="oxide-empty">No compounds listed.</p>')+'</div>'+(oxide.note?'<p class="oxide-inspector-note">'+esc(oxide.note)+'</p>':'')+'</section>':'';
-  const radiusCards=[["Covalent",radiusValue(e,"covalent"),String(e.atomic_radius_type||"").toLowerCase().startsWith("covalent")],["Metallic",radiusValue(e,"metallic"),String(e.atomic_radius_type||"").toLowerCase().startsWith("metallic")],["van der Waals",radiusValue(e,"van_der_waals"),String(e.atomic_radius_type||"").toLowerCase().startsWith("van der waals")]];
-  const radiusSection='<section class="data-card radius-data-card"><h3>ATOMIC RADII <span class="radius-type-badge">ACTIVE: '+esc(radiusTypeLabel(e,state.radiusType))+'</span></h3><div class="radius-property-grid">'+radiusCards.map(([label,value,primary])=>'<div class="radius-property'+(primary?' is-standard':'')+'"><span>'+label+(primary?' <small>STANDARD</small>':'')+'</span><b>'+value+'</b></div>').join('')+'</div><p class="electron-config-footnote">Standard value: '+radiusDisplay(e,"standard")+' · '+esc(radiusTypeLabel(e,"standard"))+'</p></section>';
+  const radiusCards=[["Covalent",radiusValue(e,"covalent"),String(e.atomic_radius_type||"").toLowerCase().startsWith("covalent"),"covalent"],["Metallic",radiusValue(e,"metallic"),String(e.atomic_radius_type||"").toLowerCase().startsWith("metallic"),"metallic"],["van der Waals",radiusValue(e,"van_der_waals"),String(e.atomic_radius_type||"").toLowerCase().startsWith("van der waals"),"van_der_waals"]];
+  const radiusSection='<section class="data-card radius-data-card"><h3>ATOMIC RADII <span class="radius-type-badge">ACTIVE: '+esc(radiusTypeLabel(e,state.radiusType))+'</span></h3><div class="radius-property-grid">'+radiusCards.map(([label,value,primary,type])=>'<div class="radius-property'+(primary?' is-standard':'')+'"><span>'+label+(primary?' <small>STANDARD</small>':'')+radiusStatusBadge(e,type)+'</span><b>'+value+'</b></div>').join('')+'</div><p class="electron-config-footnote">Standard value: '+radiusDisplay(e,"standard")+' · '+esc(radiusTypeLabel(e,"standard"))+radiusStatusBadge(e,"standard")+'</p></section>';
   const ionicRadius=e.common_ionic_radius_pm??e.ionic_radius_pm??(e.ionic_radii?.[e.ionic_properties?.ion]??null);
  const ip=e.ionic_properties||{};
  const ionicRows=[cardProperty('Reference ion',ip.ion),cardProperty('Reference compound',ip.lattice_ref),cardProperty('Lattice dissociation enthalpy',ip.lattice_kJ_mol==null?'':fmt(ip.lattice_kJ_mol,0)+' kJ mol⁻¹')].filter(Boolean).join('');
+ const secondaryIonRows=(ip.secondary_ions||[]).map(x=>[cardProperty('Ion',x.ion),cardProperty('Mobility',x.mobility_1e4==null?'':fmt(x.mobility_1e4,2)+' × 10⁻⁴ cm² V⁻¹ s⁻¹'),cardProperty('Molar conductivity',x.conductivity_S_cm2_mol==null?'':fmt(x.conductivity_S_cm2_mol,2)+' S cm² mol⁻¹'),cardProperty('Lattice enthalpy',x.lattice_kJ_mol==null?'':fmt(x.lattice_kJ_mol,0)+' kJ mol⁻¹')].filter(Boolean).join('')+(x.note?'<p class="electron-config-footnote">'+esc(x.note)+'</p>':'')).filter(Boolean).join('');
  const electrochemRows=[cardProperty('Limiting ionic mobility',ip.mobility_1e4==null?'':fmt(ip.mobility_1e4,2)+' × 10⁻⁴ cm² V⁻¹ s⁻¹'),cardProperty('Limiting molar ionic conductivity',ip.conductivity_S_cm2_mol==null?'':fmt(ip.conductivity_S_cm2_mol,2)+' S cm² mol⁻¹')].filter(Boolean).join('');
  const electrochemMarkup=electrochemRows?'<details class="additional-radii electrochem-details"><summary>Electrochemistry data</summary><div class="property-grid">'+electrochemRows+'</div></details>':'';
- const ionicSection=ionicRows?'<section class="data-card oxide-inspector"><h3>IONIC PROPERTIES · 25 °C</h3><div class="property-grid">'+ionicRows+'</div>'+electrochemMarkup+'</section>':(electrochemMarkup?'<section class="data-card oxide-inspector"><h3>ELECTROCHEMISTRY · 25 °C</h3>'+electrochemMarkup+'</section>':'');
+ const poly=state.ionicDataset?.polyatomic_ions||{};
+ const polyRows=Object.values(poly).map(x=>'<div class="polyatomic-ion-row"><b>'+esc(x.formula||x.name)+'</b><span>'+esc(x.name||'Polyatomic ion')+(x.charge==null?'':' · charge '+esc(x.charge))+'</span><small>Mobility: '+(x.mobility_1e4==null?'—':fmt(x.mobility_1e4,2)+' × 10⁻⁴ cm² V⁻¹ s⁻¹')+' · Conductivity: '+(x.conductivity_S_cm2_mol==null?'—':fmt(x.conductivity_S_cm2_mol,2)+' S cm² mol⁻¹')+(x.lattice_kJ_mol==null?'':' · Lattice enthalpy: '+fmt(x.lattice_kJ_mol,0)+' kJ mol⁻¹')+'</small>'+(x.lattice_ref?'<small>Reference compound: '+esc(x.lattice_ref)+'</small>':'')+(x.source?'<small>Source: '+esc(x.source)+'</small>':'')+(x.note?'<small>'+esc(x.note)+'</small>':'')+'</div>').join('');
+ const polyMarkup=polyRows?'<details class="additional-radii electrochem-details"><summary>Polyatomic ions · limiting data</summary><div class="polyatomic-ion-list">'+polyRows+'</div></details>':'';
+ const ionicNotes=[ip.data_confidence?'<p class="electron-config-footnote">Data confidence: '+esc(ip.data_confidence)+'</p>':'',ip.hydrolysis_caveat?'<p class="electron-config-footnote">'+esc(ip.hydrolysis_caveat)+'</p>':''].join('');
+ const ionicSection=ionicRows||electrochemMarkup||secondaryIonRows||polyMarkup?'<section class="data-card oxide-inspector"><h3>IONIC PROPERTIES · 25 °C</h3>'+(ionicRows?'<div class="property-grid">'+ionicRows+'</div>':'')+electrochemMarkup+(secondaryIonRows?'<details class="additional-radii electrochem-details"><summary>Additional oxidation-state ions</summary><div class="property-grid">'+secondaryIonRows+'</div></details>':'')+polyMarkup+ionicNotes+'</section>':'';
  const temperature=fmt(state.temperature,2);
  const phaseState=phase(e);
  const phaseEntry=state.phaseData||{};
@@ -241,7 +252,10 @@ function renderInspector(e,tile){
   property('Molar entropy of vaporization (ΔvapS)',phaseValue(phaseEntry.entropy_vaporization_j_mol_k?.[e.symbol],'J mol⁻¹ K⁻¹'))
  ].join('');
  const highlights=thermodynamicExamHighlights(e).map(x=>'<span class="thermo-highlight">'+esc(x)+'</span>').join('');
- const examNote=state.phaseData?.exam_notes?.[e.symbol];
+ const examNote=state.phaseData?.exam_notes?.[e.symbol]||state.phaseData?.elements?.[e.symbol]?.exam_note;
+ const covalency=e.covalency||null;
+ const covalencyValues=Array.isArray(covalency?.ncert_common_covalencies)?covalency.ncert_common_covalencies:[];
+ const covalencyMarkup=covalency?'<section class="data-card covalency-card"><h3>COVALENCY <span class="covalency-status status-'+esc(String(covalency.jee_ncert_status||"").toLowerCase().replace(/[^a-z0-9]+/g,"-"))+'">'+esc(covalency.jee_ncert_status||"Status unavailable") +'</span></h3><div class="covalency-values">'+(covalencyValues.length?covalencyValues.map(value=>'<span class="covalency-chip'+(state.propertyMode==="covalency"?" is-highlighted":"")+'">'+esc(value)+'</span>').join(""):'<span class="covalency-empty">No common NCERT covalency listed</span>')+'</div><div class="property-grid">'+property("NCERT maximum covalency",covalency.ncert_max_covalency==null?"—":String(covalency.ncert_max_covalency))+property("JEE Advanced maximum",covalency.jee_advanced_max_covalency??"—")+'</div>'+(covalency.examples_and_traps?'<p class="covalency-note">'+esc(covalency.examples_and_traps)+'</p>':"")+'</section>':"";
  const atomicRows=[
   cardProperty('Category',category(e).name),
   cardProperty('Atomic weight',e.standard_atomic_weight==null?'':fmt(e.standard_atomic_weight,5)+' u'),
@@ -257,6 +271,7 @@ function renderInspector(e,tile){
  $("#inspector").innerHTML=
   '<header class="inspector-head"><div class="inspector-title">'+esc(e.symbol)+' · '+esc(e.name)+'<small>ATOMIC NUMBER '+e.atomic_number+' · PERIOD '+e.period+' · GROUP '+(e.group??'—')+' · '+e.block.toUpperCase()+' BLOCK</small></div><button class="close-button" id="inspector-close" aria-label="Close element card">×</button></header>'+
   '<section class="data-card"><h3>IDENTIFICATION &amp; ATOMIC PROPERTIES</h3><div class="property-grid">'+atomicRows+'</div><p class="electron-config-footnote">Electron affinity is shown as positive energy released; electron-gain enthalpy is shown with its thermodynamic sign (negative for exothermic electron addition).</p></section>'+
+  covalencyMarkup+
   '<section class="data-card configuration-card"><h3>ELECTRONIC CONFIGURATION</h3>'+config+orbital+'</section>'+
   '<section class="data-card thermo-data-card"><h3>PHASE &amp; THERMODYNAMIC PROPERTIES</h3><div class="property-grid">'+phaseRows+'</div><p class="electron-config-footnote">“Not in dataset” means no value is currently supplied in the project data; it does not mean the property is physically undefined.</p>'+
   (highlights?'<div class="thermo-highlights"><h4>JEE / OLYMPIAD FLAGS</h4><div class="thermo-highlight-list">'+highlights+'</div></div>':'')+
@@ -476,7 +491,7 @@ function bind(){
   if(state.propertyMode!=="temperature")return;
   const value=Number(event.detail?.temperatureK);
   if(!Number.isFinite(value))return;
-  state.temperature=Math.max(0,Math.min(6000,value));
+  state.temperature=Math.max(0,Math.min(5869,value));
   updateTemperatureTiles();
   const label=$("#temperature-label");
   if(label)label.textContent=fmt(state.temperature,2)+" K";
@@ -554,7 +569,7 @@ function renderOxideNature(){
  const records=Object.entries(state.oxideNature||{}).filter(([z,e])=>[z,e.symbol,e.name,e.summary,...categories.flatMap(([,key])=>(e[key]||[]).map(o=>o.formula))].some(v=>String(v||"").toLowerCase().includes(q)));
  box.innerHTML=records.map(([z,e])=>{
   const groups=categories.filter(([,key])=>(e[key]||[]).length).map(([label,key])=>'<section class="oxide-category"><h4>'+label+'</h4><div class="oxide-formulas">'+e[key].map(o=>'<span class="oxide-chip"><code>'+esc(o.formula)+'</code><small>OS '+esc(o.os||"—")+'</small><b>'+esc(o.nature||"—")+'</b></span>').join("")+'</div></section>').join("");
-  return '<article class="oxide-row"><div class="oxide-identity"><span class="oxide-z">'+esc(z)+'</span><b>'+esc(e.symbol)+'</b><span>'+esc(e.name)+'</span></div><span class="oxide-summary oxide-'+String(e.summary||"unknown").toLowerCase().replace(/[^a-z]+/g,"-")+'">'+esc(e.summary||"Unknown")+'</span>'+(groups||'<span class="oxide-empty">No compounds listed / insufficient data</span>')+'<p>'+esc(e.note||"")+'</p>'+(e.classification_status?'<small class="oxide-data-status">Classification status: '+esc(e.classification_status)+'</small>':'')+'</article>';
+  return '<article class="oxide-row"><div class="oxide-identity"><span class="oxide-z">'+esc(z)+'</span><b>'+esc(e.symbol)+'</b><span>'+esc(e.name)+'</span></div><span class="oxide-summary oxide-'+String(e.summary||"unknown").toLowerCase().replace(/[^a-z]+/g,"-")+'">'+esc(e.summary||"Unknown")+'</span>'+(groups||'<span class="oxide-empty">No compounds listed / insufficient data</span>')+'<p>'+esc(e.note||"")+'</p>'+'</article>';
  }).join("")||'<p class="oxide-empty">No matching elements.</p>';
 }
 function showOxideNature(updateRoute=true){if(updateRoute)setAppRoute("/oxide-nature");$("#oxide-nature-modal").classList.remove("hidden");renderOxideNature()}
@@ -570,15 +585,46 @@ function mergeStaticSources(curated){
   e.first_ionization_energy_kj_mol=ions[0]==null?null:Number(ions[0]);
   e.second_ionization_energy_kj_mol=ions[1]==null?null:Number(ions[1]);
   e.third_ionization_energy_kj_mol=ions[2]==null?null:Number(ions[2]);
-  e.data_sources={curated:"Repository JEE dataset"};
+  e.data_sources={curated:"Repository periodic_table.json"};
   return e;
  });
+}
+function normalizeThermodynamics(raw){
+ if(!raw?.elements||typeof raw.elements!=="object")throw Error("Unsupported elements_states.json schema");
+ const out={metadata:raw.metadata||{},elements:raw.elements,exam_high_yield_groups:raw.exam_high_yield_groups||{},melting_points:{},boiling_points:{},sublimation_points_1atm:{},triple_points:{},enthalpy_fusion_kj_mol:{},enthalpy_vaporization_kj_mol:{},entropy_fusion_j_mol_k:{},entropy_vaporization_j_mol_k:{},exam_notes:{}};
+ for(const [symbol,record] of Object.entries(raw.elements)){
+  const t=record.state_transition_temperatures||{};
+  const liquid=typeof t.liquid==="number"&&Number.isFinite(t.liquid)?t.liquid:null;
+  const gas=typeof t.gas==="number"&&Number.isFinite(t.gas)?t.gas:null;
+  if(liquid!=null&&symbol!=="He")out.melting_points[symbol]=liquid;
+  if(gas!=null){if(liquid==null&&record.exam_note?.toLowerCase().includes("sublim"))out.sublimation_points_1atm[symbol]=gas;else out.boiling_points[symbol]=gas;}
+  out.triple_points[symbol]=record.triple_point||null;
+  out.enthalpy_fusion_kj_mol[symbol]=record.enthalpy_fusion_kj_mol??null;
+  out.enthalpy_vaporization_kj_mol[symbol]=record.enthalpy_vaporization_kj_mol??null;
+  out.entropy_fusion_j_mol_k[symbol]=record.entropy_fusion_j_mol_k??null;
+  out.entropy_vaporization_j_mol_k[symbol]=record.entropy_vaporization_j_mol_k??null;
+  if(record.exam_note)out.exam_notes[symbol]=record.exam_note;
+ }
+ return out;
+}
+function normalizeOxideDataset(raw){
+ const out={};
+ for(const [z,record] of Object.entries(raw||{})){
+  const groups={oxides:[],peroxides:[],superoxides:[],oxygen_fluorides:[]};
+  for(const compound of record.oxides||[]){
+   const nature=String(compound.nature||"").toLowerCase();
+   const key=nature.includes("oxygen fluoride")?"oxygen_fluorides":nature.includes("superoxide")?"superoxides":nature.includes("peroxide")?"peroxides":"oxides";
+   groups[key].push(compound);
+  }
+  out[z]={...record,...groups};
+ }
+ return out;
 }
 async function init(){
  const phaseResponse=await fetch("/data/elements_states.json");
  if(!phaseResponse.ok)throw Error("Unable to load melting, boiling and phase data ("+phaseResponse.status+").");
- state.phaseData=await phaseResponse.json();
- const trendsResponse=await fetch("/data/trends.json?v=20261226-jee-exceptions-3");
+ state.phaseData=normalizeThermodynamics(await phaseResponse.json());
+ const trendsResponse=await fetch("/data/trends.json?v=20261229-data-schema-1");
  if(!trendsResponse.ok)throw Error("Unable to load periodic-trend data ("+trendsResponse.status+").");
  let enriched=null,sourceMeta=null;
  try{
@@ -592,7 +638,8 @@ async function init(){
   enriched=mergeStaticSources(curated);sourceMeta={fallback:"Local curated dataset",notice:"API enrichment unavailable; local curated data loaded."};
  }
  if(enriched.length!==118)throw Error("Expected exactly 118 element records; received "+enriched.length+".");
- state.elements=enriched;state.dataSources=sourceMeta;state.trends=await trendsResponse.json();try{const ionicResponse=await fetch("/data/ionic_properties.json");if(ionicResponse.ok){const ionicData=await ionicResponse.json();if(ionicData.elements&&Object.keys(ionicData.elements).length===118){state.elements.forEach(e=>{const p=ionicData.elements[String(e.atomic_number)];e.ionic_properties=p?{ion:p.ion??null,mobility_1e4:p.mobility_1e4??null,conductivity_S_cm2_mol:p.conductivity_S_cm2_mol??null,lattice_kJ_mol:p.lattice_kJ_mol??null,lattice_ref:p.lattice_ref??null}:null})}}}catch(error){console.warn("Ionic-property data unavailable:",error)}try{const oxideResponse=await fetch("/data/oxide_nature.json?v=20261221-oxide-dataset-2");if(oxideResponse.ok)state.oxideNature=await oxideResponse.json()}catch(error){console.warn("Oxide-nature data unavailable:",error)}
+ state.elements=enriched;state.dataSources=sourceMeta;state.trends=await trendsResponse.json();try{const ionicResponse=await fetch("/data/ionic_properties.json");if(ionicResponse.ok){const ionicData=await ionicResponse.json();if(ionicData.elements&&Object.keys(ionicData.elements).length===118){state.ionicDataset=ionicData;state.elements.forEach(e=>{const p=ionicData.elements[String(e.atomic_number)];e.ionic_properties=p?{ion:p.ion??null,mobility_1e4:p.mobility_1e4??null,conductivity_S_cm2_mol:p.conductivity_S_cm2_mol??null,lattice_kJ_mol:p.lattice_kJ_mol??null,lattice_ref:p.lattice_ref??null,secondary_ions:Array.isArray(p.secondary_ions)?p.secondary_ions:[],data_confidence:p.data_confidence??null,hydrolysis_caveat:p.hydrolysis_caveat??null}:null})}}}catch(error){console.warn("Ionic-property data unavailable:",error)}try{const oxideResponse=await fetch("/data/oxide_nature.json?v=20261229-data-schema-1");if(oxideResponse.ok)state.oxideNature=normalizeOxideDataset(await oxideResponse.json())}catch(error){console.warn("Oxide-nature data unavailable:",error)}
+ try{const covalencyResponse=await fetch("/data/covalency.json?v=20261229-covalency-1");if(!covalencyResponse.ok)throw Error("HTTP "+covalencyResponse.status);const covalencyPayload=await covalencyResponse.json();if(!Array.isArray(covalencyPayload.elements)||covalencyPayload.elements.length!==118)throw Error("Expected 118 covalency records");const covalencyByZ=new Map(covalencyPayload.elements.map(record=>[Number(record.atomic_number),record]));for(const element of enriched){const record=covalencyByZ.get(Number(element.atomic_number));if(!record||record.symbol!==element.symbol)throw Error("Covalency identity mismatch for "+element.symbol);element.covalency=record;}state.covalencyData=covalencyPayload;}catch(error){console.error("Covalency dataset unavailable:",error);state.elements.forEach(element=>{element.covalency=null});}
  /* Definitions renderer moved to definitions-drawer.js. */state.preview=null;$("#inspector").classList.remove("open");renderMatrix();renderTiles();bind();
 }
 init().catch(err=>{const stage=$(".right-stage");if(stage)stage.insertAdjacentHTML("afterbegin",'<div class="load-error" role="alert">Periodic table failed to load: '+esc(err.message)+'</div>');console.error("Periodic Table Analyser startup failed:",err)});
